@@ -49,6 +49,18 @@ export function hasNotesForSubject(subjectCode = '', subjectName = '') {
     }
   }
 
+  // 4. Scan notesData by normalized subject name
+  if (nameClean && nameClean.length >= 3) {
+    for (const list of Object.values(notesData)) {
+      if (Array.isArray(list) && list.some(n => {
+        const nName = cleanStr(n.subject || n.subjectName || n.title);
+        return nName && (nName.includes(nameClean) || nameClean.includes(nName));
+      })) {
+        return true;
+      }
+    }
+  }
+
   return false;
 }
 
@@ -78,6 +90,18 @@ export function hasPyqsForSubject(subjectCode = '', subjectName = '') {
   for (const key of Object.keys(pyqsData)) {
     if (codeClean && cleanStr(key) === codeClean) {
       if (pyqsData[key] && pyqsData[key].length > 0) return true;
+    }
+  }
+
+  // Scan pyqsData by normalized subject name
+  if (nameClean && nameClean.length >= 3) {
+    for (const list of Object.values(pyqsData)) {
+      if (Array.isArray(list) && list.some(p => {
+        const pName = cleanStr(p.subject || p.subjectName || p.title);
+        return pName && (pName.includes(nameClean) || nameClean.includes(pName));
+      })) {
+        return true;
+      }
     }
   }
 

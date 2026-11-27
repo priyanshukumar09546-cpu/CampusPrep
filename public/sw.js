@@ -1,5 +1,5 @@
 // Professor Virus - PWA Service Worker (Safe Caching & Offline Support)
-const CACHE_NAME = 'pv-cache-v2.4-prma-domains-fix';
+const CACHE_NAME = 'pv-cache-v2.5-notes-coming-soon-fix';
 
 const PRECACHE_ASSETS = [
   '/',

@@ -50,7 +50,75 @@ import { getAktuSyllabusForSubject } from '../data/aktuSyllabusData';
 import { API_URL } from '../config/api';
 import { notesData as localNotesData } from '../data/notesData';
 import { pyqsData as localPyqsData } from '../data/pyqsData';
+import { btechCatalogData } from '../data/btechCatalogData';
 import ComingSoonBadge from './ComingSoonBadge';
+
+// Pre-flattened local notes and pyqs for instant lookup
+const ALL_LOCAL_NOTES = Object.values(localNotesData || {}).flat();
+const ALL_LOCAL_PYQS = Object.values(localPyqsData || {}).flat();
+
+// Pre-flattened catalog items from btechCatalogData
+const BTECH_CATALOG_ITEMS = [];
+if (typeof btechCatalogData === 'object' && btechCatalogData) {
+  try {
+    Object.values(btechCatalogData).forEach(yearObj => {
+      if (yearObj && typeof yearObj === 'object') {
+        Object.values(yearObj).forEach(branchItems => {
+          if (Array.isArray(branchItems)) {
+            branchItems.forEach(item => {
+              if (item && item.name && item.code) {
+                BTECH_CATALOG_ITEMS.push(item);
+              }
+            });
+          }
+        });
+      }
+    });
+  } catch (err) {
+    console.warn('[MobileNotesScreen] Catalog index error', err);
+  }
+}
+
+// Canonical normalization helper for subjects
+function normalizeSubjectMatch(str) {
+  if (!str) return '';
+  return String(str)
+    .toLowerCase()
+    .replace(/\(.*?\)/g, '')
+    .replace(/\[.*?\]/g, '')
+    .replace(/&/g, 'and')
+    .replace(/[^a-z0-9\s]/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim()
+    .replace(/\bsystems\b/g, 'system')
+    .replace(/\balgorithms\b/g, 'algorithm')
+    .replace(/\btechnologies\b/g, 'technology')
+    .replace(/\bnetworks\b/g, 'network')
+    .replace(/\bapplications\b/g, 'application')
+    .replace(/\bstructures\b/g, 'structure')
+    .replace(/\bprinciples\b/g, 'principle')
+    .replace(/\bconcepts\b/g, 'concept')
+    .replace(/\bmethods\b/g, 'method');
+}
+
+// Resolve synthetic codes (e.g. BTech-501) to actual university codes (e.g. KCS-501)
+function resolveAktuCode(subjectName, subjectCode) {
+  if (!subjectName && !subjectCode) return null;
+  const normName = normalizeSubjectMatch(subjectName);
+  
+  if (subjectCode && !subjectCode.toUpperCase().startsWith('BTECH-') && !subjectCode.toUpperCase().startsWith('CORE')) {
+    return subjectCode;
+  }
+  
+  if (normName) {
+    const matched = BTECH_CATALOG_ITEMS.find(it => {
+      const itNorm = normalizeSubjectMatch(it.name);
+      return itNorm === normName || itNorm.includes(normName) || normName.includes(itNorm);
+    });
+    if (matched && matched.code) return matched.code;
+  }
+  return null;
+}
 
 // 10 Featured Courses matching Reference Screenshot Image 1
 const FEATURED_COURSES = [
@@ -421,12 +489,21 @@ export default function MobileNotesScreen({
       if (fetchedNotes.length === 0) {
         const clean = String(subCode || '').toUpperCase().replace(/[^A-Z0-9]/g, '');
         const hyphen = clean.replace(/^([A-Z]+)(\d+)$/, '$1-$2');
-        const candidates = [subCode, clean, hyphen, subCode?.toUpperCase(), subCode?.toLowerCase()];
+        const resolvedCode = resolveAktuCode(subName, subCode);
+        const resolvedClean = resolvedCode ? String(resolvedCode).toUpperCase().replace(/[^A-Z0-9]/g, '') : '';
+        const candidates = [resolvedCode, resolvedClean, subCode, clean, hyphen, subCode?.toUpperCase(), subCode?.toLowerCase()].filter(Boolean);
         for (const k of candidates) {
           if (k && localNotesData[k] && localNotesData[k].length > 0) {
             fetchedNotes = localNotesData[k];
             break;
           }
+        }
+        if (fetchedNotes.length === 0 && subName) {
+          const normName = normalizeSubjectMatch(subName);
+          fetchedNotes = ALL_LOCAL_NOTES.filter(n => {
+            const nSub = normalizeSubjectMatch(n.subject || n.title || '');
+            return nSub && (nSub === normName || nSub.includes(normName) || normName.includes(nSub));
+          });
         }
       }
 
@@ -449,12 +526,21 @@ export default function MobileNotesScreen({
       if (fetchedPyqs.length === 0) {
         const clean = String(subCode || '').toUpperCase().replace(/[^A-Z0-9]/g, '');
         const hyphen = clean.replace(/^([A-Z]+)(\d+)$/, '$1-$2');
-        const candidates = [subCode, clean, hyphen, subCode?.toUpperCase(), subCode?.toLowerCase()];
+        const resolvedCode = resolveAktuCode(subName, subCode);
+        const resolvedClean = resolvedCode ? String(resolvedCode).toUpperCase().replace(/[^A-Z0-9]/g, '') : '';
+        const candidates = [resolvedCode, resolvedClean, subCode, clean, hyphen, subCode?.toUpperCase(), subCode?.toLowerCase()].filter(Boolean);
         for (const k of candidates) {
           if (k && localPyqsData[k] && localPyqsData[k].length > 0) {
             fetchedPyqs = localPyqsData[k];
             break;
           }
+        }
+        if (fetchedPyqs.length === 0 && subName) {
+          const normName = normalizeSubjectMatch(subName);
+          fetchedPyqs = ALL_LOCAL_PYQS.filter(p => {
+            const pSub = normalizeSubjectMatch(p.subject || p.title || '');
+            return pSub && (pSub === normName || pSub.includes(normName) || normName.includes(pSub));
+          });
         }
       }
 
@@ -511,42 +597,101 @@ export default function MobileNotesScreen({
     return subjectLiveNotes.filter(note => extractNoteUnit(note) === targetUnit);
   }, [subjectLiveNotes, selectedUnitFilter]);
 
-  // Dynamic note count calculation from real database or local data
+  // Dynamic note count calculation with comprehensive resolved code & normalized name matching
   const getSubjectCounts = (sub, idx) => {
     let noteCount = 0;
     let pyqCount = 0;
 
-    // Check dbNotes
+    const normName = normalizeSubjectMatch(sub.name);
+    const resolvedCode = resolveAktuCode(sub.name, sub.code);
+    const subCodeClean = String(sub.code || '').toUpperCase().replace(/[^A-Z0-9]/g, '');
+    const resolvedCodeClean = resolvedCode ? String(resolvedCode).toUpperCase().replace(/[^A-Z0-9]/g, '') : '';
+
+    // 1. Check dbNotes (from database API)
     if (Array.isArray(dbNotes) && dbNotes.length > 0) {
-      const targetName = (sub.name || '').toLowerCase().trim();
-      const targetCode = (sub.code || '').toLowerCase().trim();
       noteCount = dbNotes.filter(n => {
-        const nSub = String(n.subject || n.subjectName || '').toLowerCase().trim();
-        const nCode = String(n.subjectCode || '').toLowerCase().trim();
-        return (targetCode && nCode === targetCode) || nSub.includes(targetName);
+        const nCodeClean = String(n.subjectCode || n.code || '').toUpperCase().replace(/[^A-Z0-9]/g, '');
+        if (resolvedCodeClean && nCodeClean === resolvedCodeClean) return true;
+        if (subCodeClean && !subCodeClean.startsWith('BTECH') && nCodeClean === subCodeClean) return true;
+
+        const nSub = normalizeSubjectMatch(n.subject || n.subjectName || n.title || '');
+        if (normName && nSub) {
+          if (nSub === normName) return true;
+          if (normName.length >= 4 && nSub.includes(normName)) return true;
+          if (nSub.length >= 4 && normName.includes(nSub)) return true;
+        }
+        return false;
       }).length;
     }
 
-    // Check localNotesData
-    if (noteCount === 0 && sub.code) {
-      const candidates = [sub.code, sub.code.toUpperCase(), sub.code.toLowerCase()];
-      for (const c of candidates) {
-        if (localNotesData[c]) {
-          noteCount = localNotesData[c].length;
-          break;
+    // 2. Check localNotesData (static offline library)
+    if (noteCount === 0) {
+      if (resolvedCode) {
+        const cands = [
+          resolvedCode,
+          resolvedCode.toUpperCase(),
+          resolvedCode.toLowerCase(),
+          resolvedCodeClean,
+          resolvedCodeClean.toLowerCase()
+        ];
+        for (const c of cands) {
+          if (localNotesData[c] && localNotesData[c].length > 0) {
+            noteCount = localNotesData[c].length;
+            break;
+          }
         }
+      }
+
+      if (noteCount === 0 && sub.code) {
+        const cands = [sub.code, sub.code.toUpperCase(), sub.code.toLowerCase(), subCodeClean];
+        for (const c of cands) {
+          if (localNotesData[c] && localNotesData[c].length > 0) {
+            noteCount = localNotesData[c].length;
+            break;
+          }
+        }
+      }
+
+      if (noteCount === 0 && normName && normName.length >= 3) {
+        noteCount = ALL_LOCAL_NOTES.filter(n => {
+          const nSub = normalizeSubjectMatch(n.subject || n.title || '');
+          return nSub && (nSub === normName || nSub.includes(normName) || normName.includes(nSub));
+        }).length;
       }
     }
 
-    // Check localPyqsData
-    if (sub.code) {
-      const candidates = [sub.code, sub.code.toUpperCase(), sub.code.toLowerCase()];
-      for (const c of candidates) {
-        if (localPyqsData[c]) {
+    // 3. Check localPyqsData
+    if (resolvedCode) {
+      const cands = [
+        resolvedCode,
+        resolvedCode.toUpperCase(),
+        resolvedCode.toLowerCase(),
+        resolvedCodeClean,
+        resolvedCodeClean.toLowerCase()
+      ];
+      for (const c of cands) {
+        if (localPyqsData[c] && localPyqsData[c].length > 0) {
           pyqCount = localPyqsData[c].length;
           break;
         }
       }
+    }
+
+    if (pyqCount === 0 && sub.code) {
+      const cands = [sub.code, sub.code.toUpperCase(), sub.code.toLowerCase(), subCodeClean];
+      for (const c of cands) {
+        if (localPyqsData[c] && localPyqsData[c].length > 0) {
+          pyqCount = localPyqsData[c].length;
+          break;
+        }
+      }
+    }
+
+    if (pyqCount === 0 && normName && normName.length >= 3) {
+      pyqCount = ALL_LOCAL_PYQS.filter(p => {
+        const pSub = normalizeSubjectMatch(p.subject || p.title || '');
+        return pSub && (pSub === normName || pSub.includes(normName) || normName.includes(pSub));
+      }).length;
     }
 
     return {
@@ -1551,18 +1696,34 @@ export default function MobileNotesScreen({
                         <ComingSoonBadge variant="chip" />
                       ) : (
                         <>
-                          {counts.notes > 0 ? (
-                            <span style={{ display: 'flex', alignItems: 'center', gap: '3px' }}>
-                              <FileText size={10} color="#66758B" /> Notes {counts.notes}
+                          {counts.notes > 0 && (
+                            <span style={{ 
+                              display: 'flex', 
+                              alignItems: 'center', 
+                              gap: '3px',
+                              fontWeight: 700,
+                              color: '#861820',
+                              backgroundColor: '#FDF2F2',
+                              padding: '2px 6px',
+                              borderRadius: '4px'
+                            }}>
+                              <FileText size={10} color="#861820" /> Notes {counts.notes}
                             </span>
-                          ) : (
-                            <ComingSoonBadge variant="chip" />
                           )}
-                          {counts.pyqs > 0 ? (
-                            <span style={{ display: 'flex', alignItems: 'center', gap: '3px' }}>
-                              <BookOpen size={10} color="#66758B" /> PYQ {counts.pyqs}
+                          {counts.pyqs > 0 && (
+                            <span style={{ 
+                              display: 'flex', 
+                              alignItems: 'center', 
+                              gap: '3px',
+                              fontWeight: 600,
+                              color: '#0284C7',
+                              backgroundColor: '#F0F9FF',
+                              padding: '2px 6px',
+                              borderRadius: '4px'
+                            }}>
+                              <BookOpen size={10} color="#0284C7" /> PYQ {counts.pyqs}
                             </span>
-                          ) : null}
+                          )}
                         </>
                       )}
                     </div>

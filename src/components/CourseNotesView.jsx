@@ -158,10 +158,15 @@ export default function CourseNotesView({
       .toLowerCase()
       .replace(/&[a-z0-9#]+;/gi, '')
       .replace(/\s*\([^)]*\)/g, '')
+      .replace(/&/g, 'and')
       .replace(/[-_\s]iv\b/g, '4')
       .replace(/[-_\s]iii\b/g, '3')
       .replace(/[-_\s]ii\b/g, '2')
       .replace(/[-_\s]i\b/g, '1')
+      .replace(/\bsystems\b/g, 'system')
+      .replace(/\balgorithms\b/g, 'algorithm')
+      .replace(/\btechnologies\b/g, 'technology')
+      .replace(/\bnetworks\b/g, 'network')
       .replace(/[^a-z0-9]/g, '');
   };
 
@@ -190,12 +195,13 @@ export default function CourseNotesView({
     }
 
     // 2. Exact code match (with AKTU K/B prefix equivalence e.g. KCS301 == BCS301)
-    if (tCode && nCode && tCode.length >= 4 && nCode.length >= 4 && !['KOE', 'AKTU', 'NOTES'].includes(tCode) && !['KOE', 'AKTU', 'NOTES'].includes(nCode)) {
+    const isSynthetic = (c) => !c || c.startsWith('BTECH') || c.startsWith('CORE') || c.startsWith('MCA') || c.startsWith('MBA') || c.startsWith('BPHARMA');
+    if (!isSynthetic(tCode) && !isSynthetic(nCode) && tCode && nCode && tCode.length >= 4 && nCode.length >= 4 && !['KOE', 'AKTU', 'NOTES'].includes(tCode) && !['KOE', 'AKTU', 'NOTES'].includes(nCode)) {
       if (tCode === nCode) return true;
       const tEquiv = tCode.replace(/^[KB]/, '');
       const nEquiv = nCode.replace(/^[KB]/, '');
       if (tEquiv === nEquiv && tEquiv.length >= 4) return true;
-      // If both have specific codes that don't match, they are different subjects!
+      // If both have specific genuine university codes that don't match, they are different subjects!
       return false;
     }
 
@@ -584,6 +590,24 @@ export default function CourseNotesView({
             if (!seenIds.has(key)) {
               seenIds.add(key);
               found.push(n);
+            }
+          }
+        }
+      }
+    }
+
+    // Fallback scan across all local notes if not found by code candidate
+    if (found.length === 0) {
+      for (const k of Object.keys(localNotesData)) {
+        const list = localNotesData[k];
+        if (Array.isArray(list)) {
+          for (const n of list) {
+            if (checkNoteScope(n)) {
+              const key = n.id || `${n.title}_${n.unit}_${n.pdfUrl || n.driveUrl}`;
+              if (!seenIds.has(key)) {
+                seenIds.add(key);
+                found.push(n);
+              }
             }
           }
         }

@@ -47,6 +47,7 @@ import { isValidPdfUrl } from '../utils/pdfValidator';
 import AllIzzWellBanner from '../components/AllIzzWellBanner';
 import AcademicResourceBanner from '../components/AcademicResourceBanner';
 import CourseNotesView from '../components/CourseNotesView';
+import MobileNotesScreen from '../components/MobileNotesScreen';
 import MobileHeader from '../components/MobileHeader';
 import ComingSoonBadge from '../components/ComingSoonBadge';
 import { COURSES } from '../data/coursesCatalog';
@@ -1053,19 +1054,41 @@ export default function NotesPage({ onNavigate, onOpenAuth, searchQuery, onClear
   }
 
   return (
-    <div className="pv-notes-page-root" style={{ backgroundColor: 'transparent', minHeight: '100vh', color: isDark ? '#FFFFFF' : '#1F2421' }}>
-      
-      {/* Mobile-only Header */}
-      <div className="pv-mobile-notes-header-wrapper">
-        <MobileHeader
-          activeTab="notes"
-          onNavigate={onNavigate}
-          onOpenUpdates={() => {
-            const modal = document.querySelector('[data-student-updates-modal]');
-            if (modal) modal.style.display = 'block';
+    <>
+      <div className="pv-mobile-notes-view">
+        <MobileNotesScreen
+          courseKey={selectedCourse}
+          selectedYearProp={activeYear}
+          selectedBranchProp={activeBranch}
+          dbNotes={dbNotes}
+          onSelectCourse={handleCourseTabChange}
+          onSelectYear={(y) => {
+            setActiveYear(y);
+            setSelectedYear(y);
+            fetchBackendNotes(selectedCourse, activeBranch, y);
           }}
+          onSelectBranch={(b) => {
+            setActiveBranch(b);
+            fetchBackendNotes(selectedCourse, b, activeYear);
+          }}
+          onOpenViewer={({ note, subject, unit }) => {
+            trackNoteViewed({
+              noteId: note?.id || note?.uniqueKey || `${subject?.name || subject?.subject || 'Note'}_Unit${unit || 1}`,
+              noteName: note?.title || `${subject?.name || subject?.subject || 'Subject'} Unit ${unit || 1} Notes`,
+              subject: subject?.name || subject?.subject || activeSubject?.subject || '',
+              course: selectedCourse || 'B.Tech'
+            });
+            setActiveViewerNote({ note, subject, unit: unit ? { unitNo: unit, topics: [] } : null });
+          }}
+          onRequestNotes={(subject, unit) => {
+            setRequestUnitInfo({ subject: { subject: subject?.name || 'Subject', code: subject?.code || '' }, unitNo: unit });
+            setIsRequestModalOpen(true);
+          }}
+          onNavigate={onNavigate}
         />
       </div>
+
+      <div className="pv-desktop-notes-view" style={{ backgroundColor: 'transparent', minHeight: '100vh', color: isDark ? '#FFFFFF' : '#1F2421' }}>
         
         {/* 0. COURSE SELECTOR TABS (B.Tech | MCA | MBA | B.Pharm) */}
         <div style={{
@@ -1156,6 +1179,7 @@ export default function NotesPage({ onNavigate, onOpenAuth, searchQuery, onClear
 
       {/* 4. BOTTOM ACADEMIC RESOURCE BANNER */}
       <AcademicResourceBanner onNavigate={onNavigate} />
+    </div>
 
       {/* UPLOAD NOTES MODAL */}
       {isUploadModalOpen && (
@@ -1207,7 +1231,7 @@ export default function NotesPage({ onNavigate, onOpenAuth, searchQuery, onClear
         }
       `}</style>
 
-    </div>
+    </>
   );
 }
 
