@@ -1229,6 +1229,8 @@ pre, code {
   .pv-desktop-progress-view {
     display: block !important;
   }
+  .pv-mobile-notes-header-wrapper,
+  .pv-mobile-subject-switch-bar,
   .pv-mobile-notes-view,
   .pv-mobile-pyqs-view,
   .pv-mobile-progress-view,
@@ -1556,16 +1558,28 @@ pre, code {
     box-shadow: 0 0 0 2px rgba(255, 184, 0, 0.25) !important;
   }
 
-  /* Switch Notes & PYQs Views */
-  .pv-desktop-notes-view,
+  /* Switch Views */
   .pv-desktop-pyqs-view,
   .pv-desktop-progress-view {
     display: none !important;
   }
-  .pv-mobile-notes-view,
   .pv-mobile-pyqs-view,
   .pv-mobile-progress-view {
     display: block !important;
+  }
+  .pv-mobile-notes-header-wrapper {
+    display: block !important;
+  }
+  .pv-mobile-subject-switch-bar {
+    display: block !important;
+  }
+
+  .pv-notes-page-root,
+  .pv-pyq-page-root {
+    width: 100%;
+    max-width: 100vw;
+    box-sizing: border-box;
+    padding-bottom: calc(85px + env(safe-area-inset-bottom, 16px)) !important;
   }
 
   /* Prevent horizontal scroll */
@@ -1832,6 +1846,7 @@ html.dark .app-container {
 }
 
 /* Dark Mode Top-level pages, views and wrappers */
+html.dark .pv-notes-page-root,
 html.dark .pv-desktop-notes-view,
 html.dark .pv-mobile-notes-view,
 html.dark .pv-pyq-page-root,
@@ -1984,6 +1999,7 @@ html.light .app-container {
 }
 
 /* Light Mode Main Wrappers & Sections */
+html.light .pv-notes-page-root,
 html.light .pv-desktop-notes-view,
 html.light .pv-mobile-notes-view,
 html.light .pv-pyq-page-root,

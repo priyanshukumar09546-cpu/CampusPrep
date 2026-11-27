@@ -548,8 +548,8 @@ export default function PYQFilterPortal({
     searchQuery.trim() !== '';
 
   return (
-    <div style={{ backgroundColor: 'transparent', minHeight: '100vh', padding: '1.25rem 0 3.5rem 0' }}>
-      <div className="container pv-main-container" style={{ maxWidth: 'min(1560px, 94vw)', margin: '0 auto', paddingInline: 'clamp(1rem, 2.5vw, 2.5rem)' }}>
+    <div style={{ backgroundColor: 'transparent', minHeight: '100vh', padding: '1.25rem 0 calc(85px + env(safe-area-inset-bottom, 16px)) 0' }}>
+      <div className="container pv-main-container" style={{ maxWidth: 'min(1560px, 94vw)', margin: '0 auto', paddingInline: 'clamp(0.75rem, 2.5vw, 2.5rem)' }}>
 
         {/* 1. HERO BRANDING & PORTAL HEADER */}
         <div style={{
@@ -718,8 +718,8 @@ export default function PYQFilterPortal({
           {/* 7 Responsive Filter Dropdowns in a Grid */}
           <div style={{
             display: 'grid',
-            gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))',
-            gap: '1rem',
+            gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 200px), 1fr))',
+            gap: '0.85rem',
             marginBottom: '1.25rem'
           }}>
 
@@ -1180,7 +1180,7 @@ export default function PYQFilterPortal({
           /* Cards Grid of Matching Genuine Papers */
           <div style={{
             display: 'grid',
-            gridTemplateColumns: 'repeat(auto-fill, minmax(310px, 1fr))',
+            gridTemplateColumns: 'repeat(auto-fill, minmax(min(100%, 280px), 1fr))',
             gap: '1rem'
           }}>
             {papers.map((paper, idx) => {

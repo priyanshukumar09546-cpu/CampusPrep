@@ -47,7 +47,7 @@ import { isValidPdfUrl } from '../utils/pdfValidator';
 import AllIzzWellBanner from '../components/AllIzzWellBanner';
 import AcademicResourceBanner from '../components/AcademicResourceBanner';
 import CourseNotesView from '../components/CourseNotesView';
-import MobileNotesScreen from '../components/MobileNotesScreen';
+import MobileHeader from '../components/MobileHeader';
 import ComingSoonBadge from '../components/ComingSoonBadge';
 import { COURSES } from '../data/coursesCatalog';
 import { trackNoteViewed } from '../utils/progressTracker';
@@ -1053,38 +1053,19 @@ export default function NotesPage({ onNavigate, onOpenAuth, searchQuery, onClear
   }
 
   return (
-    <>
-      <div className="pv-mobile-notes-view">
-        <MobileNotesScreen
-          courseKey={selectedCourse}
-          selectedYearProp={activeYear}
-          selectedBranchProp={activeBranch}
-          dbNotes={dbNotes}
-          onSelectCourse={handleCourseTabChange}
-          onSelectYear={(y) => {
-            setActiveYear(y);
-            setSelectedYear(y);
-            fetchBackendNotes(selectedCourse, activeBranch, y);
-          }}
-          onSelectBranch={(b) => setActiveBranch(b)}
-          onOpenViewer={({ note, subject, unit }) => {
-            trackNoteViewed({
-              noteId: note?.id || note?.uniqueKey || `${subject?.name || subject?.subject || 'Note'}_Unit${unit || 1}`,
-              noteName: note?.title || `${subject?.name || subject?.subject || 'Subject'} Unit ${unit || 1} Notes`,
-              subject: subject?.name || subject?.subject || activeSubject?.subject || '',
-              course: selectedCourse || 'B.Tech'
-            });
-            setActiveViewerNote({ note, subject, unit: unit ? { unitNo: unit, topics: [] } : null });
-          }}
-          onRequestNotes={(subject, unit) => {
-            setRequestUnitInfo({ subject: { subject: subject?.name || 'Subject', code: subject?.code || '' }, unitNo: unit });
-            setIsRequestModalOpen(true);
-          }}
+    <div className="pv-notes-page-root" style={{ backgroundColor: 'transparent', minHeight: '100vh', color: isDark ? '#FFFFFF' : '#1F2421' }}>
+      
+      {/* Mobile-only Header */}
+      <div className="pv-mobile-notes-header-wrapper">
+        <MobileHeader
+          activeTab="notes"
           onNavigate={onNavigate}
+          onOpenUpdates={() => {
+            const modal = document.querySelector('[data-student-updates-modal]');
+            if (modal) modal.style.display = 'block';
+          }}
         />
       </div>
-
-      <div className="pv-desktop-notes-view" style={{ backgroundColor: 'transparent', minHeight: '100vh', color: isDark ? '#FFFFFF' : '#1F2421' }}>
         
         {/* 0. COURSE SELECTOR TABS (B.Tech | MCA | MBA | B.Pharm) */}
         <div style={{
@@ -1093,19 +1074,19 @@ export default function NotesPage({ onNavigate, onOpenAuth, searchQuery, onClear
         padding: '0.75rem 0',
         boxShadow: isDark ? '0 2px 8px rgba(0,0,0,0.4)' : '0 2px 8px rgba(35,30,25,0.02)'
       }}>
-        <div className="container pv-main-container" style={{ maxWidth: 'min(1560px, 94vw)', margin: '0 auto', paddingInline: 'clamp(1rem, 2.5vw, 2.5rem)',
+        <div className="container pv-main-container" style={{ maxWidth: 'min(1560px, 94vw)', margin: '0 auto', paddingInline: 'clamp(0.75rem, 2.5vw, 2.5rem)',
           display: 'flex',
           alignItems: 'center',
           justifyContent: 'space-between',
-          flexWrap: 'wrap',
+          flexWrap: 'nowrap',
           gap: '0.75rem'
         }}>
-          <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
+          <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', flexShrink: 0 }}>
             <span style={{ fontSize: '0.78rem', fontWeight: 800, textTransform: 'uppercase', color: isDark ? '#FFB800' : '#861820', letterSpacing: '0.04em' }}>
               Curriculum:
             </span>
           </div>
-          <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', flexWrap: 'wrap' }}>
+          <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', overflowX: 'auto', WebkitOverflowScrolling: 'touch', scrollbarWidth: 'none', msOverflowStyle: 'none', padding: '0.2rem 0' }}>
             {AVAILABLE_COURSES.map(({ key: courseKey, name: displayName }) => {
               const isSelected = normalizedCourse === courseKey;
               return (
@@ -1175,7 +1156,6 @@ export default function NotesPage({ onNavigate, onOpenAuth, searchQuery, onClear
 
       {/* 4. BOTTOM ACADEMIC RESOURCE BANNER */}
       <AcademicResourceBanner onNavigate={onNavigate} />
-    </div>
 
       {/* UPLOAD NOTES MODAL */}
       {isUploadModalOpen && (
@@ -1227,7 +1207,7 @@ export default function NotesPage({ onNavigate, onOpenAuth, searchQuery, onClear
         }
       `}</style>
 
-    </>
+    </div>
   );
 }
 

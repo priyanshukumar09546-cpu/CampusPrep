@@ -322,8 +322,8 @@ export default function NoteViewerModal({ note, subject, unit, onClose }) {
               </button>
             )}
 
-            {/* Download PDF button */}
-            {isAvailable && targetUrl && !isMobile && (
+            {/* Download PDF button (Desktop & Mobile) */}
+            {isAvailable && targetUrl && (
               <button
                 type="button"
                 onClick={handleDownload}
@@ -332,8 +332,8 @@ export default function NoteViewerModal({ note, subject, unit, onClose }) {
                   backgroundColor: 'rgba(255,255,255,0.1)',
                   border: '1px solid rgba(255,255,255,0.15)',
                   borderRadius: '8px',
-                  padding: '0.4rem 0.75rem',
-                  fontSize: '0.76rem',
+                  padding: isMobile ? '0.35rem 0.55rem' : '0.4rem 0.75rem',
+                  fontSize: isMobile ? '0.70rem' : '0.76rem',
                   fontWeight: 700,
                   color: '#FFFFFF',
                   display: 'flex',
@@ -343,7 +343,7 @@ export default function NoteViewerModal({ note, subject, unit, onClose }) {
                 }}
               >
                 <Download size={13} />
-                <span>Download</span>
+                <span>{isMobile ? 'Save' : 'Download'}</span>
               </button>
             )}
 

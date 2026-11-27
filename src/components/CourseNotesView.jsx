@@ -14,6 +14,7 @@ import {
   AlertCircle, 
   HelpCircle, 
   ArrowRight, 
+  ArrowLeft,
   ExternalLink, 
   PlusCircle, 
   Search 
@@ -1073,11 +1074,12 @@ export default function CourseNotesView({
       }} className="course-notes-split">
 
         {/* LEFT COLUMN: Subjects List */}
-        <div style={{
+        <div id="subjects-list-container" style={{
           backgroundColor: isDark ? '#0B0B0B' : '#ffffff',
           border: isDark ? '1px solid rgba(255, 255, 255, 0.08)' : '1.5px solid #E8E2D5',
           borderRadius: '20px',
-          padding: '1.25rem',
+          padding: 'clamp(0.85rem, 2vw, 1.25rem)',
+          scrollMarginTop: '80px',
           boxShadow: isDark ? '0 8px 30px rgba(0, 0, 0, 0.6)' : '0 4px 16px rgba(35,30,25,0.03)'
         }}>
           <div style={{
@@ -1135,6 +1137,9 @@ export default function CourseNotesView({
                       setActiveSubject(sub);
                       setActiveUnit('All');
                       updateUrl({ subject: sub.name, unit: 'All' });
+                      if (typeof window !== 'undefined' && window.innerWidth < 1024) {
+                        document.getElementById('active-subject-hub')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                      }
                     }}
                     style={{
                       padding: '0.85rem 1rem',
@@ -1169,6 +1174,20 @@ export default function CourseNotesView({
                         <ComingSoonBadge variant="chip" />
                       </div>
                     )}
+                    {hasSubNotes && (
+                      <div style={{ marginTop: '0.4rem', display: 'flex', alignItems: 'center', gap: '0.35rem' }}>
+                        <span style={{
+                          fontSize: '0.68rem',
+                          fontWeight: 700,
+                          color: isSel ? '#FFFFFF' : courseMeta.btnColor,
+                          backgroundColor: isSel ? (courseMeta.btnColor + '30') : (courseMeta.btnColor + '15'),
+                          padding: '0.1rem 0.45rem',
+                          borderRadius: '6px'
+                        }}>
+                          {subNotes.length} {subNotes.length === 1 ? 'Note' : 'Notes'}
+                        </span>
+                      </div>
+                    )}
                   </div>
                 );
               })
@@ -1181,7 +1200,33 @@ export default function CourseNotesView({
         </div>
 
         {/* RIGHT COLUMN: Active Subject Header + Units Selector + Notes Display */}
-        <div style={{ display: 'flex', flexDirection: 'column', gap: '1.25rem' }}>
+        <div id="active-subject-hub" style={{ display: 'flex', flexDirection: 'column', gap: '1.25rem', scrollMarginTop: '80px' }}>
+          
+          {/* Mobile Back-to-Subjects Quick Jump */}
+          <div className="pv-mobile-subject-switch-bar" style={{ display: 'none', marginBottom: '-0.25rem' }}>
+            <button
+              type="button"
+              onClick={() => {
+                document.getElementById('subjects-list-container')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+              }}
+              style={{
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: '0.4rem',
+                padding: '0.4rem 0.85rem',
+                borderRadius: '999px',
+                border: isDark ? '1px solid rgba(255, 255, 255, 0.15)' : '1.5px solid #CBD5E1',
+                backgroundColor: isDark ? '#141414' : '#F1F5F9',
+                color: isDark ? '#FFB800' : '#861820',
+                fontSize: '0.78rem',
+                fontWeight: 700,
+                cursor: 'pointer'
+              }}
+            >
+              <ArrowLeft size={13} />
+              <span>Back to Subjects List ({filteredSubjects.length})</span>
+            </button>
+          </div>
           
           {/* Active Subject Banner */}
           {activeSubject && (
@@ -1300,7 +1345,7 @@ export default function CourseNotesView({
           {!isLoadingNotes && matchedNotes.length > 0 ? (
             <div style={{
               display: 'grid',
-              gridTemplateColumns: 'repeat(auto-fill, minmax(280px, 1fr))',
+              gridTemplateColumns: 'repeat(auto-fill, minmax(min(100%, 280px), 1fr))',
               gap: '1rem'
             }}>
               {matchedNotes.map((note, idx) => {
