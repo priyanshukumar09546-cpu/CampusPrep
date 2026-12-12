@@ -54,6 +54,7 @@ export default function PropertiesSidebar({
 
   return (
     <aside
+      data-pdf-inspector="true"
       style={{
         width: '264px',
         minWidth: '264px',
@@ -227,6 +228,7 @@ export default function PropertiesSidebar({
                 <textarea
                   rows={3}
                   value={selectedAnnotation.text || ''}
+                  placeholder="Type text here"
                   onChange={(e) => onUpdateAnnotation(selectedAnnotation.id, { text: e.target.value })}
                   style={inputStyle}
                 />

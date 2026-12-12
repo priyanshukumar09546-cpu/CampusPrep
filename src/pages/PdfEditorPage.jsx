@@ -358,8 +358,8 @@ export default function PdfEditorPage({ onNavigate }) {
     });
   }, [pushUndoSnapshot]);
 
-  const handleDeleteAnnotation = useCallback((annId) => {
-    pushUndoSnapshot();
+  const handleDeleteAnnotation = useCallback((annId, silent = false) => {
+    if (!silent) pushUndoSnapshot();
     setAnnotationsByPage((prev) => {
       const next = {};
       for (const [pid, list] of Object.entries(prev)) {
@@ -1181,6 +1181,7 @@ export default function PdfEditorPage({ onNavigate }) {
                   onSelectAnn={setSelectedAnnId}
                   onAddAnnotation={handleAddAnnotation}
                   onUpdateAnnotation={handleUpdateAnnotation}
+                  onDeleteAnnotation={handleDeleteAnnotation}
                   onSaveTextPatch={handleSaveTextPatch}
                   formValues={formValues}
                   onFormValueChange={(fieldName, val) => {
@@ -1371,6 +1372,11 @@ export default function PdfEditorPage({ onNavigate }) {
 
       {/* Responsive Drawer & Mobile Bottom Nav Clearance Rules */}
       <style>{`
+        .pv-pdf-text-input::placeholder {
+          color: #94A3B8 !important;
+          opacity: 0.9 !important;
+          font-style: italic;
+        }
         @media (max-width: 1023px) {
           .pv-pdf-editor-root {
             margin-top: -76px !important;

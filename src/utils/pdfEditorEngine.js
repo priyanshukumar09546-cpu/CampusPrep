@@ -635,6 +635,7 @@ export async function exportEditedPdf({
           });
         }
       } else if (ann.type === 'text' || ann.type === 'date') {
+        if (!String(ann.text || '').trim()) continue;
         const font = await getFont(ann.fontFamily || 'Helvetica', Boolean(ann.bold), Boolean(ann.italic));
         const fSize = ann.fontSize || 14;
         const textColor = hexToPdfRgb(ann.color || '#111827');

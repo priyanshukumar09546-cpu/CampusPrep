@@ -21,6 +21,7 @@ export default function PdfPageCanvas({
   onSelectAnn,
   onAddAnnotation,
   onUpdateAnnotation,
+  onDeleteAnnotation,
   onSaveTextPatch,
   formValues,
   onFormValueChange,
@@ -43,6 +44,7 @@ export default function PdfPageCanvas({
   const [editingTextRunId, setEditingTextRunId] = useState(null);
   const [editingAnnId, setEditingAnnId] = useState(null);
   const [openCommentId, setOpenCommentId] = useState(null);
+  const lastFocusedAnnIdRef = useRef(null);
 
   // Interactive gesture draft state (draw, box, line, highlight)
   const [draftGesture, setDraftGesture] = useState(null);
@@ -143,6 +145,21 @@ export default function PdfPageCanvas({
     };
   }, [isVisible, page, zoom, totalRotation, sourceDocsMap, pageWidthPx, pageHeightPx]);
 
+  // Clean up any abandoned empty text annotation once neither edited nor selected
+  useEffect(() => {
+    if (!annotations || annotations.length === 0) return;
+    for (const a of annotations) {
+      if (
+        a.type === 'text' &&
+        editingAnnId !== a.id &&
+        selectedAnnId !== a.id &&
+        !String(a.text || '').trim()
+      ) {
+        onDeleteAnnotation?.(a.id, true);
+      }
+    }
+  }, [annotations, editingAnnId, selectedAnnId, onDeleteAnnotation]);
+
   // Convert client pointer event to percentage coordinates (0..100) relative to overlay box
   const clientToPct = (e) => {
     const rect = overlayRef.current.getBoundingClientRect();
@@ -151,16 +168,53 @@ export default function PdfPageCanvas({
     return { xPct, yPct };
   };
 
-  // Overlay Canvas Mouse/Touch Down
+  // Overlay Canvas Mouse/Touch Down (for selection clear & drag-gesture tools)
   const handleOverlayPointerDown = (e) => {
     if (e.target !== overlayRef.current && !e.target.dataset?.svgLayer) {
       return;
     }
 
-    onSelectAnn(null);
     setOpenCommentId(null);
 
+    // Click-placed tools run on Click (not PointerDown) so browser mousedown focus rules never immediately blur new textareas
+    if (['text', 'date', 'stamp-check', 'comment'].includes(activeTool)) {
+      return;
+    }
+
+    onSelectAnn(null);
+
     if (activeTool === 'select' || activeTool === 'forms' || activeTool === 'edit-text') {
+      return;
+    }
+
+    const { xPct, yPct } = clientToPct(e);
+
+    // Gesture tools: draw, highlight, underline, strikethrough, whiteout, rect, circle, line, arrow
+    overlayRef.current?.setPointerCapture(e.pointerId);
+    if (activeTool === 'draw') {
+      setDraftGesture({
+        type: 'draw',
+        points: [{ xPct, yPct }],
+        strokeColor: toolDefaults.color || '#861820',
+        strokeWidth: toolDefaults.strokeWidth || 2.5,
+      });
+    } else {
+      setDraftGesture({
+        type: activeTool,
+        startX: xPct,
+        startY: yPct,
+        curX: xPct,
+        curY: yPct,
+      });
+    }
+  };
+
+  // Click-placed tools (Add Text, Date, Stamp, Comment) — runs cleanly on Click for desktop, Android & iOS soft keyboards
+  const handleOverlayClick = (e) => {
+    if (e.target !== overlayRef.current && !e.target.dataset?.svgLayer) {
+      return;
+    }
+    if (!['text', 'date', 'stamp-check', 'comment'].includes(activeTool)) {
       return;
     }
 
@@ -175,7 +229,7 @@ export default function PdfPageCanvas({
         yPct: Math.min(92, yPct),
         wPct: 26,
         hPct: 6,
-        text: 'Type text here',
+        text: '',
         fontSize: toolDefaults.fontSize || 14,
         fontFamily: 'Helvetica',
         color: toolDefaults.color || '#111827',
@@ -251,26 +305,6 @@ export default function PdfPageCanvas({
       });
       onSelectAnn(id);
       setOpenCommentId(id);
-      return;
-    }
-
-    // Gesture tools: draw, highlight, underline, strikethrough, whiteout, rect, circle, line, arrow
-    overlayRef.current?.setPointerCapture(e.pointerId);
-    if (activeTool === 'draw') {
-      setDraftGesture({
-        type: 'draw',
-        points: [{ xPct, yPct }],
-        strokeColor: toolDefaults.color || '#861820',
-        strokeWidth: toolDefaults.strokeWidth || 2.5,
-      });
-    } else {
-      setDraftGesture({
-        type: activeTool,
-        startX: xPct,
-        startY: yPct,
-        curX: xPct,
-        curY: yPct,
-      });
     }
   };
 
@@ -539,6 +573,7 @@ export default function PdfPageCanvas({
       {/* Interactive Overlay Surface */}
       <div
         ref={overlayRef}
+        onClick={handleOverlayClick}
         onPointerDown={handleOverlayPointerDown}
         onPointerMove={handleOverlayPointerMove}
         onPointerUp={handleOverlayPointerUp}
@@ -987,12 +1022,35 @@ export default function PdfPageCanvas({
               {isText &&
                 (editingAnnId === ann.id ? (
                   <textarea
+                    ref={(el) => {
+                      if (el && lastFocusedAnnIdRef.current !== ann.id) {
+                        lastFocusedAnnIdRef.current = ann.id;
+                        el.focus({ preventScroll: true });
+                      } else if (!el && lastFocusedAnnIdRef.current === ann.id) {
+                        lastFocusedAnnIdRef.current = null;
+                      }
+                    }}
+                    className="pv-pdf-text-input"
                     autoFocus
                     value={ann.text || ''}
+                    placeholder={ann.type === 'text' ? 'Type text here' : ''}
                     onClick={(e) => e.stopPropagation()}
                     onPointerDown={(e) => e.stopPropagation()}
                     onChange={(e) => onUpdateAnnotation(ann.id, { text: e.target.value })}
-                    onBlur={() => setEditingAnnId(null)}
+                    onKeyDown={(e) => {
+                      if (e.key === 'Escape') e.currentTarget.blur();
+                    }}
+                    onBlur={(e) => {
+                      const movedToInspector = Boolean(
+                        e.relatedTarget &&
+                          e.relatedTarget.closest &&
+                          e.relatedTarget.closest('[data-pdf-inspector="true"]')
+                      );
+                      if (ann.type === 'text' && !String(e.target.value || '').trim() && !movedToInspector) {
+                        onDeleteAnnotation?.(ann.id, true);
+                      }
+                      setEditingAnnId((curr) => (curr === ann.id ? null : curr));
+                    }}
                     style={{
                       width: '100%',
                       height: '100%',
@@ -1014,6 +1072,15 @@ export default function PdfPageCanvas({
                   />
                 ) : (
                   <div
+                    onClick={(e) => {
+                      if (isSelected && activeTool === 'select' && e.detail >= 1) {
+                        // Allow single-tap re-edit when already selected (especially helpful on mobile)
+                        if (window.innerWidth < 1024) {
+                          e.stopPropagation();
+                          setEditingAnnId(ann.id);
+                        }
+                      }
+                    }}
                     style={{
                       width: '100%',
                       height: '100%',
@@ -1024,7 +1091,7 @@ export default function PdfPageCanvas({
                       fontWeight: ann.bold ? 700 : 400,
                       fontStyle: ann.italic ? 'italic' : 'normal',
                       textAlign: ann.align || 'left',
-                      color: ann.color || '#111827',
+                      color: ann.text ? (ann.color || '#111827') : '#94A3B8',
                       opacity: ann.opacity ?? 1,
                       padding: '2px 4px',
                       lineHeight: 1.25,
@@ -1033,7 +1100,7 @@ export default function PdfPageCanvas({
                       overflow: 'hidden',
                     }}
                   >
-                    {ann.text}
+                    {ann.text || (ann.type === 'text' ? 'Type text here' : '')}
                   </div>
                 ))}
 
