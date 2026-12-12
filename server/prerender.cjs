@@ -358,6 +358,12 @@ function prerender() {
       h1: 'College Timetable & Daily Study Planner'
     },
     {
+      path: '/edit-pdf/',
+      title: `Free Online PDF Editor | Edit, Sign, Annotate & Convert PDFs - ${BRAND_NAME}`,
+      desc: 'Free browser-based PDF editor to edit PDF text, sign documents, fill forms, highlight, merge, split, compress, and convert PDFs privately.',
+      h1: 'Free Online PDF Editor & Document Studio'
+    },
+    {
       path: '/pdf-maker/',
       title: `PDF Maker & Studio | Merge, Split & Compress PDFs - ${BRAND_NAME}`,
       desc: 'Free student PDF utility to merge notes, extract pages, split files, and convert images into clean PDF documents directly in your browser.',

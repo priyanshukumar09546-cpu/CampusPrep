@@ -66,6 +66,7 @@ function generateSitemap() {
     { path: '/result-cgpa', freq: 'monthly', prio: '0.85' },
     { path: '/resume-maker', freq: 'monthly', prio: '0.85' },
     { path: '/attendance-calculator', freq: 'monthly', prio: '0.80' },
+    { path: '/edit-pdf', freq: 'monthly', prio: '0.85' },
     { path: '/pdf-maker', freq: 'monthly', prio: '0.75' },
     { path: '/timetable', freq: 'monthly', prio: '0.75' },
     { path: '/plagiarism', freq: 'monthly', prio: '0.80' },

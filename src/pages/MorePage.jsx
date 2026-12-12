@@ -178,6 +178,21 @@ export default function MorePage({ onNavigate }) {
       tags: ['result', 'cgpa', 'sgpa', 'marksheet', 'aktu result', 'grade', 'percentage', 'backlog']
     },
     {
+      id: 'pdf-editor',
+      title: 'Free PDF Editor Studio',
+      desc: 'Edit text, annotate, highlight, sign forms, reorder pages, compress & convert to Word.',
+      category: 'Productivity',
+      badge: 'Free Studio',
+      badgeBg: '#FEF2F2',
+      badgeColor: '#861820',
+      icon: FileText,
+      iconBg: '#FEE2E2',
+      iconColor: '#861820',
+      borderColor: '#FECACA',
+      route: 'pdf-editor',
+      tags: ['pdf editor', 'edit pdf', 'sign pdf', 'annotate pdf', 'fill pdf', 'compress pdf', 'pdf to word', 'merge pdf']
+    },
+    {
       id: 'pdf-maker',
       title: 'PDF Maker & Studio',
       desc: 'Merge 100+ pages, convert JPG/PNG, split, watermark and organize assignments.',
@@ -319,6 +334,21 @@ export default function MorePage({ onNavigate }) {
       borderColor: '#BAE6FD',
       route: 'timetable',
       tags: ['timetable', 'schedule', 'routine', 'classes', 'weekly planner']
+    },
+    {
+      id: 'pdf-editor-tool',
+      title: 'Free PDF Editor Studio',
+      desc: 'Edit text, draw, highlight, add signatures, fill forms, merge, split & convert PDFs.',
+      category: 'Productivity',
+      badge: 'Full Editor',
+      badgeBg: '#FEF2F2',
+      badgeColor: '#861820',
+      icon: FileText,
+      iconBg: '#FEE2E2',
+      iconColor: '#861820',
+      borderColor: '#FECACA',
+      route: 'pdf-editor',
+      tags: ['edit pdf', 'pdf editor', 'sign pdf', 'annotate pdf', 'fill form', 'compress', 'word']
     },
     {
       id: 'pdf-maker-tool',

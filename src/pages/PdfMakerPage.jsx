@@ -1937,9 +1937,34 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
               Create, edit, convert & manage PDFs in seconds.
             </h2>
 
-            <p style={{ fontSize: '0.96rem', color: '#57534E', margin: '0 0 1.5rem', lineHeight: 1.5, maxWidth: '580px' }}>
+            <p style={{ fontSize: '0.96rem', color: '#57534E', margin: '0 0 1.25rem', lineHeight: 1.5, maxWidth: '580px' }}>
               All essential PDF tools in one place. Fast, secure and free for students. Fully capable of processing mixed PDFs and images with up to 100+ pages in a single operation.
             </p>
+
+            {onNavigate && (
+              <div style={{ marginBottom: '1.25rem' }}>
+                <button
+                  type="button"
+                  onClick={() => onNavigate('pdf-editor')}
+                  style={{
+                    display: 'inline-flex',
+                    alignItems: 'center',
+                    gap: '0.5rem',
+                    padding: '0.65rem 1.25rem',
+                    borderRadius: '12px',
+                    border: 'none',
+                    background: 'linear-gradient(135deg, #861820 0%, #631016 100%)',
+                    color: '#FFFFFF',
+                    fontWeight: 800,
+                    fontSize: '0.88rem',
+                    cursor: 'pointer',
+                    boxShadow: '0 4px 14px rgba(134, 24, 32, 0.25)',
+                  }}
+                >
+                  <Sparkles size={15} /> Open Interactive Full-Screen PDF Editor <ArrowRight size={15} />
+                </button>
+              </div>
+            )}
 
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.75rem' }}>
               {[

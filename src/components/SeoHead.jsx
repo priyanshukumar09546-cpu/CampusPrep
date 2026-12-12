@@ -152,6 +152,12 @@ export default function SeoHead({
         canonical = `${BASE_URL}/result-cgpa`;
         break;
 
+      case 'pdf-editor':
+        title = `Free Online PDF Editor | Edit, Sign, Annotate & Convert PDFs - ${BRAND_NAME}`;
+        description = `Free browser-based PDF editor to edit PDF text, sign documents, fill forms, highlight, merge, split, compress, and convert PDFs privately.`;
+        canonical = `${BASE_URL}/edit-pdf`;
+        break;
+
       case 'pdf-maker':
         title = `PDF Maker & Studio | Merge, Split & Compress PDFs - ${BRAND_NAME}`;
         description = `Free student PDF utility to merge notes, extract pages, split files, and convert images into clean PDF documents directly in your browser.`;

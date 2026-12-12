@@ -51,6 +51,7 @@ export default function MobileHeader({ activeTab, onNavigate, onOpenUpdates, onO
       case 'competitive-exams': return 'Competitive Exams';
       case 'important-links': return 'Important Links';
       case 'pdf-maker': return 'PDF Maker';
+      case 'pdf-editor': return 'PDF Editor';
       case 'result-cgpa': return 'Result & SGPA';
       case 'more': return 'Tools & More';
       case 'login':

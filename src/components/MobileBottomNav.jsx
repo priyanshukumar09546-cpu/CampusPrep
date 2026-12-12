@@ -40,7 +40,7 @@ export default function MobileBottomNav({ activeTab, onNavigate, onOpenAuth }) {
     if (
       activeTab.startsWith('prma') ||
       [
-        'more', 'resume-maker', 'pdf-maker', 'result-cgpa', 'attendance-calculator',
+        'more', 'resume-maker', 'pdf-maker', 'pdf-editor', 'result-cgpa', 'attendance-calculator',
         'timetable', 'scholarships', 'scholarship-detail', 'internships-jobs', 'opportunity-detail',
         'project-ideas', 'project-detail', 'competitive-exams', 'important-links',
         'interview-pro', 'interview-confirm', 'interview-instructions', 'interview-start',

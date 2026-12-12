@@ -64,6 +64,7 @@ const safeLazy = (factory) =>
 const ResumeMakerPage = safeLazy(() => import('./pages/ResumeMakerPage'));
 const AtsCheckerPage = safeLazy(() => import('./pages/AtsCheckerPage'));
 const PdfMakerPage = safeLazy(() => import('./pages/PdfMakerPage'));
+const PdfEditorPage = safeLazy(() => import('./pages/PdfEditorPage'));
 const ResultCgpaPage = safeLazy(() => import('./pages/ResultCgpaPage'));
 const AttendanceCalculatorPage = safeLazy(() => import('./pages/AttendanceCalculatorPage'));
 const CompetitiveExamsPage = safeLazy(() => import('./pages/CompetitiveExamsPage'));
@@ -313,6 +314,7 @@ export default function App() {
     if (path === 'resume-maker') return 'resume-maker';
     if (path === 'ats-checker' || path === 'ats-score' || path === 'ats') return 'ats-checker';
     if (path === 'plagiarism' || path === 'plagiarism-checker') return 'plagiarism';
+    if (path === 'edit-pdf' || path === 'pdf-editor' || path === 'editor') return 'pdf-editor';
     if (path === 'pdf-maker' || path === 'pdfmaker' || path === 'pdf') return 'pdf-maker';
     if (path === 'result-cgpa' || path === 'result' || path === 'results' || path === 'cgpa') return 'result-cgpa';
     if (path === 'timetable' || path === 'time-table' || path === 'planner') return 'timetable';
@@ -353,10 +355,11 @@ export default function App() {
     if (path === 'prma-tech/internships/dashboard' || path === 'prma/dashboard' || path === 'prma-tech/dashboard') return 'prma-internships-dashboard';
     if (path.startsWith('prma-tech/verify-offer') || path.startsWith('prma/verify-offer') || path.startsWith('prma-verify-offer')) return 'prma-verify-offer';
     if (path.startsWith('prma-tech/submit') || path.startsWith('prma/submit') || path.startsWith('prma-submit')) return 'prma-submit';
-    if (['signin', 'signup', 'select-course', 'select-year', 'select-subject', 'subject-detail', 'login', 'more', 'timetable', 'attendance-calculator', 'competitive-exams', 'important-links', 'resume-maker', 'ats-checker', 'ats-score', 'ats', 'pdf-maker', 'result-cgpa', 'project-ideas', 'internships-jobs', 'scholarships', 'pyqs', 'notes', 'syllabus', 'quizzes', 'interview-pro', 'interview-confirm', 'interview-instructions', 'interview-start', 'interview-aptitude', 'interview-coding', 'interview-technical', 'interview-hr', 'interview-report', 'aistudy', 'planner', 'progress', 'promotion', 'hoollow', 'hoolow', 'home', 'admin', 'admin-login', 'subject'].includes(path)) {
+    if (['signin', 'signup', 'select-course', 'select-year', 'select-subject', 'subject-detail', 'login', 'more', 'timetable', 'attendance-calculator', 'competitive-exams', 'important-links', 'resume-maker', 'ats-checker', 'ats-score', 'ats', 'pdf-maker', 'pdf-editor', 'edit-pdf', 'result-cgpa', 'project-ideas', 'internships-jobs', 'scholarships', 'pyqs', 'notes', 'syllabus', 'quizzes', 'interview-pro', 'interview-confirm', 'interview-instructions', 'interview-start', 'interview-aptitude', 'interview-coding', 'interview-technical', 'interview-hr', 'interview-report', 'aistudy', 'planner', 'progress', 'promotion', 'hoollow', 'hoolow', 'home', 'admin', 'admin-login', 'subject'].includes(path)) {
       if (path === 'aistudy') return 'interview-pro';
       if (path === 'hoolow') return 'hoollow';
       if (path === 'ats-score' || path === 'ats') return 'ats-checker';
+      if (path === 'edit-pdf') return 'pdf-editor';
       return path;
     }
     return 'home';
@@ -505,6 +508,8 @@ export default function App() {
         targetPath = '/ats-checker';
       } else if (tab === 'plagiarism') {
         targetPath = '/plagiarism';
+      } else if (tab === 'pdf-editor' || tab === 'edit-pdf') {
+        targetPath = '/edit-pdf';
       } else if (tab === 'pdf-maker') {
         targetPath = '/pdf-maker';
       } else if (tab === 'result-cgpa') {
@@ -647,6 +652,8 @@ export default function App() {
         setActiveTabState('ats-checker');
       } else if (path === 'plagiarism' || path === 'plagiarism-checker') {
         setActiveTabState('plagiarism');
+      } else if (path === 'edit-pdf' || path === 'pdf-editor' || path === 'editor') {
+        setActiveTabState('pdf-editor');
       } else if (path === 'pdf-maker' || path === 'pdfmaker' || path === 'pdf') {
         setActiveTabState('pdf-maker');
       } else if (path === 'result-cgpa' || path === 'result' || path === 'results' || path === 'cgpa') {
@@ -730,8 +737,8 @@ export default function App() {
         const sub = parseSubjectFromUrl();
         if (sub) setSelectedSubjectData(sub);
         setActiveTabState('subject');
-      } else if (['login', 'signup', 'more', 'timetable', 'attendance-calculator', 'competitive-exams', 'important-links', 'resume-maker', 'ats-checker', 'ats-score', 'ats', 'pdf-maker', 'result-cgpa', 'project-ideas', 'internships-jobs', 'scholarships', 'pyqs', 'notes', 'syllabus', 'quizzes', 'interview-pro', 'interview-confirm', 'interview-instructions', 'interview-start', 'aistudy', 'planner', 'progress', 'home', 'admin', 'admin-login', 'subject'].includes(path)) {
-        setActiveTabState(path === 'aistudy' ? 'interview-pro' : (path === 'ats-score' || path === 'ats') ? 'ats-checker' : path);
+      } else if (['login', 'signup', 'more', 'timetable', 'attendance-calculator', 'competitive-exams', 'important-links', 'resume-maker', 'ats-checker', 'ats-score', 'ats', 'pdf-maker', 'pdf-editor', 'edit-pdf', 'result-cgpa', 'project-ideas', 'internships-jobs', 'scholarships', 'pyqs', 'notes', 'syllabus', 'quizzes', 'interview-pro', 'interview-confirm', 'interview-instructions', 'interview-start', 'aistudy', 'planner', 'progress', 'home', 'admin', 'admin-login', 'subject'].includes(path)) {
+        setActiveTabState(path === 'aistudy' ? 'interview-pro' : (path === 'ats-score' || path === 'ats') ? 'ats-checker' : path === 'edit-pdf' ? 'pdf-editor' : path);
       } else {
         setActiveTabState('home');
       }
@@ -1085,6 +1092,14 @@ export default function App() {
           <PlagiarismCheckerPage
             onNavigate={(tab) => {
               setActiveTab(tab);
+              window.scrollTo({ top: 0, behavior: 'smooth' });
+            }}
+            onOpenAuth={handleOpenAuth}
+          />
+        ) : activeTab === 'pdf-editor' ? (
+          <PdfEditorPage
+            onNavigate={(tab) => {
+              navigateToTab(tab);
               window.scrollTo({ top: 0, behavior: 'smooth' });
             }}
             onOpenAuth={handleOpenAuth}

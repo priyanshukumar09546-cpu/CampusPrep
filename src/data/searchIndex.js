@@ -21,6 +21,7 @@ export const SEARCH_INDEX = [
   { title: 'AKTU Result & SGPA Calculator', type: 'Tool', route: 'result-cgpa', keywords: 'result sgpa cgpa calculator marksheet aktu marks grade' },
   { title: 'Attendance & Bunk Calculator', type: 'Tool', route: 'attendance-calculator', keywords: 'attendance bunk calculator 75% criteria classes absent present' },
   { title: 'Resume Maker (ATS)', type: 'Tool', route: 'resume-maker', keywords: 'resume maker ats cv curriculum vitae job application' },
+  { title: 'Free PDF Editor Studio', type: 'Tool', route: 'pdf-editor', keywords: 'edit pdf editor sign annotate fill form merge split compress pdf to word ocr' },
   { title: 'PDF Tools', type: 'Tool', route: 'pdf-maker', keywords: 'pdf merger converter compress split tools' },
   { title: 'Timetable Planner', type: 'Tool', route: 'timetable', keywords: 'timetable schedule planner classes weekly daily' },
   { title: 'Student Progress & Analytics', type: 'Tool', route: 'progress', keywords: 'progress study progress analytics streak study time performance tracker dashboard' },
