@@ -65,7 +65,7 @@ export default function FinanceSection({
           <button
             type="button"
             onClick={onAddTransactionModal}
-            className="inline-flex items-center gap-1.5 px-3.5 py-2 bg-gradient-to-r from-[#780D29] to-[#57091E] text-white text-xs font-bold rounded-xl shadow-xs hover:shadow-md border border-[#D4A63F]/30"
+            className="inline-flex items-center gap-1.5 px-3.5 py-2 bg-gradient-to-r from-[#111111] to-[#09090B] text-white text-xs font-bold rounded-xl shadow-xs hover:shadow-md border border-[#D4A63F]/30"
           >
             <Plus className="w-4 h-4 text-[#D4A63F]" />
             <span>Record Transaction</span>
@@ -77,7 +77,7 @@ export default function FinanceSection({
               onClick={onAddInvoiceModal}
               className="inline-flex items-center gap-1.5 px-3.5 py-2 bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs font-bold rounded-xl border border-slate-200"
             >
-              <Receipt className="w-4 h-4 text-[#780D29]" />
+              <Receipt className="w-4 h-4 text-[#111111]" />
               <span>New Invoice</span>
             </button>
           )}
@@ -88,7 +88,7 @@ export default function FinanceSection({
             className="p-2 rounded-xl text-slate-600 hover:text-slate-900 bg-slate-50 hover:bg-slate-100 border border-slate-200 transition-colors"
             title="Refresh Finance"
           >
-            <RefreshCw className={`w-4 h-4 ${loading ? 'animate-spin text-[#780D29]' : ''}`} />
+            <RefreshCw className={`w-4 h-4 ${loading ? 'animate-spin text-[#111111]' : ''}`} />
           </button>
         </div>
       </div>
@@ -149,7 +149,7 @@ export default function FinanceSection({
                 value={search}
                 onChange={(e) => setSearch(e.target.value)}
                 placeholder="Search transactions by category, reference, description..."
-                className="w-full pl-9 pr-3 py-1.5 bg-slate-50 text-xs text-slate-800 rounded-xl border border-slate-200 focus:outline-none focus:border-[#780D29]"
+                className="w-full pl-9 pr-3 py-1.5 bg-slate-50 text-xs text-slate-800 rounded-xl border border-slate-200 focus:outline-none focus:border-[#111111]"
               />
             </div>
 
@@ -247,7 +247,7 @@ export default function FinanceSection({
                 <tbody className="divide-y divide-slate-100 font-medium text-slate-700">
                   {invoices.map((inv, idx) => (
                     <tr key={inv.invoiceId || idx} className="hover:bg-slate-50/70 transition-colors">
-                      <td className="py-3 px-4 font-mono font-bold text-[#780D29]">{inv.invoiceNumber}</td>
+                      <td className="py-3 px-4 font-mono font-bold text-[#111111]">{inv.invoiceNumber}</td>
                       <td className="py-3 px-4 font-bold text-slate-900">{inv.clientName}</td>
                       <td className="py-3 px-4 font-mono text-slate-600">{inv.issueDate}</td>
                       <td className="py-3 px-4 font-mono text-slate-600">{inv.dueDate}</td>

@@ -48,7 +48,7 @@ export default function InterviewProPage({ onNavigate, onOpenAuth }) {
       num: 1,
       title: 'Aptitude',
       duration: '35 Minutes',
-      badgeColor: '#781416',
+      badgeColor: '#111111',
       icon: FileText,
       iconBg: '#FEE2E2',
       iconColor: '#B91C1C',
@@ -117,7 +117,7 @@ export default function InterviewProPage({ onNavigate, onOpenAuth }) {
   const whyChooseItems = [
     {
       icon: Target,
-      iconBg: '#FFE4E6',
+      iconBg: '#F4F4F5',
       iconColor: '#E11D48',
       title: 'All-in-One Assessment',
       desc: 'Aptitude + Coding + Technical + HR in one go.'
@@ -176,8 +176,8 @@ export default function InterviewProPage({ onNavigate, onOpenAuth }) {
       sub: 'B.Pharm Curriculum',
       icon: Pill,
       color: '#E11D48',
-      bg: '#FFF1F2',
-      border: '#FECDD3'
+      bg: '#F4F4F5',
+      border: '#E4E4E7'
     }
   ];
 
@@ -201,14 +201,14 @@ export default function InterviewProPage({ onNavigate, onOpenAuth }) {
           ========================================================================= */}
       <section style={{
         position: 'relative',
-        backgroundColor: '#FAF6EE',
+        backgroundColor: '#FAFAFA',
         backgroundImage: `
           radial-gradient(rgba(180, 140, 80, 0.08) 1.5px, transparent 1.5px),
           linear-gradient(180deg, #FBF8F2 0%, #F5EFE3 100%)
         `,
         backgroundSize: '24px 24px, 100% 100%',
         padding: '2.5rem 0 2rem 0',
-        borderBottom: '1px solid #EBE4D5',
+        borderBottom: '1px solid #E4E4E7',
         overflow: 'hidden'
       }}>
         <div className="container">
@@ -324,7 +324,7 @@ export default function InterviewProPage({ onNavigate, onOpenAuth }) {
                 <button
                   onClick={() => onNavigate ? onNavigate('interview-confirm') : setIsTestModalOpen(true)}
                   style={{
-                    backgroundColor: '#781416',
+                    backgroundColor: '#111111',
                     color: '#FFFFFF',
                     border: 'none',
                     borderRadius: '10px',
@@ -335,15 +335,15 @@ export default function InterviewProPage({ onNavigate, onOpenAuth }) {
                     display: 'inline-flex',
                     alignItems: 'center',
                     gap: '0.5rem',
-                    boxShadow: '0 6px 18px rgba(120, 20, 22, 0.32)',
+                    boxShadow: '0 6px 18px rgba(17, 17, 17, 0.32)',
                     transition: 'all 0.2s ease'
                   }}
                   onMouseEnter={(e) => {
-                    e.currentTarget.style.backgroundColor = '#631012';
+                    e.currentTarget.style.backgroundColor = '#27272A';
                     e.currentTarget.style.transform = 'translateY(-1px)';
                   }}
                   onMouseLeave={(e) => {
-                    e.currentTarget.style.backgroundColor = '#781416';
+                    e.currentTarget.style.backgroundColor = '#111111';
                     e.currentTarget.style.transform = 'translateY(0)';
                   }}
                 >
@@ -398,7 +398,7 @@ export default function InterviewProPage({ onNavigate, onOpenAuth }) {
                 overflow: 'hidden',
                 boxShadow: '0 12px 36px rgba(35, 30, 25, 0.12)',
                 border: '2px solid #EBE1D0',
-                backgroundColor: '#FFFDF9',
+                backgroundColor: '#FFFFFF',
                 width: '100%',
                 maxHeight: '380px'
               }}>
@@ -431,8 +431,8 @@ export default function InterviewProPage({ onNavigate, onOpenAuth }) {
         
         {/* Outer Framed Box */}
         <div style={{
-          backgroundColor: '#FCFAF6',
-          border: '1.5px solid #EBE4D5',
+          backgroundColor: '#FFFFFF',
+          border: '1.5px solid #E4E4E7',
           borderRadius: '20px',
           padding: '1.75rem',
           boxShadow: '0 6px 24px rgba(35, 30, 25, 0.04)'
@@ -505,7 +505,7 @@ export default function InterviewProPage({ onNavigate, onOpenAuth }) {
                   onClick={() => setSelectedRoundDetail(step)}
                   style={{
                     backgroundColor: '#FFFFFF',
-                    border: '1.5px solid #EDE5D6',
+                    border: '1.5px solid #E4E4E7',
                     borderRadius: '14px',
                     padding: '1.15rem 1rem',
                     display: 'flex',
@@ -522,7 +522,7 @@ export default function InterviewProPage({ onNavigate, onOpenAuth }) {
                     e.currentTarget.style.boxShadow = '0 6px 18px rgba(35, 30, 25, 0.08)';
                   }}
                   onMouseLeave={(e) => {
-                    e.currentTarget.style.borderColor = '#EDE5D6';
+                    e.currentTarget.style.borderColor = '#E4E4E7';
                     e.currentTarget.style.transform = 'translateY(0)';
                     e.currentTarget.style.boxShadow = '0 2px 8px rgba(35, 30, 25, 0.03)';
                   }}
@@ -626,7 +626,7 @@ export default function InterviewProPage({ onNavigate, onOpenAuth }) {
                       width: '24px',
                       height: '24px',
                       borderRadius: '50%',
-                      backgroundColor: '#FCFAF6',
+                      backgroundColor: '#FFFFFF',
                       border: '1.5px solid #E5DCCB',
                       color: '#A09485',
                       display: 'flex',
@@ -655,8 +655,8 @@ export default function InterviewProPage({ onNavigate, onOpenAuth }) {
 
             {/* Total Duration Summary Card */}
             <div style={{
-              backgroundColor: '#FFFDF9',
-              border: '1.5px solid #EDE5D6',
+              backgroundColor: '#FFFFFF',
+              border: '1.5px solid #E4E4E7',
               borderRadius: '14px',
               padding: '1.25rem 0.85rem',
               display: 'flex',
@@ -741,8 +741,8 @@ export default function InterviewProPage({ onNavigate, onOpenAuth }) {
 
           {/* COLUMN 1: Why Choose Interview Pro? */}
           <div style={{
-            backgroundColor: '#FCFAF6',
-            border: '1.5px solid #EBE4D5',
+            backgroundColor: '#FFFFFF',
+            border: '1.5px solid #E4E4E7',
             borderRadius: '18px',
             padding: '1.35rem',
             display: 'flex',
@@ -782,7 +782,7 @@ export default function InterviewProPage({ onNavigate, onOpenAuth }) {
                     key={idx}
                     style={{
                       backgroundColor: '#FFFFFF',
-                      border: '1.5px solid #EDE5D6',
+                      border: '1.5px solid #E4E4E7',
                       borderRadius: '12px',
                       padding: '0.75rem 0.85rem',
                       display: 'flex',
@@ -792,10 +792,10 @@ export default function InterviewProPage({ onNavigate, onOpenAuth }) {
                     }}
                     onMouseEnter={(e) => {
                       e.currentTarget.style.borderColor = '#C88D2D';
-                      e.currentTarget.style.backgroundColor = '#FFFDF9';
+                      e.currentTarget.style.backgroundColor = '#FFFFFF';
                     }}
                     onMouseLeave={(e) => {
-                      e.currentTarget.style.borderColor = '#EDE5D6';
+                      e.currentTarget.style.borderColor = '#E4E4E7';
                       e.currentTarget.style.backgroundColor = '#FFFFFF';
                     }}
                   >
@@ -828,8 +828,8 @@ export default function InterviewProPage({ onNavigate, onOpenAuth }) {
 
           {/* COLUMN 2: Who is it for? + Virus Motivational Card */}
           <div style={{
-            backgroundColor: '#FCFAF6',
-            border: '1.5px solid #EBE4D5',
+            backgroundColor: '#FFFFFF',
+            border: '1.5px solid #E4E4E7',
             borderRadius: '18px',
             padding: '1.35rem',
             display: 'flex',
@@ -879,7 +879,7 @@ export default function InterviewProPage({ onNavigate, onOpenAuth }) {
                       onClick={() => setSelectedDegree(c.name)}
                       style={{
                         backgroundColor: isSelected ? '#FAF2DE' : '#FFFFFF',
-                        border: isSelected ? '2px solid #C88D2D' : '1.5px solid #EDE5D6',
+                        border: isSelected ? '2px solid #C88D2D' : '1.5px solid #E4E4E7',
                         borderRadius: '10px',
                         padding: '0.75rem 0.35rem',
                         textAlign: 'center',
@@ -890,7 +890,7 @@ export default function InterviewProPage({ onNavigate, onOpenAuth }) {
                         if (!isSelected) e.currentTarget.style.borderColor = '#C88D2D';
                       }}
                       onMouseLeave={(e) => {
-                        if (!isSelected) e.currentTarget.style.borderColor = '#EDE5D6';
+                        if (!isSelected) e.currentTarget.style.borderColor = '#E4E4E7';
                       }}
                     >
                       <div style={{
@@ -945,8 +945,8 @@ export default function InterviewProPage({ onNavigate, onOpenAuth }) {
 
           {/* COLUMN 3: Popular Job Roles You Can Prepare For */}
           <div style={{
-            backgroundColor: '#FCFAF6',
-            border: '1.5px solid #EBE4D5',
+            backgroundColor: '#FFFFFF',
+            border: '1.5px solid #E4E4E7',
             borderRadius: '18px',
             padding: '1.35rem',
             display: 'flex',
@@ -1029,7 +1029,7 @@ export default function InterviewProPage({ onNavigate, onOpenAuth }) {
                     }}
                     style={{
                       backgroundColor: isSelected ? '#FAF2DE' : '#FFFFFF',
-                      border: isSelected ? '1.5px solid #C88D2D' : '1.5px solid #EDE5D6',
+                      border: isSelected ? '1.5px solid #C88D2D' : '1.5px solid #E4E4E7',
                       borderRadius: '10px',
                       padding: '0.65rem 0.35rem',
                       display: 'flex',
@@ -1046,7 +1046,7 @@ export default function InterviewProPage({ onNavigate, onOpenAuth }) {
                       e.currentTarget.style.boxShadow = '0 4px 10px rgba(35, 30, 25, 0.05)';
                     }}
                     onMouseLeave={(e) => {
-                      if (!isSelected) e.currentTarget.style.borderColor = '#EDE5D6';
+                      if (!isSelected) e.currentTarget.style.borderColor = '#E4E4E7';
                       e.currentTarget.style.transform = 'translateY(0)';
                       e.currentTarget.style.boxShadow = 'none';
                     }}
@@ -1139,7 +1139,7 @@ export default function InterviewProPage({ onNavigate, onOpenAuth }) {
             <button
               onClick={() => onNavigate ? onNavigate('interview-confirm') : setIsTestModalOpen(true)}
               style={{
-                backgroundColor: '#781416',
+                backgroundColor: '#111111',
                 color: '#FFFFFF',
                 border: 'none',
                 borderRadius: '8px',
@@ -1150,15 +1150,15 @@ export default function InterviewProPage({ onNavigate, onOpenAuth }) {
                 display: 'inline-flex',
                 alignItems: 'center',
                 gap: '0.45rem',
-                boxShadow: '0 4px 14px rgba(120, 20, 22, 0.3)',
+                boxShadow: '0 4px 14px rgba(17, 17, 17, 0.3)',
                 transition: 'all 0.2s ease'
               }}
               onMouseEnter={(e) => {
-                e.currentTarget.style.backgroundColor = '#631012';
+                e.currentTarget.style.backgroundColor = '#27272A';
                 e.currentTarget.style.transform = 'translateY(-1px)';
               }}
               onMouseLeave={(e) => {
-                e.currentTarget.style.backgroundColor = '#781416';
+                e.currentTarget.style.backgroundColor = '#111111';
                 e.currentTarget.style.transform = 'translateY(0)';
               }}
             >
@@ -1188,7 +1188,7 @@ export default function InterviewProPage({ onNavigate, onOpenAuth }) {
           padding: '1rem'
         }}>
           <div style={{
-            backgroundColor: '#FCFAF6',
+            backgroundColor: '#FFFFFF',
             borderRadius: '20px',
             border: '2px solid #E8E0D0',
             width: '100%',
@@ -1209,7 +1209,7 @@ export default function InterviewProPage({ onNavigate, onOpenAuth }) {
                 position: 'absolute',
                 top: '1.25rem',
                 right: '1.25rem',
-                backgroundColor: '#EDE5D6',
+                backgroundColor: '#E4E4E7',
                 border: 'none',
                 borderRadius: '50%',
                 width: '32px',
@@ -1231,7 +1231,7 @@ export default function InterviewProPage({ onNavigate, onOpenAuth }) {
                     width: '36px',
                     height: '36px',
                     borderRadius: '10px',
-                    backgroundColor: '#781416',
+                    backgroundColor: '#111111',
                     color: '#FFFFFF',
                     display: 'flex',
                     alignItems: 'center',
@@ -1268,9 +1268,9 @@ export default function InterviewProPage({ onNavigate, onOpenAuth }) {
                         style={{
                           padding: '0.65rem 0.5rem',
                           borderRadius: '10px',
-                          border: selectedDegree === deg ? '2px solid #781416' : '1.5px solid #E5DCCB',
+                          border: selectedDegree === deg ? '2px solid #111111' : '1.5px solid #E5DCCB',
                           backgroundColor: selectedDegree === deg ? '#FEE2E2' : '#FFFFFF',
-                          color: selectedDegree === deg ? '#781416' : '#332C24',
+                          color: selectedDegree === deg ? '#111111' : '#332C24',
                           fontWeight: 700,
                           fontSize: '0.84rem',
                           cursor: 'pointer'
@@ -1296,9 +1296,9 @@ export default function InterviewProPage({ onNavigate, onOpenAuth }) {
                         style={{
                           padding: '0.6rem 0.75rem',
                           borderRadius: '10px',
-                          border: selectedRole === role.name ? '2px solid #781416' : '1.5px solid #E5DCCB',
+                          border: selectedRole === role.name ? '2px solid #111111' : '1.5px solid #E5DCCB',
                           backgroundColor: selectedRole === role.name ? '#FEE2E2' : '#FFFFFF',
-                          color: selectedRole === role.name ? '#781416' : '#332C24',
+                          color: selectedRole === role.name ? '#111111' : '#332C24',
                           fontWeight: 700,
                           fontSize: '0.82rem',
                           cursor: 'pointer',
@@ -1319,7 +1319,7 @@ export default function InterviewProPage({ onNavigate, onOpenAuth }) {
                 <div style={{
                   backgroundColor: '#FFFFFF',
                   borderRadius: '12px',
-                  border: '1.5px solid #EDE5D6',
+                  border: '1.5px solid #E4E4E7',
                   padding: '1rem',
                   marginBottom: '1.5rem'
                 }}>
@@ -1328,7 +1328,7 @@ export default function InterviewProPage({ onNavigate, onOpenAuth }) {
                   </div>
                   <div style={{ display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: '0.5rem', textAlign: 'center' }}>
                     <div style={{ padding: '0.4rem', backgroundColor: 'transparent', borderRadius: '8px' }}>
-                      <div style={{ fontSize: '0.72rem', fontWeight: 800, color: '#781416' }}>ROUND 1</div>
+                      <div style={{ fontSize: '0.72rem', fontWeight: 800, color: '#111111' }}>ROUND 1</div>
                       <div style={{ fontSize: '0.78rem', fontWeight: 700 }}>Aptitude</div>
                       <div style={{ fontSize: '0.7rem', color: '#7A6F62' }}>35 Mins</div>
                     </div>
@@ -1358,7 +1358,7 @@ export default function InterviewProPage({ onNavigate, onOpenAuth }) {
                   }}
                   style={{
                     width: '100%',
-                    backgroundColor: '#781416',
+                    backgroundColor: '#111111',
                     color: '#FFFFFF',
                     border: 'none',
                     borderRadius: '10px',
@@ -1370,7 +1370,7 @@ export default function InterviewProPage({ onNavigate, onOpenAuth }) {
                     alignItems: 'center',
                     justifyContent: 'center',
                     gap: '0.5rem',
-                    boxShadow: '0 6px 18px rgba(120, 20, 22, 0.35)'
+                    boxShadow: '0 6px 18px rgba(17, 17, 17, 0.35)'
                   }}
                 >
                   <Play size={18} />
@@ -1385,12 +1385,12 @@ export default function InterviewProPage({ onNavigate, onOpenAuth }) {
                   alignItems: 'center',
                   justifyContent: 'space-between',
                   paddingBottom: '0.85rem',
-                  borderBottom: '1px solid #EDE5D6',
+                  borderBottom: '1px solid #E4E4E7',
                   marginBottom: '1rem'
                 }}>
                   <div>
                     <span style={{
-                      backgroundColor: '#781416',
+                      backgroundColor: '#111111',
                       color: '#FFFFFF',
                       fontSize: '0.72rem',
                       fontWeight: 800,
@@ -1406,7 +1406,7 @@ export default function InterviewProPage({ onNavigate, onOpenAuth }) {
 
                   <div style={{
                     backgroundColor: '#FEE2E2',
-                    color: '#781416',
+                    color: '#111111',
                     padding: '0.4rem 0.8rem',
                     borderRadius: '8px',
                     fontWeight: 800,
@@ -1422,7 +1422,7 @@ export default function InterviewProPage({ onNavigate, onOpenAuth }) {
 
                 <div style={{
                   backgroundColor: '#FFFFFF',
-                  border: '1.5px solid #EDE5D6',
+                  border: '1.5px solid #E4E4E7',
                   borderRadius: '12px',
                   padding: '1.25rem',
                   marginBottom: '1.25rem'
@@ -1467,7 +1467,7 @@ export default function InterviewProPage({ onNavigate, onOpenAuth }) {
                         <textarea
                           placeholder="Type or speak your answer here..."
                           rows={3}
-                          style={{ width: '100%', padding: '0.65rem', borderRadius: '8px', border: '1.5px solid #EDE5D6', marginTop: '0.65rem', fontSize: '0.85rem', outline: 'none' }}
+                          style={{ width: '100%', padding: '0.65rem', borderRadius: '8px', border: '1.5px solid #E4E4E7', marginTop: '0.65rem', fontSize: '0.85rem', outline: 'none' }}
                         />
                       </>
                     )}
@@ -1483,7 +1483,7 @@ export default function InterviewProPage({ onNavigate, onOpenAuth }) {
                         <textarea
                           placeholder="Structure your answer using Situation, Task, Action, Result (STAR)..."
                           rows={3}
-                          style={{ width: '100%', padding: '0.65rem', borderRadius: '8px', border: '1.5px solid #EDE5D6', marginTop: '0.65rem', fontSize: '0.85rem', outline: 'none' }}
+                          style={{ width: '100%', padding: '0.65rem', borderRadius: '8px', border: '1.5px solid #E4E4E7', marginTop: '0.65rem', fontSize: '0.85rem', outline: 'none' }}
                         />
                       </>
                     )}
@@ -1497,7 +1497,7 @@ export default function InterviewProPage({ onNavigate, onOpenAuth }) {
                     style={{
                       padding: '0.55rem 1.15rem',
                       borderRadius: '8px',
-                      border: '1.5px solid #EDE5D6',
+                      border: '1.5px solid #E4E4E7',
                       backgroundColor: '#FFFFFF',
                       fontSize: '0.85rem',
                       fontWeight: 700,
@@ -1515,7 +1515,7 @@ export default function InterviewProPage({ onNavigate, onOpenAuth }) {
                         padding: '0.55rem 1.35rem',
                         borderRadius: '8px',
                         border: 'none',
-                        backgroundColor: '#781416',
+                        backgroundColor: '#111111',
                         color: '#FFFFFF',
                         fontSize: '0.85rem',
                         fontWeight: 700,
@@ -1570,7 +1570,7 @@ export default function InterviewProPage({ onNavigate, onOpenAuth }) {
           padding: '1rem'
         }}>
           <div style={{
-            backgroundColor: '#FCFAF6',
+            backgroundColor: '#FFFFFF',
             borderRadius: '20px',
             border: '2px solid #E8E0D0',
             width: '100%',
@@ -1587,7 +1587,7 @@ export default function InterviewProPage({ onNavigate, onOpenAuth }) {
                 position: 'absolute',
                 top: '1.25rem',
                 right: '1.25rem',
-                backgroundColor: '#EDE5D6',
+                backgroundColor: '#E4E4E7',
                 border: 'none',
                 borderRadius: '50%',
                 width: '32px',
@@ -1633,7 +1633,7 @@ export default function InterviewProPage({ onNavigate, onOpenAuth }) {
             {/* 4 Tabs */}
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: '0.45rem', marginBottom: '1.25rem' }}>
               {[
-                { id: 'aptitude', name: '01 Aptitude', color: '#781416' },
+                { id: 'aptitude', name: '01 Aptitude', color: '#111111' },
                 { id: 'coding', name: '02 Coding', color: '#1E60D0' },
                 { id: 'tech', name: '03 AI Tech Viva', color: '#6C2EBD' },
                 { id: 'hr', name: '04 AI HR Round', color: '#E05625' }
@@ -1658,10 +1658,10 @@ export default function InterviewProPage({ onNavigate, onOpenAuth }) {
             </div>
 
             {/* Tab Contents */}
-            <div style={{ backgroundColor: '#FFFFFF', border: '1.5px solid #EDE5D6', borderRadius: '12px', padding: '1.25rem' }}>
+            <div style={{ backgroundColor: '#FFFFFF', border: '1.5px solid #E4E4E7', borderRadius: '12px', padding: '1.25rem' }}>
               {sampleActiveTab === 'aptitude' && (
                 <div>
-                  <h4 style={{ margin: '0 0 0.5rem 0', fontSize: '0.98rem', fontWeight: 800, color: '#781416' }}>
+                  <h4 style={{ margin: '0 0 0.5rem 0', fontSize: '0.98rem', fontWeight: 800, color: '#111111' }}>
                     Sample Quantitative & Logical Question
                   </h4>
                   <p style={{ fontSize: '0.88rem', color: '#241D17', lineHeight: 1.5 }}>
@@ -1726,7 +1726,7 @@ export default function InterviewProPage({ onNavigate, onOpenAuth }) {
                   setIsTestModalOpen(true);
                 }}
                 style={{
-                  backgroundColor: '#781416',
+                  backgroundColor: '#111111',
                   color: '#FFFFFF',
                   border: 'none',
                   borderRadius: '8px',
@@ -1760,7 +1760,7 @@ export default function InterviewProPage({ onNavigate, onOpenAuth }) {
           padding: '1rem'
         }}>
           <div style={{
-            backgroundColor: '#FCFAF6',
+            backgroundColor: '#FFFFFF',
             borderRadius: '20px',
             border: '2px solid #E8E0D0',
             width: '100%',
@@ -1775,7 +1775,7 @@ export default function InterviewProPage({ onNavigate, onOpenAuth }) {
                 position: 'absolute',
                 top: '1.25rem',
                 right: '1.25rem',
-                backgroundColor: '#EDE5D6',
+                backgroundColor: '#E4E4E7',
                 border: 'none',
                 borderRadius: '50%',
                 width: '32px',
@@ -1819,7 +1819,7 @@ export default function InterviewProPage({ onNavigate, onOpenAuth }) {
               {selectedRoundDetail.description}
             </p>
 
-            <div style={{ backgroundColor: '#FFFFFF', borderRadius: '12px', border: '1.5px solid #EDE5D6', padding: '1rem', marginBottom: '1.25rem' }}>
+            <div style={{ backgroundColor: '#FFFFFF', borderRadius: '12px', border: '1.5px solid #E4E4E7', padding: '1rem', marginBottom: '1.25rem' }}>
               <div style={{ fontSize: '0.82rem', fontWeight: 800, color: '#1C1814', marginBottom: '0.5rem' }}>
                 Key Syllabus & Topics Covered:
               </div>

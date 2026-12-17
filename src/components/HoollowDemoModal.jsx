@@ -85,7 +85,7 @@ export default function HoollowDemoModal({ isOpen, onClose, onTryGenerator }) {
           maxHeight: '92vh',
           display: 'flex',
           flexDirection: 'column',
-          boxShadow: '0 25px 60px rgba(104, 19, 27, 0.25)',
+          boxShadow: '0 25px 60px rgba(17, 17, 17, 0.25)',
           border: '1px solid #F1E5D8',
           overflow: 'hidden'
         }}
@@ -108,7 +108,7 @@ export default function HoollowDemoModal({ isOpen, onClose, onTryGenerator }) {
                 width: '38px',
                 height: '38px',
                 borderRadius: '10px',
-                backgroundColor: '#8B101D',
+                backgroundColor: '#111111',
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',
@@ -125,7 +125,7 @@ export default function HoollowDemoModal({ isOpen, onClose, onTryGenerator }) {
                 <span
                   style={{
                     backgroundColor: '#FFF0E8',
-                    color: '#8B101D',
+                    color: '#111111',
                     fontSize: '0.68rem',
                     fontWeight: 700,
                     padding: '0.15rem 0.5rem',
@@ -145,7 +145,7 @@ export default function HoollowDemoModal({ isOpen, onClose, onTryGenerator }) {
           <button
             onClick={onClose}
             style={{
-              background: '#F6F2E9',
+              background: '#F4F4F5',
               border: 'none',
               borderRadius: '50%',
               width: '34px',
@@ -163,7 +163,7 @@ export default function HoollowDemoModal({ isOpen, onClose, onTryGenerator }) {
         </div>
 
         {/* Progress Bar & Countdown Timer */}
-        <div style={{ padding: '0.8rem 1.5rem', backgroundColor: '#FFFDF9', borderBottom: '1px solid #F5EFE8' }}>
+        <div style={{ padding: '0.8rem 1.5rem', backgroundColor: '#FFFFFF', borderBottom: '1px solid #F5EFE8' }}>
           <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '0.5rem' }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: '0.6rem' }}>
               <div
@@ -171,7 +171,7 @@ export default function HoollowDemoModal({ isOpen, onClose, onTryGenerator }) {
                   display: 'flex',
                   alignItems: 'center',
                   gap: '0.3rem',
-                  backgroundColor: '#8B101D',
+                  backgroundColor: '#111111',
                   color: '#FFF',
                   padding: '0.2rem 0.6rem',
                   borderRadius: '9999px',
@@ -182,7 +182,7 @@ export default function HoollowDemoModal({ isOpen, onClose, onTryGenerator }) {
                 <Clock size={12} />
                 <span>{60 - seconds}s Remaining</span>
               </div>
-              <span style={{ fontSize: '0.8rem', fontWeight: 600, color: '#68131B' }}>
+              <span style={{ fontSize: '0.8rem', fontWeight: 600, color: '#27272A' }}>
                 Step {currentStep} of 4: {currentStep === 1 ? 'Goal Selection (0–15s)' : currentStep === 2 ? 'Learning Preferences (15–30s)' : currentStep === 3 ? 'AI Roadmap Synthesis (30–45s)' : 'First Learning Task Tour (45–60s)'}
               </span>
             </div>
@@ -193,7 +193,7 @@ export default function HoollowDemoModal({ isOpen, onClose, onTryGenerator }) {
                 onClick={() => setIsPlaying(!isPlaying)}
                 style={{
                   background: '#FFF',
-                  border: '1px solid #E8E2D5',
+                  border: '1px solid #E4E4E7',
                   borderRadius: '8px',
                   padding: '0.3rem 0.6rem',
                   cursor: 'pointer',
@@ -213,7 +213,7 @@ export default function HoollowDemoModal({ isOpen, onClose, onTryGenerator }) {
                 title="Restart 60s Demo"
                 style={{
                   background: '#FFF',
-                  border: '1px solid #E8E2D5',
+                  border: '1px solid #E4E4E7',
                   borderRadius: '8px',
                   padding: '0.3rem 0.5rem',
                   cursor: 'pointer',
@@ -244,14 +244,14 @@ export default function HoollowDemoModal({ isOpen, onClose, onTryGenerator }) {
                   style={{
                     padding: '0.35rem 0.5rem',
                     borderRadius: '8px',
-                    backgroundColor: active ? '#8B101D' : completed ? '#EBE3D7' : '#F6F2E9',
+                    backgroundColor: active ? '#111111' : completed ? '#EBE3D7' : '#F4F4F5',
                     color: active ? '#FFFFFF' : '#4A5568',
                     cursor: 'pointer',
                     fontSize: '0.72rem',
                     fontWeight: 700,
                     textAlign: 'center',
                     transition: 'all 0.2s ease',
-                    border: active ? '1px solid #68131B' : '1px solid transparent'
+                    border: active ? '1px solid #27272A' : '1px solid transparent'
                   }}
                 >
                   {step.title}
@@ -266,7 +266,7 @@ export default function HoollowDemoModal({ isOpen, onClose, onTryGenerator }) {
               style={{
                 width: `${(seconds / 60) * 100}%`,
                 height: '100%',
-                backgroundColor: '#8B101D',
+                backgroundColor: '#111111',
                 transition: 'width 1s linear'
               }}
             />
@@ -278,7 +278,7 @@ export default function HoollowDemoModal({ isOpen, onClose, onTryGenerator }) {
           {currentStep === 1 && (
             <div style={{ animation: 'fadeIn 0.3s ease' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '0.6rem', marginBottom: '1rem' }}>
-                <div style={{ width: '32px', height: '32px', borderRadius: '50%', background: '#FFF0E8', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#8B101D' }}>
+                <div style={{ width: '32px', height: '32px', borderRadius: '50%', background: '#FFF0E8', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#111111' }}>
                   <Target size={18} />
                 </div>
                 <div>
@@ -295,20 +295,20 @@ export default function HoollowDemoModal({ isOpen, onClose, onTryGenerator }) {
               <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '0.8rem' }}>
                 <div
                   style={{
-                    backgroundColor: '#FFF5F3',
-                    border: '2px solid #8B101D',
+                    backgroundColor: '#F4F4F5',
+                    border: '2px solid #111111',
                     borderRadius: '16px',
                     padding: '1rem',
                     position: 'relative',
-                    boxShadow: '0 6px 16px rgba(139, 16, 29, 0.08)'
+                    boxShadow: '0 6px 16px rgba(17, 17, 17, 0.08)'
                   }}
                 >
-                  <div style={{ position: 'absolute', top: '10px', right: '10px', background: '#8B101D', color: '#FFF', width: '20px', height: '20px', borderRadius: '50%', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '12px' }}>
+                  <div style={{ position: 'absolute', top: '10px', right: '10px', background: '#111111', color: '#FFF', width: '20px', height: '20px', borderRadius: '50%', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '12px' }}>
                     ✓
                   </div>
                   <div style={{ fontSize: '1.8rem', marginBottom: '0.4rem' }}>🐍</div>
                   <div style={{ fontWeight: 800, fontSize: '0.95rem', color: '#1F2421' }}>Python Developer (Selected)</div>
-                  <p style={{ fontSize: '0.75rem', color: '#68131B', margin: '0.3rem 0 0' }}>
+                  <p style={{ fontSize: '0.75rem', color: '#27272A', margin: '0.3rem 0 0' }}>
                     Learn Python from syntax to advanced asynchronous frameworks and build production APIs.
                   </p>
                 </div>
@@ -316,7 +316,7 @@ export default function HoollowDemoModal({ isOpen, onClose, onTryGenerator }) {
                 <div
                   style={{
                     backgroundColor: '#0B0B0B',
-                    border: '1px solid #E8E2D5',
+                    border: '1px solid #E4E4E7',
                     borderRadius: '16px',
                     padding: '1rem',
                     opacity: 0.85
@@ -332,7 +332,7 @@ export default function HoollowDemoModal({ isOpen, onClose, onTryGenerator }) {
                 <div
                   style={{
                     backgroundColor: '#0B0B0B',
-                    border: '1px solid #E8E2D5',
+                    border: '1px solid #E4E4E7',
                     borderRadius: '16px',
                     padding: '1rem',
                     opacity: 0.85
@@ -346,7 +346,7 @@ export default function HoollowDemoModal({ isOpen, onClose, onTryGenerator }) {
                 </div>
               </div>
 
-              <div style={{ marginTop: '1.2rem', padding: '0.8rem 1rem', background: '#FFF9F1', borderRadius: '12px', border: '1px dashed #E8D3B0', fontSize: '0.8rem', color: '#68131B', display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
+              <div style={{ marginTop: '1.2rem', padding: '0.8rem 1rem', background: '#FFF9F1', borderRadius: '12px', border: '1px dashed #E4E4E7', fontSize: '0.8rem', color: '#27272A', display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
                 <Sparkles size={16} />
                 <span><strong>Demo Note:</strong> For this sample tour, we selected <strong>Python Developer</strong> to illustrate how the roadmap engine customizes every detail.</span>
               </div>
@@ -356,7 +356,7 @@ export default function HoollowDemoModal({ isOpen, onClose, onTryGenerator }) {
           {currentStep === 2 && (
             <div style={{ animation: 'fadeIn 0.3s ease' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '0.6rem', marginBottom: '1rem' }}>
-                <div style={{ width: '32px', height: '32px', borderRadius: '50%', background: '#FFF0E8', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#8B101D' }}>
+                <div style={{ width: '32px', height: '32px', borderRadius: '50%', background: '#FFF0E8', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#111111' }}>
                   <Clock size={18} />
                 </div>
                 <div>
@@ -369,27 +369,27 @@ export default function HoollowDemoModal({ isOpen, onClose, onTryGenerator }) {
                 </div>
               </div>
 
-              <div style={{ backgroundColor: '#0B0B0B', border: '1px solid #E8E2D5', borderRadius: '16px', padding: '1.2rem', display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(180px, 1fr))', gap: '1rem' }}>
+              <div style={{ backgroundColor: '#0B0B0B', border: '1px solid #E4E4E7', borderRadius: '16px', padding: '1.2rem', display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(180px, 1fr))', gap: '1rem' }}>
                 <div style={{ padding: '0.8rem', background: '#FFF9F1', borderRadius: '12px', border: '1px solid #F1E5D8' }}>
-                  <div style={{ fontSize: '0.72rem', fontWeight: 700, color: '#68131B', textTransform: 'uppercase' }}>Current Level</div>
+                  <div style={{ fontSize: '0.72rem', fontWeight: 700, color: '#27272A', textTransform: 'uppercase' }}>Current Level</div>
                   <div style={{ fontWeight: 800, fontSize: '1rem', color: '#1F2421', marginTop: '0.2rem' }}>Beginner 👶</div>
                   <div style={{ fontSize: '0.7rem', color: '#7A6F62' }}>Includes fundamentals & syntax drills</div>
                 </div>
 
                 <div style={{ padding: '0.8rem', background: '#FFF9F1', borderRadius: '12px', border: '1px solid #F1E5D8' }}>
-                  <div style={{ fontSize: '0.72rem', fontWeight: 700, color: '#68131B', textTransform: 'uppercase' }}>Daily Study Time</div>
+                  <div style={{ fontSize: '0.72rem', fontWeight: 700, color: '#27272A', textTransform: 'uppercase' }}>Daily Study Time</div>
                   <div style={{ fontWeight: 800, fontSize: '1rem', color: '#1F2421', marginTop: '0.2rem' }}>1 hour / day ⏱️</div>
                   <div style={{ fontSize: '0.7rem', color: '#7A6F62' }}>Bite-sized, sustainable consistency</div>
                 </div>
 
                 <div style={{ padding: '0.8rem', background: '#FFF9F1', borderRadius: '12px', border: '1px solid #F1E5D8' }}>
-                  <div style={{ fontSize: '0.72rem', fontWeight: 700, color: '#68131B', textTransform: 'uppercase' }}>Goal Timeline</div>
+                  <div style={{ fontSize: '0.72rem', fontWeight: 700, color: '#27272A', textTransform: 'uppercase' }}>Goal Timeline</div>
                   <div style={{ fontWeight: 800, fontSize: '1rem', color: '#1F2421', marginTop: '0.2rem' }}>6 months 📅</div>
                   <div style={{ fontSize: '0.7rem', color: '#7A6F62' }}>Targeted semester-length pace</div>
                 </div>
 
                 <div style={{ padding: '0.8rem', background: '#FFF9F1', borderRadius: '12px', border: '1px solid #F1E5D8' }}>
-                  <div style={{ fontSize: '0.72rem', fontWeight: 700, color: '#68131B', textTransform: 'uppercase' }}>Learning Style</div>
+                  <div style={{ fontSize: '0.72rem', fontWeight: 700, color: '#27272A', textTransform: 'uppercase' }}>Learning Style</div>
                   <div style={{ fontWeight: 800, fontSize: '1rem', color: '#1F2421', marginTop: '0.2rem' }}>Video + Practice 💻</div>
                   <div style={{ fontSize: '0.7rem', color: '#7A6F62' }}>Curated YouTube + LeetCode links</div>
                 </div>
@@ -400,7 +400,7 @@ export default function HoollowDemoModal({ isOpen, onClose, onTryGenerator }) {
           {currentStep === 3 && (
             <div style={{ animation: 'fadeIn 0.3s ease' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '0.6rem', marginBottom: '1rem' }}>
-                <div style={{ width: '32px', height: '32px', borderRadius: '50%', background: '#FFF0E8', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#8B101D' }}>
+                <div style={{ width: '32px', height: '32px', borderRadius: '50%', background: '#FFF0E8', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#111111' }}>
                   <Sparkles size={18} />
                 </div>
                 <div>
@@ -424,8 +424,8 @@ export default function HoollowDemoModal({ isOpen, onClose, onTryGenerator }) {
                   <div
                     key={idx}
                     style={{
-                      backgroundColor: idx === 0 ? '#FFF5F3' : '#FFFFFF',
-                      border: idx === 0 ? '1.5px solid #8B101D' : '1px solid #E8E2D5',
+                      backgroundColor: idx === 0 ? '#F4F4F5' : '#FFFFFF',
+                      border: idx === 0 ? '1.5px solid #111111' : '1px solid #E4E4E7',
                       borderRadius: '12px',
                       padding: '0.8rem 1rem',
                       display: 'flex',
@@ -437,7 +437,7 @@ export default function HoollowDemoModal({ isOpen, onClose, onTryGenerator }) {
                       <div style={{ fontWeight: 800, fontSize: '0.9rem', color: '#1F2421' }}>{p.phase}</div>
                       <div style={{ fontSize: '0.75rem', color: '#7A6F62' }}>{p.desc}</div>
                     </div>
-                    <span style={{ fontSize: '0.75rem', fontWeight: 700, color: '#8B101D', backgroundColor: '#FFF0E8', padding: '0.2rem 0.6rem', borderRadius: '9999px' }}>
+                    <span style={{ fontSize: '0.75rem', fontWeight: 700, color: '#111111', backgroundColor: '#FFF0E8', padding: '0.2rem 0.6rem', borderRadius: '9999px' }}>
                       {p.tasks}
                     </span>
                   </div>
@@ -449,7 +449,7 @@ export default function HoollowDemoModal({ isOpen, onClose, onTryGenerator }) {
           {currentStep === 4 && (
             <div style={{ animation: 'fadeIn 0.3s ease' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '0.6rem', marginBottom: '1rem' }}>
-                <div style={{ width: '32px', height: '32px', borderRadius: '50%', background: '#FFF0E8', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#8B101D' }}>
+                <div style={{ width: '32px', height: '32px', borderRadius: '50%', background: '#FFF0E8', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#111111' }}>
                   <Award size={18} />
                 </div>
                 <div>
@@ -467,13 +467,13 @@ export default function HoollowDemoModal({ isOpen, onClose, onTryGenerator }) {
                 style={{
                   backgroundColor: '#0B0B0B',
                   borderRadius: '16px',
-                  border: '1.5px solid #8B101D',
+                  border: '1.5px solid #111111',
                   padding: '1.2rem',
-                  boxShadow: '0 8px 24px rgba(104, 19, 27, 0.08)'
+                  boxShadow: '0 8px 24px rgba(17, 17, 17, 0.08)'
                 }}
               >
                 <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '0.5rem' }}>
-                  <span style={{ fontSize: '0.72rem', fontWeight: 800, color: '#8B101D', textTransform: 'uppercase', letterSpacing: '0.05em' }}>
+                  <span style={{ fontSize: '0.72rem', fontWeight: 800, color: '#111111', textTransform: 'uppercase', letterSpacing: '0.05em' }}>
                     Phase 1 · Task 1
                   </span>
                   <span style={{ fontSize: '0.72rem', fontWeight: 700, color: '#276749', background: '#F0FFF4', padding: '0.2rem 0.5rem', borderRadius: '6px' }}>
@@ -505,7 +505,7 @@ export default function HoollowDemoModal({ isOpen, onClose, onTryGenerator }) {
                 <div style={{ display: 'flex', alignItems: 'center', gap: '0.8rem' }}>
                   <div
                     style={{
-                      background: '#8B101D',
+                      background: '#111111',
                       color: '#FFF',
                       padding: '0.5rem 1rem',
                       borderRadius: '8px',
@@ -556,7 +556,7 @@ export default function HoollowDemoModal({ isOpen, onClose, onTryGenerator }) {
               disabled={currentStep === 1}
               onClick={() => handleStepJump(currentStep - 1)}
               style={{
-                background: '#F6F2E9',
+                background: '#F4F4F5',
                 border: 'none',
                 borderRadius: '8px',
                 padding: '0.45rem 0.9rem',
@@ -577,7 +577,7 @@ export default function HoollowDemoModal({ isOpen, onClose, onTryGenerator }) {
               disabled={currentStep === 4}
               onClick={() => handleStepJump(currentStep + 1)}
               style={{
-                background: '#F6F2E9',
+                background: '#F4F4F5',
                 border: 'none',
                 borderRadius: '8px',
                 padding: '0.45rem 0.9rem',
@@ -601,7 +601,7 @@ export default function HoollowDemoModal({ isOpen, onClose, onTryGenerator }) {
               if (onTryGenerator) onTryGenerator();
             }}
             style={{
-              background: '#8B101D',
+              background: '#111111',
               color: '#FFFFFF',
               border: 'none',
               borderRadius: '9999px',
@@ -612,7 +612,7 @@ export default function HoollowDemoModal({ isOpen, onClose, onTryGenerator }) {
               display: 'inline-flex',
               alignItems: 'center',
               gap: '0.4rem',
-              boxShadow: '0 4px 14px rgba(139, 16, 29, 0.25)',
+              boxShadow: '0 4px 14px rgba(17, 17, 17, 0.25)',
               transition: 'transform 0.15s ease'
             }}
           >

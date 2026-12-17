@@ -217,15 +217,15 @@ export default function CommandSidebar({
 
       {/* Sidebar Container */}
       <aside
-        className={`fixed lg:sticky top-0 left-0 h-screen z-50 flex flex-col bg-gradient-to-b from-[#57091E] via-[#680B24] to-[#400514] text-white border-r border-[#D4A63F]/25 shadow-2xl transition-all duration-300 ease-in-out ${
+        className={`fixed lg:sticky top-0 left-0 h-screen z-50 flex flex-col bg-gradient-to-b from-[#09090B] via-[#27272A] to-[#09090B] text-white border-r border-[#D4A63F]/25 shadow-2xl transition-all duration-300 ease-in-out ${
           collapsed ? 'w-20' : 'w-72'
         } ${mobileOpen ? 'translate-x-0' : '-translate-x-full lg:translate-x-0'}`}
       >
         {/* Brand Header */}
         <div className="flex items-center justify-between px-4 py-4 border-b border-white/10 bg-black/20">
           <div className="flex items-center gap-3 overflow-hidden">
-            <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[#780D29] to-[#D4A63F] p-0.5 shadow-md flex-shrink-0">
-              <div className="w-full h-full bg-[#57091E] rounded-[10px] flex items-center justify-center overflow-hidden">
+            <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[#111111] to-[#D4A63F] p-0.5 shadow-md flex-shrink-0">
+              <div className="w-full h-full bg-[#09090B] rounded-[10px] flex items-center justify-center overflow-hidden">
                 <img
                   src="/assets/prma_tech_logo.png"
                   alt="PRMA Tech"
@@ -326,7 +326,7 @@ export default function CommandSidebar({
                         >
                           {/* Active Indicator Bar on left */}
                           {isActive && !collapsed && (
-                            <span className="absolute left-0 top-1.5 bottom-1.5 w-1 bg-[#57091E] rounded-r-full" />
+                            <span className="absolute left-0 top-1.5 bottom-1.5 w-1 bg-[#09090B] rounded-r-full" />
                           )}
 
                           <Icon
@@ -344,7 +344,7 @@ export default function CommandSidebar({
                           {!collapsed && item.badge !== undefined && item.badge !== null && item.badge > 0 && (
                             <span
                               className={`text-[10px] font-extrabold px-1.5 py-0.2 rounded-full text-white shadow-xs ${
-                                item.badgeColor || 'bg-[#780D29]'
+                                item.badgeColor || 'bg-[#111111]'
                               }`}
                             >
                               {item.badge}
@@ -364,7 +364,7 @@ export default function CommandSidebar({
         <div className="p-3 border-t border-white/10 bg-black/30">
           {!collapsed ? (
             <div className="flex items-center gap-3">
-              <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-[#D4A63F] to-[#780D29] flex items-center justify-center font-extrabold text-white text-xs shadow-sm flex-shrink-0">
+              <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-[#D4A63F] to-[#111111] flex items-center justify-center font-extrabold text-white text-xs shadow-sm flex-shrink-0">
                 P
               </div>
               <div className="flex flex-col truncate">

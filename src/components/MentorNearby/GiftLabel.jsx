@@ -22,11 +22,11 @@ export default function GiftLabel({ onClick }) {
         display: 'inline-flex',
         alignItems: 'center',
         gap: '0.65rem',
-        background: 'linear-gradient(135deg, #781416 0%, #631012 50%, #4C0B0D 100%)',
+        background: 'linear-gradient(135deg, #111111 0%, #27272A 50%, #09090B 100%)',
         border: '1.5px solid #F59E0B',
         borderRadius: '9999px',
         padding: '0.42rem 0.95rem 0.42rem 0.65rem',
-        boxShadow: '0 8px 24px rgba(120, 20, 22, 0.45), 0 0 16px rgba(245, 158, 11, 0.3)',
+        boxShadow: '0 8px 24px rgba(17, 17, 17, 0.45), 0 0 16px rgba(245, 158, 11, 0.3)',
         cursor: 'pointer',
         userSelect: 'none',
         transition: 'all 0.22s ease',
@@ -39,7 +39,7 @@ export default function GiftLabel({ onClick }) {
           width: '32px',
           height: '32px',
           borderRadius: '8px',
-          background: 'linear-gradient(135deg, #991B1B 0%, #781416 100%)',
+          background: 'linear-gradient(135deg, #991B1B 0%, #111111 100%)',
           border: '1px solid #FDE68A',
           boxShadow: '0 2px 6px rgba(0, 0, 0, 0.35)',
           display: 'flex',
@@ -91,7 +91,7 @@ export default function GiftLabel({ onClick }) {
       <style>{`
         .pv-gift-promotional-label:hover {
           transform: translateY(-2px) scale(1.04);
-          box-shadow: 0 12px 28px rgba(120, 20, 22, 0.55), 0 0 20px rgba(245, 158, 11, 0.45) !important;
+          box-shadow: 0 12px 28px rgba(17, 17, 17, 0.55), 0 0 20px rgba(245, 158, 11, 0.45) !important;
           border-color: #FDE047 !important;
         }
       `}</style>

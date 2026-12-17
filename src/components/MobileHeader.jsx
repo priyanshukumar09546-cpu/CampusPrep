@@ -1,6 +1,7 @@
 import React from 'react';
-import { ArrowLeft, Bell, Search, GraduationCap, Sparkles, SlidersHorizontal, Menu, Sun, Moon } from 'lucide-react';
+import { ArrowLeft, Bell, Search, Menu, Download } from 'lucide-react';
 import { useTheme } from '../context/ThemeContext';
+import { openInstallModal } from '../utils/pwaManager';
 
 export default function MobileHeader({ activeTab, onNavigate, onOpenUpdates, onOpenSearch, selectedCourse = 'B.Tech' }) {
   const { isDark, toggleTheme } = useTheme();
@@ -106,10 +107,10 @@ export default function MobileHeader({ activeTab, onNavigate, onOpenUpdates, onO
         width: '100%',
         maxWidth: '100vw',
         zIndex: 9997,
-        backgroundColor: isDark ? 'rgba(5, 5, 5, 0.94)' : 'rgba(250, 247, 242, 0.96)',
+        backgroundColor: isDark ? 'rgba(5, 5, 5, 0.94)' : 'rgba(255, 255, 255, 0.96)',
         backdropFilter: 'blur(16px)',
         WebkitBackdropFilter: 'blur(16px)',
-        borderBottom: isDark ? '1px solid rgba(255, 255, 255, 0.08)' : '1px solid #E8E2D5',
+        borderBottom: isDark ? '1px solid rgba(255, 255, 255, 0.08)' : '1px solid #E4E4E7',
         padding: '0.6rem 1rem',
         display: 'flex',
         alignItems: 'center',
@@ -131,12 +132,12 @@ export default function MobileHeader({ activeTab, onNavigate, onOpenUpdates, onO
                 height: '36px',
                 borderRadius: '50%',
                 overflow: 'hidden',
-                border: '2px solid #FFB800',
-                backgroundColor: '#0B0B0B',
+                border: '1.5px solid #111111',
+                backgroundColor: '#FFFFFF',
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',
-                boxShadow: '0 0 10px rgba(255, 184, 0, 0.35)',
+                boxShadow: '0 2px 8px rgba(0, 0, 0, 0.08)',
                 flexShrink: 0
               }}
             >
@@ -164,8 +165,8 @@ export default function MobileHeader({ activeTab, onNavigate, onOpenUpdates, onO
                   whiteSpace: 'nowrap'
                 }}
               >
-                <span style={{ color: isDark ? '#FFFFFF' : '#1F2421' }}>PROFESSOR</span>
-                <span style={{ color: '#FFB800' }}>VIRUS</span>
+                <span style={{ color: isDark ? '#FFFFFF' : '#09090B' }}>PROFESSOR</span>
+                <span style={{ color: isDark ? '#A1A1AA' : '#52525B' }}>VIRUS</span>
               </div>
               <div 
                 style={{
@@ -185,58 +186,62 @@ export default function MobileHeader({ activeTab, onNavigate, onOpenUpdates, onO
             </div>
           </div>
 
-          {/* HOME RIGHT CONTROLS: Notification Bell with Red Badge Dot */}
+          {/* HOME RIGHT CONTROLS: Download Pill, Notification Bell & Menu */}
           <div style={{ display: 'flex', alignItems: 'center', gap: '0.4rem', flexShrink: 0 }}>
-            {/* Mobile Theme Toggle Button */}
+            {/* Mobile Download Button */}
             <button
               type="button"
-              onClick={toggleTheme}
-              aria-label={`Switch to ${isDark ? 'Light' : 'Dark'} Mode`}
+              onClick={() => openInstallModal('mobile-header')}
+              aria-label="Download App"
               style={{
-                width: '36px',
-                height: '36px',
-                borderRadius: '50%',
-                backgroundColor: isDark ? '#0B0B0B' : '#FFFFFF',
-                border: isDark ? '1px solid rgba(255, 255, 255, 0.12)' : '1px solid #D5CEBF',
-                display: 'flex',
+                height: '34px',
+                padding: '0 0.7rem',
+                borderRadius: '999px',
+                backgroundColor: '#111111',
+                border: '1px solid #111111',
+                display: 'inline-flex',
                 alignItems: 'center',
                 justifyContent: 'center',
-                color: '#FFB800',
+                gap: '0.3rem',
+                color: '#FFFFFF',
+                fontSize: '0.72rem',
+                fontWeight: 700,
                 cursor: 'pointer',
-                boxShadow: isDark ? '0 2px 6px rgba(0, 0, 0, 0.4)' : '0 2px 6px rgba(0, 0, 0, 0.06)'
+                boxShadow: '0 2px 6px rgba(0, 0, 0, 0.12)'
               }}
             >
-              {isDark ? <Sun size={17} /> : <Moon size={17} />}
+              <Download size={13} strokeWidth={2.4} />
+              <span>Download</span>
             </button>
             <button
               type="button"
               onClick={onOpenUpdates || (() => onNavigate('interview-pro'))}
               aria-label="Academic alerts and notifications"
               style={{
-                width: '36px',
-                height: '36px',
+                width: '34px',
+                height: '34px',
                 borderRadius: '50%',
                 backgroundColor: isDark ? '#0B0B0B' : '#FFFFFF',
-                border: isDark ? '1px solid rgba(255, 255, 255, 0.12)' : '1px solid #D5CEBF',
+                border: isDark ? '1px solid rgba(255, 255, 255, 0.12)' : '1px solid #E4E4E7',
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',
-                color: isDark ? '#FFB800' : '#861820',
+                color: isDark ? '#FFFFFF' : '#111111',
                 cursor: 'pointer',
                 position: 'relative',
-                boxShadow: isDark ? '0 2px 6px rgba(0, 0, 0, 0.4)' : '0 2px 6px rgba(0, 0, 0, 0.06)'
+                boxShadow: isDark ? '0 2px 6px rgba(0, 0, 0, 0.4)' : '0 2px 6px rgba(0, 0, 0, 0.05)'
               }}
             >
-              <Bell size={18} strokeWidth={2.2} />
+              <Bell size={17} strokeWidth={2.2} />
               <span 
                 style={{
                   position: 'absolute',
-                  top: '6px',
-                  right: '6px',
+                  top: '5px',
+                  right: '5px',
                   width: '8px',
                   height: '8px',
                   borderRadius: '50%',
-                  backgroundColor: '#DC2626',
+                  backgroundColor: '#111111',
                   border: isDark ? '1.5px solid #0B0B0B' : '1.5px solid #FFFFFF'
                 }} 
               />
@@ -276,7 +281,7 @@ export default function MobileHeader({ activeTab, onNavigate, onOpenUpdates, onO
                 height: '34px',
                 borderRadius: '10px',
                 backgroundColor: isDark ? '#0B0B0B' : '#FFFFFF',
-                border: isDark ? '1px solid rgba(255, 255, 255, 0.12)' : '1px solid #D5CEBF',
+                border: isDark ? '1px solid rgba(255, 255, 255, 0.12)' : '1px solid #D4D4D8',
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',
@@ -305,22 +310,22 @@ export default function MobileHeader({ activeTab, onNavigate, onOpenUpdates, onO
           <div style={{ display: 'flex', alignItems: 'center', gap: '0.35rem' }}>
             <button
               type="button"
-              onClick={toggleTheme}
-              aria-label={`Switch to ${isDark ? 'Light' : 'Dark'} Mode`}
+              onClick={() => openInstallModal('mobile-subpage')}
+              aria-label="Download App"
               style={{
                 width: '34px',
                 height: '34px',
                 borderRadius: '10px',
-                backgroundColor: isDark ? '#0B0B0B' : '#FFFFFF',
-                border: isDark ? '1px solid rgba(255, 255, 255, 0.12)' : '1px solid #D5CEBF',
+                backgroundColor: '#111111',
+                border: '1px solid #111111',
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',
-                color: '#FFB800',
+                color: '#FFFFFF',
                 cursor: 'pointer'
               }}
             >
-              {isDark ? <Sun size={16} /> : <Moon size={16} />}
+              <Download size={15} strokeWidth={2.3} />
             </button>
             <button
               type="button"
@@ -331,11 +336,11 @@ export default function MobileHeader({ activeTab, onNavigate, onOpenUpdates, onO
                 height: '34px',
                 borderRadius: '10px',
                 backgroundColor: isDark ? '#0B0B0B' : '#FFFFFF',
-                border: isDark ? '1px solid rgba(255, 255, 255, 0.12)' : '1px solid #D5CEBF',
+                border: isDark ? '1px solid rgba(255, 255, 255, 0.12)' : '1px solid #E4E4E7',
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',
-                color: isDark ? '#FFB800' : '#861820',
+                color: isDark ? '#FFFFFF' : '#111111',
                 cursor: 'pointer'
               }}
             >

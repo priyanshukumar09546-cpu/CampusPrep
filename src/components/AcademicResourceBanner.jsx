@@ -94,7 +94,7 @@ export default function AcademicResourceBanner({ onNavigate }) {
         `,
         backgroundSize: '24px 24px, 100% 100%',
         padding: '3.75rem 0 4.25rem 0',
-        borderBottom: '1.5px solid #E8E2D5',
+        borderBottom: '1.5px solid #E4E4E7',
         overflow: 'hidden'
       }}
     >
@@ -106,7 +106,7 @@ export default function AcademicResourceBanner({ onNavigate }) {
         width: '320px',
         height: '320px',
         borderRadius: '50%',
-        background: 'radial-gradient(circle, rgba(120, 20, 22, 0.05) 0%, transparent 70%)',
+        background: 'radial-gradient(circle, rgba(17, 17, 17, 0.05) 0%, transparent 70%)',
         pointerEvents: 'none',
         zIndex: 1
       }} />
@@ -130,7 +130,7 @@ export default function AcademicResourceBanner({ onNavigate }) {
           style={{
             backgroundColor: '#0B0B0B',
             borderRadius: '24px',
-            border: '1.5px solid #E8E2D5',
+            border: '1.5px solid #E4E4E7',
             boxShadow: '0 20px 48px rgba(35, 30, 25, 0.07)',
             padding: '2.75rem 2.25rem',
             maxWidth: '1160px',
@@ -146,7 +146,7 @@ export default function AcademicResourceBanner({ onNavigate }) {
             left: 0,
             right: 0,
             height: '4px',
-            background: 'linear-gradient(90deg, #781416 0%, #C88D2D 50%, #047857 100%)'
+            background: 'linear-gradient(90deg, #111111 0%, #C88D2D 50%, #047857 100%)'
           }} />
 
           {/* HEADER SECTION */}
@@ -162,13 +162,13 @@ export default function AcademicResourceBanner({ onNavigate }) {
               padding: '0.35rem 1rem',
               fontSize: '0.78rem',
               fontWeight: 800,
-              color: '#781416',
+              color: '#111111',
               letterSpacing: '0.04em',
               textTransform: 'uppercase',
               marginBottom: '1rem',
-              boxShadow: '0 2px 6px rgba(120, 20, 22, 0.06)'
+              boxShadow: '0 2px 6px rgba(17, 17, 17, 0.06)'
             }}>
-              <Sparkles size={14} style={{ color: '#781416' }} />
+              <Sparkles size={14} style={{ color: '#111111' }} />
               The Complete Academic Arsenal
             </div>
 
@@ -185,7 +185,7 @@ export default function AcademicResourceBanner({ onNavigate }) {
                 margin: '0 0 1rem 0'
               }}
             >
-              Everything You Need to <span style={{ color: '#781416' }}>Prepare Better</span>
+              Everything You Need to <span style={{ color: '#111111' }}>Prepare Better</span>
             </h2>
 
             {/* Subtitle */}
@@ -354,7 +354,7 @@ export default function AcademicResourceBanner({ onNavigate }) {
             style={{
               backgroundColor: 'transparent',
               borderRadius: '16px',
-              border: '1.5px solid #E8E2D5',
+              border: '1.5px solid #E4E4E7',
               padding: '1.25rem 1.5rem',
               display: 'flex',
               alignItems: 'center',
@@ -373,7 +373,7 @@ export default function AcademicResourceBanner({ onNavigate }) {
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',
-                color: '#781416',
+                color: '#111111',
                 flexShrink: 0
               }}>
                 <BookmarkCheck size={20} />
@@ -395,7 +395,7 @@ export default function AcademicResourceBanner({ onNavigate }) {
                 style={{
                   padding: '0.55rem 1.05rem',
                   borderRadius: '10px',
-                  backgroundColor: '#781416',
+                  backgroundColor: '#111111',
                   color: '#FFFFFF',
                   border: 'none',
                   fontSize: '0.82rem',
@@ -404,11 +404,11 @@ export default function AcademicResourceBanner({ onNavigate }) {
                   display: 'inline-flex',
                   alignItems: 'center',
                   gap: '0.4rem',
-                  boxShadow: '0 4px 12px rgba(120, 20, 22, 0.2)',
+                  boxShadow: '0 4px 12px rgba(17, 17, 17, 0.2)',
                   transition: 'all 0.2s ease'
                 }}
-                onMouseEnter={(e) => e.currentTarget.style.backgroundColor = '#90181A'}
-                onMouseLeave={(e) => e.currentTarget.style.backgroundColor = '#781416'}
+                onMouseEnter={(e) => e.currentTarget.style.backgroundColor = '#27272A'}
+                onMouseLeave={(e) => e.currentTarget.style.backgroundColor = '#111111'}
               >
                 <FileText size={15} /> All PYQs
               </button>
@@ -443,7 +443,7 @@ export default function AcademicResourceBanner({ onNavigate }) {
                   borderRadius: '10px',
                   backgroundColor: '#0B0B0B',
                   color: '#1F2421',
-                  border: '1.5px solid #E8E2D5',
+                  border: '1.5px solid #E4E4E7',
                   fontSize: '0.82rem',
                   fontWeight: 700,
                   cursor: 'pointer',
@@ -454,10 +454,10 @@ export default function AcademicResourceBanner({ onNavigate }) {
                 }}
                 onMouseEnter={(e) => {
                   e.currentTarget.style.borderColor = '#C88D2D';
-                  e.currentTarget.style.backgroundColor = '#FEF9EE';
+                  e.currentTarget.style.backgroundColor = '#FAFAFA';
                 }}
                 onMouseLeave={(e) => {
-                  e.currentTarget.style.borderColor = '#E8E2D5';
+                  e.currentTarget.style.borderColor = '#E4E4E7';
                   e.currentTarget.style.backgroundColor = '#FFFFFF';
                 }}
               >
@@ -471,7 +471,7 @@ export default function AcademicResourceBanner({ onNavigate }) {
                   borderRadius: '10px',
                   backgroundColor: '#0B0B0B',
                   color: '#1F2421',
-                  border: '1.5px solid #E8E2D5',
+                  border: '1.5px solid #E4E4E7',
                   fontSize: '0.82rem',
                   fontWeight: 700,
                   cursor: 'pointer',
@@ -485,7 +485,7 @@ export default function AcademicResourceBanner({ onNavigate }) {
                   e.currentTarget.style.backgroundColor = '#EEF2FF';
                 }}
                 onMouseLeave={(e) => {
-                  e.currentTarget.style.borderColor = '#E8E2D5';
+                  e.currentTarget.style.borderColor = '#E4E4E7';
                   e.currentTarget.style.backgroundColor = '#FFFFFF';
                 }}
               >

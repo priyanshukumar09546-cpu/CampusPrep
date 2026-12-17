@@ -195,7 +195,7 @@ export default function PdfPageCanvas({
       setDraftGesture({
         type: 'draw',
         points: [{ xPct, yPct }],
-        strokeColor: toolDefaults.color || '#861820',
+        strokeColor: toolDefaults.color || '#111111',
         strokeWidth: toolDefaults.strokeWidth || 2.5,
       });
     } else {
@@ -421,7 +421,7 @@ export default function PdfPageCanvas({
         y1Pct: draftGesture.startY,
         x2Pct: draftGesture.curX,
         y2Pct: draftGesture.curY,
-        strokeColor: toolDefaults.color || '#861820',
+        strokeColor: toolDefaults.color || '#111111',
         strokeWidth: toolDefaults.strokeWidth || 2.5,
         opacity: 1,
       });
@@ -467,7 +467,7 @@ export default function PdfPageCanvas({
         yPct: y,
         wPct: Math.max(3, w),
         hPct: Math.max(3, h),
-        strokeColor: toolDefaults.color || '#861820',
+        strokeColor: toolDefaults.color || '#111111',
         strokeWidth: toolDefaults.strokeWidth || 2.5,
         fillColor: 'transparent',
         fillOpacity: 0.2,
@@ -671,7 +671,7 @@ export default function PdfPageCanvas({
                   y={ay}
                   width={aw}
                   height={ah}
-                  stroke={ann.strokeColor || '#861820'}
+                  stroke={ann.strokeColor || '#111111'}
                   strokeWidth={(ann.strokeWidth || 2.5) * 0.16}
                   fill={ann.fillColor && ann.fillColor !== 'transparent' ? ann.fillColor : 'none'}
                   fillOpacity={ann.fillOpacity ?? 0.2}
@@ -687,7 +687,7 @@ export default function PdfPageCanvas({
                   cy={ay + ah / 2}
                   rx={aw / 2}
                   ry={ah / 2}
-                  stroke={ann.strokeColor || '#861820'}
+                  stroke={ann.strokeColor || '#111111'}
                   strokeWidth={(ann.strokeWidth || 2.5) * 0.16}
                   fill={ann.fillColor && ann.fillColor !== 'transparent' ? ann.fillColor : 'none'}
                   fillOpacity={ann.fillOpacity ?? 0.2}
@@ -711,7 +711,7 @@ export default function PdfPageCanvas({
                     y1={y1}
                     x2={x2}
                     y2={y2}
-                    stroke={ann.strokeColor || '#861820'}
+                    stroke={ann.strokeColor || '#111111'}
                     strokeWidth={(ann.strokeWidth || 2.5) * 0.18}
                     strokeLinecap="round"
                   />
@@ -722,7 +722,7 @@ export default function PdfPageCanvas({
                         y1={y2}
                         x2={x2 + headLen * Math.cos(angle + Math.PI * 0.82)}
                         y2={y2 + headLen * Math.sin(angle + Math.PI * 0.82)}
-                        stroke={ann.strokeColor || '#861820'}
+                        stroke={ann.strokeColor || '#111111'}
                         strokeWidth={(ann.strokeWidth || 2.5) * 0.18}
                         strokeLinecap="round"
                       />
@@ -731,7 +731,7 @@ export default function PdfPageCanvas({
                         y1={y2}
                         x2={x2 + headLen * Math.cos(angle - Math.PI * 0.82)}
                         y2={y2 + headLen * Math.sin(angle - Math.PI * 0.82)}
-                        stroke={ann.strokeColor || '#861820'}
+                        stroke={ann.strokeColor || '#111111'}
                         strokeWidth={(ann.strokeWidth || 2.5) * 0.18}
                         strokeLinecap="round"
                       />
@@ -749,7 +749,7 @@ export default function PdfPageCanvas({
                   key={ann.id}
                   points={pts}
                   fill="none"
-                  stroke={ann.strokeColor || '#861820'}
+                  stroke={ann.strokeColor || '#111111'}
                   strokeWidth={(ann.strokeWidth || 2.5) * 0.18}
                   strokeLinecap="round"
                   strokeLinejoin="round"
@@ -777,9 +777,9 @@ export default function PdfPageCanvas({
               y={Math.min(draftGesture.startY, draftGesture.curY)}
               width={Math.abs(draftGesture.curX - draftGesture.startX)}
               height={Math.abs(draftGesture.curY - draftGesture.startY)}
-              fill={draftGesture.type === 'highlight' ? '#FDE047' : 'rgba(134, 24, 32, 0.12)'}
+              fill={draftGesture.type === 'highlight' ? '#FDE047' : 'rgba(17, 17, 17, 0.12)'}
               fillOpacity={draftGesture.type === 'highlight' ? 0.38 : 0.25}
-              stroke="#861820"
+              stroke="#111111"
               strokeWidth={0.25}
               strokeDasharray="1 0.8"
             />
@@ -815,9 +815,9 @@ export default function PdfPageCanvas({
                 backgroundColor: isPatched || isEditingThis ? '#FFFFFF' : 'rgba(214, 161, 61, 0.12)',
                 border:
                   isEditingThis
-                    ? '1.5px solid #861820'
+                    ? '1.5px solid #111111'
                     : activeTool === 'edit-text'
-                      ? '1px dashed rgba(134, 24, 32, 0.5)'
+                      ? '1px dashed rgba(17, 17, 17, 0.5)'
                       : 'none',
                 borderRadius: '2px',
                 cursor: activeTool === 'edit-text' ? 'text' : 'default',
@@ -1010,7 +1010,7 @@ export default function PdfPageCanvas({
                 top: `${ay}%`,
                 width: isComment ? '24px' : `${aw}%`,
                 height: isComment ? '24px' : `${ah}%`,
-                border: isSelected ? '1.5px solid #861820' : '1px solid transparent',
+                border: isSelected ? '1.5px solid #111111' : '1px solid transparent',
                 boxShadow: isSelected ? '0 0 0 1px rgba(255, 184, 0, 0.7)' : 'none',
                 borderRadius: '3px',
                 cursor: activeTool === 'select' ? 'move' : 'pointer',
@@ -1229,7 +1229,7 @@ export default function PdfPageCanvas({
                     width: '11px',
                     height: '11px',
                     borderRadius: '3px',
-                    backgroundColor: '#861820',
+                    backgroundColor: '#111111',
                     border: '2px solid #FFFFFF',
                     boxShadow: '0 1px 4px rgba(0,0,0,0.3)',
                     cursor: 'nwse-resize',
@@ -1258,7 +1258,7 @@ export default function PdfPageCanvas({
               style={{
                 fontSize: `${(Number(watermarkConfig.fontSize) || 44) * zoom}px`,
                 fontWeight: 800,
-                color: watermarkConfig.color || '#861820',
+                color: watermarkConfig.color || '#111111',
                 opacity: Number(watermarkConfig.opacity) || 0.2,
                 transform: `rotate(${-(Number(watermarkConfig.angle) ?? 45)}deg)`,
                 whiteSpace: 'nowrap',

@@ -306,7 +306,7 @@ export default function InterviewAptitudePage({ onNavigate, onOpenAuth }) {
 
   return (
     <div style={{
-      backgroundColor: '#FAF7F2',
+      backgroundColor: '#FFFFFF',
       minHeight: '100vh',
       fontFamily: "'Inter', -apple-system, BlinkMacSystemFont, sans-serif",
       color: '#1C1814',
@@ -319,7 +319,7 @@ export default function InterviewAptitudePage({ onNavigate, onOpenAuth }) {
           ========================================================================= */}
       <header style={{
         backgroundColor: '#FFFFFF',
-        borderBottom: '1.5px solid #EDE5D6',
+        borderBottom: '1.5px solid #E4E4E7',
         position: 'sticky',
         top: 0,
         zIndex: 50,
@@ -332,11 +332,11 @@ export default function InterviewAptitudePage({ onNavigate, onOpenAuth }) {
           display: 'flex',
           alignItems: 'center',
           justifyContent: 'space-between',
-          backgroundColor: '#FFFDF9'
+          backgroundColor: '#FFFFFF'
         }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: '0.65rem' }}>
             <span style={{
-              backgroundColor: '#781416',
+              backgroundColor: '#111111',
               color: '#FFFFFF',
               fontSize: '0.72rem',
               fontWeight: 800,
@@ -363,7 +363,7 @@ export default function InterviewAptitudePage({ onNavigate, onOpenAuth }) {
                 gap: '0.35rem',
                 padding: '0.3rem 0.65rem',
                 borderRadius: '6px',
-                border: '1px solid #EDE5D6',
+                border: '1px solid #E4E4E7',
                 backgroundColor: '#FFFFFF',
                 fontSize: '0.74rem',
                 fontWeight: 700,
@@ -408,7 +408,7 @@ export default function InterviewAptitudePage({ onNavigate, onOpenAuth }) {
                 width: '22px',
                 height: '22px',
                 borderRadius: '50%',
-                backgroundColor: '#781416',
+                backgroundColor: '#111111',
                 color: '#FFFFFF',
                 display: 'flex',
                 alignItems: 'center',
@@ -418,9 +418,9 @@ export default function InterviewAptitudePage({ onNavigate, onOpenAuth }) {
               }}>
                 1
               </div>
-              <FileText size={16} color="#781416" />
+              <FileText size={16} color="#111111" />
               <div>
-                <div style={{ fontSize: '0.82rem', fontWeight: 800, color: '#781416', lineHeight: 1.1 }}>
+                <div style={{ fontSize: '0.82rem', fontWeight: 800, color: '#111111', lineHeight: 1.1 }}>
                   Round 1: Aptitude
                 </div>
                 <div style={{ fontSize: '0.68rem', color: '#8A5A1B', fontWeight: 700 }}>
@@ -536,13 +536,13 @@ export default function InterviewAptitudePage({ onNavigate, onOpenAuth }) {
                 width: '28px',
                 height: '28px',
                 borderRadius: '50%',
-                border: '2px solid #781416',
-                color: '#781416',
+                border: '2px solid #111111',
+                color: '#111111',
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center'
               }}>
-                <Clock size={15} color="#781416" />
+                <Clock size={15} color="#111111" />
               </div>
               <div>
                 <div style={{ fontSize: '0.66rem', color: '#8A5A1B', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.04em' }}>
@@ -551,7 +551,7 @@ export default function InterviewAptitudePage({ onNavigate, onOpenAuth }) {
                 <div style={{
                   fontSize: '1.12rem',
                   fontWeight: 900,
-                  color: timeLeft < 300 ? '#DC2626' : '#781416',
+                  color: timeLeft < 300 ? '#DC2626' : '#111111',
                   fontVariantNumeric: 'tabular-nums',
                   lineHeight: 1
                 }}>
@@ -564,7 +564,7 @@ export default function InterviewAptitudePage({ onNavigate, onOpenAuth }) {
             <button
               onClick={() => setIsSubmitModalOpen(true)}
               style={{
-                backgroundColor: '#781416',
+                backgroundColor: '#111111',
                 color: '#FFFFFF',
                 border: 'none',
                 borderRadius: '8px',
@@ -575,7 +575,7 @@ export default function InterviewAptitudePage({ onNavigate, onOpenAuth }) {
                 display: 'inline-flex',
                 alignItems: 'center',
                 gap: '0.45rem',
-                boxShadow: '0 4px 12px rgba(120, 20, 22, 0.28)',
+                boxShadow: '0 4px 12px rgba(17, 17, 17, 0.28)',
                 transition: 'all 0.15s ease'
               }}
             >
@@ -607,7 +607,7 @@ export default function InterviewAptitudePage({ onNavigate, onOpenAuth }) {
         <aside style={{
           backgroundColor: '#FFFFFF',
           borderRadius: '12px',
-          border: '1.5px solid #EDE5D6',
+          border: '1.5px solid #E4E4E7',
           padding: '1rem',
           display: 'flex',
           flexDirection: 'column',
@@ -621,7 +621,7 @@ export default function InterviewAptitudePage({ onNavigate, onOpenAuth }) {
               <span style={{ fontSize: '0.82rem', fontWeight: 800, color: '#1C1814' }}>
                 Question Palette
               </span>
-              <span style={{ fontSize: '0.76rem', fontWeight: 700, color: '#781416' }}>
+              <span style={{ fontSize: '0.76rem', fontWeight: 700, color: '#111111' }}>
                 {answeredCount}/{totalCount} Answered
               </span>
             </div>
@@ -629,7 +629,7 @@ export default function InterviewAptitudePage({ onNavigate, onOpenAuth }) {
             <div style={{
               width: '100%',
               height: '6px',
-              backgroundColor: '#EDE5D6',
+              backgroundColor: '#E4E4E7',
               borderRadius: '9999px',
               overflow: 'hidden'
             }}>
@@ -649,7 +649,7 @@ export default function InterviewAptitudePage({ onNavigate, onOpenAuth }) {
             gridTemplateColumns: '1fr 1fr',
             gap: '0.45rem',
             padding: '0.65rem',
-            backgroundColor: '#FAF7F2',
+            backgroundColor: '#FFFFFF',
             borderRadius: '8px',
             fontSize: '0.72rem'
           }}>
@@ -662,12 +662,12 @@ export default function InterviewAptitudePage({ onNavigate, onOpenAuth }) {
               <span style={{ color: '#92400E', fontWeight: 700 }}>Review ({reviewCount})</span>
             </div>
             <div style={{ display: 'flex', alignItems: 'center', gap: '0.35rem' }}>
-              <div style={{ width: '12px', height: '12px', borderRadius: '3px', backgroundColor: '#EDE5D6', border: '1px solid #D4C8B8' }} />
+              <div style={{ width: '12px', height: '12px', borderRadius: '3px', backgroundColor: '#E4E4E7', border: '1px solid #D4C8B8' }} />
               <span style={{ color: '#6A6054', fontWeight: 600 }}>Unanswered ({unattemptedCount})</span>
             </div>
             <div style={{ display: 'flex', alignItems: 'center', gap: '0.35rem' }}>
-              <div style={{ width: '12px', height: '12px', borderRadius: '3px', border: '2px solid #781416' }} />
-              <span style={{ color: '#781416', fontWeight: 700 }}>Current</span>
+              <div style={{ width: '12px', height: '12px', borderRadius: '3px', border: '2px solid #111111' }} />
+              <span style={{ color: '#111111', fontWeight: 700 }}>Current</span>
             </div>
           </div>
 
@@ -694,7 +694,7 @@ export default function InterviewAptitudePage({ onNavigate, onOpenAuth }) {
                     border: 'none',
                     fontSize: '0.76rem',
                     fontWeight: categoryFilter === cat.id ? 800 : 600,
-                    backgroundColor: categoryFilter === cat.id ? '#781416' : 'transparent',
+                    backgroundColor: categoryFilter === cat.id ? '#111111' : 'transparent',
                     color: categoryFilter === cat.id ? '#FFFFFF' : '#554C42',
                     cursor: 'pointer',
                     transition: 'all 0.15s ease'
@@ -723,7 +723,7 @@ export default function InterviewAptitudePage({ onNavigate, onOpenAuth }) {
 
                 let bg = '#FFFFFF';
                 let color = '#2C2620';
-                let border = '1px solid #EDE5D6';
+                let border = '1px solid #E4E4E7';
 
                 if (isAnswered) {
                   bg = '#059669';
@@ -736,10 +736,10 @@ export default function InterviewAptitudePage({ onNavigate, onOpenAuth }) {
                   border = '1px solid #B45309';
                 }
                 if (isSelected) {
-                  border = '2.5px solid #781416';
+                  border = '2.5px solid #111111';
                   if (!isAnswered && !isMarked) {
                     bg = '#FAF0EE';
-                    color = '#781416';
+                    color = '#111111';
                   }
                 }
 
@@ -777,7 +777,7 @@ export default function InterviewAptitudePage({ onNavigate, onOpenAuth }) {
                         width: '7px',
                         height: '7px',
                         borderRadius: '50%',
-                        backgroundColor: '#781416',
+                        backgroundColor: '#111111',
                         border: '1px solid #FFFFFF'
                       }} />
                     )}
@@ -794,7 +794,7 @@ export default function InterviewAptitudePage({ onNavigate, onOpenAuth }) {
         <main style={{
           backgroundColor: '#FFFFFF',
           borderRadius: '12px',
-          border: '1.5px solid #EDE5D6',
+          border: '1.5px solid #E4E4E7',
           display: 'flex',
           flexDirection: 'column',
           boxShadow: '0 2px 10px rgba(35,30,25,0.03)',
@@ -805,19 +805,19 @@ export default function InterviewAptitudePage({ onNavigate, onOpenAuth }) {
               {/* Question Header: Category, Topic, Difficulty & Index */}
               <div style={{
                 padding: '1rem 1.5rem',
-                borderBottom: '1px solid #EDE5D6',
+                borderBottom: '1px solid #E4E4E7',
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'space-between',
                 flexWrap: 'wrap',
                 gap: '0.65rem',
-                backgroundColor: '#FFFDF9'
+                backgroundColor: '#FFFFFF'
               }}>
                 <div style={{ display: 'flex', alignItems: 'center', gap: '0.65rem', flexWrap: 'wrap' }}>
                   <span style={{
                     fontSize: '1rem',
                     fontWeight: 900,
-                    color: '#781416'
+                    color: '#111111'
                   }}>
                     Question {currentIdx + 1} of {totalCount}
                   </span>
@@ -904,18 +904,18 @@ export default function InterviewAptitudePage({ onNavigate, onOpenAuth }) {
                         gap: '0.85rem',
                         padding: '0.9rem 1.15rem',
                         borderRadius: '10px',
-                        border: isSelected ? '2px solid #781416' : '1.5px solid #EDE5D6',
+                        border: isSelected ? '2px solid #111111' : '1.5px solid #E4E4E7',
                         backgroundColor: isSelected ? '#FAF0EE' : '#FFFFFF',
                         cursor: 'pointer',
                         transition: 'all 0.15s ease',
-                        boxShadow: isSelected ? '0 2px 8px rgba(120, 20, 22, 0.08)' : 'none'
+                        boxShadow: isSelected ? '0 2px 8px rgba(17, 17, 17, 0.08)' : 'none'
                       }}
                     >
                       <div style={{
                         width: '28px',
                         height: '28px',
                         borderRadius: '50%',
-                        backgroundColor: isSelected ? '#781416' : '#FAF7F2',
+                        backgroundColor: isSelected ? '#111111' : '#FFFFFF',
                         color: isSelected ? '#FFFFFF' : '#554C42',
                         border: isSelected ? 'none' : '1.5px solid #D4C8B8',
                         display: 'flex',
@@ -931,14 +931,14 @@ export default function InterviewAptitudePage({ onNavigate, onOpenAuth }) {
                       <span style={{
                         fontSize: '0.92rem',
                         fontWeight: isSelected ? 700 : 500,
-                        color: isSelected ? '#781416' : '#2C2620',
+                        color: isSelected ? '#111111' : '#2C2620',
                         flex: 1
                       }}>
                         {optText}
                       </span>
 
                       {isSelected && (
-                        <Check size={18} color="#781416" strokeWidth={3} />
+                        <Check size={18} color="#111111" strokeWidth={3} />
                       )}
                     </label>
                   );
@@ -948,8 +948,8 @@ export default function InterviewAptitudePage({ onNavigate, onOpenAuth }) {
               {/* Bottom Action Bar */}
               <div style={{
                 padding: '1rem 1.5rem',
-                borderTop: '1.5px solid #EDE5D6',
-                backgroundColor: '#FFFDF9',
+                borderTop: '1.5px solid #E4E4E7',
+                backgroundColor: '#FFFFFF',
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'space-between',
@@ -966,7 +966,7 @@ export default function InterviewAptitudePage({ onNavigate, onOpenAuth }) {
                       gap: '0.4rem',
                       padding: '0.55rem 0.95rem',
                       borderRadius: '8px',
-                      border: markedReview[activeQuestion.id] ? '1.5px solid #D97706' : '1.5px solid #EDE5D6',
+                      border: markedReview[activeQuestion.id] ? '1.5px solid #D97706' : '1.5px solid #E4E4E7',
                       backgroundColor: markedReview[activeQuestion.id] ? '#FEF3C7' : '#FFFFFF',
                       color: markedReview[activeQuestion.id] ? '#92400E' : '#554C42',
                       fontSize: '0.82rem',
@@ -988,7 +988,7 @@ export default function InterviewAptitudePage({ onNavigate, onOpenAuth }) {
                         gap: '0.35rem',
                         padding: '0.55rem 0.85rem',
                         borderRadius: '8px',
-                        border: '1.5px solid #EDE5D6',
+                        border: '1.5px solid #E4E4E7',
                         backgroundColor: '#FFFFFF',
                         color: '#6A6054',
                         fontSize: '0.82rem',
@@ -1013,7 +1013,7 @@ export default function InterviewAptitudePage({ onNavigate, onOpenAuth }) {
                       gap: '0.35rem',
                       padding: '0.55rem 1.05rem',
                       borderRadius: '8px',
-                      border: '1.5px solid #EDE5D6',
+                      border: '1.5px solid #E4E4E7',
                       backgroundColor: '#FFFFFF',
                       color: currentIdx === 0 ? '#A8A29E' : '#2C2620',
                       fontSize: '0.84rem',
@@ -1036,12 +1036,12 @@ export default function InterviewAptitudePage({ onNavigate, onOpenAuth }) {
                         padding: '0.55rem 1.35rem',
                         borderRadius: '8px',
                         border: 'none',
-                        backgroundColor: '#781416',
+                        backgroundColor: '#111111',
                         color: '#FFFFFF',
                         fontSize: '0.84rem',
                         fontWeight: 800,
                         cursor: 'pointer',
-                        boxShadow: '0 4px 12px rgba(120, 20, 22, 0.25)'
+                        boxShadow: '0 4px 12px rgba(17, 17, 17, 0.25)'
                       }}
                     >
                       <span>Save & Next</span>
@@ -1097,7 +1097,7 @@ export default function InterviewAptitudePage({ onNavigate, onOpenAuth }) {
           <div style={{
             backgroundColor: '#FFFFFF',
             borderRadius: '14px',
-            border: '1.5px solid #EDE5D6',
+            border: '1.5px solid #E4E4E7',
             width: '100%',
             maxWidth: '520px',
             padding: '1.75rem',
@@ -1110,7 +1110,7 @@ export default function InterviewAptitudePage({ onNavigate, onOpenAuth }) {
                 height: '38px',
                 borderRadius: '50%',
                 backgroundColor: '#FAF0EE',
-                color: '#781416',
+                color: '#111111',
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center'
@@ -1129,9 +1129,9 @@ export default function InterviewAptitudePage({ onNavigate, onOpenAuth }) {
 
             {/* Test Summary Box */}
             <div style={{
-              backgroundColor: '#FAF7F2',
+              backgroundColor: '#FFFFFF',
               borderRadius: '10px',
-              border: '1px solid #EDE5D6',
+              border: '1px solid #E4E4E7',
               padding: '1rem',
               marginBottom: '1.25rem',
               display: 'grid',
@@ -1139,15 +1139,15 @@ export default function InterviewAptitudePage({ onNavigate, onOpenAuth }) {
               gap: '0.65rem',
               textAlign: 'center'
             }}>
-              <div style={{ backgroundColor: '#FFFFFF', padding: '0.65rem', borderRadius: '8px', border: '1px solid #EDE5D6' }}>
+              <div style={{ backgroundColor: '#FFFFFF', padding: '0.65rem', borderRadius: '8px', border: '1px solid #E4E4E7' }}>
                 <div style={{ fontSize: '1.25rem', fontWeight: 900, color: '#059669' }}>{answeredCount}</div>
                 <div style={{ fontSize: '0.72rem', color: '#065F46', fontWeight: 700 }}>Answered</div>
               </div>
-              <div style={{ backgroundColor: '#FFFFFF', padding: '0.65rem', borderRadius: '8px', border: '1px solid #EDE5D6' }}>
+              <div style={{ backgroundColor: '#FFFFFF', padding: '0.65rem', borderRadius: '8px', border: '1px solid #E4E4E7' }}>
                 <div style={{ fontSize: '1.25rem', fontWeight: 900, color: '#D97706' }}>{reviewCount}</div>
                 <div style={{ fontSize: '0.72rem', color: '#92400E', fontWeight: 700 }}>Marked Review</div>
               </div>
-              <div style={{ backgroundColor: '#FFFFFF', padding: '0.65rem', borderRadius: '8px', border: '1px solid #EDE5D6' }}>
+              <div style={{ backgroundColor: '#FFFFFF', padding: '0.65rem', borderRadius: '8px', border: '1px solid #E4E4E7' }}>
                 <div style={{ fontSize: '1.25rem', fontWeight: 900, color: '#DC2626' }}>{unattemptedCount}</div>
                 <div style={{ fontSize: '0.72rem', color: '#991B1B', fontWeight: 700 }}>Unanswered</div>
               </div>
@@ -1174,7 +1174,7 @@ export default function InterviewAptitudePage({ onNavigate, onOpenAuth }) {
                 style={{
                   padding: '0.6rem 1.15rem',
                   borderRadius: '8px',
-                  border: '1.5px solid #EDE5D6',
+                  border: '1.5px solid #E4E4E7',
                   backgroundColor: '#FFFFFF',
                   color: '#2C2620',
                   fontSize: '0.84rem',
@@ -1193,12 +1193,12 @@ export default function InterviewAptitudePage({ onNavigate, onOpenAuth }) {
                   padding: '0.6rem 1.35rem',
                   borderRadius: '8px',
                   border: 'none',
-                  backgroundColor: '#781416',
+                  backgroundColor: '#111111',
                   color: '#FFFFFF',
                   fontSize: '0.84rem',
                   fontWeight: 800,
                   cursor: isSubmitting ? 'not-allowed' : 'pointer',
-                  boxShadow: '0 4px 12px rgba(120, 20, 22, 0.3)'
+                  boxShadow: '0 4px 12px rgba(17, 17, 17, 0.3)'
                 }}
               >
                 {isSubmitting ? 'Submitting...' : 'Yes, Submit & Unlock Coding →'}

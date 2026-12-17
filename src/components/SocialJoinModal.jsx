@@ -10,22 +10,7 @@ export default function SocialJoinModal() {
   const [animating, setAnimating] = useState(false);
 
   useEffect(() => {
-    // Check if user previously dismissed
-    try {
-      const dismissedUntil = localStorage.getItem(DISMISS_KEY);
-      if (dismissedUntil && Date.now() < Number(dismissedUntil)) {
-        return; // Still dismissed
-      }
-    } catch { /* ignore */ }
-
-    // Show after a short delay for better UX
-    const timer = setTimeout(() => {
-      setVisible(true);
-      try { sessionStorage.setItem('pv_modal_shown_session', 'true'); } catch {}
-      requestAnimationFrame(() => setAnimating(true));
-    }, 2500);
-
-    return () => clearTimeout(timer);
+    // Auto-popup on page load disabled
   }, []);
 
   const handleDismiss = () => {
@@ -115,7 +100,7 @@ export default function SocialJoinModal() {
             e.currentTarget.style.color = '#1F2421';
           }}
           onMouseLeave={(e) => {
-            e.currentTarget.style.borderColor = '#E8E2D5';
+            e.currentTarget.style.borderColor = '#E4E4E7';
             e.currentTarget.style.color = '#64748B';
           }}
           title="Close"

@@ -61,6 +61,7 @@ export default function Footer({ onNavigate }) {
   };
 
   const openCookiePreferences = () => {
+    window.dispatchEvent(new CustomEvent('open_cookie_settings'));
     window.dispatchEvent(new CustomEvent('openCookieSettings'));
     setActiveModal(null);
   };
@@ -143,33 +144,6 @@ export default function Footer({ onNavigate }) {
 
   return (
     <footer className="pv-footer-root">
-      {/* BACKGROUND PALE ACADEMIC WATERMARK (Isometric Books & Mortarboard on Right) */}
-      <div className="pv-footer-watermark" aria-hidden="true">
-        <svg viewBox="0 0 360 260" width="100%" height="100%" fill="none" xmlns="http://www.w3.org/2000/svg">
-          {/* Bottom Hardcover Book */}
-          <path d="M 60 210 L 290 170 L 330 188 L 100 228 Z" fill="#E8D3B0" fillOpacity="0.15" stroke="#C5A059" strokeWidth="1.2" strokeLinejoin="round" />
-          <path d="M 60 210 L 60 224 L 100 242 L 100 228 Z" fill="#D4AF37" fillOpacity="0.2" stroke="#C5A059" strokeWidth="1.2" strokeLinejoin="round" />
-          <path d="M 100 242 L 330 202 L 330 188 L 100 228 Z" fill="#FAF7F2" stroke="#C5A059" strokeWidth="1.2" strokeLinejoin="round" />
-
-          {/* Middle Hardcover Book */}
-          <path d="M 80 180 L 300 144 L 336 162 L 116 198 Z" fill="#E8D3B0" fillOpacity="0.2" stroke="#C5A059" strokeWidth="1.2" strokeLinejoin="round" />
-          <path d="M 80 180 L 80 194 L 116 212 L 116 198 Z" fill="#D4AF37" fillOpacity="0.25" stroke="#C5A059" strokeWidth="1.2" strokeLinejoin="round" />
-          <path d="M 116 212 L 336 176 L 336 162 L 116 198 Z" fill="#FAF7F2" stroke="#C5A059" strokeWidth="1.2" strokeLinejoin="round" />
-
-          {/* Top Hardcover Book */}
-          <path d="M 100 150 L 310 118 L 342 136 L 132 168 Z" fill="#E8D3B0" fillOpacity="0.25" stroke="#C5A059" strokeWidth="1.2" strokeLinejoin="round" />
-          <path d="M 100 150 L 100 164 L 132 182 L 132 168 Z" fill="#D4AF37" fillOpacity="0.3" stroke="#C5A059" strokeWidth="1.2" strokeLinejoin="round" />
-          <path d="M 132 182 L 342 150 L 342 136 L 132 168 Z" fill="#FAF7F2" stroke="#C5A059" strokeWidth="1.2" strokeLinejoin="round" />
-
-          {/* Graduation Mortarboard sitting on top */}
-          <polygon points="210,60 315,95 210,122 105,88" fill="#FBF9F5" stroke="#B45309" strokeWidth="1.5" strokeLinejoin="round" />
-          <path d="M 150 110 Q 210 134 270 106 L 270 125 Q 210 152 150 125 Z" fill="#D4AF37" fillOpacity="0.2" stroke="#B45309" strokeWidth="1.2" />
-          <circle cx="210" cy="91" r="3.5" fill="#B45309" />
-          <path d="M 210 91 Q 165 98 140 125 L 136 160" fill="none" stroke="#B45309" strokeWidth="1.8" strokeLinecap="round" />
-          <polygon points="132,158 140,158 142,172 130,172" fill="#B45309" />
-        </svg>
-      </div>
-
       <div className="pv-footer-container">
         {/* MAIN SIX-COLUMN FOOTER GRID */}
         <div className="pv-footer-grid">
@@ -178,17 +152,14 @@ export default function Footer({ onNavigate }) {
             {/* Logo Row */}
             <div className="pv-footer-logo-row">
               <div className="pv-footer-logo-circle" title="ProfessorVirus Academic Platform">
-                <svg viewBox="0 0 48 48" width="100%" height="100%" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <circle cx="24" cy="24" r="23" fill="#781416" stroke="#D4AF37" strokeWidth="1.8" />
-                  {/* Graduation Cap */}
-                  <polygon points="24,11 37,16 24,21 11,16" fill="#FFFFFF" stroke="#D4AF37" strokeWidth="1.2" strokeLinejoin="round" />
-                  <path d="M 16 18 Q 24 21.5 32 18 L 32 21 Q 24 24.5 16 21 Z" fill="#D4AF37" />
-                  <circle cx="24" cy="16" r="1.5" fill="#D4AF37" />
-                  <path d="M 24 16 Q 18 17 15 21 L 14.5 25" fill="none" stroke="#D4AF37" strokeWidth="1.2" strokeLinecap="round" />
-                  <polygon points="13.5,24.5 16,24.5 16,27 13.5,27" fill="#D4AF37" />
-                  {/* Book Base */}
-                  <path d="M 14 31 Q 20 29 24 32 Q 28 29 34 31 L 34 26 Q 28 24 24 27 Q 20 24 14 26 Z" fill="#FFFFFF" stroke="#D4AF37" strokeWidth="1" />
-                </svg>
+                <img
+                  src="/assets/pv_official_logo.png"
+                  alt="ProfessorVirus"
+                  style={{ width: '100%', height: '100%', objectFit: 'contain' }}
+                  onError={(e) => {
+                    e.currentTarget.style.display = 'none';
+                  }}
+                />
               </div>
 
               <div>
@@ -276,13 +247,13 @@ export default function Footer({ onNavigate }) {
               </a>
             </div>
 
-            {/* Burgundy CTA Pill Button */}
+            {/* Crisp Black CTA Pill Button */}
             <button
               type="button"
               onClick={openWhatsAppCommunity}
               className="pv-footer-cta-btn"
             >
-              <GraduationCap size={16} color="#D4AF37" strokeWidth={2.4} />
+              <GraduationCap size={16} color="#FFFFFF" strokeWidth={2.4} />
               <span>Join Students Across India</span>
               <ArrowRight size={15} color="#FFFFFF" strokeWidth={2.4} />
             </button>
@@ -302,7 +273,7 @@ export default function Footer({ onNavigate }) {
                   OFFICIAL TECH PARTNER
                 </div>
                 <div className="pv-footer-partner-name">
-                  PRMA Tech™ — Remote Internships & Solutions
+                  PRMA Tech™ — Remote Internships &amp; Solutions
                 </div>
               </div>
             </div>
@@ -487,76 +458,13 @@ export default function Footer({ onNavigate }) {
         </div>
       </div>
 
-      {/* BOTTOM COPYRIGHT & MSME FOOTER WITH GOLDEN CURVED TOP WAVE */}
+      {/* ANTIGRAVITY-STYLE BOTTOM METADATA BAR + GIANT WORDMARK */}
       <div className="pv-footer-bottom-wrapper">
-        {/* Golden Wave Upper Ribbon */}
-        <div className="pv-footer-wave-wrap" aria-hidden="true">
-          <svg
-            viewBox="0 0 1440 68"
-            fill="none"
-            preserveAspectRatio="none"
-            className="pv-footer-wave-svg"
-            xmlns="http://www.w3.org/2000/svg"
-          >
-            <defs>
-              <linearGradient id="pvGoldWaveGradient" x1="0%" y1="0%" x2="100%" y2="0%">
-                <stop offset="0%" stopColor="#D97706" />
-                <stop offset="35%" stopColor="#F59E0B" />
-                <stop offset="70%" stopColor="#D4AF37" />
-                <stop offset="100%" stopColor="#FBBF24" />
-              </linearGradient>
-            </defs>
-            {/* Burgundy Fill below wave */}
-            <path
-              d="M 0,26 C 280,48 580,8 880,26 C 1140,42 1340,12 1440,20 L 1440,68 L 0,68 Z"
-              fill="#5A091E"
-            />
-            {/* Golden Ribbon Stroke */}
-            <path
-              d="M 0,26 C 280,48 580,8 880,26 C 1140,42 1340,12 1440,20"
-              stroke="url(#pvGoldWaveGradient)"
-              strokeWidth="2.8"
-              strokeLinecap="round"
-              fill="none"
-            />
-          </svg>
-        </div>
-
-        {/* Deep Burgundy Bottom Bar */}
         <div className="pv-footer-bottom-bar">
-          {/* Left Corner Golden Laurel Flourish */}
-          <div className="pv-footer-laurel-flourish left" aria-hidden="true">
-            <svg width="34" height="54" viewBox="0 0 34 54" fill="none">
-              <path d="M4 50 C8 38 15 24 28 8" stroke="#F59E0B" strokeWidth="2.2" strokeLinecap="round" />
-              <path d="M28 8 C25 4 19 3 16 6 C13 9 18 14 28 8 Z" fill="#F59E0B" />
-              <path d="M22 17 C18 14 12 14 10 18 C8 22 15 24 22 17 Z" fill="#F59E0B" />
-              <path d="M16 26 C12 24 7 25 6 30 C5 34 11 34 16 26 Z" fill="#F59E0B" />
-              <path d="M11 36 C8 35 4 37 4 41 C4 45 9 44 11 36 Z" fill="#F59E0B" />
-              <path d="M29 16 C31 12 34 9 33 6 C31 4 28 8 29 16 Z" fill="#F59E0B" />
-              <path d="M25 25 C27 21 31 19 31 16 C29 14 25 18 25 25 Z" fill="#F59E0B" />
-              <path d="M19 34 C22 30 25 29 25 26 C23 24 19 28 19 34 Z" fill="#F59E0B" />
-            </svg>
-          </div>
-
-          {/* Right Corner Golden Laurel Flourish */}
-          <div className="pv-footer-laurel-flourish right" aria-hidden="true">
-            <svg width="34" height="54" viewBox="0 0 34 54" fill="none" style={{ transform: 'scaleX(-1)' }}>
-              <path d="M4 50 C8 38 15 24 28 8" stroke="#F59E0B" strokeWidth="2.2" strokeLinecap="round" />
-              <path d="M28 8 C25 4 19 3 16 6 C13 9 18 14 28 8 Z" fill="#F59E0B" />
-              <path d="M22 17 C18 14 12 14 10 18 C8 22 15 24 22 17 Z" fill="#F59E0B" />
-              <path d="M16 26 C12 24 7 25 6 30 C5 34 11 34 16 26 Z" fill="#F59E0B" />
-              <path d="M11 36 C8 35 4 37 4 41 C4 45 9 44 11 36 Z" fill="#F59E0B" />
-              <path d="M29 16 C31 12 34 9 33 6 C31 4 28 8 29 16 Z" fill="#F59E0B" />
-              <path d="M25 25 C27 21 31 19 31 16 C29 14 25 18 25 25 Z" fill="#F59E0B" />
-              <path d="M19 34 C22 30 25 29 25 26 C23 24 19 28 19 34 Z" fill="#F59E0B" />
-            </svg>
-          </div>
-
           <div className="pv-footer-bottom-inner">
             {/* Left: Official Government of India & MSME Block + Follow PRMA Tech */}
             <div className="pv-footer-bottom-left">
               <div className="pv-footer-msme-block">
-                {/* Ashoka Lion Capital Emblem */}
                 <img
                   src="/assets/msme_lion_crop.png"
                   alt="State Emblem of India"
@@ -565,8 +473,6 @@ export default function Footer({ onNavigate }) {
                     e.currentTarget.src = '/assets/emblem_of_india.svg';
                   }}
                 />
-
-                {/* Official MSME Logo Banner */}
                 <img
                   src="/assets/msme_official_banner.png"
                   alt="Ministry of MSME, Govt. of India"
@@ -574,7 +480,6 @@ export default function Footer({ onNavigate }) {
                 />
               </div>
 
-              {/* Follow PRMA Tech */}
               <div className="pv-footer-follow-prma">
                 <span className="pv-footer-follow-title">Follow PRMA Tech</span>
                 <div className="pv-footer-follow-icons">
@@ -586,7 +491,7 @@ export default function Footer({ onNavigate }) {
                     aria-label="Follow PRMA Tech on Instagram"
                     title="Follow PRMA Tech on Instagram"
                   >
-                    <Instagram size={17} strokeWidth={2.2} />
+                    <Instagram size={16} strokeWidth={2.2} />
                   </a>
                   <a
                     href="https://www.linkedin.com/company/prma-tech/"
@@ -596,7 +501,7 @@ export default function Footer({ onNavigate }) {
                     aria-label="Follow PRMA Tech on LinkedIn"
                     title="Follow PRMA Tech on LinkedIn"
                   >
-                    <Linkedin size={17} strokeWidth={2.2} />
+                    <Linkedin size={16} strokeWidth={2.2} />
                   </a>
                 </div>
               </div>
@@ -610,13 +515,13 @@ export default function Footer({ onNavigate }) {
                 © {new Date().getFullYear()} ProfessorVirus. All rights reserved.
               </div>
               <div className="pv-footer-tagline-text">
-                Study Smart. Prepare Better. Made with <Heart size={13} fill="#EF4444" color="#EF4444" style={{ display: 'inline', verticalAlign: 'middle', margin: '0 2px' }} /> for students across India.
+                Study Smart. Prepare Better. Made with <Heart size={12} fill="#111111" color="#111111" style={{ display: 'inline', verticalAlign: 'middle', margin: '0 2px' }} /> for students across India.
               </div>
             </div>
 
             <div className="pv-footer-vdivider" aria-hidden="true" />
 
-            {/* Right: Legal Links + Golden Secure Badge */}
+            {/* Right: Legal Links + Secure Badge */}
             <div className="pv-footer-bottom-right">
               <div className="pv-footer-links-stacked">
                 <div className="pv-footer-links-row">
@@ -633,7 +538,7 @@ export default function Footer({ onNavigate }) {
                     onClick={() => setActiveModal('terms')}
                     className="pv-footer-legal-link"
                   >
-                    Terms & Conditions
+                    Terms &amp; Conditions
                   </button>
                 </div>
                 <div className="pv-footer-links-row">
@@ -655,7 +560,6 @@ export default function Footer({ onNavigate }) {
                 </div>
               </div>
 
-              {/* Golden Outlined Secure & Safe Badge */}
               <div className="pv-footer-secure-badge-wrap">
                 <button
                   type="button"
@@ -663,11 +567,18 @@ export default function Footer({ onNavigate }) {
                   className="pv-footer-golden-secure-badge"
                   title="Click to view Security & Safety Verification"
                 >
-                  <ShieldCheck size={16} className="pv-footer-golden-shield-icon" strokeWidth={2.4} />
-                  <span>Secure & Safe</span>
+                  <ShieldCheck size={15} className="pv-footer-golden-shield-icon" strokeWidth={2.4} />
+                  <span>Secure &amp; Safe</span>
                 </button>
               </div>
             </div>
+          </div>
+        </div>
+
+        {/* SIGNATURE ANTIGRAVITY OVERSIZED BOTTOM WORDMARK */}
+        <div className="pv-footer-giant-wordmark-wrap" aria-hidden="true">
+          <div className="pv-footer-giant-wordmark">
+            ProfessorVirus
           </div>
         </div>
       </div>
@@ -786,9 +697,9 @@ export default function Footer({ onNavigate }) {
                       type="button"
                       onClick={openCookiePreferences}
                       style={{
-                        backgroundColor: '#FAF3EC',
-                        color: '#781416',
-                        border: '1.5px solid #E8D8C8',
+                        backgroundColor: '#F4F4F5',
+                        color: '#111111',
+                        border: '1.5px solid #E4E4E7',
                         borderRadius: '8px',
                         padding: '0.5rem 1rem',
                         fontWeight: 700,

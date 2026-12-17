@@ -10,7 +10,7 @@ const SIGNATURE_FONTS = [
 const INK_COLORS = [
   { label: 'Classic Black', hex: '#111827' },
   { label: 'Royal Blue', hex: '#1D4ED8' },
-  { label: 'Professor Burgundy', hex: '#861820' },
+  { label: 'Professor Burgundy', hex: '#111111' },
 ];
 
 export default function SignatureModal({
@@ -222,7 +222,7 @@ export default function SignatureModal({
         style={{
           backgroundColor: '#FFFFFF',
           borderRadius: '20px',
-          border: '1.5px solid #E8E2D5',
+          border: '1.5px solid #E4E4E7',
           width: '100%',
           maxWidth: '580px',
           maxHeight: '90vh',
@@ -237,7 +237,7 @@ export default function SignatureModal({
             alignItems: 'center',
             justifyContent: 'space-between',
             padding: '16px 20px',
-            borderBottom: '1px solid #E8E2D5',
+            borderBottom: '1px solid #E4E4E7',
           }}
         >
           <div>
@@ -255,8 +255,8 @@ export default function SignatureModal({
               width: '32px',
               height: '32px',
               borderRadius: '10px',
-              border: '1px solid #E8E2D5',
-              backgroundColor: '#FAF7F2',
+              border: '1px solid #E4E4E7',
+              backgroundColor: '#FFFFFF',
               cursor: 'pointer',
               display: 'flex',
               alignItems: 'center',
@@ -279,10 +279,10 @@ export default function SignatureModal({
                   key={sig.id || i}
                   style={{
                     position: 'relative',
-                    border: '1.5px solid #E8E2D5',
+                    border: '1.5px solid #E4E4E7',
                     borderRadius: '10px',
                     padding: '6px 24px 6px 8px',
-                    backgroundColor: '#FAF7F2',
+                    backgroundColor: '#FFFFFF',
                     cursor: 'pointer',
                     flexShrink: 0,
                   }}
@@ -341,8 +341,8 @@ export default function SignatureModal({
                   gap: '6px',
                   padding: '8px 10px',
                   borderRadius: '10px',
-                  border: active ? '1.5px solid #861820' : '1px solid #E8E2D5',
-                  backgroundColor: active ? '#861820' : '#FAF7F2',
+                  border: active ? '1.5px solid #111111' : '1px solid #E4E4E7',
+                  backgroundColor: active ? '#111111' : '#FFFFFF',
                   color: active ? '#FFFFFF' : '#44403C',
                   fontSize: '0.78rem',
                   fontWeight: 700,
@@ -400,7 +400,7 @@ export default function SignatureModal({
             <div>
               <div
                 style={{
-                  border: '2px dashed #D5CEBF',
+                  border: '2px dashed #D4D4D8',
                   borderRadius: '14px',
                   backgroundColor: '#FFFCF7',
                   overflow: 'hidden',
@@ -448,7 +448,7 @@ export default function SignatureModal({
                   style={{
                     background: 'none',
                     border: 'none',
-                    color: '#861820',
+                    color: '#111111',
                     fontSize: '0.78rem',
                     fontWeight: 700,
                     cursor: 'pointer',
@@ -471,7 +471,7 @@ export default function SignatureModal({
                   width: '100%',
                   padding: '10px 14px',
                   borderRadius: '10px',
-                  border: '1.5px solid #D5CEBF',
+                  border: '1.5px solid #D4D4D8',
                   fontSize: '0.92rem',
                   fontWeight: 600,
                   outline: 'none',
@@ -486,8 +486,8 @@ export default function SignatureModal({
                     style={{
                       padding: '12px 8px',
                       borderRadius: '10px',
-                      border: typedFont.id === f.id ? '2px solid #861820' : '1px solid #E8E2D5',
-                      backgroundColor: typedFont.id === f.id ? '#FDF2F2' : '#FAF7F2',
+                      border: typedFont.id === f.id ? '2px solid #111111' : '1px solid #E4E4E7',
+                      backgroundColor: typedFont.id === f.id ? '#F4F4F5' : '#FFFFFF',
                       cursor: 'pointer',
                       textAlign: 'center',
                     }}
@@ -537,12 +537,12 @@ export default function SignatureModal({
               <div
                 onClick={() => uploadInputRef.current?.click()}
                 style={{
-                  border: '2px dashed #D5CEBF',
+                  border: '2px dashed #D4D4D8',
                   borderRadius: '14px',
                   padding: '28px 16px',
                   textAlign: 'center',
                   cursor: 'pointer',
-                  backgroundColor: '#FAF7F2',
+                  backgroundColor: '#FFFFFF',
                 }}
               >
                 {uploadedDataUrl ? (
@@ -553,7 +553,7 @@ export default function SignatureModal({
                   />
                 ) : (
                   <div style={{ color: '#64748B', fontSize: '0.84rem', fontWeight: 600 }}>
-                    <Upload size={26} color="#861820" style={{ margin: '0 auto 8px' }} />
+                    <Upload size={26} color="#111111" style={{ margin: '0 auto 8px' }} />
                     Click to select a signature image (PNG or JPG)
                   </div>
                 )}
@@ -569,8 +569,8 @@ export default function SignatureModal({
             justifyContent: 'flex-end',
             gap: '10px',
             padding: '12px 20px',
-            borderTop: '1px solid #E8E2D5',
-            backgroundColor: '#FAF7F2',
+            borderTop: '1px solid #E4E4E7',
+            backgroundColor: '#FFFFFF',
             borderBottomLeftRadius: '20px',
             borderBottomRightRadius: '20px',
           }}
@@ -581,7 +581,7 @@ export default function SignatureModal({
             style={{
               padding: '8px 16px',
               borderRadius: '10px',
-              border: '1px solid #D5CEBF',
+              border: '1px solid #D4D4D8',
               backgroundColor: '#FFFFFF',
               color: '#44403C',
               fontWeight: 700,
@@ -606,7 +606,7 @@ export default function SignatureModal({
               padding: '8px 18px',
               borderRadius: '10px',
               border: 'none',
-              backgroundColor: '#861820',
+              backgroundColor: '#111111',
               color: '#FFFFFF',
               fontWeight: 800,
               fontSize: '0.82rem',

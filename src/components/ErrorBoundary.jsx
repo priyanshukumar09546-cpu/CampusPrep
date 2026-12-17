@@ -93,7 +93,7 @@ export default class ErrorBoundary extends React.Component {
         secBtnColor: '#E4E4E7',
         secBtnBorder: '#27272a'
       } : {
-        bgColor: '#FAF7F2',
+        bgColor: '#FFFFFF',
         cardBg: '#FFFFFF',
         borderColor: '#FEE2E2',
         titleColor: '#1F2421',
@@ -102,7 +102,7 @@ export default class ErrorBoundary extends React.Component {
         iconColor: '#DC2626',
         detailsBg: '#F8FAFC',
         detailsBorder: '#E2E8F0',
-        primaryBtnBg: '#881337',
+        primaryBtnBg: '#111111',
         primaryBtnColor: '#FFFFFF',
         secBtnBg: '#FFFFFF',
         secBtnColor: '#334155',
@@ -223,7 +223,7 @@ export default class ErrorBoundary extends React.Component {
                   display: 'inline-flex',
                   alignItems: 'center',
                   gap: '0.5rem',
-                  boxShadow: '0 4px 14px rgba(136, 19, 55, 0.35)',
+                  boxShadow: '0 4px 14px rgba(17, 17, 17, 0.35)',
                   transition: 'all 0.15s ease'
                 }}
                 className="btn-burgundy pv-btn-burgundy"

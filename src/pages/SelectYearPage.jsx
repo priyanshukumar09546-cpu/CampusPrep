@@ -64,7 +64,7 @@ export default function SelectYearPage({ onNavigate }) {
       <div className="px-5 pt-1 pb-20 z-10 flex-1">
         <div className="text-center mb-5">
           <p className="text-xs text-stone-500 font-medium">
-            Choose your current academic year for <span className="font-bold text-[#7A2327]">{selectedCourse}</span>
+            Choose your current academic year for <span className="font-bold text-[#111111]">{selectedCourse}</span>
           </p>
         </div>
 
@@ -78,7 +78,7 @@ export default function SelectYearPage({ onNavigate }) {
               <div
                 key={y.year}
                 onClick={() => handleSelectYear(y.year)}
-                className="bg-[#0B0B0B] rounded-2xl p-4 border border-stone-200/80 shadow-xs hover:border-[#7A2327] hover:shadow-md transition-all flex items-center justify-between cursor-pointer group active:scale-[0.98]"
+                className="bg-[#0B0B0B] rounded-2xl p-4 border border-stone-200/80 shadow-xs hover:border-[#111111] hover:shadow-md transition-all flex items-center justify-between cursor-pointer group active:scale-[0.98]"
               >
                 <div className="flex items-center gap-3.5">
                   <div 
@@ -88,7 +88,7 @@ export default function SelectYearPage({ onNavigate }) {
                     <IconComp size={22} strokeWidth={2.2} />
                   </div>
                   <div>
-                    <div className="font-['Outfit',sans-serif] font-extrabold text-base text-stone-900 group-hover:text-[#7A2327] transition-colors">
+                    <div className="font-['Outfit',sans-serif] font-extrabold text-base text-stone-900 group-hover:text-[#111111] transition-colors">
                       {y.title}
                     </div>
                     <div className="text-[11px] text-stone-500 font-medium mt-0.5">
@@ -97,7 +97,7 @@ export default function SelectYearPage({ onNavigate }) {
                   </div>
                 </div>
 
-                <div className="w-8 h-8 rounded-full flex items-center justify-center text-stone-300 group-hover:text-[#7A2327] group-hover:bg-stone-50 transition-colors">
+                <div className="w-8 h-8 rounded-full flex items-center justify-center text-stone-300 group-hover:text-[#111111] group-hover:bg-stone-50 transition-colors">
                   <ChevronRight size={18} strokeWidth={2.4} />
                 </div>
               </div>

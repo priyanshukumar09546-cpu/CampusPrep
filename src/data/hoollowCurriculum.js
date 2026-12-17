@@ -10,8 +10,8 @@ export const HOOLLOW_GOALS = [
     desc: 'Learn Python from basics to advanced and build real projects.',
     category: 'Programming',
     iconType: 'python',
-    bgLight: '#FFF5F3',
-    borderColor: '#8B101D'
+    bgLight: '#F4F4F5',
+    borderColor: '#111111'
   },
   {
     id: 'web-development',
@@ -73,7 +73,7 @@ export const HOOLLOW_GOALS = [
     desc: 'Improve problem solving skills for placements and interviews.',
     category: 'Algorithms',
     iconType: 'code',
-    bgLight: '#FFF1F2',
+    bgLight: '#F4F4F5',
     borderColor: '#E11D48'
   },
   {

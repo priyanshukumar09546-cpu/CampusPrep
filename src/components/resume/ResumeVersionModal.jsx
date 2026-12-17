@@ -74,7 +74,7 @@ export default function ResumeVersionModal({
         width: '100%',
         maxHeight: '85vh',
         boxShadow: '0 25px 60px rgba(0,0,0,0.3)',
-        border: '1.5px solid #EDE5D6',
+        border: '1.5px solid #E4E4E7',
         display: 'flex',
         flexDirection: 'column',
         overflow: 'hidden'
@@ -145,8 +145,8 @@ export default function ResumeVersionModal({
                 <div
                   key={idx}
                   style={{
-                    backgroundColor: isCurrent ? '#FAF5ED' : '#FFFFFF',
-                    border: isCurrent ? '2px solid #781416' : '1.5px solid #E8E2D5',
+                    backgroundColor: isCurrent ? '#FAFAFA' : '#FFFFFF',
+                    border: isCurrent ? '2px solid #111111' : '1.5px solid #E4E4E7',
                     borderRadius: '16px',
                     padding: '1rem 1.25rem',
                     display: 'flex',
@@ -158,7 +158,7 @@ export default function ResumeVersionModal({
                   <div>
                     <div style={{ display: 'flex', alignItems: 'center', gap: '0.45rem', marginBottom: '0.25rem' }}>
                       <span style={{
-                        backgroundColor: isCurrent ? '#781416' : '#292524',
+                        backgroundColor: isCurrent ? '#111111' : '#292524',
                         color: '#FFFFFF',
                         borderRadius: '6px',
                         padding: '0.15rem 0.45rem',
@@ -219,12 +219,12 @@ export default function ResumeVersionModal({
                       disabled={restoringVer === (ver.versionNumber || (versions.length - idx))}
                       style={{
                         backgroundColor: '#FFFFFF',
-                        border: '1.5px solid #781416',
+                        border: '1.5px solid #111111',
                         borderRadius: '10px',
                         padding: '0.45rem 0.85rem',
                         fontSize: '0.78rem',
                         fontWeight: 800,
-                        color: '#781416',
+                        color: '#111111',
                         cursor: 'pointer',
                         display: 'flex',
                         alignItems: 'center',

@@ -107,7 +107,7 @@ export default function HoollowMentorDrawer({ isOpen, onClose, currentGoal, init
           boxShadow: '-10px 0 35px rgba(0, 0, 0, 0.15)',
           display: 'flex',
           flexDirection: 'column',
-          borderLeft: '1px solid #E8E2D5'
+          borderLeft: '1px solid #E4E4E7'
         }}
         onClick={(e) => e.stopPropagation()}
       >
@@ -128,7 +128,7 @@ export default function HoollowMentorDrawer({ isOpen, onClose, currentGoal, init
                 width: '38px',
                 height: '38px',
                 borderRadius: '10px',
-                backgroundColor: '#8B101D',
+                backgroundColor: '#111111',
                 color: '#FFF',
                 display: 'flex',
                 alignItems: 'center',
@@ -151,7 +151,7 @@ export default function HoollowMentorDrawer({ isOpen, onClose, currentGoal, init
           <button
             onClick={onClose}
             style={{
-              background: '#F6F2E9',
+              background: '#F4F4F5',
               border: 'none',
               borderRadius: '50%',
               width: '32px',
@@ -262,11 +262,11 @@ export default function HoollowMentorDrawer({ isOpen, onClose, currentGoal, init
                   style={{
                     padding: '0.75rem 1rem',
                     borderRadius: m.sender === 'user' ? '16px 16px 4px 16px' : '16px 16px 16px 4px',
-                    backgroundColor: m.sender === 'user' ? '#8B101D' : '#FFFFFF',
+                    backgroundColor: m.sender === 'user' ? '#111111' : '#FFFFFF',
                     color: m.sender === 'user' ? '#FFFFFF' : '#1F2421',
                     fontSize: '0.85rem',
                     lineHeight: 1.5,
-                    border: m.sender === 'user' ? 'none' : '1px solid #E8E2D5',
+                    border: m.sender === 'user' ? 'none' : '1px solid #E4E4E7',
                     boxShadow: '0 2px 6px rgba(0, 0, 0, 0.04)',
                     whiteSpace: 'pre-wrap'
                   }}
@@ -338,7 +338,7 @@ export default function HoollowMentorDrawer({ isOpen, onClose, currentGoal, init
               flex: 1,
               padding: '0.65rem 1rem',
               borderRadius: '9999px',
-              border: '1.5px solid #E8E2D5',
+              border: '1.5px solid #E4E4E7',
               fontSize: '0.85rem',
               outline: 'none',
               backgroundColor: '#0B0B0B'
@@ -348,7 +348,7 @@ export default function HoollowMentorDrawer({ isOpen, onClose, currentGoal, init
             type="submit"
             disabled={!input.trim() || loading}
             style={{
-              backgroundColor: input.trim() && !loading ? '#8B101D' : '#E8E2D5',
+              backgroundColor: input.trim() && !loading ? '#111111' : '#E4E4E7',
               color: '#FFFFFF',
               border: 'none',
               borderRadius: '50%',

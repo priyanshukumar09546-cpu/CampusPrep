@@ -40,8 +40,8 @@ export default function KpiCard({
         };
       default: // burgundy
         return {
-          iconBg: 'bg-[#780D29]/10 text-[#780D29] border-[#780D29]/20',
-          borderHover: 'hover:border-[#780D29]'
+          iconBg: 'bg-[#111111]/10 text-[#111111] border-[#111111]/20',
+          borderHover: 'hover:border-[#111111]'
         };
     }
   };

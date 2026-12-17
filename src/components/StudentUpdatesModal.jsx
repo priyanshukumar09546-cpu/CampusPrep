@@ -8,31 +8,7 @@ export default function StudentUpdatesModal({ onNavigate }) {
   const [isSuccess, setIsSuccess] = useState(false);
   const [errorMsg, setErrorMsg] = useState('');
 
-  useEffect(() => {
-    // Check if dismissed recently or already subscribed
-    try {
-      const dismissedUntil = localStorage.getItem('pv_updates_modal_dismissed_until');
-      const alreadySubscribed = localStorage.getItem('pv_updates_subscribed_email');
-      const now = Date.now();
-
-      if (alreadySubscribed) return;
-      if (dismissedUntil && now < parseInt(dismissedUntil, 10)) return;
-      if (sessionStorage.getItem('pv_modal_shown_session')) return;
-
-      // Show after sensible delay (8 seconds) only if no other modal opened
-      const timer = setTimeout(() => {
-        if (!sessionStorage.getItem('pv_modal_shown_session')) {
-          setIsOpen(true);
-          try { sessionStorage.setItem('pv_modal_shown_session', 'true'); } catch {}
-        }
-      }, 8000);
-
-      return () => clearTimeout(timer);
-    } catch {
-      // Ignore storage errors in private browsing
-    }
-  }, []);
-
+  // Auto-popup on page load disabled per user request (manual trigger only via 'open_student_updates')
   useEffect(() => {
     const handleOpen = () => setIsOpen(true);
     window.addEventListener('open_student_updates', handleOpen);
@@ -111,10 +87,10 @@ export default function StudentUpdatesModal({ onNavigate }) {
     >
       <div
         style={{
-          backgroundColor: '#0B0B0B',
+          backgroundColor: '#FFFFFF',
           borderRadius: '24px',
-          border: '1.5px solid #E8E2D5',
-          boxShadow: '0 24px 60px rgba(35, 30, 25, 0.22)',
+          border: '1.5px solid #E4E4E7',
+          boxShadow: '0 24px 60px rgba(0, 0, 0, 0.16)',
           width: '100%',
           maxWidth: '480px',
           overflow: 'hidden',
@@ -125,7 +101,7 @@ export default function StudentUpdatesModal({ onNavigate }) {
         {/* TOP DECORATIVE HEADER */}
         <div style={{
           backgroundColor: 'transparent',
-          borderBottom: '1px solid #E8E2D5',
+          borderBottom: '1px solid #E4E4E7',
           padding: '1.25rem 1.5rem',
           display: 'flex',
           alignItems: 'center',
@@ -136,13 +112,13 @@ export default function StudentUpdatesModal({ onNavigate }) {
               width: '36px',
               height: '36px',
               borderRadius: '10px',
-              backgroundColor: '#FEF2F2',
-              border: '1px solid #FECACA',
+              backgroundColor: '#F4F4F5',
+              border: '1px solid #E4E4E7',
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'center'
             }}>
-              <Bell size={18} style={{ color: '#781416' }} />
+              <Bell size={18} style={{ color: '#111111' }} />
             </div>
 
             <div>
@@ -152,7 +128,7 @@ export default function StudentUpdatesModal({ onNavigate }) {
                 fontWeight: 800,
                 color: '#1F2421'
               }}>
-                Professor<span style={{ color: '#781416' }}>Virus</span> Updates
+                Professor<span style={{ color: '#111111' }}>Virus</span> Updates
               </div>
               <div style={{ fontSize: '0.72rem', color: '#64748B', fontWeight: 600 }}>
                 Semester & Placement Alerts
@@ -228,9 +204,9 @@ export default function StudentUpdatesModal({ onNavigate }) {
                   display: 'inline-flex',
                   alignItems: 'center',
                   gap: '0.35rem',
-                  backgroundColor: '#FDF6E8',
+                  backgroundColor: '#F4F4F5',
                   color: '#8A5D00',
-                  border: '1px solid #E8D3B0',
+                  border: '1px solid #E4E4E7',
                   padding: '0.2rem 0.6rem',
                   borderRadius: '9999px',
                   fontSize: '0.72rem',
@@ -275,16 +251,16 @@ export default function StudentUpdatesModal({ onNavigate }) {
                       boxSizing: 'border-box',
                       padding: '0.85rem 1.1rem',
                       borderRadius: '12px',
-                      border: errorMsg ? '1.5px solid #EF4444' : '1.5px solid #D8D2C5',
+                      border: errorMsg ? '1.5px solid #EF4444' : '1.5px solid #D4D4D8',
                       backgroundColor: 'transparent',
                       fontSize: '0.92rem',
                       color: '#1F2421',
                       outline: 'none',
                       transition: 'border-color 0.2s ease'
                     }}
-                    onFocus={(e) => e.target.style.borderColor = '#781416'}
+                    onFocus={(e) => e.target.style.borderColor = '#111111'}
                     onBlur={(e) => {
-                      if (!errorMsg) e.target.style.borderColor = '#D8D2C5';
+                      if (!errorMsg) e.target.style.borderColor = '#D4D4D8';
                     }}
                   />
                   {errorMsg && (
@@ -298,7 +274,7 @@ export default function StudentUpdatesModal({ onNavigate }) {
                   type="submit"
                   disabled={isSubmitting}
                   style={{
-                    backgroundColor: '#781416',
+                    backgroundColor: '#111111',
                     color: '#FFFFFF',
                     border: 'none',
                     borderRadius: '12px',
@@ -310,15 +286,15 @@ export default function StudentUpdatesModal({ onNavigate }) {
                     alignItems: 'center',
                     justifyContent: 'center',
                     gap: '0.5rem',
-                    boxShadow: '0 6px 18px rgba(120, 20, 22, 0.25)',
+                    boxShadow: '0 6px 18px rgba(17, 17, 17, 0.25)',
                     transition: 'all 0.2s ease',
                     opacity: isSubmitting ? 0.8 : 1
                   }}
                   onMouseEnter={(e) => {
-                    if (!isSubmitting) e.currentTarget.style.backgroundColor = '#90181A';
+                    if (!isSubmitting) e.currentTarget.style.backgroundColor = '#27272A';
                   }}
                   onMouseLeave={(e) => {
-                    if (!isSubmitting) e.currentTarget.style.backgroundColor = '#781416';
+                    if (!isSubmitting) e.currentTarget.style.backgroundColor = '#111111';
                   }}
                 >
                   {isSubmitting ? 'Saving...' : 'Get Semester Alerts'} <ArrowRight size={16} />
@@ -331,7 +307,7 @@ export default function StudentUpdatesModal({ onNavigate }) {
                 justifyContent: 'space-between',
                 marginTop: '1.25rem',
                 paddingTop: '1rem',
-                borderTop: '1px solid #F1ECE1',
+                borderTop: '1px solid #E4E4E7',
                 fontSize: '0.74rem',
                 color: '#64748B'
               }}>

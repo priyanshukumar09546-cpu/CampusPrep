@@ -632,7 +632,7 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
         <div style={{ display: 'flex', alignItems: 'center', gap: '0.45rem', fontSize: '0.8rem', color: '#78716C', fontWeight: 600 }}>
           <span style={{ cursor: 'pointer' }} onClick={() => onNavigate ? onNavigate('home') : (window.location.href = '/')}>Home</span>
           <ChevronRight size={13} />
-          <span style={{ color: '#781416', fontWeight: 700 }}>Result & CGPA</span>
+          <span style={{ color: '#111111', fontWeight: 700 }}>Result & CGPA</span>
         </div>
       </div>
 
@@ -646,12 +646,12 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
               width: '54px',
               height: '54px',
               borderRadius: '16px',
-              backgroundColor: '#781416',
+              backgroundColor: '#111111',
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'center',
               color: '#ffffff',
-              boxShadow: '0 6px 18px rgba(120, 20, 22, 0.28)',
+              boxShadow: '0 6px 18px rgba(17, 17, 17, 0.28)',
               flexShrink: 0
             }}>
               <GraduationCap size={30} />
@@ -676,7 +676,7 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
               padding: '0.65rem 1rem',
               boxShadow: '0 4px 14px rgba(200, 141, 45, 0.12)'
             }}>
-              <div style={{ fontSize: '0.86rem', fontWeight: 800, color: '#781416', fontStyle: 'italic', whiteSpace: 'nowrap' }}>
+              <div style={{ fontSize: '0.86rem', fontWeight: 800, color: '#111111', fontStyle: 'italic', whiteSpace: 'nowrap' }}>
                 "Consistent Effort Builds a Brighter Future!"
               </div>
               <div style={{ fontSize: '0.74rem', fontWeight: 700, color: '#C88D2D', textAlign: 'right', marginTop: '0.2rem' }}>
@@ -698,11 +698,11 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
       {/* 3. PROMINENT SECTION: CHECK YOUR OFFICIAL AKTU RESULT */}
       <section style={{ maxWidth: '1280px', margin: '0 auto', padding: '0 1.5rem 1.8rem' }}>
         <div style={{
-          background: 'linear-gradient(135deg, #781416 0%, #5B0F11 100%)',
+          background: 'linear-gradient(135deg, #111111 0%, #09090B 100%)',
           borderRadius: '24px',
           padding: '2.2rem 2.4rem',
           color: '#ffffff',
-          boxShadow: '0 16px 36px rgba(120, 20, 22, 0.28)',
+          boxShadow: '0 16px 36px rgba(17, 17, 17, 0.28)',
           display: 'flex',
           alignItems: 'center',
           justifyContent: 'space-between',
@@ -837,14 +837,14 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
             <p style={{ fontSize: '0.95rem', color: '#57534E', maxWidth: '580px', margin: '0 auto 1.5rem', lineHeight: 1.6 }}>
               {errorDetails?.message || 'The uploaded file does not contain a verified university student result, marksheet, or grade card.'}
               <br />
-              <strong style={{ color: '#781416' }}>Informational brochures, syllabus copies, team documentation, and generic PDFs are rejected to ensure academic data accuracy.</strong>
+              <strong style={{ color: '#111111' }}>Informational brochures, syllabus copies, team documentation, and generic PDFs are rejected to ensure academic data accuracy.</strong>
             </p>
 
             <div style={{ display: 'flex', justifyContent: 'center', gap: '1rem', flexWrap: 'wrap' }}>
               <button
                 onClick={handleResetAnalysis}
                 style={{
-                  backgroundColor: '#781416',
+                  backgroundColor: '#111111',
                   color: '#ffffff',
                   border: 'none',
                   borderRadius: '12px',
@@ -855,7 +855,7 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
                   display: 'inline-flex',
                   alignItems: 'center',
                   gap: '0.5rem',
-                  boxShadow: '0 4px 14px rgba(120, 20, 22, 0.25)'
+                  boxShadow: '0 4px 14px rgba(17, 17, 17, 0.25)'
                 }}
               >
                 <UploadCloud size={18} />
@@ -866,7 +866,7 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
                 onClick={handleOpenOfficialPortal}
                 style={{
                   backgroundColor: 'transparent',
-                  border: '1.5px solid #E8E2D5',
+                  border: '1.5px solid #E4E4E7',
                   color: '#1C1E21',
                   borderRadius: '12px',
                   padding: '0.85rem 1.5rem',
@@ -920,9 +920,9 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
             onDragLeave={handleDragLeave}
             onDrop={handleDrop}
             style={{
-              backgroundColor: isDragging ? '#FDF6E8' : '#ffffff',
+              backgroundColor: isDragging ? '#F4F4F5' : '#ffffff',
               borderRadius: '24px',
-              border: isDragging ? '2.5px dashed #C88D2D' : '2px dashed #E8E2D5',
+              border: isDragging ? '2.5px dashed #C88D2D' : '2px dashed #E4E4E7',
               padding: '3.5rem 2rem',
               textAlign: 'center',
               boxShadow: '0 8px 30px rgba(35, 30, 25, 0.05)',
@@ -944,14 +944,14 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
               width: '76px',
               height: '76px',
               borderRadius: '22px',
-              backgroundColor: isDragging ? '#781416' : '#FAF7F2',
-              color: isDragging ? '#ffffff' : '#781416',
-              border: '2px solid #E8E2D5',
+              backgroundColor: isDragging ? '#111111' : '#FFFFFF',
+              color: isDragging ? '#ffffff' : '#111111',
+              border: '2px solid #E4E4E7',
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'center',
               margin: '0 auto 1.4rem',
-              boxShadow: '0 8px 24px rgba(120, 20, 22, 0.12)'
+              boxShadow: '0 8px 24px rgba(17, 17, 17, 0.12)'
             }}>
               <UploadCloud size={38} strokeWidth={2.2} />
             </div>
@@ -970,7 +970,7 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
                 {selectedFiles.map((f, fIdx) => (
                   <div key={fIdx} style={{
                     backgroundColor: 'transparent',
-                    border: '1.5px solid #E8E2D5',
+                    border: '1.5px solid #E4E4E7',
                     borderRadius: '8px',
                     padding: '0.35rem 0.75rem',
                     display: 'inline-flex',
@@ -980,7 +980,7 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
                     fontWeight: 700,
                     color: '#1C1E21'
                   }}>
-                    <FileText size={14} color="#781416" />
+                    <FileText size={14} color="#111111" />
                     <span>{f.name}</span>
                     <span style={{ fontSize: '0.7rem', color: '#78716C' }}>({(f.size / 1024).toFixed(0)} KB)</span>
                   </div>
@@ -995,7 +995,7 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
                 onClick={() => fileInputRef.current && fileInputRef.current.click()}
                 disabled={isAnalyzing}
                 style={{
-                  backgroundColor: '#781416',
+                  backgroundColor: '#111111',
                   color: '#ffffff',
                   border: 'none',
                   borderRadius: '14px',
@@ -1006,7 +1006,7 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
                   display: 'inline-flex',
                   alignItems: 'center',
                   gap: '0.6rem',
-                  boxShadow: '0 6px 20px rgba(120, 20, 22, 0.28)',
+                  boxShadow: '0 6px 20px rgba(17, 17, 17, 0.28)',
                   transition: 'all 0.15s ease'
                 }}
               >
@@ -1066,7 +1066,7 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
                   height: '56px',
                   borderRadius: '50%',
                   border: '4px solid #F1EFEA',
-                  borderTopColor: '#781416',
+                  borderTopColor: '#111111',
                   animation: 'spin 0.9s linear infinite',
                   marginBottom: '1.25rem'
                 }} />
@@ -1075,7 +1075,7 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
                   Analysing Your Result PDF
                 </h4>
 
-                <div style={{ fontSize: '0.92rem', color: '#781416', fontWeight: 800, marginBottom: '0.4rem' }}>
+                <div style={{ fontSize: '0.92rem', color: '#111111', fontWeight: 800, marginBottom: '0.4rem' }}>
                   {PIPELINE_STEPS[currentStepIdx]?.title || 'Processing...'}
                 </div>
                 <div style={{ fontSize: '0.8rem', color: '#78716C', marginBottom: '1.75rem' }}>
@@ -1091,7 +1091,7 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
                         flex: 1,
                         height: '6px',
                         borderRadius: '9999px',
-                        backgroundColor: i <= currentStepIdx ? '#781416' : '#E8E2D5',
+                        backgroundColor: i <= currentStepIdx ? '#111111' : '#E4E4E7',
                         transition: 'backgroundColor 0.3s ease'
                       }}
                     />
@@ -1117,7 +1117,7 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
             <div style={{
               backgroundColor: '#ffffff',
               borderRadius: '18px',
-              border: '1.5px solid #E8E2D5',
+              border: '1.5px solid #E4E4E7',
               padding: '1.1rem 1.4rem',
               boxShadow: '0 4px 14px rgba(35, 30, 25, 0.04)',
               display: 'flex',
@@ -1173,7 +1173,7 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
                             fontWeight: 700,
                             backgroundColor: 'transparent',
                             color: '#78716C',
-                            border: '1px solid #E8E2D5',
+                            border: '1px solid #E4E4E7',
                             padding: '0.15rem 0.45rem',
                             borderRadius: '6px'
                           }}>
@@ -1195,7 +1195,7 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
                   onClick={handleDownloadReport}
                   disabled={isDownloading}
                   style={{
-                    backgroundColor: '#781416',
+                    backgroundColor: '#111111',
                     color: '#ffffff',
                     border: 'none',
                     borderRadius: '10px',
@@ -1206,7 +1206,7 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
                     display: 'inline-flex',
                     alignItems: 'center',
                     gap: '0.45rem',
-                    boxShadow: '0 4px 12px rgba(120, 20, 22, 0.22)',
+                    boxShadow: '0 4px 12px rgba(17, 17, 17, 0.22)',
                     transition: 'all 0.15s ease'
                   }}
                 >
@@ -1218,7 +1218,7 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
                   onClick={handleResetAnalysis}
                   style={{
                     backgroundColor: 'transparent',
-                    border: '1.5px solid #E8E2D5',
+                    border: '1.5px solid #E4E4E7',
                     color: '#57534E',
                     borderRadius: '10px',
                     padding: '0.55rem 1rem',
@@ -1263,7 +1263,7 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
             <div style={{
               backgroundColor: '#ffffff',
               borderRadius: '20px',
-              border: '1.5px solid #E8E2D5',
+              border: '1.5px solid #E4E4E7',
               padding: '1.5rem 1.6rem',
               boxShadow: '0 4px 18px rgba(35, 30, 25, 0.04)',
               marginBottom: '1.6rem'
@@ -1398,7 +1398,7 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
                 gap: '1.1rem'
               }}>
                 {/* Overall Score / CGPA */}
-                <div style={{ backgroundColor: 'transparent', borderRadius: '14px', border: '1.5px solid #E8E2D5', padding: '1.1rem 1.25rem' }}>
+                <div style={{ backgroundColor: 'transparent', borderRadius: '14px', border: '1.5px solid #E4E4E7', padding: '1.1rem 1.25rem' }}>
                   <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '0.35rem' }}>
                     <span style={{ fontSize: '0.76rem', fontWeight: 800, color: '#78716C', textTransform: 'uppercase' }}>
                       {analysisData.summary?.displayCGPA ? 'Overall CGPA' : 'Overall Score'}
@@ -1406,7 +1406,7 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
                     <span style={{
                       fontSize: '0.66rem',
                       fontWeight: 800,
-                      backgroundColor: analysisData.summary?.isOfficialCgpa ? '#FDF6E8' : (analysisData.summary?.displayCGPA ? '#EFF6FF' : '#FEF2F2'),
+                      backgroundColor: analysisData.summary?.isOfficialCgpa ? '#F4F4F5' : (analysisData.summary?.displayCGPA ? '#EFF6FF' : '#FEF2F2'),
                       color: analysisData.summary?.isOfficialCgpa ? '#C88D2D' : (analysisData.summary?.displayCGPA ? '#1D4ED8' : '#B91C1C'),
                       padding: '0.1rem 0.4rem',
                       borderRadius: '9999px'
@@ -1419,13 +1419,13 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
                   <div style={{ display: 'flex', alignItems: 'baseline', gap: '0.3rem' }}>
                     {analysisData.summary?.displayCGPA != null ? (
                       <>
-                        <span style={{ fontSize: '2.2rem', fontWeight: 800, color: '#781416', letterSpacing: '-0.02em' }}>
+                        <span style={{ fontSize: '2.2rem', fontWeight: 800, color: '#111111', letterSpacing: '-0.02em' }}>
                           {analysisData.summary.displayCGPA.toFixed(2)}
                         </span>
                         <span style={{ fontSize: '0.9rem', color: '#78716C', fontWeight: 700 }}>/ 10</span>
                       </>
                     ) : analysisData.summary?.overallPercentage != null ? (
-                      <span style={{ fontSize: '2.2rem', fontWeight: 800, color: '#781416', letterSpacing: '-0.02em' }}>
+                      <span style={{ fontSize: '2.2rem', fontWeight: 800, color: '#111111', letterSpacing: '-0.02em' }}>
                         {`${analysisData.summary.overallPercentage}%`}
                       </span>
                     ) : (
@@ -1444,12 +1444,12 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
                 </div>
 
                 {/* Latest SGPA / Latest Term Score */}
-                <div style={{ backgroundColor: 'transparent', borderRadius: '14px', border: '1.5px solid #E8E2D5', padding: '1.1rem 1.25rem' }}>
+                <div style={{ backgroundColor: 'transparent', borderRadius: '14px', border: '1.5px solid #E4E4E7', padding: '1.1rem 1.25rem' }}>
                   <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '0.35rem' }}>
                     <span style={{ fontSize: '0.76rem', fontWeight: 800, color: '#78716C', textTransform: 'uppercase' }}>
                       {analysisData.summary?.latestSGPA ? 'Latest SGPA' : 'Latest Term Score'}
                     </span>
-                    <div style={{ width: '22px', height: '22px', borderRadius: '6px', backgroundColor: '#FEF2F2', color: '#781416', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+                    <div style={{ width: '22px', height: '22px', borderRadius: '6px', backgroundColor: '#F4F4F5', color: '#111111', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
                       <TrendingUp size={13} />
                     </div>
                   </div>
@@ -1471,7 +1471,7 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
                 </div>
 
                 {/* Credits / Terms Completed */}
-                <div style={{ backgroundColor: 'transparent', borderRadius: '14px', border: '1.5px solid #E8E2D5', padding: '1.1rem 1.25rem' }}>
+                <div style={{ backgroundColor: 'transparent', borderRadius: '14px', border: '1.5px solid #E4E4E7', padding: '1.1rem 1.25rem' }}>
                   <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '0.35rem' }}>
                     <span style={{ fontSize: '0.76rem', fontWeight: 800, color: '#78716C', textTransform: 'uppercase' }}>
                       {analysisData.summary?.totalCreditsEarned ? 'Credits Earned' : 'Semesters Analyzed'}
@@ -1494,7 +1494,7 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
                 </div>
 
                 {/* Backlogs */}
-                <div style={{ backgroundColor: 'transparent', borderRadius: '14px', border: '1.5px solid #E8E2D5', padding: '1.1rem 1.25rem' }}>
+                <div style={{ backgroundColor: 'transparent', borderRadius: '14px', border: '1.5px solid #E4E4E7', padding: '1.1rem 1.25rem' }}>
                   <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '0.35rem' }}>
                     <span style={{ fontSize: '0.76rem', fontWeight: 800, color: '#78716C', textTransform: 'uppercase' }}>
                       Active Backlogs
@@ -1543,7 +1543,7 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
                   borderTop: '1px solid #F1EFEA'
                 }}>
                   <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginBottom: '0.85rem' }}>
-                    <ShieldAlert size={16} color="#781416" />
+                    <ShieldAlert size={16} color="#111111" />
                     <span style={{ fontSize: '0.86rem', fontWeight: 800, color: '#1C1E21' }}>
                       Carry-Over Papers & Backlog Clearing Intelligence
                     </span>
@@ -1626,7 +1626,7 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
             <div style={{
               backgroundColor: '#ffffff',
               borderRadius: '20px',
-              border: '1.5px solid #E8E2D5',
+              border: '1.5px solid #E4E4E7',
               padding: '1.6rem 1.8rem',
               boxShadow: '0 4px 20px rgba(35, 30, 25, 0.04)',
               marginBottom: '1.8rem'
@@ -1637,12 +1637,12 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
                     width: '44px',
                     height: '44px',
                     borderRadius: '14px',
-                    backgroundColor: '#781416',
+                    backgroundColor: '#111111',
                     color: '#ffffff',
                     display: 'flex',
                     alignItems: 'center',
                     justifyContent: 'center',
-                    boxShadow: '0 4px 14px rgba(120, 20, 22, 0.25)',
+                    boxShadow: '0 4px 14px rgba(17, 17, 17, 0.25)',
                     flexShrink: 0
                   }}>
                     <Sparkles size={22} color="#F5B041" />
@@ -1655,7 +1655,7 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
                       <span style={{
                         fontSize: '0.68rem',
                         fontWeight: 800,
-                        backgroundColor: '#FDF6E8',
+                        backgroundColor: '#F4F4F5',
                         color: '#8A5D00',
                         border: '1px solid #F3DFC1',
                         padding: '0.15rem 0.55rem',
@@ -1685,20 +1685,20 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
                     disabled={isAdvisorLoading}
                     style={{
                       backgroundColor: 'transparent',
-                      border: '1.5px solid #E8E2D5',
+                      border: '1.5px solid #E4E4E7',
                       borderRadius: '10px',
                       padding: '0.45rem 0.85rem',
                       fontSize: '0.78rem',
                       fontWeight: 700,
-                      color: '#781416',
+                      color: '#111111',
                       cursor: isAdvisorLoading ? 'not-allowed' : 'pointer',
                       display: 'inline-flex',
                       alignItems: 'center',
                       gap: '0.4rem',
                       transition: 'all 0.15s ease'
                     }}
-                    onMouseEnter={(e) => { e.currentTarget.style.backgroundColor = '#FDF6E8'; e.currentTarget.style.borderColor = '#C88D2D'; }}
-                    onMouseLeave={(e) => { e.currentTarget.style.backgroundColor = '#FAF7F2'; e.currentTarget.style.borderColor = '#E8E2D5'; }}
+                    onMouseEnter={(e) => { e.currentTarget.style.backgroundColor = '#F4F4F5'; e.currentTarget.style.borderColor = '#C88D2D'; }}
+                    onMouseLeave={(e) => { e.currentTarget.style.backgroundColor = '#FFFFFF'; e.currentTarget.style.borderColor = '#E4E4E7'; }}
                   >
                     <span>{prompt.label}</span>
                   </button>
@@ -1718,8 +1718,8 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
                 }}>
                   {advisorConversation.map((msg, mIdx) => (
                     <div key={mIdx} style={{
-                      backgroundColor: msg.role === 'user' ? '#FAF7F2' : (msg.isError ? '#FEF2F2' : '#ffffff'),
-                      border: msg.role === 'user' ? '1px solid #E8E2D5' : (msg.isError ? '1px solid #FECACA' : '1.5px solid #C88D2D'),
+                      backgroundColor: msg.role === 'user' ? '#FFFFFF' : (msg.isError ? '#FEF2F2' : '#ffffff'),
+                      border: msg.role === 'user' ? '1px solid #E4E4E7' : (msg.isError ? '1px solid #FECACA' : '1.5px solid #C88D2D'),
                       borderRadius: '14px',
                       padding: '1rem 1.25rem',
                       boxShadow: '0 2px 8px rgba(0,0,0,0.02)'
@@ -1728,7 +1728,7 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
                         <span style={{
                           fontSize: '0.74rem',
                           fontWeight: 800,
-                          color: msg.role === 'user' ? '#57534E' : (msg.isError ? '#B91C1C' : '#781416')
+                          color: msg.role === 'user' ? '#57534E' : (msg.isError ? '#B91C1C' : '#111111')
                         }}>
                           {msg.role === 'user' ? 'You Asked' : 'ProfessorVirus Senior Academic Advisor'}
                         </span>
@@ -1785,7 +1785,7 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
                     flex: 1,
                     padding: '0.75rem 1.1rem',
                     borderRadius: '12px',
-                    border: '1.5px solid #E8E2D5',
+                    border: '1.5px solid #E4E4E7',
                     fontSize: '0.88rem',
                     backgroundColor: 'transparent',
                     color: '#1C1E21',
@@ -1796,7 +1796,7 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
                   onClick={() => handleAskAdvisor()}
                   disabled={isAdvisorLoading || !advisorQuery.trim()}
                   style={{
-                    backgroundColor: '#781416',
+                    backgroundColor: '#111111',
                     color: '#ffffff',
                     border: 'none',
                     borderRadius: '12px',
@@ -1807,7 +1807,7 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
                     display: 'inline-flex',
                     alignItems: 'center',
                     gap: '0.45rem',
-                    boxShadow: '0 4px 14px rgba(120, 20, 22, 0.22)',
+                    boxShadow: '0 4px 14px rgba(17, 17, 17, 0.22)',
                     transition: 'all 0.15s ease',
                     opacity: (isAdvisorLoading || !advisorQuery.trim()) ? 0.7 : 1
                   }}
@@ -1822,7 +1822,7 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
             <div style={{
               backgroundColor: '#ffffff',
               borderRadius: '20px',
-              border: '1.5px solid #E8E2D5',
+              border: '1.5px solid #E4E4E7',
               padding: '1.6rem 1.8rem',
               boxShadow: '0 4px 20px rgba(35, 30, 25, 0.04)',
               marginBottom: '1.8rem'
@@ -1833,7 +1833,7 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
                     width: '44px',
                     height: '44px',
                     borderRadius: '14px',
-                    backgroundColor: '#FDF6E8',
+                    backgroundColor: '#F4F4F5',
                     color: '#8A5D00',
                     display: 'flex',
                     alignItems: 'center',
@@ -1871,7 +1871,7 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
                 <button
                   onClick={() => setSimScenarioType('TARGET_CGPA')}
                   style={{
-                    backgroundColor: simScenarioType === 'TARGET_CGPA' ? '#781416' : '#FAF7F2',
+                    backgroundColor: simScenarioType === 'TARGET_CGPA' ? '#111111' : '#FFFFFF',
                     color: simScenarioType === 'TARGET_CGPA' ? '#ffffff' : '#57534E',
                     border: 'none',
                     borderRadius: '10px',
@@ -1886,7 +1886,7 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
                 <button
                   onClick={() => setSimScenarioType('NEXT_SEMESTER')}
                   style={{
-                    backgroundColor: simScenarioType === 'NEXT_SEMESTER' ? '#781416' : '#FAF7F2',
+                    backgroundColor: simScenarioType === 'NEXT_SEMESTER' ? '#111111' : '#FFFFFF',
                     color: simScenarioType === 'NEXT_SEMESTER' ? '#ffffff' : '#57534E',
                     border: 'none',
                     borderRadius: '10px',
@@ -1902,7 +1902,7 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
                   <button
                     onClick={() => setSimScenarioType('BACKLOG_CLEARANCE')}
                     style={{
-                      backgroundColor: simScenarioType === 'BACKLOG_CLEARANCE' ? '#781416' : '#FAF7F2',
+                      backgroundColor: simScenarioType === 'BACKLOG_CLEARANCE' ? '#111111' : '#FFFFFF',
                       color: simScenarioType === 'BACKLOG_CLEARANCE' ? '#ffffff' : '#57534E',
                       border: 'none',
                       borderRadius: '10px',
@@ -1923,7 +1923,7 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
                   <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '1rem', marginBottom: '1.2rem' }}>
                     <div>
                       <label style={{ fontSize: '0.78rem', fontWeight: 800, color: '#44403C', display: 'block', marginBottom: '0.35rem' }}>
-                        Desired Target CGPA: <strong style={{ color: '#781416' }}>{targetCgpaInput}</strong>
+                        Desired Target CGPA: <strong style={{ color: '#111111' }}>{targetCgpaInput}</strong>
                       </label>
                       <input
                         type="range"
@@ -1932,7 +1932,7 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
                         step="0.05"
                         value={targetCgpaInput}
                         onChange={(e) => setTargetCgpaInput(e.target.value)}
-                        style={{ width: '100%', accentColor: '#781416' }}
+                        style={{ width: '100%', accentColor: '#111111' }}
                       />
                     </div>
 
@@ -1950,7 +1950,7 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
                           width: '100%',
                           padding: '0.55rem 0.8rem',
                           borderRadius: '8px',
-                          border: '1.5px solid #E8E2D5',
+                          border: '1.5px solid #E4E4E7',
                           fontSize: '0.85rem',
                           fontWeight: 700
                         }}
@@ -2027,7 +2027,7 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
                   <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '1rem', marginBottom: '1.2rem' }}>
                     <div>
                       <label style={{ fontSize: '0.78rem', fontWeight: 800, color: '#44403C', display: 'block', marginBottom: '0.35rem' }}>
-                        Hypothetical Next Sem SGPA: <strong style={{ color: '#781416' }}>{nextSemSgpaInput}</strong>
+                        Hypothetical Next Sem SGPA: <strong style={{ color: '#111111' }}>{nextSemSgpaInput}</strong>
                       </label>
                       <input
                         type="range"
@@ -2036,7 +2036,7 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
                         step="0.05"
                         value={nextSemSgpaInput}
                         onChange={(e) => setNextSemSgpaInput(e.target.value)}
-                        style={{ width: '100%', accentColor: '#781416' }}
+                        style={{ width: '100%', accentColor: '#111111' }}
                       />
                     </div>
 
@@ -2054,7 +2054,7 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
                           width: '100%',
                           padding: '0.55rem 0.8rem',
                           borderRadius: '8px',
-                          border: '1.5px solid #E8E2D5',
+                          border: '1.5px solid #E4E4E7',
                           fontSize: '0.85rem',
                           fontWeight: 700
                         }}
@@ -2130,7 +2130,7 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
                           width: '100%',
                           padding: '0.55rem 0.8rem',
                           borderRadius: '8px',
-                          border: '1.5px solid #E8E2D5',
+                          border: '1.5px solid #E4E4E7',
                           fontSize: '0.85rem',
                           fontWeight: 700
                         }}
@@ -2153,7 +2153,7 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
                           width: '100%',
                           padding: '0.55rem 0.8rem',
                           borderRadius: '8px',
-                          border: '1.5px solid #E8E2D5',
+                          border: '1.5px solid #E4E4E7',
                           fontSize: '0.85rem',
                           fontWeight: 700
                         }}
@@ -2244,12 +2244,12 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
                     onClick={handleExpandAll}
                     style={{
                       backgroundColor: 'transparent',
-                      border: '1.5px solid #E8E2D5',
+                      border: '1.5px solid #E4E4E7',
                       borderRadius: '10px',
                       padding: '0.45rem 0.9rem',
                       fontSize: '0.78rem',
                       fontWeight: 800,
-                      color: '#781416',
+                      color: '#111111',
                       cursor: 'pointer',
                       display: 'inline-flex',
                       alignItems: 'center',
@@ -2266,7 +2266,7 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
                     onClick={handleCollapseAll}
                     style={{
                       backgroundColor: 'transparent',
-                      border: '1.5px solid #E8E2D5',
+                      border: '1.5px solid #E4E4E7',
                       borderRadius: '10px',
                       padding: '0.45rem 0.85rem',
                       fontSize: '0.78rem',
@@ -2304,8 +2304,8 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
                       style={{
                         backgroundColor: '#ffffff',
                         borderRadius: '18px',
-                        border: isSelected ? '2px solid #781416' : '1.5px solid #E8E2D5',
-                        boxShadow: isSelected ? '0 6px 20px rgba(120, 20, 22, 0.08)' : '0 2px 8px rgba(0,0,0,0.02)',
+                        border: isSelected ? '2px solid #111111' : '1.5px solid #E4E4E7',
+                        boxShadow: isSelected ? '0 6px 20px rgba(17, 17, 17, 0.08)' : '0 2px 8px rgba(0,0,0,0.02)',
                         overflow: 'hidden',
                         transition: 'all 0.2s ease'
                       }}
@@ -2333,9 +2333,9 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
                             width: '44px',
                             height: '44px',
                             borderRadius: '12px',
-                            backgroundColor: isSelected ? '#781416' : '#FAF7F2',
-                            color: isSelected ? '#ffffff' : '#781416',
-                            border: '1.5px solid #E8E2D5',
+                            backgroundColor: isSelected ? '#111111' : '#FFFFFF',
+                            color: isSelected ? '#ffffff' : '#111111',
+                            border: '1.5px solid #E4E4E7',
                             display: 'flex',
                             alignItems: 'center',
                             justifyContent: 'center',
@@ -2373,7 +2373,7 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
                         <div style={{ display: 'flex', alignItems: 'center', gap: '1.5rem', flexWrap: 'wrap' }}>
                           <div>
                             <div style={{ fontSize: '0.68rem', fontWeight: 800, color: '#78716C', textTransform: 'uppercase' }}>SGPA</div>
-                            <div style={{ fontSize: '1.25rem', fontWeight: 800, color: '#781416' }}>
+                            <div style={{ fontSize: '1.25rem', fontWeight: 800, color: '#111111' }}>
                               {s.sgpa ? s.sgpa.toFixed(2) : (s.calculatedSGPA ? s.calculatedSGPA.toFixed(2) : 'N/A')}
                             </div>
                           </div>
@@ -2405,7 +2405,7 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
                         </div>
 
                         {/* Right: Expand Toggle Button */}
-                        <div style={{ display: 'flex', alignItems: 'center', gap: '0.45rem', fontSize: '0.78rem', fontWeight: 800, color: '#781416' }}>
+                        <div style={{ display: 'flex', alignItems: 'center', gap: '0.45rem', fontSize: '0.78rem', fontWeight: 800, color: '#111111' }}>
                           <span>{isExpanded ? 'Hide Subjects' : `View Subjects (${s.subjects?.length || 0})`}</span>
                           {isExpanded ? <ChevronUp size={16} /> : <ChevronDown size={16} />}
                         </div>
@@ -2463,7 +2463,7 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
                                 alignItems: 'center',
                                 gap: '0.4rem',
                                 backgroundColor: '#ffffff',
-                                border: '1.5px solid #E8E2D5',
+                                border: '1.5px solid #E4E4E7',
                                 borderRadius: '10px',
                                 padding: '0.35rem 0.75rem',
                                 width: '100%',
@@ -2499,9 +2499,9 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
                                   key={t}
                                   onClick={() => setTableTypeFilter(t)}
                                   style={{
-                                    backgroundColor: tableTypeFilter === t ? '#781416' : '#ffffff',
+                                    backgroundColor: tableTypeFilter === t ? '#111111' : '#ffffff',
                                     color: tableTypeFilter === t ? '#ffffff' : '#57534E',
-                                    border: `1px solid ${tableTypeFilter === t ? '#781416' : '#E8E2D5'}`,
+                                    border: `1px solid ${tableTypeFilter === t ? '#111111' : '#E4E4E7'}`,
                                     borderRadius: '6px',
                                     padding: '0.2rem 0.55rem',
                                     fontSize: '0.72rem',
@@ -2519,9 +2519,9 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
                                   key={st}
                                   onClick={() => setTableStatusFilter(st)}
                                   style={{
-                                    backgroundColor: tableStatusFilter === st ? '#781416' : '#ffffff',
+                                    backgroundColor: tableStatusFilter === st ? '#111111' : '#ffffff',
                                     color: tableStatusFilter === st ? '#ffffff' : '#57534E',
-                                    border: `1px solid ${tableStatusFilter === st ? '#781416' : '#E8E2D5'}`,
+                                    border: `1px solid ${tableStatusFilter === st ? '#111111' : '#E4E4E7'}`,
                                     borderRadius: '6px',
                                     padding: '0.2rem 0.55rem',
                                     fontSize: '0.72rem',
@@ -2539,7 +2539,7 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
                                 onChange={(e) => setTableSortBy(e.target.value)}
                                 style={{
                                   backgroundColor: '#ffffff',
-                                  border: '1px solid #E8E2D5',
+                                  border: '1px solid #E4E4E7',
                                   borderRadius: '6px',
                                   padding: '0.2rem 0.5rem',
                                   fontSize: '0.72rem',
@@ -2559,7 +2559,7 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
                           <div style={{
                             backgroundColor: '#ffffff',
                             borderRadius: '12px',
-                            border: '1px solid #E8E2D5',
+                            border: '1px solid #E4E4E7',
                             overflow: 'hidden'
                           }}>
                             {(() => {
@@ -2588,7 +2588,7 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
                                 <div style={{ overflowX: 'auto' }}>
                                   <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.8rem' }}>
                                     <thead>
-                                      <tr style={{ backgroundColor: '#F8F6F0', borderBottom: '1px solid #E8E2D5', color: '#78716C', textAlign: 'left' }}>
+                                      <tr style={{ backgroundColor: '#F8F6F0', borderBottom: '1px solid #E4E4E7', color: '#78716C', textAlign: 'left' }}>
                                         <th style={{ padding: '0.65rem 0.9rem', width: '50px' }}>S.No</th>
                                         <th style={{ padding: '0.65rem 0.9rem', width: '105px' }}>Code</th>
                                         <th style={{ padding: '0.65rem 0.9rem' }}>Subject Name</th>
@@ -2620,12 +2620,12 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
                                                 onClick={() => setExpandedSubjectCode(isExpanded ? null : `${s.semesterNumber}-${sub.code}`)}
                                                 style={{
                                                   borderBottom: '1px solid #F1EFEA',
-                                                  backgroundColor: isFail ? '#FFFBFB' : (isExpanded ? '#FAF7F2' : '#ffffff'),
+                                                  backgroundColor: isFail ? '#FFFBFB' : (isExpanded ? '#FFFFFF' : '#ffffff'),
                                                   cursor: 'pointer'
                                                 }}
                                               >
                                                 <td style={{ padding: '0.65rem 0.9rem', color: '#78716C', fontWeight: 600 }}>{sIdx + 1}</td>
-                                                <td style={{ padding: '0.65rem 0.9rem', fontWeight: 800, color: '#781416' }}>{sub.code}</td>
+                                                <td style={{ padding: '0.65rem 0.9rem', fontWeight: 800, color: '#111111' }}>{sub.code}</td>
                                                 <td style={{ padding: '0.65rem 0.9rem', fontWeight: 600, color: '#1C1E21' }}>
                                                   {sub.name}
                                                   <span style={{ fontSize: '0.68rem', color: '#78716C', marginLeft: '0.4rem' }}>
@@ -2681,7 +2681,7 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
                                               </tr>
                                               {isExpanded && (
                                                 <tr style={{ backgroundColor: 'transparent' }}>
-                                                  <td colSpan={hasInternalExternal ? 12 : 9} style={{ padding: '0.75rem 1.25rem', borderBottom: '1.5px solid #E8E2D5' }}>
+                                                  <td colSpan={hasInternalExternal ? 12 : 9} style={{ padding: '0.75rem 1.25rem', borderBottom: '1.5px solid #E4E4E7' }}>
                                                     <div style={{ display: 'flex', gap: '1.5rem', flexWrap: 'wrap', fontSize: '0.76rem', color: '#44403C' }}>
                                                       <div><strong>Course Code:</strong> {sub.code}</div>
                                                       <div><strong>Full Course Name:</strong> {sub.name}</div>
@@ -2724,7 +2724,7 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
             <div style={{
               backgroundColor: '#ffffff',
               borderRadius: '20px',
-              border: '1.5px solid #E8E2D5',
+              border: '1.5px solid #E4E4E7',
               padding: '1.6rem 1.8rem',
               boxShadow: '0 4px 20px rgba(35, 30, 25, 0.04)',
               marginBottom: '2rem'
@@ -2732,7 +2732,7 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
               {/* Header */}
               <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '1.25rem', flexWrap: 'wrap', gap: '0.75rem' }}>
                 <div style={{ display: 'flex', alignItems: 'center', gap: '0.65rem' }}>
-                  <div style={{ width: '34px', height: '34px', borderRadius: '10px', backgroundColor: '#FDF6E8', color: '#781416', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+                  <div style={{ width: '34px', height: '34px', borderRadius: '10px', backgroundColor: '#F4F4F5', color: '#111111', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
                     <BarChart3 size={19} />
                   </div>
                   <div>
@@ -2746,7 +2746,7 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
                 </div>
 
                 <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
-                  <span style={{ fontSize: '0.72rem', fontWeight: 800, color: '#781416', backgroundColor: '#FDF6E8', padding: '0.2rem 0.6rem', borderRadius: '9999px', border: '1px solid #F5E8CE' }}>
+                  <span style={{ fontSize: '0.72rem', fontWeight: 800, color: '#111111', backgroundColor: '#F4F4F5', padding: '0.2rem 0.6rem', borderRadius: '9999px', border: '1px solid #F5E8CE' }}>
                     Verified Source Data Only
                   </span>
                 </div>
@@ -2779,9 +2779,9 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
                       key={tab.id}
                       onClick={() => setActiveAnalyticsTab(tab.id)}
                       style={{
-                        backgroundColor: isActive ? '#781416' : '#FAF7F2',
+                        backgroundColor: isActive ? '#111111' : '#FFFFFF',
                         color: isActive ? '#ffffff' : '#57534E',
-                        border: `1.5px solid ${isActive ? '#781416' : '#E8E2D5'}`,
+                        border: `1.5px solid ${isActive ? '#111111' : '#E4E4E7'}`,
                         borderRadius: '10px',
                         padding: '0.45rem 0.85rem',
                         fontSize: '0.76rem',
@@ -2826,8 +2826,8 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
 
                             <div style={{ display: 'flex', alignItems: 'center', gap: '1.25rem', fontSize: '0.78rem', fontWeight: 700 }}>
                               <div style={{ display: 'flex', alignItems: 'center', gap: '0.4rem' }}>
-                                <span style={{ width: '14px', height: '3.5px', backgroundColor: '#781416', borderRadius: '2px' }} />
-                                <span style={{ color: '#781416' }}>{hasSgpa ? 'Official / Calc SGPA' : 'Term Score (%)'}</span>
+                                <span style={{ width: '14px', height: '3.5px', backgroundColor: '#111111', borderRadius: '2px' }} />
+                                <span style={{ color: '#111111' }}>{hasSgpa ? 'Official / Calc SGPA' : 'Term Score (%)'}</span>
                               </div>
                               <div style={{ display: 'flex', alignItems: 'center', gap: '0.4rem' }}>
                                 <span style={{ width: '14px', height: '3.5px', backgroundColor: '#C88D2D', borderRadius: '2px' }} />
@@ -2842,7 +2842,7 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
                                 const y = 180 - (val / yMax) * 150;
                                 return (
                                   <g key={val}>
-                                    <line x1="45" y1={y} x2="520" y2={y} stroke="#E8E2D5" strokeWidth="1" strokeDasharray="3 3" />
+                                    <line x1="45" y1={y} x2="520" y2={y} stroke="#E4E4E7" strokeWidth="1" strokeDasharray="3 3" />
                                     <text x="35" y={y + 3} textAnchor="end" fontSize="10" fontWeight="600" fill="#78716C">{val}{hasSgpa ? '' : '%'}</text>
                                   </g>
                                 );
@@ -2872,7 +2872,7 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
 
                                 return (
                                   <>
-                                    <polyline points={line1Points} fill="none" stroke="#781416" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />
+                                    <polyline points={line1Points} fill="none" stroke="#111111" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />
                                     <polyline points={line2Points} fill="none" stroke="#C88D2D" strokeWidth="2.75" strokeDasharray="5 5" strokeLinecap="round" strokeLinejoin="round" />
 
                                     {list.map((s, idx) => {
@@ -2887,7 +2887,7 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
                                         <g key={`prog-pt-${semNum}-${idx}`}>
                                           <text x={x} y="198" textAnchor="middle" fontSize="11" fontWeight="700" fill="#44403C">Sem {semNum}</text>
                                           {v1 !== null && (
-                                            <circle cx={x} cy={y1} r="6" fill="#781416" stroke="#ffffff" strokeWidth="2" style={{ cursor: 'pointer' }}
+                                            <circle cx={x} cy={y1} r="6" fill="#111111" stroke="#ffffff" strokeWidth="2" style={{ cursor: 'pointer' }}
                                               onMouseEnter={() => setHoveredPoint({ x, y: y1, text: `Sem ${semNum} SGPA: ${v1?.toFixed(2) || v1}` })}
                                               onMouseLeave={() => setHoveredPoint(null)}
                                             />
@@ -2952,13 +2952,13 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
 
                         return (
                           <div key={idx} style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '0.35rem' }}>
-                            <span style={{ fontSize: '0.74rem', fontWeight: 800, color: '#781416' }}>
+                            <span style={{ fontSize: '0.74rem', fontWeight: 800, color: '#111111' }}>
                               {obt !== null ? `${obt}/${maxM}` : '—'}
                             </span>
                             <div style={{
                               width: '42px',
                               height: `${barHeight * 1.4}px`,
-                              backgroundColor: '#781416',
+                              backgroundColor: '#111111',
                               borderRadius: '8px 8px 0 0',
                               transition: 'height 0.3s ease',
                               display: 'flex',
@@ -3017,9 +3017,9 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
                             const extPct = sub.externalMarks !== null ? Math.min(100, Math.round((sub.externalMarks / 70) * 100)) : null;
 
                             return (
-                              <div key={sIdx} style={{ backgroundColor: 'transparent', borderRadius: '10px', padding: '0.75rem 1rem', border: '1px solid #E8E2D5' }}>
+                              <div key={sIdx} style={{ backgroundColor: 'transparent', borderRadius: '10px', padding: '0.75rem 1rem', border: '1px solid #E4E4E7' }}>
                                 <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '0.4rem' }}>
-                                  <strong style={{ color: '#781416', fontSize: '0.82rem' }}>{sub.code}</strong>
+                                  <strong style={{ color: '#111111', fontSize: '0.82rem' }}>{sub.code}</strong>
                                   <span style={{ fontSize: '0.74rem', color: '#1C1E21', fontWeight: 600 }}>{sub.name}</span>
                                 </div>
                                 <div style={{ display: 'flex', gap: '1rem', fontSize: '0.74rem' }}>
@@ -3029,7 +3029,7 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
                                   </div>
                                   <div>
                                     <span style={{ color: '#78716C' }}>External: </span>
-                                    <strong style={{ color: '#781416' }}>{sub.externalMarks ?? '—'}/70</strong>
+                                    <strong style={{ color: '#111111' }}>{sub.externalMarks ?? '—'}/70</strong>
                                   </div>
                                   <div>
                                     <span style={{ color: '#78716C' }}>Total: </span>
@@ -3060,7 +3060,7 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
                       const brackets = [
                         { label: '90% - 100% (Outstanding)', min: 90, max: 100, color: '#047857', bg: '#ECFDF5', count: 0 },
                         { label: '80% - 89% (Excellent)', min: 80, max: 89, color: '#059669', bg: '#F0FDF4', count: 0 },
-                        { label: '70% - 79% (Very Good)', min: 70, max: 79, color: '#C88D2D', bg: '#FDF6E8', count: 0 },
+                        { label: '70% - 79% (Very Good)', min: 70, max: 79, color: '#C88D2D', bg: '#F4F4F5', count: 0 },
                         { label: '60% - 69% (Good)', min: 60, max: 69, color: '#D97706', bg: '#FFFBEB', count: 0 },
                         { label: '50% - 59% (Above Average)', min: 50, max: 59, color: '#EA580C', bg: '#FFF7ED', count: 0 },
                         { label: '< 50% (Backlog / Needs Focus)', min: 0, max: 49, color: '#DC2626', bg: '#FEF2F2', count: 0 }
@@ -3227,10 +3227,10 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
                           const isCleared = isObj ? b.isCleared : false;
 
                           return (
-                            <div key={bIdx} style={{ backgroundColor: 'transparent', borderRadius: '12px', border: '1.5px solid #E8E2D5', padding: '1rem' }}>
+                            <div key={bIdx} style={{ backgroundColor: 'transparent', borderRadius: '12px', border: '1.5px solid #E4E4E7', padding: '1rem' }}>
                               <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.5rem' }}>
                                 <div>
-                                  <strong style={{ color: '#781416', fontSize: '0.9rem', marginRight: '0.5rem' }}>{code}</strong>
+                                  <strong style={{ color: '#111111', fontSize: '0.9rem', marginRight: '0.5rem' }}>{code}</strong>
                                   <span style={{ color: '#1C1E21', fontWeight: 600 }}>{name}</span>
                                 </div>
                                 <span style={{
@@ -3282,30 +3282,30 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
                       const completionPct = Math.min(100, Math.round((earned / target) * 10000) / 100);
 
                       return (
-                        <div style={{ backgroundColor: 'transparent', borderRadius: '14px', border: '1.5px solid #E8E2D5', padding: '1.5rem' }}>
+                        <div style={{ backgroundColor: 'transparent', borderRadius: '14px', border: '1.5px solid #E4E4E7', padding: '1.5rem' }}>
                           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.85rem' }}>
                             <span style={{ fontSize: '0.88rem', fontWeight: 800, color: '#1C1E21' }}>
                               Overall Degree Credit Progress
                             </span>
-                            <span style={{ fontSize: '1.1rem', fontWeight: 800, color: '#781416' }}>
+                            <span style={{ fontSize: '1.1rem', fontWeight: 800, color: '#111111' }}>
                               {completionPct}% Complete
                             </span>
                           </div>
 
-                          <div style={{ width: '100%', height: '18px', backgroundColor: '#E8E2D5', borderRadius: '9999px', overflow: 'hidden', marginBottom: '1.25rem' }}>
-                            <div style={{ width: `${completionPct}%`, height: '100%', backgroundColor: '#781416', borderRadius: '9999px', transition: 'width 0.4s ease' }} />
+                          <div style={{ width: '100%', height: '18px', backgroundColor: '#E4E4E7', borderRadius: '9999px', overflow: 'hidden', marginBottom: '1.25rem' }}>
+                            <div style={{ width: `${completionPct}%`, height: '100%', backgroundColor: '#111111', borderRadius: '9999px', transition: 'width 0.4s ease' }} />
                           </div>
 
                           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(180px, 1fr))', gap: '1rem' }}>
-                            <div style={{ backgroundColor: '#ffffff', borderRadius: '10px', padding: '0.85rem', border: '1px solid #E8E2D5' }}>
+                            <div style={{ backgroundColor: '#ffffff', borderRadius: '10px', padding: '0.85rem', border: '1px solid #E4E4E7' }}>
                               <div style={{ fontSize: '0.72rem', color: '#78716C', fontWeight: 700 }}>EARNED CREDITS</div>
                               <div style={{ fontSize: '1.4rem', fontWeight: 800, color: '#047857' }}>{earned}</div>
                             </div>
-                            <div style={{ backgroundColor: '#ffffff', borderRadius: '10px', padding: '0.85rem', border: '1px solid #E8E2D5' }}>
+                            <div style={{ backgroundColor: '#ffffff', borderRadius: '10px', padding: '0.85rem', border: '1px solid #E4E4E7' }}>
                               <div style={{ fontSize: '0.72rem', color: '#78716C', fontWeight: 700 }}>REMAINING CREDITS</div>
                               <div style={{ fontSize: '1.4rem', fontWeight: 800, color: '#C88D2D' }}>{remaining}</div>
                             </div>
-                            <div style={{ backgroundColor: '#ffffff', borderRadius: '10px', padding: '0.85rem', border: '1px solid #E8E2D5' }}>
+                            <div style={{ backgroundColor: '#ffffff', borderRadius: '10px', padding: '0.85rem', border: '1px solid #E4E4E7' }}>
                               <div style={{ fontSize: '0.72rem', color: '#78716C', fontWeight: 700 }}>DEGREE TARGET</div>
                               <div style={{ fontSize: '1.4rem', fontWeight: 800, color: '#1C1E21' }}>160 Cr</div>
                             </div>
@@ -3339,11 +3339,11 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
 
                       return (
                         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: '1.25rem' }}>
-                          <div style={{ backgroundColor: 'transparent', borderRadius: '14px', border: '1.5px solid #E8E2D5', padding: '1.25rem' }}>
-                            <div style={{ fontSize: '0.74rem', fontWeight: 800, color: '#781416', textTransform: 'uppercase', marginBottom: '0.35rem' }}>
+                          <div style={{ backgroundColor: 'transparent', borderRadius: '14px', border: '1.5px solid #E4E4E7', padding: '1.25rem' }}>
+                            <div style={{ fontSize: '0.74rem', fontWeight: 800, color: '#111111', textTransform: 'uppercase', marginBottom: '0.35rem' }}>
                               Theory Courses ({theorySubs.length})
                             </div>
-                            <div style={{ fontSize: '2rem', fontWeight: 800, color: '#781416', marginBottom: '0.35rem' }}>
+                            <div style={{ fontSize: '2rem', fontWeight: 800, color: '#111111', marginBottom: '0.35rem' }}>
                               {avgTheoryGp} <span style={{ fontSize: '0.9rem', color: '#78716C' }}>Avg GP</span>
                             </div>
                             <div style={{ fontSize: '0.76rem', color: '#57534E' }}>
@@ -3351,7 +3351,7 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
                             </div>
                           </div>
 
-                          <div style={{ backgroundColor: 'transparent', borderRadius: '14px', border: '1.5px solid #E8E2D5', padding: '1.25rem' }}>
+                          <div style={{ backgroundColor: 'transparent', borderRadius: '14px', border: '1.5px solid #E4E4E7', padding: '1.25rem' }}>
                             <div style={{ fontSize: '0.74rem', fontWeight: 800, color: '#047857', textTransform: 'uppercase', marginBottom: '0.35rem' }}>
                               Practical Labs ({pracSubs.length})
                             </div>
@@ -3374,13 +3374,13 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
             <div style={{
               backgroundColor: '#ffffff',
               borderRadius: '20px',
-              border: '1.5px solid #E8E2D5',
+              border: '1.5px solid #E4E4E7',
               padding: '1.6rem 1.8rem',
               boxShadow: '0 4px 20px rgba(35, 30, 25, 0.04)',
               marginBottom: '2rem'
             }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '0.6rem', marginBottom: '1.25rem' }}>
-                <div style={{ width: '32px', height: '32px', borderRadius: '10px', backgroundColor: '#FDF6E8', color: '#781416', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+                <div style={{ width: '32px', height: '32px', borderRadius: '10px', backgroundColor: '#F4F4F5', color: '#111111', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
                   <Award size={18} />
                 </div>
                 <h3 style={{ fontSize: '1.2rem', fontWeight: 800, color: '#1C1E21', margin: 0 }}>
@@ -3394,11 +3394,11 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
                 gap: '1.25rem'
               }}>
                 {/* Performance Trend */}
-                <div style={{ backgroundColor: 'transparent', borderRadius: '14px', border: '1.5px solid #E8E2D5', padding: '1.1rem 1.25rem' }}>
+                <div style={{ backgroundColor: 'transparent', borderRadius: '14px', border: '1.5px solid #E4E4E7', padding: '1.1rem 1.25rem' }}>
                   <div style={{ fontSize: '0.76rem', fontWeight: 800, color: '#78716C', textTransform: 'uppercase', marginBottom: '0.35rem' }}>
                     Performance Trend
                   </div>
-                  <div style={{ fontSize: '1.15rem', fontWeight: 800, color: '#781416', marginBottom: '0.35rem' }}>
+                  <div style={{ fontSize: '1.15rem', fontWeight: 800, color: '#111111', marginBottom: '0.35rem' }}>
                     {analysisData.insights?.trend}
                   </div>
                   <div style={{ fontSize: '0.78rem', color: '#57534E', lineHeight: 1.4 }}>
@@ -3407,7 +3407,7 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
                 </div>
 
                 {/* Highest & Lowest SGPA */}
-                <div style={{ backgroundColor: 'transparent', borderRadius: '14px', border: '1.5px solid #E8E2D5', padding: '1.1rem 1.25rem' }}>
+                <div style={{ backgroundColor: 'transparent', borderRadius: '14px', border: '1.5px solid #E4E4E7', padding: '1.1rem 1.25rem' }}>
                   <div style={{ fontSize: '0.76rem', fontWeight: 800, color: '#78716C', textTransform: 'uppercase', marginBottom: '0.35rem' }}>
                     Peak Performance
                   </div>
@@ -3418,13 +3418,13 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
                   ) : null}
                   {analysisData.insights?.lowestSgpa ? (
                     <div style={{ fontSize: '0.85rem', color: '#1C1E21', fontWeight: 700 }}>
-                      Lowest SGPA: <strong style={{ color: '#781416' }}>{analysisData.insights.lowestSgpa.val?.toFixed(2)}</strong> in Semester {analysisData.insights.lowestSgpa.sem}
+                      Lowest SGPA: <strong style={{ color: '#111111' }}>{analysisData.insights.lowestSgpa.val?.toFixed(2)}</strong> in Semester {analysisData.insights.lowestSgpa.sem}
                     </div>
                   ) : null}
                 </div>
 
                 {/* Backlog Status */}
-                <div style={{ backgroundColor: 'transparent', borderRadius: '14px', border: '1.5px solid #E8E2D5', padding: '1.1rem 1.25rem' }}>
+                <div style={{ backgroundColor: 'transparent', borderRadius: '14px', border: '1.5px solid #E4E4E7', padding: '1.1rem 1.25rem' }}>
                   <div style={{ fontSize: '0.76rem', fontWeight: 800, color: '#78716C', textTransform: 'uppercase', marginBottom: '0.35rem' }}>
                     Backlog / Improvement
                   </div>
@@ -3481,7 +3481,7 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
             <div style={{
               backgroundColor: '#ffffff',
               borderRadius: '20px',
-              border: '1.5px solid #E8E2D5',
+              border: '1.5px solid #E4E4E7',
               padding: '1.4rem 1.6rem',
               boxShadow: '0 4px 18px rgba(35, 30, 25, 0.04)'
             }}>
@@ -3495,13 +3495,13 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
                 }}
               >
                 <div style={{ display: 'flex', alignItems: 'center', gap: '0.65rem' }}>
-                  <Layers size={18} color="#781416" />
+                  <Layers size={18} color="#111111" />
                   <h3 style={{ fontSize: '1.08rem', fontWeight: 800, color: '#1C1E21', margin: 0 }}>
                     View Extracted Result Data Table
                   </h3>
                 </div>
 
-                <div style={{ display: 'flex', alignItems: 'center', gap: '0.45rem', fontSize: '0.82rem', fontWeight: 700, color: '#781416' }}>
+                <div style={{ display: 'flex', alignItems: 'center', gap: '0.45rem', fontSize: '0.82rem', fontWeight: 700, color: '#111111' }}>
                   <span>{isDataTableExpanded ? 'Collapse Table' : 'Expand All Semesters'}</span>
                   {isDataTableExpanded ? <ChevronUp size={16} /> : <ChevronDown size={16} />}
                 </div>
@@ -3510,9 +3510,9 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
               {isDataTableExpanded && (
                 <div style={{ marginTop: '1.5rem', display: 'flex', flexDirection: 'column', gap: '1.5rem' }}>
                   {analysisData.semesters?.map(s => (
-                    <div key={s.sem} style={{ border: '1px solid #E8E2D5', borderRadius: '12px', overflow: 'hidden' }}>
+                    <div key={s.sem} style={{ border: '1px solid #E4E4E7', borderRadius: '12px', overflow: 'hidden' }}>
                       <div style={{ backgroundColor: 'transparent', padding: '0.75rem 1rem', display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '0.5rem' }}>
-                        <span style={{ fontWeight: 800, color: '#781416', fontSize: '0.9rem' }}>
+                        <span style={{ fontWeight: 800, color: '#111111', fontSize: '0.9rem' }}>
                           Semester {s.sem}
                         </span>
                         <span style={{ fontSize: '0.78rem', color: '#57534E', fontWeight: 600 }}>
@@ -3523,7 +3523,7 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
                       <div style={{ overflowX: 'auto' }}>
                         <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.8rem' }}>
                           <thead>
-                            <tr style={{ backgroundColor: '#ffffff', borderBottom: '1px solid #E8E2D5', color: '#78716C', textAlign: 'left' }}>
+                            <tr style={{ backgroundColor: '#ffffff', borderBottom: '1px solid #E4E4E7', color: '#78716C', textAlign: 'left' }}>
                               <th style={{ padding: '0.6rem 0.9rem' }}>Subject Code</th>
                               <th style={{ padding: '0.6rem 0.9rem' }}>Subject Name</th>
                               <th style={{ padding: '0.6rem 0.9rem' }}>Marks</th>
@@ -3536,7 +3536,7 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
                           <tbody>
                             {s.subjects?.map((sub, i) => (
                               <tr key={i} style={{ borderBottom: '1px solid #F1EFEA' }}>
-                                <td style={{ padding: '0.6rem 0.9rem', fontWeight: 800, color: '#781416' }}>{sub.code}</td>
+                                <td style={{ padding: '0.6rem 0.9rem', fontWeight: 800, color: '#111111' }}>{sub.code}</td>
                                 <td style={{ padding: '0.6rem 0.9rem', color: '#1C1E21', fontWeight: 600 }}>{sub.name}</td>
                                 <td style={{ padding: '0.6rem 0.9rem', color: '#047857', fontWeight: 700 }}>
                                   {formatMarksDisplay(sub.marks, sub.maxMarks)}
@@ -3594,11 +3594,11 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
               height: '46px',
               minWidth: '46px',
               borderRadius: '13px',
-              backgroundColor: '#781416',
+              backgroundColor: '#111111',
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'center',
-              boxShadow: '0 4px 14px rgba(120, 20, 22, 0.28)'
+              boxShadow: '0 4px 14px rgba(17, 17, 17, 0.28)'
             }}
           >
             <GraduationCap size={26} color="#FFFFFF" strokeWidth={2.2} />
@@ -3616,11 +3616,11 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
         {/* 3. Official AKTU Portal Card */}
         <div
           style={{
-            background: 'linear-gradient(135deg, #781416 0%, #5B0F11 100%)',
+            background: 'linear-gradient(135deg, #111111 0%, #09090B 100%)',
             borderRadius: '16px',
             padding: '1.25rem 1.15rem',
             color: '#FFFFFF',
-            boxShadow: '0 8px 24px rgba(120, 20, 22, 0.22)',
+            boxShadow: '0 8px 24px rgba(17, 17, 17, 0.22)',
             marginBottom: '1.35rem',
             position: 'relative',
             overflow: 'hidden'
@@ -3722,7 +3722,7 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
                     alignItems: 'center',
                     justifyContent: 'center',
                     gap: '0.5rem',
-                    backgroundColor: '#781416',
+                    backgroundColor: '#111111',
                     color: '#FFFFFF',
                     border: 'none',
                     borderRadius: '10px',
@@ -3730,7 +3730,7 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
                     fontSize: '0.88rem',
                     fontWeight: 700,
                     cursor: isDownloading ? 'not-allowed' : 'pointer',
-                    boxShadow: '0 4px 12px rgba(120, 20, 22, 0.22)'
+                    boxShadow: '0 4px 12px rgba(17, 17, 17, 0.22)'
                   }}
                 >
                   <Download size={16} />
@@ -3772,7 +3772,7 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
                   boxShadow: '0 2px 8px rgba(0,0,0,0.02)'
                 }}
               >
-                <div style={{ fontSize: '0.72rem', fontWeight: 800, color: '#781416', letterSpacing: '0.04em', textTransform: 'uppercase', marginBottom: '0.35rem' }}>
+                <div style={{ fontSize: '0.72rem', fontWeight: 800, color: '#111111', letterSpacing: '0.04em', textTransform: 'uppercase', marginBottom: '0.35rem' }}>
                   STUDENT IDENTITY
                 </div>
                 <div style={{ fontSize: '1.1rem', fontWeight: 800, color: '#161E38', marginBottom: '0.65rem' }}>
@@ -3808,7 +3808,7 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
                 <div style={{ fontSize: '0.7rem', fontWeight: 700, color: '#64748B', textTransform: 'uppercase', marginBottom: '0.25rem' }}>
                   Cumulative CGPA
                 </div>
-                <div style={{ fontSize: '1.7rem', fontWeight: 900, color: '#781416', lineHeight: 1.1 }}>
+                <div style={{ fontSize: '1.7rem', fontWeight: 900, color: '#111111', lineHeight: 1.1 }}>
                   {analysisData.summary?.displayCGPA ?? '—'}
                 </div>
                 <div style={{ fontSize: '0.66rem', color: '#16A34A', fontWeight: 700, marginTop: '0.3rem' }}>
@@ -3895,7 +3895,7 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
                   style={{
                     background: 'none',
                     border: 'none',
-                    color: '#781416',
+                    color: '#111111',
                     fontSize: '0.74rem',
                     fontWeight: 700,
                     cursor: 'pointer'
@@ -3929,7 +3929,7 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
                           alignItems: 'center',
                           justifyContent: 'space-between',
                           cursor: 'pointer',
-                          backgroundColor: isExp ? '#FDFBF7' : '#FFFFFF'
+                          backgroundColor: isExp ? '#FFFFFF' : '#FFFFFF'
                         }}
                       >
                         <div>
@@ -3946,7 +3946,7 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
                             style={{
                               fontSize: '0.84rem',
                               fontWeight: 800,
-                              color: '#781416',
+                              color: '#111111',
                               backgroundColor: '#FEE2E2',
                               padding: '0.2rem 0.55rem',
                               borderRadius: '8px'
@@ -3978,7 +3978,7 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
                               >
                                 <div style={{ minWidth: 0, flex: 1 }}>
                                   <div style={{ display: 'flex', alignItems: 'center', gap: '0.4rem' }}>
-                                    <span style={{ fontSize: '0.76rem', fontWeight: 800, color: '#781416' }}>{sub.code}</span>
+                                    <span style={{ fontSize: '0.76rem', fontWeight: 800, color: '#111111' }}>{sub.code}</span>
                                     {sub.credits !== null && sub.credits !== undefined && (
                                       <span style={{ fontSize: '0.66rem', color: '#64748B', backgroundColor: '#E2E8F0', padding: '0.1rem 0.35rem', borderRadius: '4px' }}>
                                         {sub.credits} cr
@@ -4026,7 +4026,7 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'center',
-                  color: '#781416',
+                  color: '#111111',
                   marginTop: '0.1rem'
                 }}
               >
@@ -4060,7 +4060,7 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
                   height: '54px',
                   borderRadius: '14px',
                   backgroundColor: '#FEE2E2',
-                  color: '#781416',
+                  color: '#111111',
                   display: 'inline-flex',
                   alignItems: 'center',
                   justifyContent: 'center',
@@ -4098,7 +4098,7 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
                   alignItems: 'center',
                   justifyContent: 'center',
                   gap: '0.55rem',
-                  backgroundColor: '#781416',
+                  backgroundColor: '#111111',
                   color: '#FFFFFF',
                   border: 'none',
                   borderRadius: '11px',
@@ -4107,7 +4107,7 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
                   fontWeight: 700,
                   cursor: isAnalyzing ? 'not-allowed' : 'pointer',
                   opacity: isAnalyzing ? 0.75 : 1,
-                  boxShadow: '0 4px 14px rgba(120, 20, 22, 0.28)'
+                  boxShadow: '0 4px 14px rgba(17, 17, 17, 0.28)'
                 }}
               >
                 <FileText size={17} strokeWidth={2.2} />
@@ -4156,7 +4156,7 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
                   }}
                 >
                   <div style={{ display: 'flex', alignItems: 'center', gap: '0.55rem', overflow: 'hidden' }}>
-                    <FileText size={18} color="#781416" style={{ flexShrink: 0 }} />
+                    <FileText size={18} color="#111111" style={{ flexShrink: 0 }} />
                     <div style={{ overflow: 'hidden' }}>
                       <div style={{ fontSize: '0.82rem', fontWeight: 700, color: '#161E38', whiteSpace: 'nowrap', textOverflow: 'ellipsis', overflow: 'hidden' }}>
                         {selectedFile.name}
@@ -4198,7 +4198,7 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
                     <div
                       style={{
                         height: '100%',
-                        backgroundColor: '#781416',
+                        backgroundColor: '#111111',
                         width: `${((currentStepIdx + 1) / PIPELINE_STEPS.length) * 100}%`,
                         transition: 'width 0.4s ease'
                       }}
@@ -4368,7 +4368,7 @@ export default function ResultCgpaPage({ onNavigate, onOpenAuth }) {
                     width: '34px',
                     height: '34px',
                     borderRadius: '9px',
-                    backgroundColor: '#FFE4E6',
+                    backgroundColor: '#F4F4F5',
                     display: 'flex',
                     alignItems: 'center',
                     justifyContent: 'center',

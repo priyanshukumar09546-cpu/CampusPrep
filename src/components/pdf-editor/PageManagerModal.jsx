@@ -162,7 +162,7 @@ export default function PageManagerModal({
         style={{
           backgroundColor: '#FFFFFF',
           borderRadius: '20px',
-          border: '1.5px solid #E8E2D5',
+          border: '1.5px solid #E4E4E7',
           width: '100%',
           maxWidth: '860px',
           maxHeight: '90vh',
@@ -179,12 +179,12 @@ export default function PageManagerModal({
             alignItems: 'center',
             justifyContent: 'space-between',
             padding: '14px 20px',
-            borderBottom: '1px solid #E8E2D5',
-            backgroundColor: '#FCFAF6',
+            borderBottom: '1px solid #E4E4E7',
+            backgroundColor: '#FFFFFF',
           }}
         >
           <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-            <Layers size={18} color="#861820" />
+            <Layers size={18} color="#111111" />
             <h3 style={{ margin: 0, fontSize: '1.05rem', fontWeight: 800, color: '#1F2421' }}>
               Page Management, Merge & Split
             </h3>
@@ -196,7 +196,7 @@ export default function PageManagerModal({
               width: '32px',
               height: '32px',
               borderRadius: '10px',
-              border: '1px solid #E8E2D5',
+              border: '1px solid #E4E4E7',
               backgroundColor: '#FFFFFF',
               cursor: 'pointer',
               display: 'flex',
@@ -209,7 +209,7 @@ export default function PageManagerModal({
         </div>
 
         {/* Sub-Tabs */}
-        <div style={{ display: 'flex', gap: '8px', padding: '12px 20px', borderBottom: '1px solid #E8E2D5' }}>
+        <div style={{ display: 'flex', gap: '8px', padding: '12px 20px', borderBottom: '1px solid #E4E4E7' }}>
           {[
             { id: 'organize', label: `Organize Pages (${pages.length})`, icon: Layers },
             { id: 'merge', label: 'Merge Multiple PDFs', icon: FilePlus2 },
@@ -228,8 +228,8 @@ export default function PageManagerModal({
                   gap: '6px',
                   padding: '8px 14px',
                   borderRadius: '10px',
-                  border: active ? '1.5px solid #861820' : '1px solid #E8E2D5',
-                  backgroundColor: active ? '#861820' : '#FAF7F2',
+                  border: active ? '1.5px solid #111111' : '1px solid #E4E4E7',
+                  backgroundColor: active ? '#111111' : '#FFFFFF',
                   color: active ? '#FFFFFF' : '#44403C',
                   fontSize: '0.8rem',
                   fontWeight: 700,
@@ -302,10 +302,10 @@ export default function PageManagerModal({
                       setDragIdx(null);
                     }}
                     style={{
-                      border: '1.5px solid #E8E2D5',
+                      border: '1.5px solid #E4E4E7',
                       borderRadius: '14px',
                       padding: '12px',
-                      backgroundColor: '#FAF7F2',
+                      backgroundColor: '#FFFFFF',
                       cursor: 'grab',
                       display: 'flex',
                       flexDirection: 'column',
@@ -314,7 +314,7 @@ export default function PageManagerModal({
                     }}
                   >
                     <div>
-                      <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.78rem', fontWeight: 800, color: '#861820' }}>
+                      <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.78rem', fontWeight: 800, color: '#111111' }}>
                         <span>Page {idx + 1}</span>
                         <span>{(pg.originalRotation + pg.extraRotation) % 360}°</span>
                       </div>
@@ -324,7 +324,7 @@ export default function PageManagerModal({
                           height: '74px',
                           borderRadius: '8px',
                           backgroundColor: '#FFFFFF',
-                          border: '1px solid #E8E2D5',
+                          border: '1px solid #E4E4E7',
                           display: 'flex',
                           flexDirection: 'column',
                           alignItems: 'center',
@@ -334,7 +334,7 @@ export default function PageManagerModal({
                           fontWeight: 700,
                         }}
                       >
-                        <FileText size={20} color="#861820" />
+                        <FileText size={20} color="#111111" />
                         <span>{pg.isBlank ? 'Blank Page' : `Source #${pg.sourcePageIndex + 1}`}</span>
                       </div>
                     </div>
@@ -405,11 +405,11 @@ export default function PageManagerModal({
                 <div
                   onClick={() => mergeInputRef.current?.click()}
                   style={{
-                    border: '2px dashed #D5CEBF',
+                    border: '2px dashed #D4D4D8',
                     borderRadius: '14px',
                     padding: '32px',
                     textAlign: 'center',
-                    backgroundColor: '#FAF7F2',
+                    backgroundColor: '#FFFFFF',
                     cursor: 'pointer',
                     color: '#64748B',
                     fontSize: '0.84rem',
@@ -429,8 +429,8 @@ export default function PageManagerModal({
                         justifyContent: 'space-between',
                         padding: '10px 12px',
                         borderRadius: '10px',
-                        border: '1px solid #E8E2D5',
-                        backgroundColor: '#FAF7F2',
+                        border: '1px solid #E4E4E7',
+                        backgroundColor: '#FFFFFF',
                       }}
                     >
                       <div style={{ fontSize: '0.82rem', fontWeight: 700, color: '#1F2421' }}>
@@ -520,9 +520,9 @@ export default function PageManagerModal({
                       flex: 1,
                       padding: '8px 10px',
                       borderRadius: '10px',
-                      border: splitMode === m.id ? '1.5px solid #861820' : '1px solid #E8E2D5',
-                      backgroundColor: splitMode === m.id ? '#FDF2F2' : '#FAF7F2',
-                      color: splitMode === m.id ? '#861820' : '#44403C',
+                      border: splitMode === m.id ? '1.5px solid #111111' : '1px solid #E4E4E7',
+                      backgroundColor: splitMode === m.id ? '#F4F4F5' : '#FFFFFF',
+                      color: splitMode === m.id ? '#111111' : '#44403C',
                       fontSize: '0.78rem',
                       fontWeight: 700,
                       cursor: 'pointer',
@@ -547,7 +547,7 @@ export default function PageManagerModal({
                       width: '100%',
                       padding: '9px 12px',
                       borderRadius: '10px',
-                      border: '1.5px solid #D5CEBF',
+                      border: '1.5px solid #D4D4D8',
                       fontSize: '0.85rem',
                       fontWeight: 600,
                     }}
@@ -570,7 +570,7 @@ export default function PageManagerModal({
                       width: '140px',
                       padding: '9px 12px',
                       borderRadius: '10px',
-                      border: '1.5px solid #D5CEBF',
+                      border: '1.5px solid #D4D4D8',
                       fontSize: '0.85rem',
                       fontWeight: 600,
                     }}
@@ -621,7 +621,7 @@ const primaryBtn = {
   padding: '8px 14px',
   borderRadius: '10px',
   border: 'none',
-  backgroundColor: '#861820',
+  backgroundColor: '#111111',
   color: '#FFFFFF',
   fontSize: '0.8rem',
   fontWeight: 800,
@@ -634,8 +634,8 @@ const secondaryBtn = {
   gap: '6px',
   padding: '8px 14px',
   borderRadius: '10px',
-  border: '1.5px solid #D5CEBF',
-  backgroundColor: '#FAF7F2',
+  border: '1.5px solid #D4D4D8',
+  backgroundColor: '#FFFFFF',
   color: '#1F2421',
   fontSize: '0.8rem',
   fontWeight: 800,
@@ -645,7 +645,7 @@ const secondaryBtn = {
 const gridActionBtn = {
   height: '28px',
   borderRadius: '7px',
-  border: '1px solid #E8E2D5',
+  border: '1px solid #E4E4E7',
   backgroundColor: '#FFFFFF',
   color: '#44403C',
   display: 'inline-flex',

@@ -306,7 +306,7 @@ export default function InterviewProctorMonitor({
               onClick={handleReconnectCamera}
               disabled={isReconnecting}
               style={{
-                backgroundColor: '#781416',
+                backgroundColor: '#111111',
                 color: '#FFFFFF',
                 border: 'none',
                 borderRadius: '10px',
@@ -317,7 +317,7 @@ export default function InterviewProctorMonitor({
                 display: 'inline-flex',
                 alignItems: 'center',
                 gap: '0.5rem',
-                boxShadow: '0 4px 14px rgba(120, 20, 22, 0.3)',
+                boxShadow: '0 4px 14px rgba(17, 17, 17, 0.3)',
                 transition: 'all 0.15s ease',
                 opacity: isReconnecting ? 0.7 : 1
               }}
@@ -440,7 +440,7 @@ export default function InterviewProctorMonitor({
               onClick={handleReconnectMic}
               disabled={isReconnecting}
               style={{
-                backgroundColor: '#781416',
+                backgroundColor: '#111111',
                 color: '#FFFFFF',
                 border: 'none',
                 borderRadius: '10px',
@@ -451,7 +451,7 @@ export default function InterviewProctorMonitor({
                 display: 'inline-flex',
                 alignItems: 'center',
                 gap: '0.5rem',
-                boxShadow: '0 4px 14px rgba(120, 20, 22, 0.3)',
+                boxShadow: '0 4px 14px rgba(17, 17, 17, 0.3)',
                 transition: 'all 0.15s ease',
                 opacity: isReconnecting ? 0.7 : 1
               }}

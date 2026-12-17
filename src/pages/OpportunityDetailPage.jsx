@@ -98,13 +98,13 @@ export default function OpportunityDetailPage({ slug, onNavigate, onOpenAuth }) 
             borderRadius: '14px',
             backgroundColor: '#FFFFFF',
             padding: '4px',
-            border: '1.5px solid #E8E2D5',
+            border: '1.5px solid #E4E4E7',
             boxShadow: '0 4px 12px rgba(0,0,0,0.04)'
           }}
         />
       );
     }
-    const colors = ['#781416', '#0284C7', '#059669', '#7C3AED', '#D97706'];
+    const colors = ['#111111', '#0284C7', '#059669', '#7C3AED', '#D97706'];
     const bg = colors[name.charCodeAt(0) % colors.length];
     return (
       <div style={{
@@ -129,7 +129,7 @@ export default function OpportunityDetailPage({ slug, onNavigate, onOpenAuth }) 
   if (loading) {
     return (
       <div style={{
-        backgroundColor: '#FDFBF7',
+        backgroundColor: '#FFFFFF',
         minHeight: '80vh',
         display: 'flex',
         alignItems: 'center',
@@ -140,8 +140,8 @@ export default function OpportunityDetailPage({ slug, onNavigate, onOpenAuth }) 
           <div style={{
             width: '40px',
             height: '40px',
-            border: '3px solid #E8E2D5',
-            borderTopColor: '#781416',
+            border: '3px solid #E4E4E7',
+            borderTopColor: '#111111',
             borderRadius: '50%',
             animation: 'spin 0.8s linear infinite',
             margin: '0 auto 1rem'
@@ -155,7 +155,7 @@ export default function OpportunityDetailPage({ slug, onNavigate, onOpenAuth }) 
   if (errorMsg || !opportunity) {
     return (
       <div style={{
-        backgroundColor: '#FDFBF7',
+        backgroundColor: '#FFFFFF',
         minHeight: '80vh',
         padding: '3rem 1.25rem',
         maxWidth: '700px',
@@ -166,7 +166,7 @@ export default function OpportunityDetailPage({ slug, onNavigate, onOpenAuth }) 
         <div style={{
           backgroundColor: '#FFFFFF',
           borderRadius: '24px',
-          border: '1.5px solid #E8E2D5',
+          border: '1.5px solid #E4E4E7',
           padding: '2.5rem',
           boxShadow: '0 8px 24px rgba(0,0,0,0.04)'
         }}>
@@ -180,7 +180,7 @@ export default function OpportunityDetailPage({ slug, onNavigate, onOpenAuth }) 
           <button
             onClick={() => onNavigate && onNavigate('internships-jobs')}
             style={{
-              backgroundColor: '#781416',
+              backgroundColor: '#111111',
               color: '#FFFFFF',
               border: 'none',
               padding: '0.65rem 1.5rem',
@@ -202,7 +202,7 @@ export default function OpportunityDetailPage({ slug, onNavigate, onOpenAuth }) 
 
   return (
     <div style={{
-      backgroundColor: '#FDFBF7',
+      backgroundColor: '#FFFFFF',
       minHeight: '100vh',
       fontFamily: "'Plus Jakarta Sans', sans-serif",
       color: '#1C1E21',
@@ -240,7 +240,7 @@ export default function OpportunityDetailPage({ slug, onNavigate, onOpenAuth }) 
           Internships & Jobs
         </button>
         <ChevronRight size={13} />
-        <span style={{ color: '#781416', fontWeight: 700, whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis', maxWidth: '300px' }}>
+        <span style={{ color: '#111111', fontWeight: 700, whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis', maxWidth: '300px' }}>
           {opportunity.title}
         </span>
       </div>
@@ -255,7 +255,7 @@ export default function OpportunityDetailPage({ slug, onNavigate, onOpenAuth }) 
             gap: '0.4rem',
             background: 'none',
             border: 'none',
-            color: '#781416',
+            color: '#111111',
             fontWeight: 700,
             fontSize: '0.88rem',
             cursor: 'pointer',
@@ -271,7 +271,7 @@ export default function OpportunityDetailPage({ slug, onNavigate, onOpenAuth }) 
         <div style={{
           backgroundColor: '#FFFFFF',
           borderRadius: '24px',
-          border: '1.5px solid #E8E2D5',
+          border: '1.5px solid #E4E4E7',
           padding: '1.75rem 2rem',
           boxShadow: '0 8px 24px rgba(35, 30, 25, 0.05)',
           marginBottom: '1.5rem'
@@ -393,7 +393,7 @@ export default function OpportunityDetailPage({ slug, onNavigate, onOpenAuth }) 
                   color: '#4B5563'
                 }}>
                   <span style={{ fontWeight: 700, color: '#1C1E21', display: 'flex', alignItems: 'center', gap: '0.35rem' }}>
-                    <Building2 size={16} color="#781416" /> {opportunity.companyName}
+                    <Building2 size={16} color="#111111" /> {opportunity.companyName}
                   </span>
                   <span style={{ display: 'flex', alignItems: 'center', gap: '0.35rem' }}>
                     <MapPin size={15} /> {opportunity.location}
@@ -446,7 +446,7 @@ export default function OpportunityDetailPage({ slug, onNavigate, onOpenAuth }) 
                 <button
                   onClick={handleToggleBookmark}
                   style={{
-                    backgroundColor: isBookmarked ? '#FEF9EE' : '#F9FAFB',
+                    backgroundColor: isBookmarked ? '#FAFAFA' : '#F9FAFB',
                     border: isBookmarked ? '1px solid #E8CDA1' : '1px solid #E5E7EB',
                     borderRadius: '12px',
                     padding: '0.6rem 0.85rem',
@@ -530,7 +530,7 @@ export default function OpportunityDetailPage({ slug, onNavigate, onOpenAuth }) 
                     target="_blank"
                     rel="noopener noreferrer"
                     style={{
-                      backgroundColor: '#781416',
+                      backgroundColor: '#111111',
                       color: '#FFFFFF',
                       textDecoration: 'none',
                       padding: '0.75rem 1.85rem',
@@ -540,7 +540,7 @@ export default function OpportunityDetailPage({ slug, onNavigate, onOpenAuth }) 
                       display: 'inline-flex',
                       alignItems: 'center',
                       gap: '0.5rem',
-                      boxShadow: '0 4px 14px rgba(120, 20, 22, 0.3)',
+                      boxShadow: '0 4px 14px rgba(17, 17, 17, 0.3)',
                       transition: 'opacity 0.15s ease'
                     }}
                     onMouseEnter={e => e.currentTarget.style.opacity = '0.92'}
@@ -612,7 +612,7 @@ export default function OpportunityDetailPage({ slug, onNavigate, onOpenAuth }) 
             <div style={{
               backgroundColor: '#FFFFFF',
               borderRadius: '20px',
-              border: '1.5px solid #E8E2D5',
+              border: '1.5px solid #E4E4E7',
               padding: '1.75rem',
               boxShadow: '0 4px 16px rgba(35, 30, 25, 0.04)'
             }}>
@@ -640,7 +640,7 @@ export default function OpportunityDetailPage({ slug, onNavigate, onOpenAuth }) 
               <div style={{
                 backgroundColor: '#FFFFFF',
                 borderRadius: '20px',
-                border: '1.5px solid #E8E2D5',
+                border: '1.5px solid #E4E4E7',
                 padding: '1.75rem',
                 boxShadow: '0 4px 16px rgba(35, 30, 25, 0.04)'
               }}>
@@ -653,7 +653,7 @@ export default function OpportunityDetailPage({ slug, onNavigate, onOpenAuth }) 
                   alignItems: 'center',
                   gap: '0.5rem'
                 }}>
-                  <ListChecks size={20} color="#781416" />
+                  <ListChecks size={20} color="#111111" />
                   Key Responsibilities
                 </h3>
                 <div style={{ display: 'flex', flexDirection: 'column', gap: '0.65rem' }}>
@@ -663,8 +663,8 @@ export default function OpportunityDetailPage({ slug, onNavigate, onOpenAuth }) 
                         width: '20px',
                         height: '20px',
                         borderRadius: '50%',
-                        backgroundColor: '#FEF2F2',
-                        color: '#781416',
+                        backgroundColor: '#F4F4F5',
+                        color: '#111111',
                         display: 'flex',
                         alignItems: 'center',
                         justifyContent: 'center',
@@ -688,7 +688,7 @@ export default function OpportunityDetailPage({ slug, onNavigate, onOpenAuth }) 
             <div style={{
               backgroundColor: '#FFFFFF',
               borderRadius: '20px',
-              border: '1.5px solid #E8E2D5',
+              border: '1.5px solid #E4E4E7',
               padding: '1.75rem',
               boxShadow: '0 4px 16px rgba(35, 30, 25, 0.04)'
             }}>
@@ -703,7 +703,7 @@ export default function OpportunityDetailPage({ slug, onNavigate, onOpenAuth }) 
               <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem', marginBottom: '1.5rem' }}>
                 {(opportunity.skills || []).map((sk, idx) => (
                   <span key={idx} style={{
-                    backgroundColor: '#FEF9EE',
+                    backgroundColor: '#FAFAFA',
                     color: '#8A5D00',
                     border: '1px solid #E8CDA1',
                     fontSize: '0.84rem',
@@ -771,7 +771,7 @@ export default function OpportunityDetailPage({ slug, onNavigate, onOpenAuth }) 
             <div style={{
               backgroundColor: '#FFFFFF',
               borderRadius: '20px',
-              border: '1.5px solid #E8E2D5',
+              border: '1.5px solid #E4E4E7',
               padding: '1.5rem',
               boxShadow: '0 4px 16px rgba(35, 30, 25, 0.04)'
             }}>
@@ -791,7 +791,7 @@ export default function OpportunityDetailPage({ slug, onNavigate, onOpenAuth }) 
 
                 <div>
                   <span style={{ color: '#65676B', display: 'block', fontSize: '0.74rem' }}>APPLICATION DEADLINE</span>
-                  <strong style={{ color: '#781416', fontSize: '0.92rem' }}>
+                  <strong style={{ color: '#111111', fontSize: '0.92rem' }}>
                     {opportunity.deadline && opportunity.deadline !== 'Deadline not specified' ? opportunity.deadline : 'Open / Rolling'}
                   </strong>
                 </div>
@@ -830,7 +830,7 @@ export default function OpportunityDetailPage({ slug, onNavigate, onOpenAuth }) 
             <div style={{
               backgroundColor: '#FAFAF7',
               borderRadius: '20px',
-              border: '1.5px solid #E8E2D5',
+              border: '1.5px solid #E4E4E7',
               padding: '1.35rem'
             }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginBottom: '0.85rem' }}>
@@ -870,13 +870,13 @@ export default function OpportunityDetailPage({ slug, onNavigate, onOpenAuth }) 
                 </div>
 
                 {opportunity.verificationEvidenceUrl && (
-                  <div style={{ fontSize: '0.74rem', color: '#65676B', borderTop: '1px dashed #E8E2D5', paddingTop: '0.5rem' }}>
+                  <div style={{ fontSize: '0.74rem', color: '#65676B', borderTop: '1px dashed #E4E4E7', paddingTop: '0.5rem' }}>
                     <span style={{ display: 'block', fontWeight: 700, color: '#374151', marginBottom: '0.15rem' }}>Official Evidence Source:</span>
                     <a
                       href={opportunity.verificationEvidenceUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      style={{ color: '#781416', wordBreak: 'break-all', textDecoration: 'underline' }}
+                      style={{ color: '#111111', wordBreak: 'break-all', textDecoration: 'underline' }}
                     >
                       {opportunity.verificationEvidenceUrl}
                     </a>
@@ -898,7 +898,7 @@ export default function OpportunityDetailPage({ slug, onNavigate, onOpenAuth }) 
               <div style={{
                 backgroundColor: '#FFFFFF',
                 borderRadius: '20px',
-                border: '1.5px solid #E8E2D5',
+                border: '1.5px solid #E4E4E7',
                 padding: '1.35rem',
                 boxShadow: '0 4px 16px rgba(35, 30, 25, 0.04)'
               }}>
@@ -914,7 +914,7 @@ export default function OpportunityDetailPage({ slug, onNavigate, onOpenAuth }) 
                         padding: '0.65rem 0.75rem',
                         borderRadius: '12px',
                         border: '1px solid #F0ECE4',
-                        backgroundColor: '#FDFBF7',
+                        backgroundColor: '#FFFFFF',
                         cursor: 'pointer',
                         display: 'flex',
                         alignItems: 'center',
@@ -930,7 +930,7 @@ export default function OpportunityDetailPage({ slug, onNavigate, onOpenAuth }) 
                           {rel.companyName} • {rel.location}
                         </span>
                       </div>
-                      <ChevronRight size={14} color="#781416" />
+                      <ChevronRight size={14} color="#111111" />
                     </div>
                   ))}
                 </div>

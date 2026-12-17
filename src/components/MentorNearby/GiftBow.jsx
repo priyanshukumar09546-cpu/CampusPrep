@@ -18,7 +18,7 @@ export default function GiftBow({ size = 114, className = '' }) {
       xmlns="http://www.w3.org/2000/svg"
       className={className}
       style={{
-        filter: 'drop-shadow(0 6px 12px rgba(120, 20, 22, 0.35)) drop-shadow(0 0 10px rgba(245, 158, 11, 0.55))',
+        filter: 'drop-shadow(0 6px 12px rgba(17, 17, 17, 0.35)) drop-shadow(0 0 10px rgba(245, 158, 11, 0.55))',
         display: 'block'
       }}
     >

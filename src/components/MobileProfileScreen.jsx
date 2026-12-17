@@ -197,9 +197,9 @@ export default function MobileProfileScreen({ onNavigate, onOpenAuth }) {
                 position: 'relative',
                 borderRadius: '20px',
                 background: 'linear-gradient(135deg, #FFFDFB 0%, #FDF8F3 45%, #FBF3EB 100%)',
-                border: '1px solid #E9D9CC',
+                border: '1px solid #E4E4E7',
                 padding: '18px 16px',
-                boxShadow: '0 3px 12px rgba(134, 24, 32, 0.05)',
+                boxShadow: '0 3px 12px rgba(17, 17, 17, 0.05)',
                 marginBottom: '10px',
                 boxSizing: 'border-box',
                 textAlign: 'center'
@@ -210,14 +210,14 @@ export default function MobileProfileScreen({ onNavigate, onOpenAuth }) {
                   width: '64px',
                   height: '64px',
                   borderRadius: '50%',
-                  backgroundColor: '#FDF2F2',
+                  backgroundColor: '#F4F4F5',
                   border: '2.5px solid #FFFFFF',
-                  boxShadow: '0 3px 10px rgba(134, 24, 32, 0.15)',
+                  boxShadow: '0 3px 10px rgba(17, 17, 17, 0.15)',
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'center',
                   margin: '0 auto 10px',
-                  color: '#861820'
+                  color: '#111111'
                 }}
               >
                 <User size={30} strokeWidth={2.2} />
@@ -250,7 +250,7 @@ export default function MobileProfileScreen({ onNavigate, onOpenAuth }) {
                   style={{
                     flex: 1,
                     maxWidth: '150px',
-                    backgroundColor: '#7A2327',
+                    backgroundColor: '#111111',
                     color: '#FFFFFF',
                     border: 'none',
                     borderRadius: '12px',
@@ -258,7 +258,7 @@ export default function MobileProfileScreen({ onNavigate, onOpenAuth }) {
                     fontSize: '12px',
                     fontWeight: 800,
                     cursor: 'pointer',
-                    boxShadow: '0 2px 8px rgba(122, 35, 39, 0.25)',
+                    boxShadow: '0 2px 8px rgba(17, 17, 17, 0.25)',
                     display: 'inline-flex',
                     alignItems: 'center',
                     justifyContent: 'center',
@@ -276,8 +276,8 @@ export default function MobileProfileScreen({ onNavigate, onOpenAuth }) {
                     flex: 1,
                     maxWidth: '150px',
                     backgroundColor: '#0B0B0B',
-                    color: '#7A2327',
-                    border: '1.5px solid #7A2327',
+                    color: '#111111',
+                    border: '1.5px solid #111111',
                     borderRadius: '12px',
                     padding: '10px 14px',
                     fontSize: '12px',
@@ -312,7 +312,7 @@ export default function MobileProfileScreen({ onNavigate, onOpenAuth }) {
               <div style={{ display: 'grid', gridTemplateColumns: 'repeat(2, minmax(0, 1fr))', gap: '8px' }}>
                 <div style={{ padding: '9px', borderRadius: '12px', backgroundColor: '#111111', border: '1px solid #F1F5F9' }}>
                   <div style={{ fontSize: '11px', fontWeight: 800, color: '#0F172A', marginBottom: '2px', display: 'flex', alignItems: 'center', gap: '4px' }}>
-                    <BarChart2 size={13} color="#861820" /> Real Analytics
+                    <BarChart2 size={13} color="#111111" /> Real Analytics
                   </div>
                   <div style={{ fontSize: '9px', color: '#64748B', lineHeight: 1.3 }}>
                     Live study timer, streaks and exam readiness metrics.
@@ -377,8 +377,8 @@ export default function MobileProfileScreen({ onNavigate, onOpenAuth }) {
               >
                 <div style={{ display: 'flex', alignItems: 'center', gap: '10px', minWidth: 0 }}>
                   <div style={{
-                    width: '32px', height: '32px', borderRadius: '9px', backgroundColor: '#FDF2F2',
-                    border: '1px solid #E9D9CC', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#861820', flexShrink: 0
+                    width: '32px', height: '32px', borderRadius: '9px', backgroundColor: '#F4F4F5',
+                    border: '1px solid #E4E4E7', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#111111', flexShrink: 0
                   }}>
                     <GraduationCap size={16} strokeWidth={2.2} />
                   </div>
@@ -469,9 +469,9 @@ export default function MobileProfileScreen({ onNavigate, onOpenAuth }) {
                 position: 'relative',
                 borderRadius: '20px',
                 background: 'linear-gradient(135deg, #FFFDFB 0%, #FDF8F3 45%, #FBF3EB 100%)',
-                border: '1px solid #E9D9CC',
+                border: '1px solid #E4E4E7',
                 padding: '14px 14px',
-                boxShadow: '0 3px 12px rgba(134, 24, 32, 0.05)',
+                boxShadow: '0 3px 12px rgba(17, 17, 17, 0.05)',
                 marginBottom: '10px',
                 boxSizing: 'border-box'
               }}
@@ -486,8 +486,8 @@ export default function MobileProfileScreen({ onNavigate, onOpenAuth }) {
                       borderRadius: '50%',
                       overflow: 'hidden',
                       border: '2.5px solid #FFFFFF',
-                      boxShadow: '0 3px 10px rgba(134, 24, 32, 0.18)',
-                      backgroundColor: '#FDF2F2',
+                      boxShadow: '0 3px 10px rgba(17, 17, 17, 0.18)',
+                      backgroundColor: '#F4F4F5',
                       display: 'flex',
                       alignItems: 'center',
                       justifyContent: 'center'
@@ -501,7 +501,7 @@ export default function MobileProfileScreen({ onNavigate, onOpenAuth }) {
                         onError={() => setAvatarError(true)}
                       />
                     ) : (
-                      <span style={{ fontSize: '22px', fontWeight: 800, color: '#861820' }}>
+                      <span style={{ fontSize: '22px', fontWeight: 800, color: '#111111' }}>
                         {displayName.charAt(0).toUpperCase()}
                       </span>
                     )}
@@ -519,7 +519,7 @@ export default function MobileProfileScreen({ onNavigate, onOpenAuth }) {
                       width: '21px',
                       height: '21px',
                       borderRadius: '50%',
-                      backgroundColor: '#861820',
+                      backgroundColor: '#111111',
                       border: '2px solid #FFFFFF',
                       display: 'flex',
                       alignItems: 'center',
@@ -572,13 +572,13 @@ export default function MobileProfileScreen({ onNavigate, onOpenAuth }) {
                   <div style={{
                     display: 'inline-flex',
                     alignItems: 'center',
-                    backgroundColor: '#FDF2F2',
-                    border: '1px solid #E9D9CC',
+                    backgroundColor: '#F4F4F5',
+                    border: '1px solid #E4E4E7',
                     borderRadius: '9999px',
                     padding: '2px 8px',
                     fontSize: '9.5px',
                     fontWeight: 800,
-                    color: '#861820',
+                    color: '#111111',
                     letterSpacing: '0.01em',
                     maxWidth: '100%',
                     overflow: 'hidden',
@@ -599,14 +599,14 @@ export default function MobileProfileScreen({ onNavigate, onOpenAuth }) {
                       alignItems: 'center',
                       gap: '4px',
                       backgroundColor: '#0B0B0B',
-                      border: '1px solid #E9D9CC',
+                      border: '1px solid #E4E4E7',
                       borderRadius: '9999px',
                       padding: '4px 9px',
                       fontSize: '10px',
                       fontWeight: 800,
-                      color: '#861820',
+                      color: '#111111',
                       cursor: 'pointer',
-                      boxShadow: '0 1px 3px rgba(134, 24, 32, 0.08)',
+                      boxShadow: '0 1px 3px rgba(17, 17, 17, 0.08)',
                       transition: 'all 0.15s ease'
                     }}
                   >
@@ -636,7 +636,7 @@ export default function MobileProfileScreen({ onNavigate, onOpenAuth }) {
             >
               {/* Notes Viewed */}
               <div style={{ padding: '0 2px' }}>
-                <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#861820', marginBottom: '3px' }}>
+                <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#111111', marginBottom: '3px' }}>
                   <BookOpen size={17} strokeWidth={2.2} />
                 </div>
                 <div style={{ fontSize: '15px', fontWeight: 900, color: '#0F172A', lineHeight: 1.1 }}>
@@ -649,7 +649,7 @@ export default function MobileProfileScreen({ onNavigate, onOpenAuth }) {
 
               {/* PYQs Downloaded / Solved */}
               <div style={{ padding: '0 2px', borderLeft: '1px solid #F1F5F9' }}>
-                <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#861820', marginBottom: '3px' }}>
+                <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#111111', marginBottom: '3px' }}>
                   <FileText size={17} strokeWidth={2.2} />
                 </div>
                 <div style={{ fontSize: '15px', fontWeight: 900, color: '#0F172A', lineHeight: 1.1 }}>
@@ -704,8 +704,8 @@ export default function MobileProfileScreen({ onNavigate, onOpenAuth }) {
                 role="button"
                 tabIndex={0}
                 style={{
-                  backgroundColor: '#FFF1F2',
-                  border: '1px solid #FFE4E6',
+                  backgroundColor: '#F4F4F5',
+                  border: '1px solid #F4F4F5',
                   borderRadius: '14px',
                   padding: '10px 4px 8px',
                   textAlign: 'center',
@@ -868,7 +868,7 @@ export default function MobileProfileScreen({ onNavigate, onOpenAuth }) {
                 type="button"
                 onClick={() => setShowProModal(true)}
                 style={{
-                  backgroundColor: '#861820',
+                  backgroundColor: '#111111',
                   color: '#FFFFFF',
                   border: 'none',
                   borderRadius: '9999px',
@@ -880,7 +880,7 @@ export default function MobileProfileScreen({ onNavigate, onOpenAuth }) {
                   alignItems: 'center',
                   gap: '3px',
                   flexShrink: 0,
-                  boxShadow: '0 2px 8px rgba(134, 24, 32, 0.28)'
+                  boxShadow: '0 2px 8px rgba(17, 17, 17, 0.28)'
                 }}
               >
                 <span>Get Pro</span>
@@ -912,7 +912,7 @@ export default function MobileProfileScreen({ onNavigate, onOpenAuth }) {
                   justifyContent: 'space-between',
                   padding: '11px 13px',
                   borderBottom: '1px solid #111111',
-                  backgroundColor: '#FFFDF9',
+                  backgroundColor: '#FFFFFF',
                   cursor: 'pointer'
                 }}
               >
@@ -928,7 +928,7 @@ export default function MobileProfileScreen({ onNavigate, onOpenAuth }) {
                       <span style={{ fontSize: '11.5px', fontWeight: 800, color: '#0F172A', lineHeight: 1.2 }}>
                         Install App
                       </span>
-                      <span style={{ fontSize: '8.5px', fontWeight: 800, backgroundColor: '#861820', color: '#FFFFFF', padding: '1px 5px', borderRadius: '4px' }}>
+                      <span style={{ fontSize: '8.5px', fontWeight: 800, backgroundColor: '#111111', color: '#FFFFFF', padding: '1px 5px', borderRadius: '4px' }}>
                         Fast PWA
                       </span>
                     </div>
@@ -956,8 +956,8 @@ export default function MobileProfileScreen({ onNavigate, onOpenAuth }) {
               >
                 <div style={{ display: 'flex', alignItems: 'center', gap: '10px', minWidth: 0 }}>
                   <div style={{
-                    width: '32px', height: '32px', borderRadius: '9px', backgroundColor: '#FDF2F2',
-                    border: '1px solid #E9D9CC', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#861820', flexShrink: 0
+                    width: '32px', height: '32px', borderRadius: '9px', backgroundColor: '#F4F4F5',
+                    border: '1px solid #E4E4E7', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#111111', flexShrink: 0
                   }}>
                     <GraduationCap size={16} strokeWidth={2.2} />
                   </div>
@@ -989,8 +989,8 @@ export default function MobileProfileScreen({ onNavigate, onOpenAuth }) {
               >
                 <div style={{ display: 'flex', alignItems: 'center', gap: '10px', minWidth: 0 }}>
                   <div style={{
-                    width: '32px', height: '32px', borderRadius: '9px', backgroundColor: '#FFF1F2',
-                    border: '1px solid #FFE4E6', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#E11D48', flexShrink: 0
+                    width: '32px', height: '32px', borderRadius: '9px', backgroundColor: '#F4F4F5',
+                    border: '1px solid #F4F4F5', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#E11D48', flexShrink: 0
                   }}>
                     <BarChart2 size={16} strokeWidth={2.2} />
                   </div>
@@ -1117,8 +1117,8 @@ export default function MobileProfileScreen({ onNavigate, onOpenAuth }) {
                   justifyContent: 'center',
                   gap: '8px',
                   padding: '12px 14px',
-                  backgroundColor: '#FFF1F2',
-                  border: '1.5px solid #FFE4E6',
+                  backgroundColor: '#F4F4F5',
+                  border: '1.5px solid #F4F4F5',
                   borderRadius: '16px',
                   color: '#E11D48',
                   fontSize: '13px',
@@ -1304,7 +1304,7 @@ export default function MobileProfileScreen({ onNavigate, onOpenAuth }) {
                     padding: '9px',
                     borderRadius: '10px',
                     border: 'none',
-                    backgroundColor: '#861820',
+                    backgroundColor: '#111111',
                     color: '#FFFFFF',
                     fontSize: '12px',
                     fontWeight: 800,
@@ -1443,14 +1443,14 @@ export default function MobileProfileScreen({ onNavigate, onOpenAuth }) {
                 Unlock high-speed revision notes, unlimited AI mock interviews &amp; ad-free study!
               </p>
             </div>
-            <div style={{ backgroundColor: '#FFFDF9', border: '1px solid #E9D9CC', borderRadius: '12px', padding: '10px', marginBottom: '14px' }}>
-              <div style={{ fontSize: '10.5px', fontWeight: 700, color: '#861820', display: 'flex', alignItems: 'center', gap: '6px', marginBottom: '4px' }}>
+            <div style={{ backgroundColor: '#FFFFFF', border: '1px solid #E4E4E7', borderRadius: '12px', padding: '10px', marginBottom: '14px' }}>
+              <div style={{ fontSize: '10.5px', fontWeight: 700, color: '#111111', display: 'flex', alignItems: 'center', gap: '6px', marginBottom: '4px' }}>
                 <Check size={13} strokeWidth={3} /> Verified Handwritten Quantum Notes
               </div>
-              <div style={{ fontSize: '10.5px', fontWeight: 700, color: '#861820', display: 'flex', alignItems: 'center', gap: '6px', marginBottom: '4px' }}>
+              <div style={{ fontSize: '10.5px', fontWeight: 700, color: '#111111', display: 'flex', alignItems: 'center', gap: '6px', marginBottom: '4px' }}>
                 <Check size={13} strokeWidth={3} /> Official AKTU PYQ Solutions (2017–2026)
               </div>
-              <div style={{ fontSize: '10.5px', fontWeight: 700, color: '#861820', display: 'flex', alignItems: 'center', gap: '6px' }}>
+              <div style={{ fontSize: '10.5px', fontWeight: 700, color: '#111111', display: 'flex', alignItems: 'center', gap: '6px' }}>
                 <Check size={13} strokeWidth={3} /> Full AI Technical &amp; HR Interview Suite
               </div>
             </div>
@@ -1462,7 +1462,7 @@ export default function MobileProfileScreen({ onNavigate, onOpenAuth }) {
               }}
               style={{
                 width: '100%',
-                backgroundColor: '#861820',
+                backgroundColor: '#111111',
                 color: '#FFFFFF',
                 border: 'none',
                 borderRadius: '12px',
@@ -1528,7 +1528,7 @@ export default function MobileProfileScreen({ onNavigate, onOpenAuth }) {
                   if (onNavigate) onNavigate('notes');
                 }}
                 style={{
-                  backgroundColor: '#861820',
+                  backgroundColor: '#111111',
                   color: '#FFFFFF',
                   border: 'none',
                   borderRadius: '8px',
@@ -1659,7 +1659,7 @@ export default function MobileProfileScreen({ onNavigate, onOpenAuth }) {
             <h3 style={{ fontSize: '15px', fontWeight: 900, color: '#0F172A', margin: '0 0 2px 0' }}>
               Professor Virus
             </h3>
-            <div style={{ fontSize: '10px', fontWeight: 800, color: '#861820', marginBottom: '8px' }}>
+            <div style={{ fontSize: '10px', fontWeight: 800, color: '#111111', marginBottom: '8px' }}>
               v2.4.0 — Independent Student Academic Platform
             </div>
             <p style={{ fontSize: '11px', color: '#64748B', lineHeight: 1.45, margin: '0 0 14px 0' }}>
@@ -1673,7 +1673,7 @@ export default function MobileProfileScreen({ onNavigate, onOpenAuth }) {
                 padding: '9px',
                 borderRadius: '10px',
                 border: 'none',
-                backgroundColor: '#861820',
+                backgroundColor: '#111111',
                 color: '#FFFFFF',
                 fontSize: '11.5px',
                 fontWeight: 700,

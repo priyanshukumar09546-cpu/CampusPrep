@@ -216,11 +216,11 @@ export default function SubjectPage({
   };
 
   return (
-    <div style={{ backgroundColor: '#FAF7F2', minHeight: '100vh', color: '#1C1E21', paddingBottom: '4rem' }}>
+    <div style={{ backgroundColor: '#FFFFFF', minHeight: '100vh', color: '#1C1E21', paddingBottom: '4rem' }}>
       {/* 1. TOP HEADER & BREADCRUMBS */}
       <div style={{
         backgroundColor: '#FFFFFF',
-        borderBottom: '1.5px solid #E8E2D5',
+        borderBottom: '1.5px solid #E4E4E7',
         boxShadow: '0 2px 10px rgba(35,30,25,0.03)'
       }}>
         <div className="container" style={{ padding: '1rem 1.25rem' }}>
@@ -232,8 +232,8 @@ export default function SubjectPage({
                 display: 'inline-flex',
                 alignItems: 'center',
                 gap: '0.4rem',
-                backgroundColor: '#FAF7F2',
-                border: '1.5px solid #E8E2D5',
+                backgroundColor: '#FFFFFF',
+                border: '1.5px solid #E4E4E7',
                 borderRadius: '999px',
                 padding: '0.35rem 0.85rem',
                 fontSize: '0.82rem',
@@ -242,8 +242,8 @@ export default function SubjectPage({
                 cursor: 'pointer',
                 transition: 'all 0.15s ease'
               }}
-              onMouseEnter={(e) => { e.currentTarget.style.borderColor = '#C88D2D'; e.currentTarget.style.backgroundColor = '#FDF6E8'; }}
-              onMouseLeave={(e) => { e.currentTarget.style.borderColor = '#E8E2D5'; e.currentTarget.style.backgroundColor = '#FAF7F2'; }}
+              onMouseEnter={(e) => { e.currentTarget.style.borderColor = '#C88D2D'; e.currentTarget.style.backgroundColor = '#F4F4F5'; }}
+              onMouseLeave={(e) => { e.currentTarget.style.borderColor = '#E4E4E7'; e.currentTarget.style.backgroundColor = '#FFFFFF'; }}
             >
               <ArrowLeft size={16} /> Back to Subjects
             </button>
@@ -258,7 +258,7 @@ export default function SubjectPage({
             <div>
               <div style={{ display: 'flex', alignItems: 'center', gap: '0.6rem', flexWrap: 'wrap', marginBottom: '0.35rem' }}>
                 <span style={{
-                  backgroundColor: '#7A1C28',
+                  backgroundColor: '#111111',
                   color: '#FFFFFF',
                   padding: '0.2rem 0.6rem',
                   borderRadius: '6px',
@@ -334,10 +334,10 @@ export default function SubjectPage({
               display: 'flex',
               alignItems: 'center',
               gap: '0.85rem',
-              backgroundColor: '#FAF7F2',
+              backgroundColor: '#FFFFFF',
               padding: '0.65rem 1rem',
               borderRadius: '14px',
-              border: '1.5px solid #E8E2D5'
+              border: '1.5px solid #E4E4E7'
             }}>
               <div style={{ textAlign: 'center' }}>
                 <div style={{ fontSize: '1.1rem', fontWeight: 900, color: '#C88D2D' }}>
@@ -347,7 +347,7 @@ export default function SubjectPage({
                   Notes
                 </div>
               </div>
-              <div style={{ width: '1px', height: '24px', backgroundColor: '#E8E2D5' }} />
+              <div style={{ width: '1px', height: '24px', backgroundColor: '#E4E4E7' }} />
               <div style={{ textAlign: 'center' }}>
                 <div style={{ fontSize: '1.1rem', fontWeight: 900, color: '#E11D48' }}>
                   {isLoadingPyqs ? '...' : pyqs.length}
@@ -356,7 +356,7 @@ export default function SubjectPage({
                   PYQs
                 </div>
               </div>
-              <div style={{ width: '1px', height: '24px', backgroundColor: '#E8E2D5' }} />
+              <div style={{ width: '1px', height: '24px', backgroundColor: '#E4E4E7' }} />
               <div style={{ textAlign: 'center' }}>
                 <div style={{ fontSize: '1.1rem', fontWeight: 900, color: '#2563EB' }}>
                   AKTU
@@ -374,7 +374,7 @@ export default function SubjectPage({
             alignItems: 'center',
             gap: '0.5rem',
             marginTop: '1.25rem',
-            borderBottom: '2px solid #F1ECE1',
+            borderBottom: '2px solid #E4E4E7',
             paddingBottom: '0.2rem'
           }}>
             <button
@@ -383,7 +383,7 @@ export default function SubjectPage({
                 display: 'inline-flex',
                 alignItems: 'center',
                 gap: '0.45rem',
-                backgroundColor: activeTab === 'notes' ? '#7A1C28' : 'transparent',
+                backgroundColor: activeTab === 'notes' ? '#111111' : 'transparent',
                 color: activeTab === 'notes' ? '#FFFFFF' : '#475569',
                 border: 'none',
                 borderRadius: '10px',
@@ -392,7 +392,7 @@ export default function SubjectPage({
                 fontWeight: 800,
                 cursor: 'pointer',
                 transition: 'all 0.2s ease',
-                boxShadow: activeTab === 'notes' ? '0 4px 12px rgba(122,28,40,0.2)' : 'none'
+                boxShadow: activeTab === 'notes' ? '0 4px 12px rgba(17, 17, 17,0.2)' : 'none'
               }}
             >
               <BookOpen size={16} /> Notes ({isLoadingNotes ? '...' : notes.length})
@@ -404,7 +404,7 @@ export default function SubjectPage({
                 display: 'inline-flex',
                 alignItems: 'center',
                 gap: '0.45rem',
-                backgroundColor: activeTab === 'pyqs' ? '#7A1C28' : 'transparent',
+                backgroundColor: activeTab === 'pyqs' ? '#111111' : 'transparent',
                 color: activeTab === 'pyqs' ? '#FFFFFF' : '#475569',
                 border: 'none',
                 borderRadius: '10px',
@@ -413,7 +413,7 @@ export default function SubjectPage({
                 fontWeight: 800,
                 cursor: 'pointer',
                 transition: 'all 0.2s ease',
-                boxShadow: activeTab === 'pyqs' ? '0 4px 12px rgba(122,28,40,0.2)' : 'none'
+                boxShadow: activeTab === 'pyqs' ? '0 4px 12px rgba(17, 17, 17,0.2)' : 'none'
               }}
             >
               <FileText size={16} /> PYQs ({isLoadingPyqs ? '...' : pyqs.length})
@@ -425,7 +425,7 @@ export default function SubjectPage({
                 display: 'inline-flex',
                 alignItems: 'center',
                 gap: '0.45rem',
-                backgroundColor: activeTab === 'syllabus' ? '#7A1C28' : 'transparent',
+                backgroundColor: activeTab === 'syllabus' ? '#111111' : 'transparent',
                 color: activeTab === 'syllabus' ? '#FFFFFF' : '#475569',
                 border: 'none',
                 borderRadius: '10px',
@@ -434,7 +434,7 @@ export default function SubjectPage({
                 fontWeight: 800,
                 cursor: 'pointer',
                 transition: 'all 0.2s ease',
-                boxShadow: activeTab === 'syllabus' ? '0 4px 12px rgba(122,28,40,0.2)' : 'none'
+                boxShadow: activeTab === 'syllabus' ? '0 4px 12px rgba(17, 17, 17,0.2)' : 'none'
               }}
             >
               <ShieldCheck size={16} /> Official AKTU Syllabus
@@ -496,7 +496,7 @@ export default function SubjectPage({
                       style={{
                         backgroundColor: '#FFFFFF',
                         borderRadius: '16px',
-                        border: '1.5px solid #E8E2D5',
+                        border: '1.5px solid #E4E4E7',
                         padding: '1.25rem',
                         boxShadow: '0 4px 14px rgba(35,30,25,0.03)',
                         display: 'flex',
@@ -510,7 +510,7 @@ export default function SubjectPage({
                         e.currentTarget.style.boxShadow = '0 8px 24px rgba(200,141,45,0.12)';
                       }}
                       onMouseLeave={(e) => {
-                        e.currentTarget.style.borderColor = '#E8E2D5';
+                        e.currentTarget.style.borderColor = '#E4E4E7';
                         e.currentTarget.style.transform = 'translateY(0)';
                         e.currentTarget.style.boxShadow = '0 4px 14px rgba(35,30,25,0.03)';
                       }}
@@ -519,7 +519,7 @@ export default function SubjectPage({
                         {/* Note Header */}
                         <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '0.65rem' }}>
                           <span style={{
-                            backgroundColor: '#FDF6E8',
+                            backgroundColor: '#F4F4F5',
                             color: '#92400E',
                             border: '1px solid #FDE68A',
                             padding: '0.2rem 0.55rem',
@@ -568,7 +568,7 @@ export default function SubjectPage({
                       <div style={{
                         marginTop: '1.15rem',
                         paddingTop: '0.85rem',
-                        borderTop: '1px solid #F1ECE1',
+                        borderTop: '1px solid #E4E4E7',
                         display: 'flex',
                         alignItems: 'center',
                         gap: '0.6rem'
@@ -577,7 +577,7 @@ export default function SubjectPage({
                           onClick={() => handleOpenNote(note)}
                           style={{
                             flex: 1,
-                            backgroundColor: '#7A1C28',
+                            backgroundColor: '#111111',
                             color: '#FFFFFF',
                             border: 'none',
                             borderRadius: '10px',
@@ -598,9 +598,9 @@ export default function SubjectPage({
                         <button
                           onClick={() => handleOpenNote(note)}
                           style={{
-                            backgroundColor: '#FAF7F2',
+                            backgroundColor: '#FFFFFF',
                             color: '#1C1E21',
-                            border: '1.5px solid #E8E2D5',
+                            border: '1.5px solid #E4E4E7',
                             borderRadius: '10px',
                             padding: '0.55rem 0.75rem',
                             fontSize: '0.82rem',
@@ -670,7 +670,7 @@ export default function SubjectPage({
                       style={{
                         backgroundColor: '#FFFFFF',
                         borderRadius: '16px',
-                        border: '1.5px solid #E8E2D5',
+                        border: '1.5px solid #E4E4E7',
                         padding: '1.25rem',
                         boxShadow: '0 4px 14px rgba(35,30,25,0.03)',
                         display: 'flex',
@@ -684,7 +684,7 @@ export default function SubjectPage({
                         e.currentTarget.style.boxShadow = '0 8px 24px rgba(225,29,72,0.12)';
                       }}
                       onMouseLeave={(e) => {
-                        e.currentTarget.style.borderColor = '#E8E2D5';
+                        e.currentTarget.style.borderColor = '#E4E4E7';
                         e.currentTarget.style.transform = 'translateY(0)';
                         e.currentTarget.style.boxShadow = '0 4px 14px rgba(35,30,25,0.03)';
                       }}
@@ -693,9 +693,9 @@ export default function SubjectPage({
                         {/* PYQ Header */}
                         <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '0.65rem' }}>
                           <span style={{
-                            backgroundColor: '#FFF1F2',
-                            color: '#9F1239',
-                            border: '1px solid #FECDD3',
+                            backgroundColor: '#F4F4F5',
+                            color: '#27272A',
+                            border: '1px solid #E4E4E7',
                             padding: '0.2rem 0.6rem',
                             borderRadius: '999px',
                             fontSize: '0.75rem',
@@ -744,7 +744,7 @@ export default function SubjectPage({
                       <div style={{
                         marginTop: '1.15rem',
                         paddingTop: '0.85rem',
-                        borderTop: '1px solid #F1ECE1',
+                        borderTop: '1px solid #E4E4E7',
                         display: 'flex',
                         alignItems: 'center',
                         gap: '0.6rem'
@@ -774,9 +774,9 @@ export default function SubjectPage({
                         <button
                           onClick={() => handleOpenPyq(pyq)}
                           style={{
-                            backgroundColor: '#FAF7F2',
+                            backgroundColor: '#FFFFFF',
                             color: '#1C1E21',
-                            border: '1.5px solid #E8E2D5',
+                            border: '1.5px solid #E4E4E7',
                             borderRadius: '10px',
                             padding: '0.55rem 0.75rem',
                             fontSize: '0.82rem',
@@ -809,7 +809,7 @@ export default function SubjectPage({
             <div style={{
               backgroundColor: '#FFFFFF',
               borderRadius: '20px',
-              border: '1.5px solid #E8E2D5',
+              border: '1.5px solid #E4E4E7',
               padding: '1.5rem',
               boxShadow: '0 6px 20px rgba(35,30,25,0.03)',
               marginBottom: '1.5rem'
@@ -848,10 +848,10 @@ export default function SubjectPage({
                 display: 'grid',
                 gridTemplateColumns: 'repeat(auto-fit, minmax(180px, 1fr))',
                 gap: '1rem',
-                backgroundColor: '#FAF7F2',
+                backgroundColor: '#FFFFFF',
                 borderRadius: '14px',
                 padding: '1rem 1.25rem',
-                border: '1px solid #E8E2D5',
+                border: '1px solid #E4E4E7',
                 marginBottom: '1.25rem'
               }}>
                 <div>
@@ -937,7 +937,7 @@ export default function SubjectPage({
               <div style={{
                 backgroundColor: '#FFFFFF',
                 borderRadius: '20px',
-                border: '1.5px solid #E8E2D5',
+                border: '1.5px solid #E4E4E7',
                 padding: '1.5rem',
                 boxShadow: '0 6px 20px rgba(35,30,25,0.03)',
                 marginBottom: '1.5rem'
@@ -954,17 +954,17 @@ export default function SubjectPage({
                         display: 'flex',
                         alignItems: 'center',
                         gap: '0.85rem',
-                        backgroundColor: '#FAF7F2',
+                        backgroundColor: '#FFFFFF',
                         padding: '0.75rem 1rem',
                         borderRadius: '12px',
-                        border: '1.5px solid #E8E2D5'
+                        border: '1.5px solid #E4E4E7'
                       }}
                     >
                       <span style={{
                         width: '32px',
                         height: '32px',
                         borderRadius: '8px',
-                        backgroundColor: '#7A1C28',
+                        backgroundColor: '#111111',
                         color: '#FFFFFF',
                         display: 'flex',
                         alignItems: 'center',
@@ -1094,7 +1094,7 @@ export default function SubjectPage({
                           display: 'inline-flex',
                           alignItems: 'center',
                           gap: '0.4rem',
-                          backgroundColor: '#FAF7F2',
+                          backgroundColor: '#FFFFFF',
                           color: '#92400E',
                           border: '1.5px solid #FDE68A',
                           padding: '0.5rem 0.9rem',

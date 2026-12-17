@@ -280,7 +280,7 @@ export default function Navbar({ onSearch, onOpenAuth, activeTab, setActiveTab, 
                 }}
               >
                 <span>Professor</span>
-                <span style={{ color: '#881337' }}>Virus</span>
+                <span style={{ color: '#52525B' }}>Virus</span>
               </div>
             </a>
           </div>
@@ -299,7 +299,7 @@ export default function Navbar({ onSearch, onOpenAuth, activeTab, setActiveTab, 
             }}
             className="pv-desktop-nav-items"
           >
-            {/* Home Link (Active Pill in Burgundy or Indicator) */}
+            {/* Home Link (Active Pill in Obsidian Black) */}
             <button
               type="button"
               onClick={() => handleNavigate('home')}
@@ -311,17 +311,17 @@ export default function Navbar({ onSearch, onOpenAuth, activeTab, setActiveTab, 
                 padding: activeTab === 'home' ? '0.42rem 0.95rem' : '0.42rem 0.75rem',
                 borderRadius: '999px',
                 border: 'none',
-                backgroundColor: activeTab === 'home' ? '#881337' : 'transparent',
-                color: activeTab === 'home' ? '#FFFFFF' : '#334155',
+                backgroundColor: activeTab === 'home' ? '#111111' : 'transparent',
+                color: activeTab === 'home' ? '#FFFFFF' : '#52525B',
                 fontSize: '0.84rem',
                 fontWeight: activeTab === 'home' ? 800 : 600,
                 cursor: 'pointer'
               }}
               onMouseEnter={(e) => {
-                if (activeTab !== 'home') e.currentTarget.style.color = '#881337';
+                if (activeTab !== 'home') e.currentTarget.style.color = '#09090B';
               }}
               onMouseLeave={(e) => {
-                if (activeTab !== 'home') e.currentTarget.style.color = '#334155';
+                if (activeTab !== 'home') e.currentTarget.style.color = '#52525B';
               }}
             >
               <HomeIcon size={14} strokeWidth={2.4} />
@@ -340,20 +340,20 @@ export default function Navbar({ onSearch, onOpenAuth, activeTab, setActiveTab, 
                 padding: activeTab === 'hoollow' ? '0.42rem 0.95rem' : '0.42rem 0.75rem',
                 borderRadius: '999px',
                 border: 'none',
-                backgroundColor: activeTab === 'hoollow' ? '#881337' : 'transparent',
-                color: activeTab === 'hoollow' ? '#FFFFFF' : '#334155',
+                backgroundColor: activeTab === 'hoollow' ? '#111111' : 'transparent',
+                color: activeTab === 'hoollow' ? '#FFFFFF' : '#52525B',
                 fontSize: '0.84rem',
                 fontWeight: activeTab === 'hoollow' ? 800 : 600,
                 cursor: 'pointer'
               }}
               onMouseEnter={(e) => {
-                if (activeTab !== 'hoollow') e.currentTarget.style.color = '#881337';
+                if (activeTab !== 'hoollow') e.currentTarget.style.color = '#09090B';
               }}
               onMouseLeave={(e) => {
-                if (activeTab !== 'hoollow') e.currentTarget.style.color = '#334155';
+                if (activeTab !== 'hoollow') e.currentTarget.style.color = '#52525B';
               }}
             >
-              <Sparkles size={14} color={activeTab === 'hoollow' ? '#FFFFFF' : '#881337'} />
+              <Sparkles size={14} color={activeTab === 'hoollow' ? '#FFFFFF' : '#111111'} />
               <span>HOOLLOW</span>
             </button>
 
@@ -366,17 +366,17 @@ export default function Navbar({ onSearch, onOpenAuth, activeTab, setActiveTab, 
                 padding: activeTab === 'pyqs' ? '0.42rem 0.95rem' : '0.42rem 0.75rem',
                 borderRadius: '999px',
                 border: 'none',
-                backgroundColor: activeTab === 'pyqs' ? '#881337' : 'transparent',
-                color: activeTab === 'pyqs' ? '#FFFFFF' : '#334155',
+                backgroundColor: activeTab === 'pyqs' ? '#111111' : 'transparent',
+                color: activeTab === 'pyqs' ? '#FFFFFF' : '#52525B',
                 fontSize: '0.84rem',
                 fontWeight: activeTab === 'pyqs' ? 800 : 600,
                 cursor: 'pointer'
               }}
               onMouseEnter={(e) => {
-                if (activeTab !== 'pyqs') e.currentTarget.style.color = '#881337';
+                if (activeTab !== 'pyqs') e.currentTarget.style.color = '#09090B';
               }}
               onMouseLeave={(e) => {
-                if (activeTab !== 'pyqs') e.currentTarget.style.color = '#334155';
+                if (activeTab !== 'pyqs') e.currentTarget.style.color = '#52525B';
               }}
             >
               PYQs
@@ -395,17 +395,17 @@ export default function Navbar({ onSearch, onOpenAuth, activeTab, setActiveTab, 
                   padding: activeTab === 'notes' ? '0.42rem 0.95rem' : '0.42rem 0.75rem',
                   borderRadius: '999px',
                   border: 'none',
-                  backgroundColor: activeTab === 'notes' ? '#881337' : 'transparent',
-                  color: activeTab === 'notes' ? '#FFFFFF' : '#334155',
+                  backgroundColor: activeTab === 'notes' ? '#111111' : 'transparent',
+                  color: activeTab === 'notes' ? '#FFFFFF' : '#52525B',
                   fontSize: '0.84rem',
                   fontWeight: activeTab === 'notes' ? 800 : 600,
                   cursor: 'pointer'
                 }}
                 onMouseEnter={(e) => {
-                  if (activeTab !== 'notes') e.currentTarget.style.color = '#881337';
+                  if (activeTab !== 'notes') e.currentTarget.style.color = '#09090B';
                 }}
                 onMouseLeave={(e) => {
-                  if (activeTab !== 'notes') e.currentTarget.style.color = '#334155';
+                  if (activeTab !== 'notes') e.currentTarget.style.color = '#52525B';
                 }}
               >
                 <span>Notes</span>
@@ -422,17 +422,17 @@ export default function Navbar({ onSearch, onOpenAuth, activeTab, setActiveTab, 
                 padding: activeTab === 'syllabus' ? '0.42rem 0.95rem' : '0.42rem 0.75rem',
                 borderRadius: '999px',
                 border: 'none',
-                backgroundColor: activeTab === 'syllabus' ? '#881337' : 'transparent',
-                color: activeTab === 'syllabus' ? '#FFFFFF' : '#334155',
+                backgroundColor: activeTab === 'syllabus' ? '#111111' : 'transparent',
+                color: activeTab === 'syllabus' ? '#FFFFFF' : '#52525B',
                 fontSize: '0.84rem',
                 fontWeight: activeTab === 'syllabus' ? 800 : 600,
                 cursor: 'pointer'
               }}
               onMouseEnter={(e) => {
-                if (activeTab !== 'syllabus') e.currentTarget.style.color = '#881337';
+                if (activeTab !== 'syllabus') e.currentTarget.style.color = '#09090B';
               }}
               onMouseLeave={(e) => {
-                if (activeTab !== 'syllabus') e.currentTarget.style.color = '#334155';
+                if (activeTab !== 'syllabus') e.currentTarget.style.color = '#52525B';
               }}
             >
               Syllabus
@@ -447,17 +447,17 @@ export default function Navbar({ onSearch, onOpenAuth, activeTab, setActiveTab, 
                 padding: activeTab === 'quizzes' ? '0.42rem 0.95rem' : '0.42rem 0.75rem',
                 borderRadius: '999px',
                 border: 'none',
-                backgroundColor: activeTab === 'quizzes' ? '#881337' : 'transparent',
-                color: activeTab === 'quizzes' ? '#FFFFFF' : '#334155',
+                backgroundColor: activeTab === 'quizzes' ? '#111111' : 'transparent',
+                color: activeTab === 'quizzes' ? '#FFFFFF' : '#52525B',
                 fontSize: '0.84rem',
                 fontWeight: activeTab === 'quizzes' ? 800 : 600,
                 cursor: 'pointer'
               }}
               onMouseEnter={(e) => {
-                if (activeTab !== 'quizzes') e.currentTarget.style.color = '#881337';
+                if (activeTab !== 'quizzes') e.currentTarget.style.color = '#09090B';
               }}
               onMouseLeave={(e) => {
-                if (activeTab !== 'quizzes') e.currentTarget.style.color = '#334155';
+                if (activeTab !== 'quizzes') e.currentTarget.style.color = '#52525B';
               }}
             >
               Quizzes
@@ -472,17 +472,17 @@ export default function Navbar({ onSearch, onOpenAuth, activeTab, setActiveTab, 
                 padding: activeTab === 'resume-maker' ? '0.42rem 0.95rem' : '0.42rem 0.75rem',
                 borderRadius: '999px',
                 border: 'none',
-                backgroundColor: activeTab === 'resume-maker' ? '#881337' : 'transparent',
-                color: activeTab === 'resume-maker' ? '#FFFFFF' : '#334155',
+                backgroundColor: activeTab === 'resume-maker' ? '#111111' : 'transparent',
+                color: activeTab === 'resume-maker' ? '#FFFFFF' : '#52525B',
                 fontSize: '0.84rem',
                 fontWeight: activeTab === 'resume-maker' ? 800 : 600,
                 cursor: 'pointer'
               }}
               onMouseEnter={(e) => {
-                if (activeTab !== 'resume-maker') e.currentTarget.style.color = '#881337';
+                if (activeTab !== 'resume-maker') e.currentTarget.style.color = '#09090B';
               }}
               onMouseLeave={(e) => {
-                if (activeTab !== 'resume-maker') e.currentTarget.style.color = '#334155';
+                if (activeTab !== 'resume-maker') e.currentTarget.style.color = '#52525B';
               }}
             >
               Resume Maker
@@ -500,24 +500,24 @@ export default function Navbar({ onSearch, onOpenAuth, activeTab, setActiveTab, 
                 padding: activeTab === 'interview-pro' ? '0.42rem 0.95rem' : '0.42rem 0.75rem',
                 borderRadius: '999px',
                 border: 'none',
-                backgroundColor: activeTab === 'interview-pro' ? '#881337' : 'transparent',
-                color: activeTab === 'interview-pro' ? '#FFFFFF' : '#334155',
+                backgroundColor: activeTab === 'interview-pro' ? '#111111' : 'transparent',
+                color: activeTab === 'interview-pro' ? '#FFFFFF' : '#52525B',
                 fontSize: '0.84rem',
                 fontWeight: activeTab === 'interview-pro' ? 800 : 600,
                 cursor: 'pointer'
               }}
               onMouseEnter={(e) => {
-                if (activeTab !== 'interview-pro') e.currentTarget.style.color = '#881337';
+                if (activeTab !== 'interview-pro') e.currentTarget.style.color = '#09090B';
               }}
               onMouseLeave={(e) => {
-                if (activeTab !== 'interview-pro') e.currentTarget.style.color = '#334155';
+                if (activeTab !== 'interview-pro') e.currentTarget.style.color = '#52525B';
               }}
             >
               <span>Interview Pro</span>
               <span
                 style={{
-                  backgroundColor: '#EA580C',
-                  color: '#FFFFFF',
+                  backgroundColor: activeTab === 'interview-pro' ? '#FFFFFF' : '#111111',
+                  color: activeTab === 'interview-pro' ? '#111111' : '#FFFFFF',
                   fontSize: '0.62rem',
                   fontWeight: 800,
                   padding: '0.1rem 0.4rem',
@@ -537,17 +537,17 @@ export default function Navbar({ onSearch, onOpenAuth, activeTab, setActiveTab, 
                 padding: activeTab === 'result-cgpa' ? '0.42rem 0.95rem' : '0.42rem 0.75rem',
                 borderRadius: '999px',
                 border: 'none',
-                backgroundColor: activeTab === 'result-cgpa' ? '#881337' : 'transparent',
-                color: activeTab === 'result-cgpa' ? '#FFFFFF' : '#334155',
+                backgroundColor: activeTab === 'result-cgpa' ? '#111111' : 'transparent',
+                color: activeTab === 'result-cgpa' ? '#FFFFFF' : '#52525B',
                 fontSize: '0.84rem',
                 fontWeight: activeTab === 'result-cgpa' ? 800 : 600,
                 cursor: 'pointer'
               }}
               onMouseEnter={(e) => {
-                if (activeTab !== 'result-cgpa') e.currentTarget.style.color = '#881337';
+                if (activeTab !== 'result-cgpa') e.currentTarget.style.color = '#09090B';
               }}
               onMouseLeave={(e) => {
-                if (activeTab !== 'result-cgpa') e.currentTarget.style.color = '#334155';
+                if (activeTab !== 'result-cgpa') e.currentTarget.style.color = '#52525B';
               }}
             >
               Result & CGPA
@@ -562,17 +562,17 @@ export default function Navbar({ onSearch, onOpenAuth, activeTab, setActiveTab, 
                 padding: activeTab === 'more' ? '0.42rem 0.95rem' : '0.42rem 0.75rem',
                 borderRadius: '999px',
                 border: 'none',
-                backgroundColor: activeTab === 'more' ? '#881337' : 'transparent',
-                color: activeTab === 'more' ? '#FFFFFF' : '#334155',
+                backgroundColor: activeTab === 'more' ? '#111111' : 'transparent',
+                color: activeTab === 'more' ? '#FFFFFF' : '#52525B',
                 fontSize: '0.84rem',
                 fontWeight: activeTab === 'more' ? 800 : 600,
                 cursor: 'pointer'
               }}
               onMouseEnter={(e) => {
-                if (activeTab !== 'more') e.currentTarget.style.color = '#881337';
+                if (activeTab !== 'more') e.currentTarget.style.color = '#09090B';
               }}
               onMouseLeave={(e) => {
-                if (activeTab !== 'more') e.currentTarget.style.color = '#334155';
+                if (activeTab !== 'more') e.currentTarget.style.color = '#52525B';
               }}
             >
               More
@@ -580,9 +580,35 @@ export default function Navbar({ onSearch, onOpenAuth, activeTab, setActiveTab, 
           </nav>
 
           {/* ===================================================================
-              3. RIGHT: NOTIFICATIONS & LOGIN/PROFILE (Matching Reference Design)
+              3. RIGHT: DOWNLOAD (ANTIGRAVITY STYLE), NOTIFICATIONS & LOGIN/PROFILE
               =================================================================== */}
-          <div style={{ display: 'flex', alignItems: 'center', gap: '0.65rem', flexShrink: 0 }}>
+          <div style={{ display: 'flex', alignItems: 'center', gap: '0.55rem', flexShrink: 0 }}>
+            {/* Antigravity-Style Download Pill CTA */}
+            <button
+              type="button"
+              onClick={() => openInstallModal('navbar')}
+              title="Download ProfessorVirus App"
+              className="pv-nav-action-btn pv-install-btn"
+              style={{
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: '0.4rem',
+                padding: '0.45rem 1.05rem',
+                borderRadius: '999px',
+                backgroundColor: '#111111',
+                border: '1px solid #111111',
+                color: '#FFFFFF',
+                fontSize: '0.82rem',
+                fontWeight: 700,
+                cursor: 'pointer',
+                boxShadow: '0 4px 12px rgba(0, 0, 0, 0.14)',
+                whiteSpace: 'nowrap'
+              }}
+            >
+              <Download size={14} strokeWidth={2.4} />
+              <span>Download</span>
+            </button>
+
             {/* Notification Bell Icon with Badge "2" */}
             <button
               type="button"
@@ -594,11 +620,11 @@ export default function Navbar({ onSearch, onOpenAuth, activeTab, setActiveTab, 
                 height: '36px',
                 borderRadius: '50%',
                 backgroundColor: '#FFFFFF',
-                border: '1.5px solid #E2E8F0',
+                border: '1.5px solid #E4E4E7',
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',
-                color: '#334155',
+                color: '#111111',
                 cursor: 'pointer',
                 position: 'relative',
                 boxShadow: '0 2px 6px rgba(0,0,0,0.03)'
@@ -613,7 +639,7 @@ export default function Navbar({ onSearch, onOpenAuth, activeTab, setActiveTab, 
                   width: '16px',
                   height: '16px',
                   borderRadius: '50%',
-                  backgroundColor: '#DC2626',
+                  backgroundColor: '#111111',
                   color: '#FFFFFF',
                   fontSize: '0.62rem',
                   fontWeight: 900,
@@ -753,15 +779,15 @@ export default function Navbar({ onSearch, onOpenAuth, activeTab, setActiveTab, 
                   display: 'inline-flex',
                   alignItems: 'center',
                   gap: '0.35rem',
-                  padding: '0.45rem 1.15rem',
+                  padding: '0.45rem 1.05rem',
                   borderRadius: '999px',
-                  backgroundColor: '#881337',
-                  border: 'none',
-                  color: '#FFFFFF',
+                  backgroundColor: '#FFFFFF',
+                  border: '1.5px solid #D4D4D8',
+                  color: '#09090B',
                   fontSize: '0.82rem',
-                  fontWeight: 800,
+                  fontWeight: 700,
                   cursor: 'pointer',
-                  boxShadow: '0 4px 14px rgba(136, 19, 55, 0.25)'
+                  boxShadow: '0 2px 8px rgba(0, 0, 0, 0.04)'
                 }}
               >
                 <User size={14} />
@@ -832,19 +858,41 @@ export default function Navbar({ onSearch, onOpenAuth, activeTab, setActiveTab, 
                     padding: '0.75rem 1rem',
                     borderRadius: '12px',
                     border: 'none',
-                    backgroundColor: activeTab === link.id ? '#FFF1F2' : '#F8FAFC',
-                    color: activeTab === link.id ? '#881337' : '#0F172A',
+                    backgroundColor: activeTab === link.id ? '#111111' : '#F4F4F5',
+                    color: activeTab === link.id ? '#FFFFFF' : '#09090B',
                     fontSize: '0.92rem',
                     fontWeight: activeTab === link.id ? 800 : 600,
                     cursor: 'pointer',
                     textAlign: 'left'
                   }}
                 >
-                  <Icon size={18} color={activeTab === link.id ? '#881337' : '#64748B'} />
+                  <Icon size={18} color={activeTab === link.id ? '#FFFFFF' : '#52525B'} />
                   <span>{link.name}</span>
                 </button>
               );
             })}
+            <button
+              type="button"
+              onClick={() => { setMobileMenuOpen(false); openInstallModal('mobile-menu'); }}
+              style={{
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'center',
+                gap: '0.5rem',
+                padding: '0.8rem 1rem',
+                borderRadius: '12px',
+                border: 'none',
+                backgroundColor: '#111111',
+                color: '#FFFFFF',
+                fontSize: '0.92rem',
+                fontWeight: 800,
+                cursor: 'pointer',
+                marginTop: '0.35rem'
+              }}
+            >
+              <Download size={17} />
+              <span>Download App</span>
+            </button>
           </div>
         )}
       </header>

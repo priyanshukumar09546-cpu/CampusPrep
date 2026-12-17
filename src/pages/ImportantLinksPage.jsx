@@ -81,7 +81,7 @@ export default function ImportantLinksPage({ onNavigate, onOpenAuth }) {
   }, [filteredLinks]);
 
   // Dynamic Category Icon Resolver
-  const renderCategoryIcon = (iconName, size = 18, color = '#781416') => {
+  const renderCategoryIcon = (iconName, size = 18, color = '#111111') => {
     switch (iconName) {
       case 'GraduationCap':
         return <GraduationCap size={size} color={color} />;
@@ -107,7 +107,7 @@ export default function ImportantLinksPage({ onNavigate, onOpenAuth }) {
   return (
     <div style={{ backgroundColor: 'transparent', minHeight: '100vh', paddingBottom: '5rem', color: '#1F2421' }}>
       {/* 1. TOP HEADER & BREADCRUMBS */}
-      <section style={{ backgroundColor: '#FFFFFF', borderBottom: '1px solid #E8E2D5', padding: '1.75rem 1.5rem 1.25rem' }}>
+      <section style={{ backgroundColor: '#FFFFFF', borderBottom: '1px solid #E4E4E7', padding: '1.75rem 1.5rem 1.25rem' }}>
         <div style={{ maxWidth: '1360px', margin: '0 auto' }}>
           {/* Breadcrumb navigation */}
           <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', fontSize: '0.85rem', color: '#6B7280', marginBottom: '0.75rem' }}>
@@ -119,7 +119,7 @@ export default function ImportantLinksPage({ onNavigate, onOpenAuth }) {
               More
             </span>
             <span>/</span>
-            <span style={{ color: '#781416', fontWeight: 600 }}>Important Links</span>
+            <span style={{ color: '#111111', fontWeight: 600 }}>Important Links</span>
           </div>
 
           {/* Title Row & Inspirational Quote */}
@@ -130,11 +130,11 @@ export default function ImportantLinksPage({ onNavigate, onOpenAuth }) {
                   width: '48px',
                   height: '48px',
                   borderRadius: '12px',
-                  backgroundColor: '#781416',
+                  backgroundColor: '#111111',
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'center',
-                  boxShadow: '0 4px 10px rgba(120,20,22,0.2)'
+                  boxShadow: '0 4px 10px rgba(17, 17, 17,0.2)'
                 }}
               >
                 <Link2 size={26} color="#FFFFFF" />
@@ -162,10 +162,10 @@ export default function ImportantLinksPage({ onNavigate, onOpenAuth }) {
                 maxWidth: '420px'
               }}
             >
-              <span style={{ fontFamily: 'Georgia, serif', fontSize: '1.8rem', color: '#781416', lineHeight: 1, marginTop: '-4px' }}>
+              <span style={{ fontFamily: 'Georgia, serif', fontSize: '1.8rem', color: '#111111', lineHeight: 1, marginTop: '-4px' }}>
                 “
               </span>
-              <p style={{ margin: 0, fontSize: '0.85rem', color: '#781416', fontWeight: 600, fontStyle: 'italic', lineHeight: 1.35 }}>
+              <p style={{ margin: 0, fontSize: '0.85rem', color: '#111111', fontWeight: 600, fontStyle: 'italic', lineHeight: 1.35 }}>
                 The right link saves time and takes you one step ahead.
               </p>
             </div>
@@ -175,7 +175,7 @@ export default function ImportantLinksPage({ onNavigate, onOpenAuth }) {
 
       {/* 2. SEARCH & CATEGORY FILTER BAR */}
       <section style={{ maxWidth: '1360px', margin: '1.25rem auto 0', padding: '0 1.5rem' }}>
-        <div style={{ backgroundColor: '#FFFFFF', borderRadius: '16px', border: '1px solid #E8E2D5', padding: '1rem 1.25rem', boxShadow: '0 2px 8px rgba(35,30,25,0.03)' }}>
+        <div style={{ backgroundColor: '#FFFFFF', borderRadius: '16px', border: '1px solid #E4E4E7', padding: '1rem 1.25rem', boxShadow: '0 2px 8px rgba(35,30,25,0.03)' }}>
           {/* Search Input Box */}
           <div
             style={{
@@ -233,8 +233,8 @@ export default function ImportantLinksPage({ onNavigate, onOpenAuth }) {
                     fontWeight: 700,
                     cursor: 'pointer',
                     whiteSpace: 'nowrap',
-                    border: isActive ? '1px solid #781416' : '1px solid #E5E7EB',
-                    backgroundColor: isActive ? '#781416' : '#FFFFFF',
+                    border: isActive ? '1px solid #111111' : '1px solid #E5E7EB',
+                    backgroundColor: isActive ? '#111111' : '#FFFFFF',
                     color: isActive ? '#FFFFFF' : '#4B5563',
                     transition: 'all 0.15s ease'
                   }}
@@ -304,7 +304,7 @@ export default function ImportantLinksPage({ onNavigate, onOpenAuth }) {
                 setSelectedCategoryId('all');
               }}
               style={{
-                backgroundColor: '#781416',
+                backgroundColor: '#111111',
                 color: '#FFFFFF',
                 border: 'none',
                 padding: '0.55rem 1.25rem',
@@ -331,7 +331,7 @@ export default function ImportantLinksPage({ onNavigate, onOpenAuth }) {
                 style={{
                   backgroundColor: '#FFFFFF',
                   borderRadius: '16px',
-                  border: '1px solid #E8E2D5',
+                  border: '1px solid #E4E4E7',
                   padding: '1.25rem',
                   boxShadow: '0 2px 8px rgba(35,30,25,0.03)',
                   display: 'flex',
@@ -351,7 +351,7 @@ export default function ImportantLinksPage({ onNavigate, onOpenAuth }) {
                       justifyContent: 'center'
                     }}
                   >
-                    {renderCategoryIcon(group.categoryIcon, 18, '#781416')}
+                    {renderCategoryIcon(group.categoryIcon, 18, '#111111')}
                   </div>
                   <div>
                     <h3 style={{ fontFamily: "'Outfit', sans-serif", fontSize: '1.1rem', fontWeight: 800, margin: 0, color: '#1F2421' }}>
@@ -467,7 +467,7 @@ export default function ImportantLinksPage({ onNavigate, onOpenAuth }) {
               padding: '0.45rem 0.85rem',
               fontSize: '0.8rem',
               fontWeight: 700,
-              color: '#781416',
+              color: '#111111',
               cursor: 'pointer',
               display: 'flex',
               alignItems: 'center',

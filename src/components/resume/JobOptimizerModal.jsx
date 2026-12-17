@@ -118,7 +118,7 @@ export default function JobOptimizerModal({
         width: '100%',
         maxHeight: '92vh',
         boxShadow: '0 25px 60px rgba(0,0,0,0.3)',
-        border: '1.5px solid #EDE5D6',
+        border: '1.5px solid #E4E4E7',
         display: 'flex',
         flexDirection: 'column',
         overflow: 'hidden'
@@ -187,7 +187,7 @@ export default function JobOptimizerModal({
                       width: '100%',
                       padding: '0.55rem 0.85rem',
                       borderRadius: '10px',
-                      border: '1.5px solid #E8E2D5',
+                      border: '1.5px solid #E4E4E7',
                       fontSize: '0.84rem',
                       outline: 'none',
                       boxSizing: 'border-box'
@@ -208,7 +208,7 @@ export default function JobOptimizerModal({
                       width: '100%',
                       padding: '0.55rem 0.85rem',
                       borderRadius: '10px',
-                      border: '1.5px solid #E8E2D5',
+                      border: '1.5px solid #E4E4E7',
                       fontSize: '0.84rem',
                       outline: 'none',
                       boxSizing: 'border-box'
@@ -231,7 +231,7 @@ export default function JobOptimizerModal({
                     width: '100%',
                     padding: '0.75rem',
                     borderRadius: '12px',
-                    border: '1.5px solid #E8E2D5',
+                    border: '1.5px solid #E4E4E7',
                     fontSize: '0.84rem',
                     fontFamily: 'inherit',
                     outline: 'none',
@@ -245,7 +245,7 @@ export default function JobOptimizerModal({
                 type="submit"
                 disabled={loading}
                 style={{
-                  backgroundColor: '#781416',
+                  backgroundColor: '#111111',
                   color: '#FFFFFF',
                   border: 'none',
                   borderRadius: '12px',
@@ -257,7 +257,7 @@ export default function JobOptimizerModal({
                   alignItems: 'center',
                   justifyContent: 'center',
                   gap: '0.5rem',
-                  boxShadow: '0 4px 14px rgba(120,20,22,0.2)'
+                  boxShadow: '0 4px 14px rgba(17, 17, 17,0.2)'
                 }}
               >
                 {loading ? (
@@ -278,7 +278,7 @@ export default function JobOptimizerModal({
               
               {/* Match Score Card */}
               <div style={{
-                backgroundColor: '#FAF5ED',
+                backgroundColor: '#FAFAFA',
                 border: '2px solid #C88D2D',
                 borderRadius: '18px',
                 padding: '1.25rem 1.5rem',
@@ -309,7 +309,7 @@ export default function JobOptimizerModal({
                   borderRadius: '14px',
                   border: '1.5px solid #E8CD97'
                 }}>
-                  <div style={{ fontSize: '2rem', fontWeight: 900, color: '#781416', lineHeight: 1 }}>
+                  <div style={{ fontSize: '2rem', fontWeight: 900, color: '#111111', lineHeight: 1 }}>
                     {optimizationResult.matchScore}%
                   </div>
                   <div style={{ fontSize: '0.74rem', color: '#78716C', fontWeight: 700, lineHeight: 1.2 }}>
@@ -387,13 +387,13 @@ export default function JobOptimizerModal({
               {optimizationResult.tailoredSummary && (
                 <div style={{
                   backgroundColor: '#FFFFFF',
-                  border: '1.5px solid #E8E2D5',
+                  border: '1.5px solid #E4E4E7',
                   borderRadius: '16px',
                   padding: '1.25rem'
                 }}>
                   <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '0.5rem' }}>
                     <div style={{ fontSize: '0.84rem', fontWeight: 800, color: '#1F2421', display: 'flex', alignItems: 'center', gap: '0.35rem' }}>
-                      <Sparkles size={16} color="#781416" />
+                      <Sparkles size={16} color="#111111" />
                       <span>AI Tailored Summary for {companyName || 'This Role'}:</span>
                     </div>
 
@@ -402,9 +402,9 @@ export default function JobOptimizerModal({
                       onClick={handleApplySummary}
                       disabled={summaryApplied}
                       style={{
-                        backgroundColor: summaryApplied ? '#059669' : '#FAF5ED',
-                        color: summaryApplied ? '#FFFFFF' : '#781416',
-                        border: '1px solid #781416',
+                        backgroundColor: summaryApplied ? '#059669' : '#FAFAFA',
+                        color: summaryApplied ? '#FFFFFF' : '#111111',
+                        border: '1px solid #111111',
                         borderRadius: '8px',
                         padding: '0.35rem 0.75rem',
                         fontSize: '0.76rem',
@@ -420,8 +420,8 @@ export default function JobOptimizerModal({
                   </div>
 
                   <p style={{
-                    backgroundColor: '#FAF7F2',
-                    border: '1px solid #EDE5D6',
+                    backgroundColor: '#FFFFFF',
+                    border: '1px solid #E4E4E7',
                     borderRadius: '10px',
                     padding: '0.85rem',
                     fontSize: '0.84rem',
@@ -436,9 +436,9 @@ export default function JobOptimizerModal({
 
               {/* Bottom Action: Create Separate Copy */}
               <div style={{
-                backgroundColor: '#FAF7F2',
+                backgroundColor: '#FFFFFF',
                 borderRadius: '16px',
-                border: '1.5px solid #E8DFCF',
+                border: '1.5px solid #E4E4E7',
                 padding: '1.25rem',
                 display: 'flex',
                 alignItems: 'center',
@@ -477,7 +477,7 @@ export default function JobOptimizerModal({
                     onClick={handleCreateCopy}
                     disabled={copySaving}
                     style={{
-                      backgroundColor: '#781416',
+                      backgroundColor: '#111111',
                       color: '#FFFFFF',
                       border: 'none',
                       borderRadius: '10px',

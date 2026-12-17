@@ -11,7 +11,7 @@ export default function ApplicationTrackModal({ opportunity, currentTracking, on
   if (!opportunity) return null;
 
   const statusOptions = [
-    { id: 'Saved', label: 'Bookmarked / To Apply', icon: Bookmark, color: '#C88D2D', bg: '#FEF9EE' },
+    { id: 'Saved', label: 'Bookmarked / To Apply', icon: Bookmark, color: '#C88D2D', bg: '#FAFAFA' },
     { id: 'Applied', label: 'Application Submitted', icon: Clock, color: '#2563EB', bg: '#EFF6FF' },
     { id: 'Interview', label: 'Interview Scheduled', icon: Calendar, color: '#7C3AED', bg: '#F5F3FF' },
     { id: 'Selected', label: 'Offer Received / Selected', icon: Award, color: '#16A34A', bg: '#F0FDF4' },
@@ -61,14 +61,14 @@ export default function ApplicationTrackModal({ opportunity, currentTracking, on
         width: '100%',
         maxWidth: '520px',
         boxShadow: '0 24px 60px rgba(35, 30, 25, 0.2)',
-        border: '1.5px solid #E8E2D5',
+        border: '1.5px solid #E4E4E7',
         overflow: 'hidden'
       }}>
         {/* Header */}
         <div style={{
           padding: '1.25rem 1.5rem',
-          borderBottom: '1.5px solid #E8E2D5',
-          backgroundColor: '#FDFBF7',
+          borderBottom: '1.5px solid #E4E4E7',
+          backgroundColor: '#FFFFFF',
           display: 'flex',
           alignItems: 'center',
           justifyContent: 'space-between'
@@ -180,8 +180,8 @@ export default function ApplicationTrackModal({ opportunity, currentTracking, on
         {/* Footer */}
         <div style={{
           padding: '1rem 1.5rem',
-          borderTop: '1.5px solid #E8E2D5',
-          backgroundColor: '#FDFBF7',
+          borderTop: '1.5px solid #E4E4E7',
+          backgroundColor: '#FFFFFF',
           display: 'flex',
           justifyContent: 'flex-end',
           gap: '0.75rem'
@@ -210,7 +210,7 @@ export default function ApplicationTrackModal({ opportunity, currentTracking, on
               padding: '0.55rem 1.5rem',
               borderRadius: '10px',
               border: 'none',
-              backgroundColor: '#781416',
+              backgroundColor: '#111111',
               color: '#FFFFFF',
               fontSize: '0.85rem',
               fontWeight: 700,

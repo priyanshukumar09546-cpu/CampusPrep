@@ -604,7 +604,7 @@ export default function InterviewCodingPage({ onNavigate, onOpenAuth }) {
     return (
       <div style={{
         minHeight: '100vh',
-        backgroundColor: '#FAF7F2',
+        backgroundColor: '#FFFFFF',
         display: 'flex',
         alignItems: 'center',
         justifyContent: 'center',
@@ -615,7 +615,7 @@ export default function InterviewCodingPage({ onNavigate, onOpenAuth }) {
           maxWidth: '520px',
           backgroundColor: '#FFFFFF',
           borderRadius: '14px',
-          border: '1.5px solid #EDE5D6',
+          border: '1.5px solid #E4E4E7',
           padding: '2rem',
           textAlign: 'center',
           boxShadow: '0 8px 24px rgba(0,0,0,0.06)'
@@ -630,7 +630,7 @@ export default function InterviewCodingPage({ onNavigate, onOpenAuth }) {
           <button
             onClick={() => onNavigate && onNavigate('interview-aptitude')}
             style={{
-              backgroundColor: '#781416',
+              backgroundColor: '#111111',
               color: '#FFFFFF',
               border: 'none',
               borderRadius: '8px',
@@ -649,7 +649,7 @@ export default function InterviewCodingPage({ onNavigate, onOpenAuth }) {
 
   return (
     <div style={{
-      backgroundColor: '#FAF7F2',
+      backgroundColor: '#FFFFFF',
       minHeight: '100vh',
       color: '#1F1A14',
       fontFamily: "'Plus Jakarta Sans', sans-serif"
@@ -662,7 +662,7 @@ export default function InterviewCodingPage({ onNavigate, onOpenAuth }) {
           top: '80px',
           right: '24px',
           zIndex: 100005,
-          backgroundColor: toastMessage.type === 'success' ? '#065F46' : toastMessage.type === 'warning' ? '#92400E' : '#781416',
+          backgroundColor: toastMessage.type === 'success' ? '#065F46' : toastMessage.type === 'warning' ? '#92400E' : '#111111',
           color: '#FFFFFF',
           padding: '0.65rem 1.15rem',
           borderRadius: '8px',
@@ -683,7 +683,7 @@ export default function InterviewCodingPage({ onNavigate, onOpenAuth }) {
           1. COMPACT HERO BANNER (Matches Aptitude & Interview Pro Design)
           ========================================================================= */}
       <section style={{
-        backgroundColor: '#FAF5ED',
+        backgroundColor: '#FAFAFA',
         backgroundImage: `
           radial-gradient(rgba(180, 140, 80, 0.08) 1.5px, transparent 1.5px),
           linear-gradient(180deg, #FBF8F2 0%, #F5EFE3 100%)
@@ -706,11 +706,11 @@ export default function InterviewCodingPage({ onNavigate, onOpenAuth }) {
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',
-                backgroundColor: '#781416',
+                backgroundColor: '#111111',
                 borderRadius: '8px',
                 width: '38px',
                 height: '38px',
-                boxShadow: '0 2px 6px rgba(120, 20, 22, 0.25)',
+                boxShadow: '0 2px 6px rgba(17, 17, 17, 0.25)',
                 flexShrink: 0
               }}>
                 <Briefcase size={20} color="#FFFFFF" />
@@ -793,7 +793,7 @@ export default function InterviewCodingPage({ onNavigate, onOpenAuth }) {
           ========================================================================= */}
       <section style={{
         backgroundColor: '#FFFFFF',
-        borderBottom: '1.5px solid #EDE5D6',
+        borderBottom: '1.5px solid #E4E4E7',
         padding: '0.45rem 0',
         boxShadow: '0 2px 6px rgba(35, 30, 25, 0.03)'
       }}>
@@ -819,7 +819,7 @@ export default function InterviewCodingPage({ onNavigate, onOpenAuth }) {
                   width: '22px',
                   height: '22px',
                   borderRadius: '50%',
-                  backgroundColor: '#781416',
+                  backgroundColor: '#111111',
                   color: '#FFFFFF',
                   display: 'flex',
                   alignItems: 'center',
@@ -829,7 +829,7 @@ export default function InterviewCodingPage({ onNavigate, onOpenAuth }) {
                 }}>
                   <Check size={12} strokeWidth={3.5} />
                 </div>
-                <FileText size={16} color="#781416" />
+                <FileText size={16} color="#111111" />
                 <div>
                   <div style={{ fontSize: '0.8rem', fontWeight: 800, color: '#1C1814', lineHeight: 1.1 }}>
                     Round 1: Aptitude
@@ -857,7 +857,7 @@ export default function InterviewCodingPage({ onNavigate, onOpenAuth }) {
                   width: '22px',
                   height: '22px',
                   borderRadius: '50%',
-                  backgroundColor: '#781416',
+                  backgroundColor: '#111111',
                   color: '#FFFFFF',
                   display: 'flex',
                   alignItems: 'center',
@@ -867,9 +867,9 @@ export default function InterviewCodingPage({ onNavigate, onOpenAuth }) {
                 }}>
                   2
                 </div>
-                <Code size={16} color="#781416" />
+                <Code size={16} color="#111111" />
                 <div>
-                  <div style={{ fontSize: '0.82rem', fontWeight: 800, color: '#781416', lineHeight: 1.1 }}>
+                  <div style={{ fontSize: '0.82rem', fontWeight: 800, color: '#111111', lineHeight: 1.1 }}>
                     Round 2: Coding
                   </div>
                   <div style={{ fontSize: '0.68rem', color: '#8A5A1B', fontWeight: 700 }}>
@@ -954,8 +954,8 @@ export default function InterviewCodingPage({ onNavigate, onOpenAuth }) {
                   width: '28px',
                   height: '28px',
                   borderRadius: '50%',
-                  border: '2px solid #781416',
-                  color: '#781416',
+                  border: '2px solid #111111',
+                  color: '#111111',
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'center'
@@ -984,7 +984,7 @@ export default function InterviewCodingPage({ onNavigate, onOpenAuth }) {
                 type="button"
                 onClick={() => setIsEndModalOpen(true)}
                 style={{
-                  backgroundColor: '#781416',
+                  backgroundColor: '#111111',
                   color: '#FFFFFF',
                   border: 'none',
                   borderRadius: '8px',
@@ -995,11 +995,11 @@ export default function InterviewCodingPage({ onNavigate, onOpenAuth }) {
                   display: 'inline-flex',
                   alignItems: 'center',
                   gap: '0.4rem',
-                  boxShadow: '0 2px 8px rgba(120, 20, 22, 0.28)',
+                  boxShadow: '0 2px 8px rgba(17, 17, 17, 0.28)',
                   transition: 'all 0.15s ease'
                 }}
-                onMouseEnter={(e) => e.currentTarget.style.backgroundColor = '#631012'}
-                onMouseLeave={(e) => e.currentTarget.style.backgroundColor = '#781416'}
+                onMouseEnter={(e) => e.currentTarget.style.backgroundColor = '#27272A'}
+                onMouseLeave={(e) => e.currentTarget.style.backgroundColor = '#111111'}
               >
                 <LogOut size={14} />
                 <span>End Test</span>
@@ -1017,7 +1017,7 @@ export default function InterviewCodingPage({ onNavigate, onOpenAuth }) {
           <div style={{
             backgroundColor: '#FFFFFF',
             borderRadius: '12px',
-            border: '1.5px solid #EDE5D6',
+            border: '1.5px solid #E4E4E7',
             padding: '4rem 2rem',
             textAlign: 'center',
             display: 'flex',
@@ -1027,7 +1027,7 @@ export default function InterviewCodingPage({ onNavigate, onOpenAuth }) {
             gap: '1rem',
             minHeight: '400px'
           }}>
-            <Loader2 size={36} color="#781416" className="animate-spin" />
+            <Loader2 size={36} color="#111111" className="animate-spin" />
             <h3 style={{ fontSize: '1.2rem', fontWeight: 800, color: '#1C1814', margin: 0 }}>
               Connecting to MongoDB Question Bank...
             </h3>
@@ -1049,7 +1049,7 @@ export default function InterviewCodingPage({ onNavigate, onOpenAuth }) {
               onClick={() => window.location.reload()}
               style={{
                 marginTop: '1rem',
-                backgroundColor: '#781416',
+                backgroundColor: '#111111',
                 color: '#FFFFFF',
                 border: 'none',
                 borderRadius: '6px',
@@ -1074,7 +1074,7 @@ export default function InterviewCodingPage({ onNavigate, onOpenAuth }) {
                 ------------------------------------------------------------------- */}
             <aside style={{
               backgroundColor: '#FFFFFF',
-              border: '1.5px solid #EDE5D6',
+              border: '1.5px solid #E4E4E7',
               borderRadius: '10px',
               padding: '0.75rem',
               boxShadow: '0 2px 6px rgba(35, 30, 25, 0.02)'
@@ -1084,7 +1084,7 @@ export default function InterviewCodingPage({ onNavigate, onOpenAuth }) {
                 <div style={{
                   width: '32px',
                   height: '32px',
-                  backgroundColor: '#781416',
+                  backgroundColor: '#111111',
                   color: '#FFFFFF',
                   borderRadius: '6px',
                   display: 'flex',
@@ -1106,8 +1106,8 @@ export default function InterviewCodingPage({ onNavigate, onOpenAuth }) {
 
               {/* Palette Overview */}
               <div style={{
-                backgroundColor: '#FAF7F2',
-                border: '1px solid #EDE5D6',
+                backgroundColor: '#FFFFFF',
+                border: '1px solid #E4E4E7',
                 borderRadius: '8px',
                 padding: '0.5rem',
                 marginBottom: '0.75rem'
@@ -1129,7 +1129,7 @@ export default function InterviewCodingPage({ onNavigate, onOpenAuth }) {
                       width: '20px',
                       height: '20px',
                       borderRadius: '50%',
-                      backgroundColor: '#781416',
+                      backgroundColor: '#111111',
                       color: '#FFFFFF',
                       display: 'flex',
                       alignItems: 'center',
@@ -1142,7 +1142,7 @@ export default function InterviewCodingPage({ onNavigate, onOpenAuth }) {
                     <span style={{
                       fontSize: '0.78rem',
                       fontWeight: 800,
-                      color: '#781416',
+                      color: '#111111',
                       maxWidth: '115px',
                       overflow: 'hidden',
                       textOverflow: 'ellipsis',
@@ -1178,7 +1178,7 @@ export default function InterviewCodingPage({ onNavigate, onOpenAuth }) {
                         width: '12px',
                         height: '12px',
                         borderRadius: '50%',
-                        border: '2px solid #781416'
+                        border: '2px solid #111111'
                       }} />
                     )}
                   </div>
@@ -1196,7 +1196,7 @@ export default function InterviewCodingPage({ onNavigate, onOpenAuth }) {
                 borderTop: '1px solid #F1EAE0'
               }}>
                 <div style={{ display: 'flex', alignItems: 'center', gap: '0.45rem' }}>
-                  <div style={{ width: '10px', height: '10px', borderRadius: '50%', border: '2px solid #781416' }} />
+                  <div style={{ width: '10px', height: '10px', borderRadius: '50%', border: '2px solid #111111' }} />
                   <span>In Progress</span>
                 </div>
                 <div style={{ display: 'flex', alignItems: 'center', gap: '0.45rem' }}>
@@ -1215,7 +1215,7 @@ export default function InterviewCodingPage({ onNavigate, onOpenAuth }) {
                 ------------------------------------------------------------------- */}
             <section style={{
               backgroundColor: '#FFFFFF',
-              border: '1.5px solid #EDE5D6',
+              border: '1.5px solid #E4E4E7',
               borderRadius: '10px',
               padding: '0.75rem',
               boxShadow: '0 2px 6px rgba(35, 30, 25, 0.02)',
@@ -1257,7 +1257,7 @@ export default function InterviewCodingPage({ onNavigate, onOpenAuth }) {
                     gap: '0.3rem',
                     fontSize: '0.74rem',
                     fontWeight: 700,
-                    color: isMarkedReview ? '#781416' : '#5A4E42',
+                    color: isMarkedReview ? '#111111' : '#5A4E42',
                     backgroundColor: isMarkedReview ? '#FAF0EE' : 'transparent',
                     border: 'none',
                     borderRadius: '4px',
@@ -1267,7 +1267,7 @@ export default function InterviewCodingPage({ onNavigate, onOpenAuth }) {
                 >
                   <Bookmark
                     size={13}
-                    fill={isMarkedReview ? '#781416' : 'none'}
+                    fill={isMarkedReview ? '#111111' : 'none'}
                   />
                   <span>{isMarkedReview ? 'Marked for Review' : 'Mark for Review'}</span>
                 </button>
@@ -1322,8 +1322,8 @@ export default function InterviewCodingPage({ onNavigate, onOpenAuth }) {
                   {/* Input / Output Format */}
                   {(codingQuestion.inputFormat || codingQuestion.outputFormat) && (
                     <div style={{
-                      backgroundColor: '#FAF7F2',
-                      border: '1px solid #EDE5D6',
+                      backgroundColor: '#FFFFFF',
+                      border: '1px solid #E4E4E7',
                       borderRadius: '6px',
                       padding: '0.45rem 0.6rem',
                       marginBottom: '0.75rem',
@@ -1416,7 +1416,7 @@ export default function InterviewCodingPage({ onNavigate, onOpenAuth }) {
                       alignItems: 'center',
                       justifyContent: 'space-between',
                       padding: '0.35rem 0.65rem',
-                      backgroundColor: editorTheme === 'vs-dark' ? '#252526' : '#FAF7F2',
+                      backgroundColor: editorTheme === 'vs-dark' ? '#252526' : '#FFFFFF',
                       borderBottom: editorTheme === 'vs-dark' ? '1px solid #333333' : '1px solid #E8E0D2'
                     }}>
                       <div style={{ display: 'flex', alignItems: 'center', gap: '0.65rem' }}>
@@ -1456,7 +1456,7 @@ export default function InterviewCodingPage({ onNavigate, onOpenAuth }) {
                               left: '0px',
                               zIndex: 50,
                               backgroundColor: editorTheme === 'vs-dark' ? '#252526' : '#FFFFFF',
-                              border: editorTheme === 'vs-dark' ? '1.5px solid #3C3C3C' : '1.5px solid #EDE5D6',
+                              border: editorTheme === 'vs-dark' ? '1.5px solid #3C3C3C' : '1.5px solid #E4E4E7',
                               borderRadius: '8px',
                               boxShadow: '0 8px 24px rgba(0,0,0,0.25)',
                               width: '160px',
@@ -1481,7 +1481,7 @@ export default function InterviewCodingPage({ onNavigate, onOpenAuth }) {
                                     border: 'none',
                                     borderRadius: '4px',
                                     backgroundColor: selectedLanguage === lang.id ? (editorTheme === 'vs-dark' ? '#37373D' : '#FAF0EE') : 'transparent',
-                                    color: selectedLanguage === lang.id ? (editorTheme === 'vs-dark' ? '#58A6FF' : '#781416') : (editorTheme === 'vs-dark' ? '#CCCCCC' : '#2D251E'),
+                                    color: selectedLanguage === lang.id ? (editorTheme === 'vs-dark' ? '#58A6FF' : '#111111') : (editorTheme === 'vs-dark' ? '#CCCCCC' : '#2D251E'),
                                     fontSize: '0.74rem',
                                     fontWeight: selectedLanguage === lang.id ? 800 : 600,
                                     cursor: 'pointer',
@@ -1492,7 +1492,7 @@ export default function InterviewCodingPage({ onNavigate, onOpenAuth }) {
                                     <span>{lang.icon}</span>
                                     <span>{lang.name}</span>
                                   </span>
-                                  {selectedLanguage === lang.id && <Check size={13} color={editorTheme === 'vs-dark' ? '#58A6FF' : '#781416'} />}
+                                  {selectedLanguage === lang.id && <Check size={13} color={editorTheme === 'vs-dark' ? '#58A6FF' : '#111111'} />}
                                 </button>
                               ))}
                             </div>
@@ -1534,7 +1534,7 @@ export default function InterviewCodingPage({ onNavigate, onOpenAuth }) {
                               left: '0px',
                               zIndex: 50,
                               backgroundColor: editorTheme === 'vs-dark' ? '#252526' : '#FFFFFF',
-                              border: editorTheme === 'vs-dark' ? '1.5px solid #3C3C3C' : '1.5px solid #EDE5D6',
+                              border: editorTheme === 'vs-dark' ? '1.5px solid #3C3C3C' : '1.5px solid #E4E4E7',
                               borderRadius: '8px',
                               boxShadow: '0 8px 24px rgba(0,0,0,0.25)',
                               width: '165px',
@@ -1554,7 +1554,7 @@ export default function InterviewCodingPage({ onNavigate, onOpenAuth }) {
                                     border: 'none',
                                     borderRadius: '4px',
                                     backgroundColor: editorTheme === theme.id ? (editorTheme === 'vs-dark' ? '#37373D' : '#FAF0EE') : 'transparent',
-                                    color: editorTheme === theme.id ? (editorTheme === 'vs-dark' ? '#58A6FF' : '#781416') : (editorTheme === 'vs-dark' ? '#CCCCCC' : '#2D251E'),
+                                    color: editorTheme === theme.id ? (editorTheme === 'vs-dark' ? '#58A6FF' : '#111111') : (editorTheme === 'vs-dark' ? '#CCCCCC' : '#2D251E'),
                                     fontSize: '0.74rem',
                                     fontWeight: editorTheme === theme.id ? 800 : 600,
                                     cursor: 'pointer',
@@ -1565,7 +1565,7 @@ export default function InterviewCodingPage({ onNavigate, onOpenAuth }) {
                                     <span>{theme.icon}</span>
                                     <span>{theme.name}</span>
                                   </span>
-                                  {editorTheme === theme.id && <Check size={13} color={editorTheme === 'vs-dark' ? '#58A6FF' : '#781416'} />}
+                                  {editorTheme === theme.id && <Check size={13} color={editorTheme === 'vs-dark' ? '#58A6FF' : '#111111'} />}
                                 </button>
                               ))}
                             </div>
@@ -1604,7 +1604,7 @@ export default function InterviewCodingPage({ onNavigate, onOpenAuth }) {
                           style={{
                             background: 'none',
                             border: 'none',
-                            color: editorTheme === 'vs-dark' ? '#58A6FF' : '#781416',
+                            color: editorTheme === 'vs-dark' ? '#58A6FF' : '#111111',
                             cursor: 'pointer',
                             display: 'flex',
                             alignItems: 'center',
@@ -1678,8 +1678,8 @@ export default function InterviewCodingPage({ onNavigate, onOpenAuth }) {
                             padding: '0.2rem 0',
                             fontSize: '0.76rem',
                             fontWeight: activeTestTab === 'cases' ? 800 : 600,
-                            color: activeTestTab === 'cases' ? '#781416' : '#5A4E42',
-                            borderBottom: activeTestTab === 'cases' ? '2px solid #781416' : '2px solid transparent',
+                            color: activeTestTab === 'cases' ? '#111111' : '#5A4E42',
+                            borderBottom: activeTestTab === 'cases' ? '2px solid #111111' : '2px solid transparent',
                             cursor: 'pointer'
                           }}
                         >
@@ -1695,8 +1695,8 @@ export default function InterviewCodingPage({ onNavigate, onOpenAuth }) {
                             padding: '0.2rem 0',
                             fontSize: '0.76rem',
                             fontWeight: activeTestTab === 'custom' ? 800 : 600,
-                            color: activeTestTab === 'custom' ? '#781416' : '#5A4E42',
-                            borderBottom: activeTestTab === 'custom' ? '2px solid #781416' : '2px solid transparent',
+                            color: activeTestTab === 'custom' ? '#111111' : '#5A4E42',
+                            borderBottom: activeTestTab === 'custom' ? '2px solid #111111' : '2px solid transparent',
                             cursor: 'pointer'
                           }}
                         >
@@ -1712,8 +1712,8 @@ export default function InterviewCodingPage({ onNavigate, onOpenAuth }) {
                           disabled={isRunningCode}
                           style={{
                             backgroundColor: '#FFFFFF',
-                            color: '#781416',
-                            border: '1.5px solid #781416',
+                            color: '#111111',
+                            border: '1.5px solid #111111',
                             borderRadius: '6px',
                             padding: '0.3rem 0.8rem',
                             fontSize: '0.75rem',
@@ -1724,7 +1724,7 @@ export default function InterviewCodingPage({ onNavigate, onOpenAuth }) {
                             gap: '0.3rem'
                           }}
                         >
-                          <Play size={12} fill="#781416" />
+                          <Play size={12} fill="#111111" />
                           <span>{isRunningCode ? 'Running...' : 'Run Code'}</span>
                         </button>
 
@@ -1733,7 +1733,7 @@ export default function InterviewCodingPage({ onNavigate, onOpenAuth }) {
                           onClick={handleSubmitCode}
                           disabled={isSubmittingCode}
                           style={{
-                            backgroundColor: '#781416',
+                            backgroundColor: '#111111',
                             color: '#FFFFFF',
                             border: 'none',
                             borderRadius: '6px',
@@ -1741,7 +1741,7 @@ export default function InterviewCodingPage({ onNavigate, onOpenAuth }) {
                             fontSize: '0.75rem',
                             fontWeight: 800,
                             cursor: isSubmittingCode ? 'wait' : 'pointer',
-                            boxShadow: '0 2px 6px rgba(120, 20, 22, 0.28)',
+                            boxShadow: '0 2px 6px rgba(17, 17, 17, 0.28)',
                             display: 'flex',
                             alignItems: 'center',
                             gap: '0.3rem'
@@ -1766,7 +1766,7 @@ export default function InterviewCodingPage({ onNavigate, onOpenAuth }) {
                                 type="button"
                                 onClick={() => setSelectedCaseIdx(idx)}
                                 style={{
-                                  backgroundColor: selectedCaseIdx === idx ? '#781416' : '#F1EBE4',
+                                  backgroundColor: selectedCaseIdx === idx ? '#111111' : '#F1EBE4',
                                   color: selectedCaseIdx === idx ? '#FFFFFF' : '#4A4036',
                                   border: 'none',
                                   borderRadius: '4px',
@@ -1862,12 +1862,12 @@ export default function InterviewCodingPage({ onNavigate, onOpenAuth }) {
                         {/* Execution Error or Stderr Details */}
                         {runResult?.error && (
                           <div style={{
-                            backgroundColor: '#FFF1F2',
-                            border: '1px solid #FECDD3',
+                            backgroundColor: '#F4F4F5',
+                            border: '1px solid #E4E4E7',
                             borderRadius: '5px',
                             padding: '0.45rem 0.6rem',
                             fontSize: '0.72rem',
-                            color: '#9F1239',
+                            color: '#27272A',
                             fontFamily: "'Fira Code', monospace",
                             whiteSpace: 'pre-wrap'
                           }}>
@@ -1932,7 +1932,7 @@ export default function InterviewCodingPage({ onNavigate, onOpenAuth }) {
                 ------------------------------------------------------------------- */}
             <aside style={{
               backgroundColor: '#FFFFFF',
-              border: '1.5px solid #EDE5D6',
+              border: '1.5px solid #E4E4E7',
               borderRadius: '10px',
               padding: '0.75rem',
               boxShadow: '0 2px 6px rgba(35, 30, 25, 0.02)',
@@ -2096,7 +2096,7 @@ export default function InterviewCodingPage({ onNavigate, onOpenAuth }) {
           right: 0,
           bottom: 0,
           zIndex: 99999,
-          backgroundColor: editorTheme === 'vs-dark' ? '#181818' : '#FAF7F2',
+          backgroundColor: editorTheme === 'vs-dark' ? '#181818' : '#FFFFFF',
           display: 'flex',
           flexDirection: 'column',
           overflow: 'hidden'
@@ -2108,7 +2108,7 @@ export default function InterviewCodingPage({ onNavigate, onOpenAuth }) {
             justifyContent: 'space-between',
             padding: '0.5rem 1rem',
             backgroundColor: editorTheme === 'vs-dark' ? '#1E1E1E' : '#FFFFFF',
-            borderBottom: editorTheme === 'vs-dark' ? '1px solid #333333' : '1.5px solid #EDE5D6',
+            borderBottom: editorTheme === 'vs-dark' ? '1px solid #333333' : '1.5px solid #E4E4E7',
             flexWrap: 'wrap',
             gap: '0.75rem',
             flexShrink: 0
@@ -2139,7 +2139,7 @@ export default function InterviewCodingPage({ onNavigate, onOpenAuth }) {
               display: 'flex',
               alignItems: 'center',
               gap: '0.4rem',
-              color: '#781416',
+              color: '#111111',
               backgroundColor: '#FAF0EE',
               padding: '0.25rem 0.65rem',
               borderRadius: '6px',
@@ -2224,8 +2224,8 @@ export default function InterviewCodingPage({ onNavigate, onOpenAuth }) {
                 disabled={isRunningCode}
                 style={{
                   backgroundColor: editorTheme === 'vs-dark' ? '#1E1E1E' : '#FFFFFF',
-                  color: '#781416',
-                  border: '1.5px solid #781416',
+                  color: '#111111',
+                  border: '1.5px solid #111111',
                   borderRadius: '6px',
                   padding: '0.32rem 0.85rem',
                   fontSize: '0.76rem',
@@ -2237,7 +2237,7 @@ export default function InterviewCodingPage({ onNavigate, onOpenAuth }) {
                   opacity: isRunningCode ? 0.75 : 1
                 }}
               >
-                {isRunningCode ? <Loader2 size={13} className="animate-spin" /> : <Play size={13} fill="#781416" />}
+                {isRunningCode ? <Loader2 size={13} className="animate-spin" /> : <Play size={13} fill="#111111" />}
                 <span>{isRunningCode ? 'Running...' : 'Run Code'}</span>
               </button>
 
@@ -2247,7 +2247,7 @@ export default function InterviewCodingPage({ onNavigate, onOpenAuth }) {
                 onClick={handleSubmitCode}
                 disabled={isSubmittingCode}
                 style={{
-                  backgroundColor: '#781416',
+                  backgroundColor: '#111111',
                   color: '#FFFFFF',
                   border: 'none',
                   borderRadius: '6px',
@@ -2255,7 +2255,7 @@ export default function InterviewCodingPage({ onNavigate, onOpenAuth }) {
                   fontSize: '0.76rem',
                   fontWeight: 800,
                   cursor: isSubmittingCode ? 'wait' : 'pointer',
-                  boxShadow: '0 2px 6px rgba(120, 20, 22, 0.35)',
+                  boxShadow: '0 2px 6px rgba(17, 17, 17, 0.35)',
                   display: 'flex',
                   alignItems: 'center',
                   gap: '0.35rem',
@@ -2303,7 +2303,7 @@ export default function InterviewCodingPage({ onNavigate, onOpenAuth }) {
             <div style={{
               padding: '1.25rem',
               overflowY: 'auto',
-              borderRight: editorTheme === 'vs-dark' ? '1px solid #2D2D2D' : '1.5px solid #EDE5D6',
+              borderRight: editorTheme === 'vs-dark' ? '1px solid #2D2D2D' : '1.5px solid #E4E4E7',
               backgroundColor: editorTheme === 'vs-dark' ? '#1E1E1E' : '#FFFFFF',
               color: editorTheme === 'vs-dark' ? '#D4D4D4' : '#1C1814'
             }}>
@@ -2438,7 +2438,7 @@ export default function InterviewCodingPage({ onNavigate, onOpenAuth }) {
                   justifyContent: 'space-between',
                   padding: '0.4rem 0.85rem',
                   borderBottom: editorTheme === 'vs-dark' ? '1px solid #282828' : '1px solid #F1EAE0',
-                  backgroundColor: editorTheme === 'vs-dark' ? '#1F1F1F' : '#FAF7F2',
+                  backgroundColor: editorTheme === 'vs-dark' ? '#1F1F1F' : '#FFFFFF',
                   flexShrink: 0
                 }}>
                   <div style={{ display: 'flex', gap: '0.75rem' }}>
@@ -2451,8 +2451,8 @@ export default function InterviewCodingPage({ onNavigate, onOpenAuth }) {
                         padding: '0.2rem 0',
                         fontSize: '0.76rem',
                         fontWeight: activeTestTab === 'cases' ? 800 : 600,
-                        color: activeTestTab === 'cases' ? (editorTheme === 'vs-dark' ? '#58A6FF' : '#781416') : (editorTheme === 'vs-dark' ? '#8B949E' : '#5A4E42'),
-                        borderBottom: activeTestTab === 'cases' ? (editorTheme === 'vs-dark' ? '2px solid #58A6FF' : '2px solid #781416') : '2px solid transparent',
+                        color: activeTestTab === 'cases' ? (editorTheme === 'vs-dark' ? '#58A6FF' : '#111111') : (editorTheme === 'vs-dark' ? '#8B949E' : '#5A4E42'),
+                        borderBottom: activeTestTab === 'cases' ? (editorTheme === 'vs-dark' ? '2px solid #58A6FF' : '2px solid #111111') : '2px solid transparent',
                         cursor: 'pointer'
                       }}
                     >
@@ -2468,8 +2468,8 @@ export default function InterviewCodingPage({ onNavigate, onOpenAuth }) {
                         padding: '0.2rem 0',
                         fontSize: '0.76rem',
                         fontWeight: activeTestTab === 'custom' ? 800 : 600,
-                        color: activeTestTab === 'custom' ? (editorTheme === 'vs-dark' ? '#58A6FF' : '#781416') : (editorTheme === 'vs-dark' ? '#8B949E' : '#5A4E42'),
-                        borderBottom: activeTestTab === 'custom' ? (editorTheme === 'vs-dark' ? '2px solid #58A6FF' : '2px solid #781416') : '2px solid transparent',
+                        color: activeTestTab === 'custom' ? (editorTheme === 'vs-dark' ? '#58A6FF' : '#111111') : (editorTheme === 'vs-dark' ? '#8B949E' : '#5A4E42'),
+                        borderBottom: activeTestTab === 'custom' ? (editorTheme === 'vs-dark' ? '2px solid #58A6FF' : '2px solid #111111') : '2px solid transparent',
                         cursor: 'pointer'
                       }}
                     >
@@ -2485,8 +2485,8 @@ export default function InterviewCodingPage({ onNavigate, onOpenAuth }) {
                       disabled={isRunningCode}
                       style={{
                         backgroundColor: editorTheme === 'vs-dark' ? '#2D2D2D' : '#FFFFFF',
-                        color: editorTheme === 'vs-dark' ? '#FFFFFF' : '#781416',
-                        border: '1.5px solid #781416',
+                        color: editorTheme === 'vs-dark' ? '#FFFFFF' : '#111111',
+                        border: '1.5px solid #111111',
                         borderRadius: '6px',
                         padding: '0.28rem 0.75rem',
                         fontSize: '0.74rem',
@@ -2498,7 +2498,7 @@ export default function InterviewCodingPage({ onNavigate, onOpenAuth }) {
                         opacity: isRunningCode ? 0.75 : 1
                       }}
                     >
-                      {isRunningCode ? <Loader2 size={12} className="animate-spin" /> : <Play size={12} fill="#781416" />}
+                      {isRunningCode ? <Loader2 size={12} className="animate-spin" /> : <Play size={12} fill="#111111" />}
                       <span>{isRunningCode ? 'Running...' : 'Run Code'}</span>
                     </button>
 
@@ -2507,7 +2507,7 @@ export default function InterviewCodingPage({ onNavigate, onOpenAuth }) {
                       onClick={handleSubmitCode}
                       disabled={isSubmittingCode}
                       style={{
-                        backgroundColor: '#781416',
+                        backgroundColor: '#111111',
                         color: '#FFFFFF',
                         border: 'none',
                         borderRadius: '6px',
@@ -2515,7 +2515,7 @@ export default function InterviewCodingPage({ onNavigate, onOpenAuth }) {
                         fontSize: '0.74rem',
                         fontWeight: 800,
                         cursor: isSubmittingCode ? 'wait' : 'pointer',
-                        boxShadow: '0 2px 6px rgba(120, 20, 22, 0.28)',
+                        boxShadow: '0 2px 6px rgba(17, 17, 17, 0.28)',
                         display: 'flex',
                         alignItems: 'center',
                         gap: '0.3rem',
@@ -2549,7 +2549,7 @@ export default function InterviewCodingPage({ onNavigate, onOpenAuth }) {
                               type="button"
                               onClick={() => setSelectedCaseIdx(idx)}
                               style={{
-                                backgroundColor: selectedCaseIdx === idx ? '#781416' : (editorTheme === 'vs-dark' ? '#282828' : '#F1EBE4'),
+                                backgroundColor: selectedCaseIdx === idx ? '#111111' : (editorTheme === 'vs-dark' ? '#282828' : '#F1EBE4'),
                                 color: selectedCaseIdx === idx ? '#FFFFFF' : (editorTheme === 'vs-dark' ? '#CCCCCC' : '#4A4036'),
                                 border: 'none',
                                 borderRadius: '4px',
@@ -2628,10 +2628,10 @@ export default function InterviewCodingPage({ onNavigate, onOpenAuth }) {
                           <div style={{
                             backgroundColor: runResult.results?.[selectedCaseIdx]?.passed
                               ? (editorTheme === 'vs-dark' ? '#0F2D1E' : '#F0FDF4')
-                              : (editorTheme === 'vs-dark' ? '#3B1219' : '#FEF2F2'),
+                              : (editorTheme === 'vs-dark' ? '#09090B' : '#F4F4F5'),
                             border: `1px solid ${runResult.results?.[selectedCaseIdx]?.passed
                               ? (editorTheme === 'vs-dark' ? '#1E6B43' : '#BBF7D0')
-                              : (editorTheme === 'vs-dark' ? '#7A1C28' : '#FECACA')}`,
+                              : (editorTheme === 'vs-dark' ? '#111111' : '#E4E4E7')}`,
                             borderRadius: '5px',
                             padding: '0.35rem 0.55rem',
                             fontFamily: "'Fira Code', 'Consolas', monospace",
@@ -2651,12 +2651,12 @@ export default function InterviewCodingPage({ onNavigate, onOpenAuth }) {
                       {/* Execution Error or Stderr Details */}
                       {runResult?.error && (
                         <div style={{
-                          backgroundColor: editorTheme === 'vs-dark' ? '#3B1219' : '#FFF1F2',
-                          border: editorTheme === 'vs-dark' ? '1px solid #7A1C28' : '1px solid #FECDD3',
+                          backgroundColor: editorTheme === 'vs-dark' ? '#09090B' : '#F4F4F5',
+                          border: editorTheme === 'vs-dark' ? '1px solid #111111' : '1px solid #E4E4E7',
                           borderRadius: '5px',
                           padding: '0.45rem 0.6rem',
                           fontSize: '0.72rem',
-                          color: editorTheme === 'vs-dark' ? '#FCA5A5' : '#9F1239',
+                          color: editorTheme === 'vs-dark' ? '#FCA5A5' : '#27272A',
                           fontFamily: "'Fira Code', monospace",
                           whiteSpace: 'pre-wrap'
                         }}>
@@ -2669,10 +2669,10 @@ export default function InterviewCodingPage({ onNavigate, onOpenAuth }) {
                         <div style={{
                           backgroundColor: runResult.passed
                             ? (editorTheme === 'vs-dark' ? '#0F2D1E' : '#ECFDF5')
-                            : (editorTheme === 'vs-dark' ? '#3B1219' : '#FEF2F2'),
+                            : (editorTheme === 'vs-dark' ? '#09090B' : '#F4F4F5'),
                           border: `1px solid ${runResult.passed
                             ? (editorTheme === 'vs-dark' ? '#1E6B43' : '#A7F3D0')
-                            : (editorTheme === 'vs-dark' ? '#7A1C28' : '#FECACA')}`,
+                            : (editorTheme === 'vs-dark' ? '#111111' : '#E4E4E7')}`,
                           borderRadius: '5px',
                           padding: '0.4rem 0.55rem',
                           fontSize: '0.72rem',
@@ -2745,7 +2745,7 @@ export default function InterviewCodingPage({ onNavigate, onOpenAuth }) {
         }}>
           <div style={{
             backgroundColor: '#FFFFFF',
-            border: '1.5px solid #EDE5D6',
+            border: '1.5px solid #E4E4E7',
             borderRadius: '14px',
             maxWidth: '460px',
             width: '100%',
@@ -2757,7 +2757,7 @@ export default function InterviewCodingPage({ onNavigate, onOpenAuth }) {
               height: '44px',
               borderRadius: '50%',
               backgroundColor: '#FAF0EE',
-              color: '#781416',
+              color: '#111111',
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'center',
@@ -2775,7 +2775,7 @@ export default function InterviewCodingPage({ onNavigate, onOpenAuth }) {
             </p>
 
             <div style={{
-              backgroundColor: '#FAF7F2',
+              backgroundColor: '#FFFFFF',
               borderRadius: '8px',
               padding: '0.65rem 0.85rem',
               fontSize: '0.78rem',
@@ -2792,7 +2792,7 @@ export default function InterviewCodingPage({ onNavigate, onOpenAuth }) {
                 style={{
                   backgroundColor: '#FFFFFF',
                   color: '#2C2620',
-                  border: '1.5px solid #EDE5D6',
+                  border: '1.5px solid #E4E4E7',
                   borderRadius: '8px',
                   padding: '0.55rem 1.15rem',
                   fontSize: '0.84rem',
@@ -2807,7 +2807,7 @@ export default function InterviewCodingPage({ onNavigate, onOpenAuth }) {
                 type="button"
                 onClick={handleConfirmEndTest}
                 style={{
-                  backgroundColor: '#781416',
+                  backgroundColor: '#111111',
                   color: '#FFFFFF',
                   border: 'none',
                   borderRadius: '8px',
@@ -2815,7 +2815,7 @@ export default function InterviewCodingPage({ onNavigate, onOpenAuth }) {
                   fontSize: '0.84rem',
                   fontWeight: 800,
                   cursor: 'pointer',
-                  boxShadow: '0 4px 12px rgba(120, 20, 22, 0.3)'
+                  boxShadow: '0 4px 12px rgba(17, 17, 17, 0.3)'
                 }}
               >
                 Yes, End & Proceed →

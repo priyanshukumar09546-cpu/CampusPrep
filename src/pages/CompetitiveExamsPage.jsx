@@ -51,7 +51,7 @@ import {
 import { COURSES_LIST, BTECH_BRANCHES, getGuidanceData } from '../data/competitiveExamsData';
 
 // Dynamic Icon Resolver
-function renderIcon(name, size = 16, color = '#781416') {
+function renderIcon(name, size = 16, color = '#111111') {
   const iconMap = {
     Cpu: <Cpu size={size} color={color} />,
     Monitor: <Monitor size={size} color={color} />,
@@ -138,7 +138,7 @@ export default function CompetitiveExamsPage({ onNavigate, onOpenAuth }) {
   }, [guidance, searchQuery]);
 
   return (
-    <div style={{ backgroundColor: '#FAF7F2', minHeight: '100vh', paddingBottom: '5rem', color: '#1F2421' }}>
+    <div style={{ backgroundColor: '#FFFFFF', minHeight: '100vh', paddingBottom: '5rem', color: '#1F2421' }}>
       {/* SCOPED RESPONSIVE CSS STYLES */}
       <style>{`
         .course-horizontal-grid {
@@ -171,13 +171,13 @@ export default function CompetitiveExamsPage({ onNavigate, onOpenAuth }) {
           border-color: #C88D2D !important;
         }
         .course-card-compact.selected:hover {
-          border-color: #781416 !important;
-          box-shadow: 0 6px 16px rgba(120, 20, 22, 0.18) !important;
+          border-color: #111111 !important;
+          box-shadow: 0 6px 16px rgba(17, 17, 17, 0.18) !important;
         }
       `}</style>
 
       {/* 1. TOP HEADER & BREADCRUMBS */}
-      <section style={{ backgroundColor: '#FFFFFF', borderBottom: '1px solid #E8E2D5', padding: '1.5rem 1.5rem 1.25rem' }}>
+      <section style={{ backgroundColor: '#FFFFFF', borderBottom: '1px solid #E4E4E7', padding: '1.5rem 1.5rem 1.25rem' }}>
         <div style={{ maxWidth: '1360px', margin: '0 auto' }}>
           {/* Breadcrumb navigation */}
           <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', fontSize: '0.85rem', color: '#6B7280', marginBottom: '0.65rem' }}>
@@ -189,7 +189,7 @@ export default function CompetitiveExamsPage({ onNavigate, onOpenAuth }) {
               More
             </span>
             <span>/</span>
-            <span style={{ color: '#781416', fontWeight: 600 }}>Competitive Exam &amp; Career Guidance</span>
+            <span style={{ color: '#111111', fontWeight: 600 }}>Competitive Exam &amp; Career Guidance</span>
           </div>
 
           {/* Header Title & Quote Card */}
@@ -200,11 +200,11 @@ export default function CompetitiveExamsPage({ onNavigate, onOpenAuth }) {
                   width: '46px',
                   height: '46px',
                   borderRadius: '12px',
-                  backgroundColor: '#781416',
+                  backgroundColor: '#111111',
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'center',
-                  boxShadow: '0 4px 10px rgba(120,20,22,0.2)',
+                  boxShadow: '0 4px 10px rgba(17, 17, 17,0.2)',
                   flexShrink: 0
                 }}
               >
@@ -233,10 +233,10 @@ export default function CompetitiveExamsPage({ onNavigate, onOpenAuth }) {
                 maxWidth: '420px'
               }}
             >
-              <span style={{ fontFamily: 'Georgia, serif', fontSize: '1.6rem', color: '#781416', lineHeight: 1, marginTop: '-4px' }}>
+              <span style={{ fontFamily: 'Georgia, serif', fontSize: '1.6rem', color: '#111111', lineHeight: 1, marginTop: '-4px' }}>
                 “
               </span>
-              <p style={{ margin: 0, fontSize: '0.84rem', color: '#781416', fontWeight: 600, fontStyle: 'italic', lineHeight: 1.35 }}>
+              <p style={{ margin: 0, fontSize: '0.84rem', color: '#111111', fontWeight: 600, fontStyle: 'italic', lineHeight: 1.35 }}>
                 Right guidance today can open hundreds of opportunities tomorrow.
               </p>
             </div>
@@ -250,7 +250,7 @@ export default function CompetitiveExamsPage({ onNavigate, onOpenAuth }) {
           style={{
             backgroundColor: '#FFFFFF',
             borderRadius: '16px',
-            border: '1px solid #E8E2D5',
+            border: '1px solid #E4E4E7',
             padding: '1.25rem',
             boxShadow: '0 2px 8px rgba(35,30,25,0.03)'
           }}
@@ -258,7 +258,7 @@ export default function CompetitiveExamsPage({ onNavigate, onOpenAuth }) {
           {/* Section Header */}
           <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '0.5rem', marginBottom: '0.9rem' }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
-              <GraduationCap size={18} color="#781416" />
+              <GraduationCap size={18} color="#111111" />
               <h2 style={{ fontFamily: "'Outfit', sans-serif", fontSize: '1.05rem', fontWeight: 800, margin: 0, color: '#1F2421' }}>
                 Select Your Course
               </h2>
@@ -269,7 +269,7 @@ export default function CompetitiveExamsPage({ onNavigate, onOpenAuth }) {
 
             <div style={{ display: 'flex', alignItems: 'center', gap: '0.4rem', fontSize: '0.78rem' }}>
               <span style={{ color: '#6B7280' }}>Viewing:</span>
-              <span style={{ fontWeight: 800, color: '#781416', backgroundColor: '#FEF2F2', padding: '0.15rem 0.6rem', borderRadius: '9999px', border: '1px solid #FECACA' }}>
+              <span style={{ fontWeight: 800, color: '#111111', backgroundColor: '#F4F4F5', padding: '0.15rem 0.6rem', borderRadius: '9999px', border: '1px solid #E4E4E7' }}>
                 {selectedCourse.name}
               </span>
             </div>
@@ -293,12 +293,12 @@ export default function CompetitiveExamsPage({ onNavigate, onOpenAuth }) {
                     gap: '0.65rem',
                     padding: '0.65rem 0.75rem',
                     borderRadius: '11px',
-                    border: isActive ? '2px solid #781416' : '1.5px solid #E8E2D5',
-                    backgroundColor: isActive ? '#FEF2F2' : '#FFFFFF',
-                    color: isActive ? '#781416' : '#1F2421',
+                    border: isActive ? '2px solid #111111' : '1.5px solid #E4E4E7',
+                    backgroundColor: isActive ? '#F4F4F5' : '#FFFFFF',
+                    color: isActive ? '#111111' : '#1F2421',
                     cursor: 'pointer',
                     textAlign: 'left',
-                    boxShadow: isActive ? '0 4px 12px rgba(120,20,22,0.12)' : '0 1px 3px rgba(35,30,25,0.02)',
+                    boxShadow: isActive ? '0 4px 12px rgba(17, 17, 17,0.12)' : '0 1px 3px rgba(35,30,25,0.02)',
                     position: 'relative',
                     minHeight: '48px',
                     width: '100%'
@@ -309,7 +309,7 @@ export default function CompetitiveExamsPage({ onNavigate, onOpenAuth }) {
                       width: '32px',
                       height: '32px',
                       borderRadius: '8px',
-                      backgroundColor: isActive ? '#781416' : '#F3F4F6',
+                      backgroundColor: isActive ? '#111111' : '#F3F4F6',
                       display: 'flex',
                       alignItems: 'center',
                       justifyContent: 'center',
@@ -346,7 +346,7 @@ export default function CompetitiveExamsPage({ onNavigate, onOpenAuth }) {
                         width: '16px',
                         height: '16px',
                         borderRadius: '50%',
-                        backgroundColor: '#781416',
+                        backgroundColor: '#111111',
                         display: 'flex',
                         alignItems: 'center',
                         justifyContent: 'center',
@@ -477,7 +477,7 @@ export default function CompetitiveExamsPage({ onNavigate, onOpenAuth }) {
             style={{
               backgroundColor: '#FFFFFF',
               borderRadius: '12px',
-              border: '1px solid #E8E2D5',
+              border: '1px solid #E4E4E7',
               padding: '0.75rem 1rem',
               display: 'flex',
               alignItems: 'center',
@@ -520,7 +520,7 @@ export default function CompetitiveExamsPage({ onNavigate, onOpenAuth }) {
               style={{
                 backgroundColor: '#FFFFFF',
                 borderRadius: '16px',
-                border: '1px solid #E8E2D5',
+                border: '1px solid #E4E4E7',
                 padding: '1.25rem',
                 boxShadow: '0 2px 8px rgba(35,30,25,0.03)',
                 display: 'flex',
@@ -593,7 +593,7 @@ export default function CompetitiveExamsPage({ onNavigate, onOpenAuth }) {
               style={{
                 backgroundColor: '#FFFFFF',
                 borderRadius: '16px',
-                border: '1px solid #E8E2D5',
+                border: '1px solid #E4E4E7',
                 padding: '1.25rem',
                 boxShadow: '0 2px 8px rgba(35,30,25,0.03)',
                 display: 'flex',
@@ -667,7 +667,7 @@ export default function CompetitiveExamsPage({ onNavigate, onOpenAuth }) {
               style={{
                 backgroundColor: '#FFFFFF',
                 borderRadius: '16px',
-                border: '1px solid #E8E2D5',
+                border: '1px solid #E4E4E7',
                 padding: '1.25rem',
                 boxShadow: '0 2px 8px rgba(35,30,25,0.03)',
                 display: 'flex',
@@ -739,9 +739,9 @@ export default function CompetitiveExamsPage({ onNavigate, onOpenAuth }) {
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))', gap: '1.25rem' }}>
 
             {/* SKILLS TO FOCUS ON */}
-            <div style={{ backgroundColor: '#FFFFFF', borderRadius: '16px', border: '1px solid #E8E2D5', padding: '1.25rem', boxShadow: '0 2px 8px rgba(35,30,25,0.03)' }}>
+            <div style={{ backgroundColor: '#FFFFFF', borderRadius: '16px', border: '1px solid #E4E4E7', padding: '1.25rem', boxShadow: '0 2px 8px rgba(35,30,25,0.03)' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginBottom: '0.75rem' }}>
-                <div style={{ width: '32px', height: '32px', borderRadius: '8px', backgroundColor: '#FEF9EE', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+                <div style={{ width: '32px', height: '32px', borderRadius: '8px', backgroundColor: '#FAFAFA', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
                   <BarChart2 size={16} color="#B45309" />
                 </div>
                 <div>
@@ -759,7 +759,7 @@ export default function CompetitiveExamsPage({ onNavigate, onOpenAuth }) {
                   <span
                     key={idx}
                     style={{
-                      backgroundColor: '#FEF9EE',
+                      backgroundColor: '#FAFAFA',
                       border: '1px solid #FDE68A',
                       color: '#92400E',
                       fontSize: '0.78rem',
@@ -775,7 +775,7 @@ export default function CompetitiveExamsPage({ onNavigate, onOpenAuth }) {
             </div>
 
             {/* EXPECTED SALARY RANGE (INDIA) */}
-            <div style={{ backgroundColor: '#FFFFFF', borderRadius: '16px', border: '1px solid #E8E2D5', padding: '1.25rem', boxShadow: '0 2px 8px rgba(35,30,25,0.03)' }}>
+            <div style={{ backgroundColor: '#FFFFFF', borderRadius: '16px', border: '1px solid #E4E4E7', padding: '1.25rem', boxShadow: '0 2px 8px rgba(35,30,25,0.03)' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginBottom: '0.75rem' }}>
                 <div style={{ width: '32px', height: '32px', borderRadius: '8px', backgroundColor: '#FEF2F2', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
                   <TrendingUp size={16} color="#DC2626" />
@@ -798,7 +798,7 @@ export default function CompetitiveExamsPage({ onNavigate, onOpenAuth }) {
                         <td style={{ padding: '0.5rem 0.65rem', fontWeight: 600, color: '#374151' }}>
                           {sal.role}
                         </td>
-                        <td style={{ padding: '0.5rem 0.65rem', textAlign: 'right', fontWeight: 700, color: '#781416', fontFamily: "'Outfit', sans-serif" }}>
+                        <td style={{ padding: '0.5rem 0.65rem', textAlign: 'right', fontWeight: 700, color: '#111111', fontFamily: "'Outfit', sans-serif" }}>
                           {sal.range}
                         </td>
                       </tr>
@@ -809,7 +809,7 @@ export default function CompetitiveExamsPage({ onNavigate, onOpenAuth }) {
             </div>
 
             {/* USEFUL TIPS */}
-            <div style={{ backgroundColor: '#FFFFFF', borderRadius: '16px', border: '1px solid #E8E2D5', padding: '1.25rem', boxShadow: '0 2px 8px rgba(35,30,25,0.03)' }}>
+            <div style={{ backgroundColor: '#FFFFFF', borderRadius: '16px', border: '1px solid #E4E4E7', padding: '1.25rem', boxShadow: '0 2px 8px rgba(35,30,25,0.03)' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginBottom: '0.75rem' }}>
                 <div style={{ width: '32px', height: '32px', borderRadius: '8px', backgroundColor: '#EFF6FF', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
                   <Lightbulb size={16} color="#0284C7" />
@@ -865,7 +865,7 @@ export default function CompetitiveExamsPage({ onNavigate, onOpenAuth }) {
                 padding: '0.35rem 0.75rem',
                 fontSize: '0.78rem',
                 fontWeight: 700,
-                color: '#781416',
+                color: '#111111',
                 cursor: 'pointer',
                 display: 'flex',
                 alignItems: 'center',
@@ -917,8 +917,8 @@ export default function CompetitiveExamsPage({ onNavigate, onOpenAuth }) {
                     textTransform: 'uppercase',
                     padding: '0.15rem 0.55rem',
                     borderRadius: '9999px',
-                    backgroundColor: '#FEF2F2',
-                    color: '#781416'
+                    backgroundColor: '#F4F4F5',
+                    color: '#111111'
                   }}
                 >
                   {detailModalItem.type}
@@ -975,7 +975,7 @@ export default function CompetitiveExamsPage({ onNavigate, onOpenAuth }) {
                     padding: '0.55rem 1.15rem',
                     borderRadius: '8px',
                     border: 'none',
-                    backgroundColor: '#781416',
+                    backgroundColor: '#111111',
                     color: '#FFFFFF',
                     fontSize: '0.85rem',
                     fontWeight: 700,
@@ -999,7 +999,7 @@ export default function CompetitiveExamsPage({ onNavigate, onOpenAuth }) {
                     padding: '0.55rem 1.15rem',
                     borderRadius: '8px',
                     border: 'none',
-                    backgroundColor: '#781416',
+                    backgroundColor: '#111111',
                     color: '#FFFFFF',
                     fontSize: '0.85rem',
                     fontWeight: 700,

@@ -109,13 +109,13 @@ export default function ProjectSubmitModal({ isOpen, onClose, onSuccess }) {
         maxHeight: '90vh',
         overflowY: 'auto',
         boxShadow: '0 24px 48px rgba(0,0,0,0.2)',
-        border: '1px solid #E8E2D5',
+        border: '1px solid #E4E4E7',
         position: 'relative'
       }}>
         {/* Header */}
         <div style={{
           padding: '1.25rem 1.75rem',
-          borderBottom: '1px solid #E8E2D5',
+          borderBottom: '1px solid #E4E4E7',
           display: 'flex',
           alignItems: 'center',
           justifyContent: 'space-between',
@@ -128,7 +128,7 @@ export default function ProjectSubmitModal({ isOpen, onClose, onSuccess }) {
               width: '36px',
               height: '36px',
               borderRadius: '10px',
-              backgroundColor: '#FDF6E8',
+              backgroundColor: '#F4F4F5',
               border: '1px solid #E4CDA1',
               display: 'flex',
               alignItems: 'center',
@@ -201,7 +201,7 @@ export default function ProjectSubmitModal({ isOpen, onClose, onSuccess }) {
               <button
                 onClick={onClose}
                 style={{
-                  backgroundColor: '#781416',
+                  backgroundColor: '#111111',
                   color: '#FFFFFF',
                   border: 'none',
                   borderRadius: '10px',
@@ -237,7 +237,7 @@ export default function ProjectSubmitModal({ isOpen, onClose, onSuccess }) {
             )}
 
             <div style={{
-              backgroundColor: '#FEF9EE',
+              backgroundColor: '#FAFAFA',
               border: '1px solid #F5DEB3',
               borderRadius: '10px',
               padding: '0.75rem 1rem',
@@ -372,7 +372,7 @@ export default function ProjectSubmitModal({ isOpen, onClose, onSuccess }) {
               padding: '1rem',
               backgroundColor: 'transparent',
               borderRadius: '12px',
-              border: '1px solid #E8E2D5',
+              border: '1px solid #E4E4E7',
               marginBottom: '1.25rem'
             }}>
               <div style={{ fontSize: '0.82rem', fontWeight: 800, color: '#1F2421', marginBottom: '0.65rem' }}>
@@ -437,7 +437,7 @@ export default function ProjectSubmitModal({ isOpen, onClose, onSuccess }) {
                 type="submit"
                 disabled={loading}
                 style={{
-                  backgroundColor: '#781416',
+                  backgroundColor: '#111111',
                   border: 'none',
                   color: '#FFFFFF',
                   padding: '0.65rem 1.6rem',
@@ -448,7 +448,7 @@ export default function ProjectSubmitModal({ isOpen, onClose, onSuccess }) {
                   display: 'inline-flex',
                   alignItems: 'center',
                   gap: '0.45rem',
-                  boxShadow: '0 4px 14px rgba(120, 20, 22, 0.28)'
+                  boxShadow: '0 4px 14px rgba(17, 17, 17, 0.28)'
                 }}
               >
                 {loading ? (
@@ -481,7 +481,7 @@ const inputStyle = {
   width: '100%',
   padding: '0.55rem 0.75rem',
   borderRadius: '8px',
-  border: '1.5px solid #E8E2D5',
+  border: '1.5px solid #E4E4E7',
   fontSize: '0.86rem',
   color: '#1F2421',
   backgroundColor: '#0B0B0B',

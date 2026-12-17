@@ -95,7 +95,7 @@ export default function SelectSubjectPage({ onNavigate, onSelectSubject }) {
                 <span>›</span>
               </>
             )}
-            <span className="text-[#7A2327]">{selectedYear}</span>
+            <span className="text-[#111111]">{selectedYear}</span>
           </div>
         </div>
 
@@ -141,7 +141,7 @@ export default function SelectSubjectPage({ onNavigate, onSelectSubject }) {
                 <div
                   key={sub.id}
                   onClick={() => handleOpenSubject(sub)}
-                  className="bg-[#0B0B0B] rounded-2xl p-3.5 border border-stone-200/80 shadow-xs hover:border-[#7A2327] hover:shadow-md transition-all flex items-center justify-between cursor-pointer group active:scale-[0.98]"
+                  className="bg-[#0B0B0B] rounded-2xl p-3.5 border border-stone-200/80 shadow-xs hover:border-[#111111] hover:shadow-md transition-all flex items-center justify-between cursor-pointer group active:scale-[0.98]"
                 >
                   <div className="flex items-center gap-3.5 min-w-0 flex-1">
                     <div 
@@ -151,7 +151,7 @@ export default function SelectSubjectPage({ onNavigate, onSelectSubject }) {
                       <IconComp size={22} strokeWidth={2.2} />
                     </div>
                     <div className="min-w-0 flex-1 pr-2">
-                      <div className="font-['Outfit',sans-serif] font-extrabold text-sm text-stone-900 group-hover:text-[#7A2327] transition-colors truncate">
+                      <div className="font-['Outfit',sans-serif] font-extrabold text-sm text-stone-900 group-hover:text-[#111111] transition-colors truncate">
                         {sub.name}
                       </div>
                       <div className="flex items-center gap-2 flex-wrap mt-0.5">
@@ -165,7 +165,7 @@ export default function SelectSubjectPage({ onNavigate, onSelectSubject }) {
                     </div>
                   </div>
 
-                  <div className="w-8 h-8 rounded-full flex items-center justify-center text-stone-300 group-hover:text-[#7A2327] group-hover:bg-stone-50 transition-colors flex-shrink-0">
+                  <div className="w-8 h-8 rounded-full flex items-center justify-center text-stone-300 group-hover:text-[#111111] group-hover:bg-stone-50 transition-colors flex-shrink-0">
                     <ChevronRight size={18} strokeWidth={2.4} />
                   </div>
                 </div>

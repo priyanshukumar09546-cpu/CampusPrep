@@ -35,15 +35,15 @@ export default function ScholarshipResourceModal({ resource, onClose, onOpenOthe
         display: 'flex',
         flexDirection: 'column',
         boxShadow: '0 24px 60px rgba(35, 30, 25, 0.2)',
-        border: '1.5px solid #E8E2D5',
+        border: '1.5px solid #E4E4E7',
         overflow: 'hidden',
         animation: 'modalSlideUp 0.25s ease-out'
       }}>
         {/* Header */}
         <div style={{
           padding: '1.5rem 1.75rem',
-          borderBottom: '1.5px solid #E8E2D5',
-          backgroundColor: '#FDFBF7',
+          borderBottom: '1.5px solid #E4E4E7',
+          backgroundColor: '#FFFFFF',
           display: 'flex',
           alignItems: 'flex-start',
           justifyContent: 'space-between',
@@ -52,7 +52,7 @@ export default function ScholarshipResourceModal({ resource, onClose, onOpenOthe
           <div>
             <div style={{ display: 'flex', alignItems: 'center', gap: '0.6rem', marginBottom: '0.4rem' }}>
               <span style={{
-                backgroundColor: '#FDF6E8',
+                backgroundColor: '#F4F4F5',
                 color: '#C88D2D',
                 fontSize: '0.72rem',
                 fontWeight: 800,
@@ -144,8 +144,8 @@ export default function ScholarshipResourceModal({ resource, onClose, onOpenOthe
 
           {resource.tips && resource.tips.length > 0 && (
             <div style={{
-              backgroundColor: '#FEF9EE',
-              border: '1.5px solid #F1E7D0',
+              backgroundColor: '#FAFAFA',
+              border: '1.5px solid #F4F4F5',
               borderRadius: '16px',
               padding: '1.25rem',
               marginTop: '1.5rem'
@@ -173,7 +173,7 @@ export default function ScholarshipResourceModal({ resource, onClose, onOpenOthe
 
           {/* Related Guides Carousel / List */}
           {allResources && allResources.length > 1 && (
-            <div style={{ marginTop: '2rem', borderTop: '1px solid #E8E2D5', paddingTop: '1.5rem' }}>
+            <div style={{ marginTop: '2rem', borderTop: '1px solid #E4E4E7', paddingTop: '1.5rem' }}>
               <div style={{ fontSize: '0.85rem', fontWeight: 800, color: '#65676B', textTransform: 'uppercase', letterSpacing: '0.04em', marginBottom: '0.85rem' }}>
                 Other Helpful Guides
               </div>
@@ -186,7 +186,7 @@ export default function ScholarshipResourceModal({ resource, onClose, onOpenOthe
                       textAlign: 'left',
                       padding: '0.85rem',
                       borderRadius: '12px',
-                      border: '1px solid #E8E2D5',
+                      border: '1px solid #E4E4E7',
                       backgroundColor: '#FAFAF8',
                       cursor: 'pointer',
                       transition: 'all 0.2s',
@@ -196,10 +196,10 @@ export default function ScholarshipResourceModal({ resource, onClose, onOpenOthe
                     }}
                     onMouseEnter={(e) => {
                       e.currentTarget.style.borderColor = '#C88D2D';
-                      e.currentTarget.style.backgroundColor = '#FEF9EE';
+                      e.currentTarget.style.backgroundColor = '#FAFAFA';
                     }}
                     onMouseLeave={(e) => {
-                      e.currentTarget.style.borderColor = '#E8E2D5';
+                      e.currentTarget.style.borderColor = '#E4E4E7';
                       e.currentTarget.style.backgroundColor = '#FAFAF8';
                     }}
                   >
@@ -219,8 +219,8 @@ export default function ScholarshipResourceModal({ resource, onClose, onOpenOthe
         {/* Footer */}
         <div style={{
           padding: '1rem 1.75rem',
-          borderTop: '1.5px solid #E8E2D5',
-          backgroundColor: '#FDFBF7',
+          borderTop: '1.5px solid #E4E4E7',
+          backgroundColor: '#FFFFFF',
           display: 'flex',
           justifyContent: 'flex-end',
           alignItems: 'center'

@@ -12,7 +12,6 @@ import Footer from './components/Footer';
 import AIStudyModal from './components/AIStudyModal';
 import AuthModal from './components/AuthModal';
 import CourseSelectModal from './components/CourseSelectModal';
-import StayConnectedPopup from './components/StayConnectedPopup';
 import PWAInstallPopup from './components/PWAInstallPopup';
 import MobileBottomNav from './components/MobileBottomNav';
 import MobileHeader from './components/MobileHeader';
@@ -125,8 +124,8 @@ function ViewLoadingFallback() {
       <div style={{
         width: '38px',
         height: '38px',
-        border: `3px solid ${isDark ? 'rgba(255, 184, 0, 0.15)' : 'rgba(139, 16, 29, 0.15)'}`,
-        borderTopColor: isDark ? '#FFB800' : '#8B101D',
+        border: `3px solid ${isDark ? 'rgba(255, 255, 255, 0.15)' : 'rgba(17, 17, 17, 0.12)'}`,
+        borderTopColor: isDark ? '#FFFFFF' : '#111111',
         borderRadius: '50%',
         animation: 'pv-spin 0.8s linear infinite'
       }} />
@@ -1354,17 +1353,14 @@ export default function App() {
         onSwitchMode={(mode) => setAuthModal({ isOpen: true, mode })}
       />
 
-      {/* Student Academic Updates & Exam Alerts Modal */}
+      {/* Student Academic Updates & Exam Alerts Modal (manual trigger only) */}
       <StudentUpdatesModal
         onNavigate={(tab) => {
           navigateToTab(tab);
         }}
       />
 
-      {/* WhatsApp & Telegram Stay Connected Popup */}
-      {!isPrmaPortal && <StayConnectedPopup />}
-
-      {/* Universal Android + iOS PWA Installation Popup */}
+      {/* Universal Android + iOS + Desktop PWA Installation Popup (triggered from top Download button) */}
       {!isPrmaPortal && <PWAInstallPopup />}
 
       {/* Mobile Bottom Navigation */}

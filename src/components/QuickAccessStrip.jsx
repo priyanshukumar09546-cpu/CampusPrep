@@ -62,8 +62,8 @@ export default function QuickAccessStrip({ onNavigate }) {
       title: 'Interview Pro',
       desc: 'AI mock interviews',
       icon: Mic,
-      iconBg: '#FFF1F2',
-      iconBorder: '#FECDD3',
+      iconBg: '#F4F4F5',
+      iconBorder: '#E4E4E7',
       iconColor: '#E11D48'
     },
     {

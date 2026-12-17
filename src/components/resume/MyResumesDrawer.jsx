@@ -156,8 +156,8 @@ export default function MyResumesDrawer({
         {/* Header */}
         <div style={{
           padding: '1.25rem 1.5rem',
-          borderBottom: '1.5px solid #EDE5D6',
-          backgroundColor: '#FAF7F2',
+          borderBottom: '1.5px solid #E4E4E7',
+          backgroundColor: '#FFFFFF',
           display: 'flex',
           alignItems: 'center',
           justifyContent: 'space-between',
@@ -178,7 +178,7 @@ export default function MyResumesDrawer({
             aria-label="Close drawer"
             style={{
               backgroundColor: '#FFFFFF',
-              border: '1px solid #E8DFCF',
+              border: '1px solid #E4E4E7',
               borderRadius: '10px',
               width: '34px',
               height: '34px',
@@ -212,7 +212,7 @@ export default function MyResumesDrawer({
                 width: '100%',
                 padding: '0.55rem 0.85rem 0.55rem 2.25rem',
                 borderRadius: '10px',
-                border: '1.5px solid #E8E2D5',
+                border: '1.5px solid #E4E4E7',
                 fontSize: '0.84rem',
                 outline: 'none',
                 boxSizing: 'border-box'
@@ -230,7 +230,7 @@ export default function MyResumesDrawer({
               display: 'inline-flex',
               alignItems: 'center',
               gap: '0.35rem',
-              backgroundColor: '#781416',
+              backgroundColor: '#111111',
               color: '#FFFFFF',
               border: 'none',
               borderRadius: '10px',
@@ -269,7 +269,7 @@ export default function MyResumesDrawer({
                     if (onStartNewResume) onStartNewResume();
                   }}
                   style={{
-                    backgroundColor: '#781416',
+                    backgroundColor: '#111111',
                     color: '#FFFFFF',
                     border: 'none',
                     borderRadius: '10px',
@@ -289,7 +289,7 @@ export default function MyResumesDrawer({
               const isActive = activeResumeId === rId;
               const atsScore = r.atsScore || (r.atsAnalysis ? r.atsAnalysis.overallScore : null);
               const scoreColor = atsScore >= 80 ? '#059669' : atsScore >= 60 ? '#C88D2D' : '#DC2626';
-              const scoreBg = atsScore >= 80 ? '#ECFDF5' : atsScore >= 60 ? '#FEF9EE' : '#FEF2F2';
+              const scoreBg = atsScore >= 80 ? '#ECFDF5' : atsScore >= 60 ? '#FAFAFA' : '#FEF2F2';
 
               const updatedDate = r.updatedAt ? new Date(r.updatedAt).toLocaleDateString(undefined, { month: 'short', day: 'numeric', year: 'numeric' }) : 'Recently';
 
@@ -301,19 +301,19 @@ export default function MyResumesDrawer({
                     onClose();
                   }}
                   style={{
-                    backgroundColor: isActive ? '#FAF5ED' : '#FFFFFF',
-                    border: isActive ? '2px solid #781416' : '1.5px solid #E8E2D5',
+                    backgroundColor: isActive ? '#FAFAFA' : '#FFFFFF',
+                    border: isActive ? '2px solid #111111' : '1.5px solid #E4E4E7',
                     borderRadius: '16px',
                     padding: '1.1rem 1.25rem',
                     cursor: 'pointer',
                     transition: 'all 0.15s ease',
-                    boxShadow: isActive ? '0 4px 14px rgba(120,20,22,0.08)' : '0 2px 6px rgba(0,0,0,0.02)'
+                    boxShadow: isActive ? '0 4px 14px rgba(17, 17, 17,0.08)' : '0 2px 6px rgba(0,0,0,0.02)'
                   }}
                   onMouseEnter={e => {
                     if (!isActive) e.currentTarget.style.borderColor = '#C88D2D';
                   }}
                   onMouseLeave={e => {
-                    if (!isActive) e.currentTarget.style.borderColor = '#E8E2D5';
+                    if (!isActive) e.currentTarget.style.borderColor = '#E4E4E7';
                   }}
                 >
                   {/* Top Row: Title & Active Badge */}
@@ -329,7 +329,7 @@ export default function MyResumesDrawer({
                               padding: '0.3rem 0.5rem',
                               fontSize: '0.88rem',
                               fontWeight: 800,
-                              border: '1.5px solid #781416',
+                              border: '1.5px solid #111111',
                               borderRadius: '6px',
                               outline: 'none',
                               flex: 1
@@ -339,7 +339,7 @@ export default function MyResumesDrawer({
                             type="button"
                             onClick={e => handleSaveRename(e, rId)}
                             style={{
-                              backgroundColor: '#781416',
+                              backgroundColor: '#111111',
                               color: '#FFFFFF',
                               border: 'none',
                               borderRadius: '6px',
@@ -399,7 +399,7 @@ export default function MyResumesDrawer({
 
                       {isActive && (
                         <span style={{
-                          backgroundColor: '#781416',
+                          backgroundColor: '#111111',
                           color: '#FFFFFF',
                           borderRadius: '9999px',
                           padding: '0.15rem 0.55rem',
@@ -456,13 +456,13 @@ export default function MyResumesDrawer({
                         onClick={e => handleDownloadPdf(e, rId, r.title)}
                         title="Download PDF"
                         style={{
-                          backgroundColor: '#FAF5ED',
-                          border: '1px solid #E8DFCF',
+                          backgroundColor: '#FAFAFA',
+                          border: '1px solid #E4E4E7',
                           borderRadius: '8px',
                           padding: '0.3rem 0.65rem',
                           fontSize: '0.72rem',
                           fontWeight: 700,
-                          color: '#781416',
+                          color: '#111111',
                           display: 'flex',
                           alignItems: 'center',
                           gap: '0.25rem',

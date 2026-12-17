@@ -35,15 +35,15 @@ export default function CareerResourceModal({ resource, onClose, onOpenOtherReso
         display: 'flex',
         flexDirection: 'column',
         boxShadow: '0 24px 60px rgba(35, 30, 25, 0.2)',
-        border: '1.5px solid #E8E2D5',
+        border: '1.5px solid #E4E4E7',
         overflow: 'hidden',
         animation: 'modalSlideUp 0.25s ease-out'
       }}>
         {/* Header */}
         <div style={{
           padding: '1.5rem 1.75rem',
-          borderBottom: '1.5px solid #E8E2D5',
-          backgroundColor: '#FDFBF7',
+          borderBottom: '1.5px solid #E4E4E7',
+          backgroundColor: '#FFFFFF',
           display: 'flex',
           alignItems: 'flex-start',
           justifyContent: 'space-between',
@@ -52,7 +52,7 @@ export default function CareerResourceModal({ resource, onClose, onOpenOtherReso
           <div>
             <div style={{ display: 'flex', alignItems: 'center', gap: '0.6rem', marginBottom: '0.4rem' }}>
               <span style={{
-                backgroundColor: '#FDF6E8',
+                backgroundColor: '#F4F4F5',
                 color: '#C88D2D',
                 fontSize: '0.72rem',
                 fontWeight: 800,
@@ -124,7 +124,7 @@ export default function CareerResourceModal({ resource, onClose, onOpenOtherReso
         }}>
           {/* Summary Box */}
           <div style={{
-            backgroundColor: '#FEF9EE',
+            backgroundColor: '#FAFAFA',
             border: '1px solid #E8CDA1',
             borderRadius: '16px',
             padding: '1.1rem 1.25rem',
@@ -148,19 +148,19 @@ export default function CareerResourceModal({ resource, onClose, onOpenOtherReso
             <div key={idx} style={{
               backgroundColor: '#FAFAF7',
               borderRadius: '16px',
-              border: '1px solid #E8E2D5',
+              border: '1px solid #E4E4E7',
               padding: '1.35rem'
             }}>
               <h3 style={{
                 margin: '0 0 0.75rem',
                 fontSize: '1.05rem',
                 fontWeight: 700,
-                color: '#781416',
+                color: '#111111',
                 display: 'flex',
                 alignItems: 'center',
                 gap: '0.5rem'
               }}>
-                <BookOpen size={16} color="#781416" />
+                <BookOpen size={16} color="#111111" />
                 {sec.title}
               </h3>
               <div style={{
@@ -208,8 +208,8 @@ export default function CareerResourceModal({ resource, onClose, onOpenOtherReso
         {/* Footer */}
         <div style={{
           padding: '1rem 1.75rem',
-          borderTop: '1.5px solid #E8E2D5',
-          backgroundColor: '#FDFBF7',
+          borderTop: '1.5px solid #E4E4E7',
+          backgroundColor: '#FFFFFF',
           display: 'flex',
           justifyContent: 'space-between',
           alignItems: 'center'
@@ -220,7 +220,7 @@ export default function CareerResourceModal({ resource, onClose, onOpenOtherReso
           <button
             onClick={onClose}
             style={{
-              backgroundColor: '#781416',
+              backgroundColor: '#111111',
               color: '#FFFFFF',
               border: 'none',
               padding: '0.55rem 1.4rem',
@@ -231,7 +231,7 @@ export default function CareerResourceModal({ resource, onClose, onOpenOtherReso
               display: 'inline-flex',
               alignItems: 'center',
               gap: '0.4rem',
-              boxShadow: '0 4px 12px rgba(120, 20, 22, 0.25)'
+              boxShadow: '0 4px 12px rgba(17, 17, 17, 0.25)'
             }}
           >
             <span>Close Guide</span>

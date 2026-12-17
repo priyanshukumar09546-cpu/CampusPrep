@@ -116,9 +116,9 @@ function PageThumbnailItem({
         border: isDragTarget
           ? '2px dashed #D6A13D'
           : isActive
-            ? '2px solid #861820'
-            : '1.5px solid #E8E2D5',
-        backgroundColor: isActive ? '#FDF2F2' : '#FFFFFF',
+            ? '2px solid #111111'
+            : '1.5px solid #E4E4E7',
+        backgroundColor: isActive ? '#F4F4F5' : '#FFFFFF',
         cursor: 'pointer',
         transition: 'all 0.15s ease',
         position: 'relative',
@@ -139,7 +139,7 @@ function PageThumbnailItem({
             style={{
               fontSize: '0.72rem',
               fontWeight: 800,
-              color: isActive ? '#861820' : '#44403C',
+              color: isActive ? '#111111' : '#44403C',
             }}
           >
             Page {index + 1}
@@ -170,7 +170,7 @@ function PageThumbnailItem({
           backgroundColor: '#F4EFE6',
           borderRadius: '8px',
           padding: '6px',
-          border: '1px solid #E8E2D5',
+          border: '1px solid #E4E4E7',
         }}
       >
         <canvas
@@ -242,8 +242,8 @@ const thumbBtnStyle = {
   flex: 1,
   height: '24px',
   borderRadius: '6px',
-  border: '1px solid #E8E2D5',
-  backgroundColor: '#FAF7F2',
+  border: '1px solid #E4E4E7',
+  backgroundColor: '#FFFFFF',
   color: '#44403C',
   display: 'inline-flex',
   alignItems: 'center',
@@ -274,8 +274,8 @@ export default function ThumbnailSidebar({
         width: '216px',
         minWidth: '216px',
         height: '100%',
-        backgroundColor: '#FCFAF6',
-        borderRight: '1.5px solid #E8E2D5',
+        backgroundColor: '#FFFFFF',
+        borderRight: '1.5px solid #E4E4E7',
         display: 'flex',
         flexDirection: 'column',
         overflow: 'hidden',
@@ -284,7 +284,7 @@ export default function ThumbnailSidebar({
       <div
         style={{
           padding: '10px 12px',
-          borderBottom: '1px solid #E8E2D5',
+          borderBottom: '1px solid #E4E4E7',
           display: 'flex',
           alignItems: 'center',
           justifyContent: 'space-between',
@@ -303,8 +303,8 @@ export default function ThumbnailSidebar({
             gap: '4px',
             fontSize: '0.7rem',
             fontWeight: 800,
-            color: '#861820',
-            backgroundColor: '#FDF2F2',
+            color: '#111111',
+            backgroundColor: '#F4F4F5',
             border: '1px solid #FBCFE8',
             borderRadius: '7px',
             padding: '3px 7px',

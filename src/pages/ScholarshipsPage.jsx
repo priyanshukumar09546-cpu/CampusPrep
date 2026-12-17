@@ -265,8 +265,8 @@ export default function ScholarshipsPage({ onNavigate, onOpenAuth }) {
       {/* 2. HERO SECTION */}
       <div className="container" style={{ margin: '0.75rem auto 1.5rem' }}>
         <div style={{
-          backgroundColor: '#FFFDF9',
-          border: '1.5px solid #F1E7D0',
+          backgroundColor: '#FFFFFF',
+          border: '1.5px solid #F4F4F5',
           borderRadius: '24px',
           padding: '2.5rem 2.75rem',
           position: 'relative',
@@ -285,7 +285,7 @@ export default function ScholarshipsPage({ onNavigate, onOpenAuth }) {
               display: 'inline-flex',
               alignItems: 'center',
               gap: '0.55rem',
-              backgroundColor: '#FEF9EE',
+              backgroundColor: '#FAFAFA',
               border: '1px solid #EEDBBE',
               padding: '0.35rem 0.9rem',
               borderRadius: '9999px',
@@ -342,7 +342,7 @@ export default function ScholarshipsPage({ onNavigate, onOpenAuth }) {
                       alignItems: 'center',
                       gap: '0.45rem',
                       backgroundColor: '#FFFFFF',
-                      border: '1px solid #E8E2D5',
+                      border: '1px solid #E4E4E7',
                       borderRadius: '9999px',
                       padding: '0.45rem 0.95rem',
                       fontSize: '0.82rem',
@@ -424,7 +424,7 @@ export default function ScholarshipsPage({ onNavigate, onOpenAuth }) {
                 position: 'absolute',
                 bottom: '4px',
                 right: '12px',
-                backgroundColor: '#FEF9EE',
+                backgroundColor: '#FAFAFA',
                 border: '2px solid #C88D2D',
                 borderRadius: '50%',
                 width: '36px',
@@ -445,7 +445,7 @@ export default function ScholarshipsPage({ onNavigate, onOpenAuth }) {
       <div className="container" style={{ margin: '0 auto 1.75rem' }}>
         <div style={{
           backgroundColor: '#FFFFFF',
-          border: '1.5px solid #E8E2D5',
+          border: '1.5px solid #E4E4E7',
           borderRadius: '18px',
           padding: '1.15rem 1.25rem',
           boxShadow: '0 4px 14px rgba(0,0,0,0.03)',
@@ -620,12 +620,12 @@ export default function ScholarshipsPage({ onNavigate, onOpenAuth }) {
               <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.45rem', alignItems: 'center' }}>
                 <span style={{ fontSize: '0.78rem', color: '#64748B', fontWeight: 600 }}>Active Filters:</span>
                 {debouncedSearch && (
-                  <span style={{ fontSize: '0.75rem', backgroundColor: '#FEF9EE', color: '#8A5D00', padding: '0.15rem 0.55rem', borderRadius: '6px', fontWeight: 700 }}>
+                  <span style={{ fontSize: '0.75rem', backgroundColor: '#FAFAFA', color: '#8A5D00', padding: '0.15rem 0.55rem', borderRadius: '6px', fontWeight: 700 }}>
                     Search: "{debouncedSearch}"
                   </span>
                 )}
                 {selectedCategory !== 'all' && (
-                  <span style={{ fontSize: '0.75rem', backgroundColor: '#FEF2F2', color: '#781416', padding: '0.15rem 0.55rem', borderRadius: '6px', fontWeight: 700 }}>
+                  <span style={{ fontSize: '0.75rem', backgroundColor: '#F4F4F5', color: '#111111', padding: '0.15rem 0.55rem', borderRadius: '6px', fontWeight: 700 }}>
                     Category: {selectedCategory}
                   </span>
                 )}
@@ -681,7 +681,7 @@ export default function ScholarshipsPage({ onNavigate, onOpenAuth }) {
             {/* Card 1: Scholarship Categories */}
             <div style={{
               backgroundColor: '#FFFFFF',
-              border: '1.5px solid #E8E2D5',
+              border: '1.5px solid #E4E4E7',
               borderRadius: '20px',
               padding: '1.25rem',
               boxShadow: '0 4px 14px rgba(0,0,0,0.02)'
@@ -695,7 +695,7 @@ export default function ScholarshipsPage({ onNavigate, onOpenAuth }) {
                 color: '#1C1E21',
                 paddingBottom: '0.85rem',
                 marginBottom: '0.85rem',
-                borderBottom: '1.5px solid #F1E7D0'
+                borderBottom: '1.5px solid #F4F4F5'
               }}>
                 <Layers size={18} color="#8A5D00" />
                 <span>Scholarship Categories</span>
@@ -721,7 +721,7 @@ export default function ScholarshipsPage({ onNavigate, onOpenAuth }) {
                         padding: '0.6rem 0.75rem',
                         borderRadius: '10px',
                         border: 'none',
-                        backgroundColor: isSelected ? '#FEF9EE' : 'transparent',
+                        backgroundColor: isSelected ? '#FAFAFA' : 'transparent',
                         color: isSelected ? '#8A5D00' : '#4B5563',
                         fontWeight: isSelected ? 800 : 600,
                         fontSize: '0.82rem',
@@ -765,7 +765,7 @@ export default function ScholarshipsPage({ onNavigate, onOpenAuth }) {
             {/* Card 2: Filter by Course */}
             <div style={{
               backgroundColor: '#FFFFFF',
-              border: '1.5px solid #E8E2D5',
+              border: '1.5px solid #E4E4E7',
               borderRadius: '20px',
               padding: '1.25rem',
               boxShadow: '0 4px 14px rgba(0,0,0,0.02)'
@@ -779,7 +779,7 @@ export default function ScholarshipsPage({ onNavigate, onOpenAuth }) {
                 color: '#1C1E21',
                 paddingBottom: '0.85rem',
                 marginBottom: '0.85rem',
-                borderBottom: '1.5px solid #F1E7D0'
+                borderBottom: '1.5px solid #F4F4F5'
               }}>
                 <GraduationCap size={18} color="#8A5D00" />
                 <span>Filter by Course</span>
@@ -795,7 +795,7 @@ export default function ScholarshipsPage({ onNavigate, onOpenAuth }) {
                     padding: '0.55rem 0.75rem',
                     borderRadius: '8px',
                     border: 'none',
-                    backgroundColor: selectedCourse === 'all' ? '#FEF9EE' : 'transparent',
+                    backgroundColor: selectedCourse === 'all' ? '#FAFAFA' : 'transparent',
                     color: selectedCourse === 'all' ? '#8A5D00' : '#4B5563',
                     fontWeight: selectedCourse === 'all' ? 800 : 600,
                     fontSize: '0.82rem',
@@ -834,7 +834,7 @@ export default function ScholarshipsPage({ onNavigate, onOpenAuth }) {
                         padding: '0.55rem 0.75rem',
                         borderRadius: '8px',
                         border: 'none',
-                        backgroundColor: isSelected ? '#FEF9EE' : 'transparent',
+                        backgroundColor: isSelected ? '#FAFAFA' : 'transparent',
                         color: isSelected ? '#8A5D00' : '#4B5563',
                         fontWeight: isSelected ? 800 : 600,
                         fontSize: '0.82rem',
@@ -908,8 +908,8 @@ export default function ScholarshipsPage({ onNavigate, onOpenAuth }) {
                       width: '28px',
                       height: '28px',
                       borderRadius: '8px',
-                      backgroundColor: '#FEF9EE',
-                      border: '1px solid #F1E7D0',
+                      backgroundColor: '#FAFAFA',
+                      border: '1px solid #F4F4F5',
                       display: 'flex',
                       alignItems: 'center',
                       justifyContent: 'center',
@@ -947,7 +947,7 @@ export default function ScholarshipsPage({ onNavigate, onOpenAuth }) {
                         onClick={() => onNavigate ? onNavigate(`scholarships:${sch.slug || sch.id}`) : window.location.href = `/scholarships/${sch.slug || sch.id}`}
                         style={{
                           backgroundColor: '#FFFFFF',
-                          border: '1.5px solid #F1E7D0',
+                          border: '1.5px solid #F4F4F5',
                           borderRadius: '18px',
                           padding: '1.25rem',
                           display: 'flex',
@@ -966,7 +966,7 @@ export default function ScholarshipsPage({ onNavigate, onOpenAuth }) {
                         onMouseLeave={e => {
                           e.currentTarget.style.transform = 'translateY(0)';
                           e.currentTarget.style.boxShadow = '0 4px 14px rgba(138, 93, 0, 0.04)';
-                          e.currentTarget.style.borderColor = '#F1E7D0';
+                          e.currentTarget.style.borderColor = '#F4F4F5';
                         }}
                       >
                         <div>
@@ -984,7 +984,7 @@ export default function ScholarshipsPage({ onNavigate, onOpenAuth }) {
                                     fontWeight: 700,
                                     padding: '0.1rem 0.45rem',
                                     borderRadius: '9999px',
-                                    backgroundColor: sch.type === 'Government' ? '#EFF6FF' : sch.type === 'International' ? '#FAF5FF' : '#FEF9EE',
+                                    backgroundColor: sch.type === 'Government' ? '#EFF6FF' : sch.type === 'International' ? '#FAF5FF' : '#FAFAFA',
                                     color: sch.type === 'Government' ? '#1D4ED8' : sch.type === 'International' ? '#7E22CE' : '#8A5D00'
                                   }}>
                                     {sch.type}
@@ -1036,7 +1036,7 @@ export default function ScholarshipsPage({ onNavigate, onOpenAuth }) {
 
                           {/* Amount Highlight */}
                           <div style={{
-                            backgroundColor: '#FEF9EE',
+                            backgroundColor: '#FAFAFA',
                             border: '1px solid #F6E2B3',
                             borderRadius: '10px',
                             padding: '0.55rem 0.75rem',
@@ -1077,7 +1077,7 @@ export default function ScholarshipsPage({ onNavigate, onOpenAuth }) {
                               padding: '0.5rem',
                               borderRadius: '10px',
                               border: 'none',
-                              backgroundColor: '#781416',
+                              backgroundColor: '#111111',
                               color: '#FFFFFF',
                               fontSize: '0.82rem',
                               fontWeight: 700,
@@ -1117,7 +1117,7 @@ export default function ScholarshipsPage({ onNavigate, onOpenAuth }) {
                     display: 'flex',
                     alignItems: 'center',
                     justifyContent: 'center',
-                    color: '#781416'
+                    color: '#111111'
                   }}>
                     <FileText size={16} />
                   </div>
@@ -1140,7 +1140,7 @@ export default function ScholarshipsPage({ onNavigate, onOpenAuth }) {
 
               {/* LIST VIEW */}
               {loading && scholarships.length === 0 ? (
-                <div style={{ textAlign: 'center', padding: '3rem 1rem', backgroundColor: '#FFFFFF', borderRadius: '18px', border: '1.5px solid #E8E2D5' }}>
+                <div style={{ textAlign: 'center', padding: '3rem 1rem', backgroundColor: '#FFFFFF', borderRadius: '18px', border: '1.5px solid #E4E4E7' }}>
                   <RefreshCw size={28} className="animate-spin" style={{ color: '#8A5D00', margin: '0 auto 1rem' }} />
                   <div style={{ fontSize: '0.92rem', fontWeight: 700, color: '#334155' }}>
                     Loading verified scholarships...
@@ -1152,13 +1152,13 @@ export default function ScholarshipsPage({ onNavigate, onOpenAuth }) {
                   padding: '3rem 1.5rem',
                   backgroundColor: '#FFFFFF',
                   borderRadius: '18px',
-                  border: '1.5px solid #E8E2D5'
+                  border: '1.5px solid #E4E4E7'
                 }}>
                   <div style={{
                     width: '56px',
                     height: '56px',
                     borderRadius: '50%',
-                    backgroundColor: '#FEF9EE',
+                    backgroundColor: '#FAFAFA',
                     display: 'inline-flex',
                     alignItems: 'center',
                     justifyContent: 'center',
@@ -1179,7 +1179,7 @@ export default function ScholarshipsPage({ onNavigate, onOpenAuth }) {
                       padding: '0.55rem 1.25rem',
                       borderRadius: '9999px',
                       border: 'none',
-                      backgroundColor: '#781416',
+                      backgroundColor: '#111111',
                       color: '#FFFFFF',
                       fontSize: '0.82rem',
                       fontWeight: 700,
@@ -1201,7 +1201,7 @@ export default function ScholarshipsPage({ onNavigate, onOpenAuth }) {
                         onClick={() => onNavigate ? onNavigate(`scholarships:${sch.slug || sch.id}`) : window.location.href = `/scholarships/${sch.slug || sch.id}`}
                         style={{
                           backgroundColor: '#FFFFFF',
-                          border: '1.5px solid #E8E2D5',
+                          border: '1.5px solid #E4E4E7',
                           borderRadius: '18px',
                           padding: '1.35rem',
                           boxShadow: '0 3px 10px rgba(0,0,0,0.02)',
@@ -1216,7 +1216,7 @@ export default function ScholarshipsPage({ onNavigate, onOpenAuth }) {
                           e.currentTarget.style.boxShadow = '0 8px 20px rgba(200, 141, 45, 0.08)';
                         }}
                         onMouseLeave={e => {
-                          e.currentTarget.style.borderColor = '#E8E2D5';
+                          e.currentTarget.style.borderColor = '#E4E4E7';
                           e.currentTarget.style.boxShadow = '0 3px 10px rgba(0,0,0,0.02)';
                         }}
                       >
@@ -1255,7 +1255,7 @@ export default function ScholarshipsPage({ onNavigate, onOpenAuth }) {
                                   fontWeight: 700,
                                   padding: '0.1rem 0.45rem',
                                   borderRadius: '9999px',
-                                  backgroundColor: sch.type === 'Government' ? '#EFF6FF' : sch.type === 'International' ? '#FAF5FF' : '#FEF9EE',
+                                  backgroundColor: sch.type === 'Government' ? '#EFF6FF' : sch.type === 'International' ? '#FAF5FF' : '#FAFAFA',
                                   color: sch.type === 'Government' ? '#1D4ED8' : sch.type === 'International' ? '#7E22CE' : '#8A5D00'
                                 }}>
                                   {sch.type}
@@ -1387,7 +1387,7 @@ export default function ScholarshipsPage({ onNavigate, onOpenAuth }) {
                           {/* Eligibility Summary */}
                           {(sch.eligibility || sch.academicCriteria) && (
                             <div style={{ fontSize: '0.8rem', color: '#334155', lineHeight: 1.4 }}>
-                              <strong style={{ color: '#781416' }}>Eligibility: </strong>
+                              <strong style={{ color: '#111111' }}>Eligibility: </strong>
                               <span>{sch.eligibility || sch.academicCriteria}</span>
                             </div>
                           )}
@@ -1470,8 +1470,8 @@ export default function ScholarshipsPage({ onNavigate, onOpenAuth }) {
                                 style={{
                                   padding: '0.45rem 0.95rem',
                                   borderRadius: '8px',
-                                  border: '1.5px solid #F1E7D0',
-                                  backgroundColor: '#FEF9EE',
+                                  border: '1.5px solid #F4F4F5',
+                                  backgroundColor: '#FAFAFA',
                                   color: '#8A5D00',
                                   fontSize: '0.8rem',
                                   fontWeight: 800,
@@ -1497,7 +1497,7 @@ export default function ScholarshipsPage({ onNavigate, onOpenAuth }) {
                                 padding: '0.45rem 1.1rem',
                                 borderRadius: '8px',
                                 border: 'none',
-                                backgroundColor: '#781416',
+                                backgroundColor: '#111111',
                                 color: '#FFFFFF',
                                 fontSize: '0.8rem',
                                 fontWeight: 800,
@@ -1572,7 +1572,7 @@ export default function ScholarshipsPage({ onNavigate, onOpenAuth }) {
             {/* Card 1: Scholarship Stats 2x2 Grid */}
             <div style={{
               backgroundColor: '#FFFFFF',
-              border: '1.5px solid #E8E2D5',
+              border: '1.5px solid #E4E4E7',
               borderRadius: '20px',
               padding: '1.25rem',
               boxShadow: '0 4px 14px rgba(0,0,0,0.02)'
@@ -1583,7 +1583,7 @@ export default function ScholarshipsPage({ onNavigate, onOpenAuth }) {
                 color: '#1C1E21',
                 paddingBottom: '0.75rem',
                 marginBottom: '0.85rem',
-                borderBottom: '1.5px solid #F1E7D0',
+                borderBottom: '1.5px solid #F4F4F5',
                 display: 'flex',
                 alignItems: 'center',
                 gap: '0.45rem'
@@ -1597,7 +1597,7 @@ export default function ScholarshipsPage({ onNavigate, onOpenAuth }) {
                 gridTemplateColumns: '1fr 1fr',
                 gap: '0.65rem'
               }}>
-                <div style={{ backgroundColor: '#FEF9EE', borderRadius: '12px', padding: '0.85rem', border: '1px solid #F6E2B3' }}>
+                <div style={{ backgroundColor: '#FAFAFA', borderRadius: '12px', padding: '0.85rem', border: '1px solid #F6E2B3' }}>
                   <div style={{ fontSize: '0.7rem', color: '#8A5D00', fontWeight: 800, textTransform: 'uppercase' }}>
                     Total Available
                   </div>
@@ -1642,7 +1642,7 @@ export default function ScholarshipsPage({ onNavigate, onOpenAuth }) {
             {/* Card 2: Why Apply for Scholarships? */}
             <div style={{
               backgroundColor: '#FFFFFF',
-              border: '1.5px solid #E8E2D5',
+              border: '1.5px solid #E4E4E7',
               borderRadius: '20px',
               padding: '1.25rem',
               boxShadow: '0 4px 14px rgba(0,0,0,0.02)'
@@ -1653,7 +1653,7 @@ export default function ScholarshipsPage({ onNavigate, onOpenAuth }) {
                 color: '#1C1E21',
                 paddingBottom: '0.75rem',
                 marginBottom: '0.85rem',
-                borderBottom: '1.5px solid #F1E7D0',
+                borderBottom: '1.5px solid #F4F4F5',
                 display: 'flex',
                 alignItems: 'center',
                 gap: '0.45rem'
@@ -1696,7 +1696,7 @@ export default function ScholarshipsPage({ onNavigate, onOpenAuth }) {
             {/* Card 3: Helpful Resources (6 Clickable Guides) */}
             <div style={{
               backgroundColor: '#FFFFFF',
-              border: '1.5px solid #E8E2D5',
+              border: '1.5px solid #E4E4E7',
               borderRadius: '20px',
               padding: '1.25rem',
               boxShadow: '0 4px 14px rgba(0,0,0,0.02)'
@@ -1707,7 +1707,7 @@ export default function ScholarshipsPage({ onNavigate, onOpenAuth }) {
                 color: '#1C1E21',
                 paddingBottom: '0.75rem',
                 marginBottom: '0.85rem',
-                borderBottom: '1.5px solid #F1E7D0',
+                borderBottom: '1.5px solid #F4F4F5',
                 display: 'flex',
                 alignItems: 'center',
                 gap: '0.45rem'
@@ -1735,7 +1735,7 @@ export default function ScholarshipsPage({ onNavigate, onOpenAuth }) {
                     }}
                     onMouseEnter={e => {
                       e.currentTarget.style.borderColor = '#C88D2D';
-                      e.currentTarget.style.backgroundColor = '#FEF9EE';
+                      e.currentTarget.style.backgroundColor = '#FAFAFA';
                     }}
                     onMouseLeave={e => {
                       e.currentTarget.style.borderColor = '#F1F5F9';
@@ -1758,8 +1758,8 @@ export default function ScholarshipsPage({ onNavigate, onOpenAuth }) {
 
             {/* Card 4: Suggest a Scholarship */}
             <div style={{
-              backgroundColor: '#FFFDF9',
-              border: '1.5px solid #F1E7D0',
+              backgroundColor: '#FFFFFF',
+              border: '1.5px solid #F4F4F5',
               borderRadius: '20px',
               padding: '1.35rem',
               boxShadow: '0 4px 14px rgba(138, 93, 0, 0.04)',
@@ -1769,7 +1769,7 @@ export default function ScholarshipsPage({ onNavigate, onOpenAuth }) {
                 width: '44px',
                 height: '44px',
                 borderRadius: '12px',
-                backgroundColor: '#FEF9EE',
+                backgroundColor: '#FAFAFA',
                 border: '1.5px solid #EEDBBE',
                 display: 'inline-flex',
                 alignItems: 'center',
@@ -1794,12 +1794,12 @@ export default function ScholarshipsPage({ onNavigate, onOpenAuth }) {
                   padding: '0.6rem 1rem',
                   borderRadius: '9999px',
                   border: 'none',
-                  backgroundColor: '#781416',
+                  backgroundColor: '#111111',
                   color: '#FFFFFF',
                   fontWeight: 800,
                   fontSize: '0.84rem',
                   cursor: 'pointer',
-                  boxShadow: '0 4px 14px rgba(120, 20, 22, 0.25)'
+                  boxShadow: '0 4px 14px rgba(17, 17, 17, 0.25)'
                 }}
               >
                 Suggest Scholarship
@@ -1856,12 +1856,12 @@ export default function ScholarshipsPage({ onNavigate, onOpenAuth }) {
               width: '44px',
               height: '44px',
               borderRadius: '12px',
-              backgroundColor: '#781416',
+              backgroundColor: '#111111',
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'center',
               color: '#FFFFFF',
-              boxShadow: '0 4px 12px rgba(120, 20, 22, 0.22)',
+              boxShadow: '0 4px 12px rgba(17, 17, 17, 0.22)',
               flexShrink: 0
             }}
           >
@@ -1885,8 +1885,8 @@ export default function ScholarshipsPage({ onNavigate, onOpenAuth }) {
               </h1>
               <span
                 style={{
-                  backgroundColor: '#FEF9EE',
-                  border: '1px solid #F1E7D0',
+                  backgroundColor: '#FAFAFA',
+                  border: '1px solid #F4F4F5',
                   color: '#8A5D00',
                   borderRadius: '999px',
                   padding: '0.15rem 0.5rem',
@@ -1947,7 +1947,7 @@ export default function ScholarshipsPage({ onNavigate, onOpenAuth }) {
                   }
                 }}
                 style={{
-                  backgroundColor: isActive ? '#781416' : '#FFFFFF',
+                  backgroundColor: isActive ? '#111111' : '#FFFFFF',
                   color: isActive ? '#FFFFFF' : '#1E293B',
                   border: isActive ? 'none' : '1px solid #E2E8F0',
                   borderRadius: '10px',
@@ -1958,7 +1958,7 @@ export default function ScholarshipsPage({ onNavigate, onOpenAuth }) {
                   alignItems: 'center',
                   gap: '0.4rem',
                   cursor: 'pointer',
-                  boxShadow: isActive ? '0 2px 8px rgba(120, 20, 22, 0.22)' : '0 1px 3px rgba(0,0,0,0.02)',
+                  boxShadow: isActive ? '0 2px 8px rgba(17, 17, 17, 0.22)' : '0 1px 3px rgba(0,0,0,0.02)',
                   whiteSpace: 'nowrap'
                 }}
               >
@@ -2328,7 +2328,7 @@ export default function ScholarshipsPage({ onNavigate, onOpenAuth }) {
                 border: 'none',
                 fontSize: '0.78rem',
                 fontWeight: 800,
-                color: '#781416',
+                color: '#111111',
                 display: 'flex',
                 alignItems: 'center',
                 gap: '0.2rem',
@@ -2415,15 +2415,15 @@ export default function ScholarshipsPage({ onNavigate, onOpenAuth }) {
                     >
                       <Bookmark
                         size={17}
-                        color={bookmarkedIds.includes(sch.id) ? '#781416' : '#64748B'}
-                        fill={bookmarkedIds.includes(sch.id) ? '#781416' : 'none'}
+                        color={bookmarkedIds.includes(sch.id) ? '#111111' : '#64748B'}
+                        fill={bookmarkedIds.includes(sch.id) ? '#111111' : 'none'}
                       />
                     </button>
                     <button
                       type="button"
                       onClick={() => onNavigate ? onNavigate('scholarship-detail', sch.slug || sch.id) : (window.location.href = `/scholarships/${sch.slug || sch.id}`)}
                       style={{
-                        backgroundColor: '#781416',
+                        backgroundColor: '#111111',
                         color: '#FFFFFF',
                         border: 'none',
                         borderRadius: '8px',
@@ -2532,7 +2532,7 @@ export default function ScholarshipsPage({ onNavigate, onOpenAuth }) {
           <button
             type="button"
             style={{
-              backgroundColor: '#781416',
+              backgroundColor: '#111111',
               color: '#FFFFFF',
               border: 'none',
               borderRadius: '8px',

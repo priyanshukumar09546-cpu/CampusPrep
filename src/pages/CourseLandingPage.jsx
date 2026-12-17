@@ -38,7 +38,7 @@ export default function CourseLandingPage({
     key: normKey,
     name: normKey,
     fullName: normKey,
-    badgeColor: '#7A2327'
+    badgeColor: '#111111'
   };
 
   const courseConfig = COURSE_CONFIG[normKey] || COURSE_CONFIG['BTech'] || {};
@@ -138,7 +138,7 @@ export default function CourseLandingPage({
             <span className="hover:text-stone-800 cursor-pointer" onClick={() => onNavigate && onNavigate('courses')}>Courses</span>
             <span>&gt;</span>
             <span 
-              className={`cursor-pointer ${isCourseHomeView ? 'text-[#7A2327]' : 'hover:text-stone-800'}`}
+              className={`cursor-pointer ${isCourseHomeView ? 'text-[#111111]' : 'hover:text-stone-800'}`}
               onClick={() => { setActiveSem(null); }}
             >
               {courseMeta.name}
@@ -146,7 +146,7 @@ export default function CourseLandingPage({
             {activeYear && (
               <>
                 <span>&gt;</span>
-                <span className={!activeSem ? 'text-[#7A2327]' : 'hover:text-stone-800 cursor-pointer'} onClick={() => setActiveSem(null)}>
+                <span className={!activeSem ? 'text-[#111111]' : 'hover:text-stone-800 cursor-pointer'} onClick={() => setActiveSem(null)}>
                   {activeYear}
                 </span>
               </>
@@ -154,7 +154,7 @@ export default function CourseLandingPage({
             {activeSem && (
               <>
                 <span>&gt;</span>
-                <span className="text-[#7A2327]">{activeSem}</span>
+                <span className="text-[#111111]">{activeSem}</span>
               </>
             )}
           </nav>
@@ -199,7 +199,7 @@ export default function CourseLandingPage({
             <div className="flex flex-col sm:flex-row md:flex-col gap-2 flex-shrink-0">
               <button
                 onClick={() => onNavigate && onNavigate('notes', courseMeta.name)}
-                className="px-4 py-2 bg-[#7A2327] text-white rounded-xl text-xs font-bold hover:bg-[#631c20] transition-all flex items-center justify-center gap-1.5 shadow-xs cursor-pointer"
+                className="px-4 py-2 bg-[#111111] text-white rounded-xl text-xs font-bold hover:bg-[#27272A] transition-all flex items-center justify-center gap-1.5 shadow-xs cursor-pointer"
               >
                 <BookOpen size={15} />
                 <span>Browse {courseMeta.name} Notes</span>
@@ -257,14 +257,14 @@ export default function CourseLandingPage({
                 }}
                 className={`p-3 rounded-2xl border text-center transition-all cursor-pointer ${
                   isSelected 
-                    ? 'bg-[#7A2327] text-white border-[#7A2327] shadow-sm' 
+                    ? 'bg-[#111111] text-white border-[#111111] shadow-sm' 
                     : 'bg-[#0B0B0B] text-stone-800 border-stone-200/90 hover:border-stone-300'
                 }`}
               >
                 <div className="font-['Outfit',sans-serif] font-bold text-sm sm:text-base">
                   {y}
                 </div>
-                <div className={`text-[11px] mt-0.5 ${isSelected ? 'text-rose-100' : 'text-stone-500'}`}>
+                <div className={`text-[11px] mt-0.5 ${isSelected ? 'text-zinc-300' : 'text-stone-500'}`}>
                   {courseConfig.sems?.[y] ? `Sem ${courseConfig.sems[y].join(' & Sem ')}` : 'Full Year'}
                 </div>
               </button>
@@ -295,7 +295,7 @@ export default function CourseLandingPage({
                 onClick={() => setActiveSem(s)}
                 className={`px-3 py-1 rounded-full text-xs font-bold transition-all cursor-pointer ${
                   isSelected 
-                    ? 'bg-[#7A2327] text-white shadow-xs' 
+                    ? 'bg-[#111111] text-white shadow-xs' 
                     : 'bg-[#0B0B0B] text-stone-600 border border-stone-200 hover:bg-stone-50'
                 }`}
               >
@@ -319,7 +319,7 @@ export default function CourseLandingPage({
           </div>
 
           {/* Subject search input */}
-          <div className="relative flex items-center bg-[#0B0B0B] rounded-xl border border-stone-200/90 shadow-xs focus-within:border-[#7A2327]">
+          <div className="relative flex items-center bg-[#0B0B0B] rounded-xl border border-stone-200/90 shadow-xs focus-within:border-[#111111]">
             <Search size={15} className="ml-3 text-stone-400" />
             <input 
               type="text"
@@ -344,7 +344,7 @@ export default function CourseLandingPage({
           return (
             <div key={semNum} className="mb-6">
               <div className="flex items-center gap-2 mb-3">
-                <span className="bg-[#7A2327] text-white font-black text-xs px-2.5 py-1 rounded-lg">
+                <span className="bg-[#111111] text-white font-black text-xs px-2.5 py-1 rounded-lg">
                   Semester {semNum}
                 </span>
                 <span className="text-xs font-bold text-stone-500">
@@ -371,25 +371,25 @@ export default function CourseLandingPage({
                     <div
                       key={code + idx}
                       onClick={() => handleOpenSubjectDetail(subObj)}
-                      className="bg-[#0B0B0B] rounded-2xl p-4 border border-stone-200/90 shadow-xs hover:border-[#7A2327] hover:shadow-md transition-all flex flex-col justify-between cursor-pointer group"
+                      className="bg-[#0B0B0B] rounded-2xl p-4 border border-stone-200/90 shadow-xs hover:border-[#111111] hover:shadow-md transition-all flex flex-col justify-between cursor-pointer group"
                     >
                       <div>
                         <div className="flex items-center justify-between mb-1.5">
-                          <span className="bg-stone-100 text-stone-700 font-bold text-[11px] px-2 py-0.5 rounded-md group-hover:bg-rose-100 group-hover:text-[#7A2327] transition-colors">
+                          <span className="bg-stone-100 text-stone-700 font-bold text-[11px] px-2 py-0.5 rounded-md group-hover:bg-rose-100 group-hover:text-[#111111] transition-colors">
                             {code}
                           </span>
                           <span className="text-[11px] font-semibold text-stone-400">
                             Sem {semNum}
                           </span>
                         </div>
-                        <div className="font-['Outfit',sans-serif] font-bold text-sm sm:text-base text-stone-900 group-hover:text-[#7A2327] transition-colors line-clamp-2">
+                        <div className="font-['Outfit',sans-serif] font-bold text-sm sm:text-base text-stone-900 group-hover:text-[#111111] transition-colors line-clamp-2">
                           {name}
                         </div>
                       </div>
 
                       <div className="mt-3 pt-3 border-t border-stone-100 flex items-center justify-between text-xs text-stone-500 font-semibold">
                         <span>Notes • PYQs • Syllabus</span>
-                        <ChevronRight size={15} className="text-stone-300 group-hover:text-[#7A2327] transition-colors" />
+                        <ChevronRight size={15} className="text-stone-300 group-hover:text-[#111111] transition-colors" />
                       </div>
                     </div>
                   );
@@ -402,7 +402,7 @@ export default function CourseLandingPage({
         {/* COURSE SPECIFIC FAQS */}
         <div className="mt-12 bg-[#0B0B0B] rounded-3xl p-6 sm:p-8 border border-stone-200/90 shadow-xs">
           <div className="flex items-center gap-2 mb-4">
-            <HelpCircle size={20} className="text-[#7A2327]" />
+            <HelpCircle size={20} className="text-[#111111]" />
             <h2 className="font-['Outfit',sans-serif] font-bold text-xl text-stone-900">
               AKTU {courseMeta.fullName} — Academic FAQs
             </h2>

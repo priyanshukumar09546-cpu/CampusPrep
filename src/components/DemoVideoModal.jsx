@@ -311,7 +311,7 @@ export default function DemoVideoModal({
                     fontSize: 'clamp(0.92rem, 1.6vw, 1.12rem)',
                     fontWeight: 800,
                     letterSpacing: '-0.01em',
-                    color: '#FAF5ED',
+                    color: '#FAFAFA',
                     whiteSpace: 'nowrap',
                     overflow: 'hidden',
                     textOverflow: 'ellipsis'
@@ -502,7 +502,7 @@ export default function DemoVideoModal({
                   top: 0,
                   bottom: 0,
                   width: `${progressPercent}%`,
-                  background: 'linear-gradient(90deg, #781416 0%, #C88D2D 100%)',
+                  background: 'linear-gradient(90deg, #111111 0%, #C88D2D 100%)',
                   borderRadius: '9999px'
                 }}
               />
@@ -536,7 +536,7 @@ export default function DemoVideoModal({
                   style={{
                     background: 'none',
                     border: 'none',
-                    color: '#FAF5ED',
+                    color: '#FAFAFA',
                     cursor: 'pointer',
                     display: 'flex',
                     alignItems: 'center',
@@ -546,9 +546,9 @@ export default function DemoVideoModal({
                     transition: 'color 0.15s ease'
                   }}
                   onMouseEnter={(e) => e.currentTarget.style.color = '#C88D2D'}
-                  onMouseLeave={(e) => e.currentTarget.style.color = '#FAF5ED'}
+                  onMouseLeave={(e) => e.currentTarget.style.color = '#FAFAFA'}
                 >
-                  {isPlaying ? <Pause size={20} fill="#FAF5ED" /> : <Play size={20} fill="#FAF5ED" />}
+                  {isPlaying ? <Pause size={20} fill="#FAFAFA" /> : <Play size={20} fill="#FAFAFA" />}
                 </button>
 
                 {/* Rewind / Restart Button */}
@@ -560,7 +560,7 @@ export default function DemoVideoModal({
                   style={{
                     background: 'none',
                     border: 'none',
-                    color: '#FAF5ED',
+                    color: '#FAFAFA',
                     cursor: 'pointer',
                     display: 'flex',
                     alignItems: 'center',
@@ -570,7 +570,7 @@ export default function DemoVideoModal({
                     transition: 'color 0.15s ease'
                   }}
                   onMouseEnter={(e) => e.currentTarget.style.color = '#C88D2D'}
-                  onMouseLeave={(e) => e.currentTarget.style.color = '#FAF5ED'}
+                  onMouseLeave={(e) => e.currentTarget.style.color = '#FAFAFA'}
                 >
                   <RotateCcw size={17} />
                 </button>
@@ -584,14 +584,14 @@ export default function DemoVideoModal({
                     style={{
                       background: 'none',
                       border: 'none',
-                      color: '#FAF5ED',
+                      color: '#FAFAFA',
                       cursor: 'pointer',
                       display: 'flex',
                       alignItems: 'center',
                       padding: '4px'
                     }}
                     onMouseEnter={(e) => e.currentTarget.style.color = '#C88D2D'}
-                    onMouseLeave={(e) => e.currentTarget.style.color = '#FAF5ED'}
+                    onMouseLeave={(e) => e.currentTarget.style.color = '#FAFAFA'}
                   >
                     {isMuted || volume === 0 ? <VolumeX size={19} /> : <Volume2 size={19} />}
                   </button>
@@ -614,7 +614,7 @@ export default function DemoVideoModal({
                 </div>
 
                 {/* Time Display */}
-                <div style={{ fontSize: '0.8rem', fontWeight: 700, fontFamily: 'monospace', color: '#FAF5ED', marginLeft: '0.2rem' }}>
+                <div style={{ fontSize: '0.8rem', fontWeight: 700, fontFamily: 'monospace', color: '#FAFAFA', marginLeft: '0.2rem' }}>
                   <span>{formatTime(currentTime)}</span>
                   <span style={{ color: 'rgba(255, 255, 255, 0.5)', margin: '0 4px' }}>/</span>
                   <span style={{ color: '#C88D2D' }}>{formatTime(duration)}</span>
@@ -645,7 +645,7 @@ export default function DemoVideoModal({
                   style={{
                     background: 'none',
                     border: 'none',
-                    color: '#FAF5ED',
+                    color: '#FAFAFA',
                     cursor: 'pointer',
                     display: 'flex',
                     alignItems: 'center',
@@ -654,7 +654,7 @@ export default function DemoVideoModal({
                     transition: 'color 0.15s ease'
                   }}
                   onMouseEnter={(e) => e.currentTarget.style.color = '#C88D2D'}
-                  onMouseLeave={(e) => e.currentTarget.style.color = '#FAF5ED'}
+                  onMouseLeave={(e) => e.currentTarget.style.color = '#FAFAFA'}
                 >
                   {isFullscreen ? <Minimize2 size={19} /> : <Maximize2 size={19} />}
                 </button>

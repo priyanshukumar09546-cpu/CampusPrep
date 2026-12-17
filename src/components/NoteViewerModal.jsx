@@ -303,8 +303,8 @@ export default function NoteViewerModal({ note, subject, unit, onClose }) {
                 onClick={handleOpenDirect}
                 title="Open directly in Google Drive or new browser tab"
                 style={{
-                  backgroundColor: '#7A1C28',
-                  backgroundImage: 'linear-gradient(135deg, #8C2232 0%, #681520 100%)',
+                  backgroundColor: '#111111',
+                  backgroundImage: 'linear-gradient(135deg, #111111 0%, #27272A 100%)',
                   border: '1px solid rgba(255,255,255,0.25)',
                   borderRadius: '8px',
                   padding: isMobile ? '0.35rem 0.55rem' : '0.4rem 0.8rem',
@@ -638,7 +638,7 @@ export default function NoteViewerModal({ note, subject, unit, onClose }) {
                           type="button"
                           onClick={handleOpenDirect}
                           style={{
-                            backgroundColor: '#7A1C28',
+                            backgroundColor: '#111111',
                             color: '#FFFFFF',
                             border: 'none',
                             borderRadius: '6px',
@@ -756,14 +756,14 @@ export default function NoteViewerModal({ note, subject, unit, onClose }) {
                     gap: '0.45rem',
                     padding: '0.6rem 1.25rem',
                     borderRadius: '10px',
-                    backgroundColor: '#7A1C28',
-                    backgroundImage: 'linear-gradient(135deg, #8C2232 0%, #681520 100%)',
+                    backgroundColor: '#111111',
+                    backgroundImage: 'linear-gradient(135deg, #111111 0%, #27272A 100%)',
                     color: '#FFFFFF',
                     border: 'none',
                     fontWeight: 800,
                     fontSize: '0.84rem',
                     cursor: 'pointer',
-                    boxShadow: '0 4px 14px rgba(122, 28, 40, 0.4)'
+                    boxShadow: '0 4px 14px rgba(17, 17, 17, 0.4)'
                   }}
                 >
                   <ExternalLink size={14} /> Open PDF Document
@@ -950,8 +950,8 @@ export default function NoteViewerModal({ note, subject, unit, onClose }) {
                       type="submit"
                       style={{
                         flex: 1,
-                        backgroundColor: '#7A1C28',
-                        backgroundImage: 'linear-gradient(135deg, #8C2232 0%, #681520 100%)',
+                        backgroundColor: '#111111',
+                        backgroundImage: 'linear-gradient(135deg, #111111 0%, #27272A 100%)',
                         color: '#FFFFFF',
                         border: 'none',
                         borderRadius: '8px',

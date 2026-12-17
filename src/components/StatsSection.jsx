@@ -3,7 +3,7 @@ import { Users, FileText, BookOpen, HelpCircle, ThumbsUp, Database } from 'lucid
 
 export default function StatsSection({ statsData }) {
   const [stats, setStats] = useState([
-    { id: 'students', value: '0', label: 'Students Learning', icon: Users, color: '#C88D2D', bgColor: '#FDF6E8' },
+    { id: 'students', value: '0', label: 'Students Learning', icon: Users, color: '#C88D2D', bgColor: '#F4F4F5' },
     { id: 'pyqs', value: '0', label: 'PYQs Available', icon: FileText, color: '#B45309', bgColor: '#FFFBEB' },
     { id: 'notes', value: '0', label: 'Notes & Resources', icon: BookOpen, color: '#7C3AED', bgColor: '#F5F3FF' },
     { id: 'quizzes', value: '0', label: 'Practice Quizzes', icon: HelpCircle, color: '#EA580C', bgColor: '#FFF7ED' },
@@ -24,7 +24,7 @@ export default function StatsSection({ statsData }) {
           setIsLive(true);
           const iconMap = { Users, FileText, BookOpen, HelpCircle, ThumbsUp };
           const colorMap = {
-            students: { color: '#C88D2D', bgColor: '#FDF6E8' },
+            students: { color: '#C88D2D', bgColor: '#F4F4F5' },
             pyqs: { color: '#B45309', bgColor: '#FFFBEB' },
             notes: { color: '#7C3AED', bgColor: '#F5F3FF' },
             quizzes: { color: '#EA580C', bgColor: '#FFF7ED' },
@@ -34,7 +34,7 @@ export default function StatsSection({ statsData }) {
             ...s,
             icon: iconMap[s.iconName] || Users,
             color: colorMap[s.id]?.color || '#C88D2D',
-            bgColor: colorMap[s.id]?.bgColor || '#FDF6E8'
+            bgColor: colorMap[s.id]?.bgColor || '#F4F4F5'
           })));
         }
       })

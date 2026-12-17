@@ -279,7 +279,7 @@ export default function MentorNearbyModal({ isOpen, onClose }) {
               width: '36px',
               height: '36px',
               borderRadius: '50%',
-              backgroundColor: '#FFE4E6',
+              backgroundColor: '#F4F4F5',
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'center',

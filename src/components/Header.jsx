@@ -11,7 +11,7 @@ export default function Header({
   onOpenHelp
 }) {
   return (
-    <header className="w-full bg-[#FFF7ED] px-5 pt-3 pb-2 flex items-center justify-between z-20 border-b border-orange-100/40 select-none">
+    <header className="w-full bg-white px-5 pt-3 pb-2 flex items-center justify-between z-20 border-b border-zinc-200 select-none">
       {/* Left Action */}
       <div className="w-8 flex items-center justify-start">
         {showBack && (
@@ -54,7 +54,7 @@ export default function Header({
             aria-label="Notifications"
           >
             <Bell size={20} />
-            <span className="absolute top-1 right-1 w-2 h-2 rounded-full bg-[#7A2327]"></span>
+            <span className="absolute top-1 right-1 w-2 h-2 rounded-full bg-[#111111]"></span>
           </button>
         )}
         {showHelp && !showBell && (

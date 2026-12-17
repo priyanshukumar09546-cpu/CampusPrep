@@ -331,7 +331,7 @@ export default function QuizzesPage({ onNavigate, onOpenAI }) {
               alignItems: 'center',
               gap: '0.45rem',
               backgroundColor: '#FFFFFF',
-              border: '1.5px solid #E2D9C8',
+              border: '1.5px solid #E4E4E7',
               borderRadius: '9999px',
               padding: '0.45rem 1rem',
               fontSize: '0.85rem',
@@ -347,7 +347,7 @@ export default function QuizzesPage({ onNavigate, onOpenAI }) {
 
           <div style={{
             backgroundColor: '#FFFFFF',
-            border: '1.5px solid #E8E2D5',
+            border: '1.5px solid #E4E4E7',
             borderRadius: '24px',
             padding: 'clamp(1.75rem, 3.5vw, 2.75rem)',
             boxShadow: '0 12px 36px rgba(35,30,25,0.06)'
@@ -433,25 +433,25 @@ export default function QuizzesPage({ onNavigate, onOpenAI }) {
 
             {/* Key Quiz Parameters Cards */}
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-3" style={{ marginBottom: '2rem' }}>
-              <div style={{ backgroundColor: 'transparent', border: '1px solid #E8E2D5', borderRadius: '16px', padding: '1rem', textAlign: 'center' }}>
+              <div style={{ backgroundColor: 'transparent', border: '1px solid #E4E4E7', borderRadius: '16px', padding: '1rem', textAlign: 'center' }}>
                 <div style={{ fontSize: '0.74rem', color: '#64748B', fontWeight: 600 }}>Questions</div>
                 <div style={{ fontSize: '1.45rem', fontWeight: 900, color: '#1C1E21', marginTop: '0.2rem' }}>
                   {activeQuiz.questions?.length || 0}
                 </div>
               </div>
-              <div style={{ backgroundColor: 'transparent', border: '1px solid #E8E2D5', borderRadius: '16px', padding: '1rem', textAlign: 'center' }}>
+              <div style={{ backgroundColor: 'transparent', border: '1px solid #E4E4E7', borderRadius: '16px', padding: '1rem', textAlign: 'center' }}>
                 <div style={{ fontSize: '0.74rem', color: '#64748B', fontWeight: 600 }}>Duration</div>
                 <div style={{ fontSize: '1.45rem', fontWeight: 900, color: '#1C1E21', marginTop: '0.2rem' }}>
                   {activeQuiz.durationMinutes}m
                 </div>
               </div>
-              <div style={{ backgroundColor: 'transparent', border: '1px solid #E8E2D5', borderRadius: '16px', padding: '1rem', textAlign: 'center' }}>
+              <div style={{ backgroundColor: 'transparent', border: '1px solid #E4E4E7', borderRadius: '16px', padding: '1rem', textAlign: 'center' }}>
                 <div style={{ fontSize: '0.74rem', color: '#64748B', fontWeight: 600 }}>Total Marks</div>
                 <div style={{ fontSize: '1.45rem', fontWeight: 900, color: '#1C1E21', marginTop: '0.2rem' }}>
                   {(activeQuiz.questions?.length || 0) * (activeQuiz.marksPerQuestion || 1)}
                 </div>
               </div>
-              <div style={{ backgroundColor: 'transparent', border: '1px solid #E8E2D5', borderRadius: '16px', padding: '1rem', textAlign: 'center' }}>
+              <div style={{ backgroundColor: 'transparent', border: '1px solid #E4E4E7', borderRadius: '16px', padding: '1rem', textAlign: 'center' }}>
                 <div style={{ fontSize: '0.74rem', color: '#64748B', fontWeight: 600 }}>Negative Marking</div>
                 <div style={{ fontSize: '1.45rem', fontWeight: 900, color: '#1C1E21', marginTop: '0.2rem' }}>
                   {activeQuiz.negativeMarks ? `-${activeQuiz.negativeMarks}` : 'None'}
@@ -479,7 +479,7 @@ export default function QuizzesPage({ onNavigate, onOpenAI }) {
                 type="button"
                 onClick={handleStartExam}
                 style={{
-                  backgroundColor: '#781416',
+                  backgroundColor: '#111111',
                   color: '#FFFFFF',
                   border: 'none',
                   borderRadius: '9999px',
@@ -490,11 +490,11 @@ export default function QuizzesPage({ onNavigate, onOpenAI }) {
                   display: 'inline-flex',
                   alignItems: 'center',
                   gap: '0.5rem',
-                  boxShadow: '0 6px 20px rgba(120, 20, 22, 0.25)',
+                  boxShadow: '0 6px 20px rgba(17, 17, 17, 0.25)',
                   transition: 'all 0.2s ease'
                 }}
-                onMouseEnter={(e) => e.currentTarget.style.backgroundColor = '#9F1239'}
-                onMouseLeave={(e) => e.currentTarget.style.backgroundColor = '#781416'}
+                onMouseEnter={(e) => e.currentTarget.style.backgroundColor = '#27272A'}
+                onMouseLeave={(e) => e.currentTarget.style.backgroundColor = '#111111'}
               >
                 <span>Begin Quiz Now</span>
                 <ArrowRight size={17} />
@@ -506,7 +506,7 @@ export default function QuizzesPage({ onNavigate, onOpenAI }) {
                 style={{
                   backgroundColor: 'transparent',
                   color: '#475569',
-                  border: '1.5px solid #E2D9C8',
+                  border: '1.5px solid #E4E4E7',
                   borderRadius: '9999px',
                   padding: '0.85rem 1.6rem',
                   fontSize: '0.92rem',
@@ -545,7 +545,7 @@ export default function QuizzesPage({ onNavigate, onOpenAI }) {
         {/* EXAM TOP BAR */}
         <header style={{
           backgroundColor: '#FFFFFF',
-          borderBottom: '1.5px solid #E8E2D5',
+          borderBottom: '1.5px solid #E4E4E7',
           padding: '0.85rem clamp(1rem, 3vw, 2.5rem)',
           display: 'flex',
           alignItems: 'center',
@@ -556,7 +556,7 @@ export default function QuizzesPage({ onNavigate, onOpenAI }) {
           boxShadow: '0 2px 10px rgba(35,30,25,0.03)'
         }}>
           <div>
-            <div style={{ fontSize: '0.74rem', fontWeight: 800, color: '#781416', textTransform: 'uppercase' }}>
+            <div style={{ fontSize: '0.74rem', fontWeight: 800, color: '#111111', textTransform: 'uppercase' }}>
               {activeQuiz.course} • {activeQuiz.subject}
             </div>
             <div style={{
@@ -602,7 +602,7 @@ export default function QuizzesPage({ onNavigate, onOpenAI }) {
               onClick={() => setMobilePaletteOpen(prev => !prev)}
               style={{
                 backgroundColor: 'transparent',
-                border: '1.5px solid #E2D9C8',
+                border: '1.5px solid #E4E4E7',
                 borderRadius: '9999px',
                 padding: '0.45rem 0.85rem',
                 fontSize: '0.82rem',
@@ -618,7 +618,7 @@ export default function QuizzesPage({ onNavigate, onOpenAI }) {
               type="button"
               onClick={() => setShowSubmitConfirm(true)}
               style={{
-                backgroundColor: '#781416',
+                backgroundColor: '#111111',
                 color: '#FFFFFF',
                 border: 'none',
                 borderRadius: '9999px',
@@ -626,7 +626,7 @@ export default function QuizzesPage({ onNavigate, onOpenAI }) {
                 fontSize: '0.85rem',
                 fontWeight: 800,
                 cursor: 'pointer',
-                boxShadow: '0 4px 12px rgba(120, 20, 22, 0.2)'
+                boxShadow: '0 4px 12px rgba(17, 17, 17, 0.2)'
               }}
             >
               Submit Quiz
@@ -641,7 +641,7 @@ export default function QuizzesPage({ onNavigate, onOpenAI }) {
           <main style={{ flex: 1, display: 'flex', flexDirection: 'column' }}>
             <div style={{
               backgroundColor: '#FFFFFF',
-              border: '1.5px solid #E8E2D5',
+              border: '1.5px solid #E4E4E7',
               borderRadius: '24px',
               padding: 'clamp(1.5rem, 3vw, 2.25rem)',
               boxShadow: '0 4px 20px rgba(35,30,25,0.04)',
@@ -656,7 +656,7 @@ export default function QuizzesPage({ onNavigate, onOpenAI }) {
                 alignItems: 'center',
                 justifyContent: 'space-between',
                 paddingBottom: '1rem',
-                borderBottom: '1px solid #F1ECE1',
+                borderBottom: '1px solid #E4E4E7',
                 marginBottom: '1.5rem',
                 flexWrap: 'wrap',
                 gap: '0.5rem'
@@ -697,7 +697,7 @@ export default function QuizzesPage({ onNavigate, onOpenAI }) {
                   )}
                   <span style={{
                     backgroundColor: 'transparent',
-                    border: '1px solid #E2D9C8',
+                    border: '1px solid #E4E4E7',
                     color: '#475569',
                     fontSize: '0.72rem',
                     fontWeight: 700,
@@ -735,7 +735,7 @@ export default function QuizzesPage({ onNavigate, onOpenAI }) {
                         alignItems: 'center',
                         gap: '0.95rem',
                         backgroundColor: isSelected ? '#FFFBEB' : '#FFFFFF',
-                        border: isSelected ? '2px solid #C88D2D' : '1.5px solid #E8E2D5',
+                        border: isSelected ? '2px solid #C88D2D' : '1.5px solid #E4E4E7',
                         borderRadius: '16px',
                         padding: '1rem 1.25rem',
                         cursor: 'pointer',
@@ -745,12 +745,12 @@ export default function QuizzesPage({ onNavigate, onOpenAI }) {
                       onMouseEnter={(e) => {
                         if (!isSelected) {
                           e.currentTarget.style.borderColor = '#C88D2D';
-                          e.currentTarget.style.backgroundColor = '#FAF7F2';
+                          e.currentTarget.style.backgroundColor = '#FFFFFF';
                         }
                       }}
                       onMouseLeave={(e) => {
                         if (!isSelected) {
-                          e.currentTarget.style.borderColor = '#E8E2D5';
+                          e.currentTarget.style.borderColor = '#E4E4E7';
                           e.currentTarget.style.backgroundColor = '#FFFFFF';
                         }
                       }}
@@ -760,9 +760,9 @@ export default function QuizzesPage({ onNavigate, onOpenAI }) {
                         width: '32px',
                         height: '32px',
                         borderRadius: '50%',
-                        backgroundColor: isSelected ? '#C88D2D' : '#FAF7F2',
+                        backgroundColor: isSelected ? '#C88D2D' : '#FFFFFF',
                         color: isSelected ? '#FFFFFF' : '#475569',
-                        border: `1.5px solid ${isSelected ? '#C88D2D' : '#E2D9C8'}`,
+                        border: `1.5px solid ${isSelected ? '#C88D2D' : '#E4E4E7'}`,
                         display: 'flex',
                         alignItems: 'center',
                         justifyContent: 'center',
@@ -793,7 +793,7 @@ export default function QuizzesPage({ onNavigate, onOpenAI }) {
                 alignItems: 'center',
                 justifyContent: 'space-between',
                 paddingTop: '1.25rem',
-                borderTop: '1px solid #F1ECE1',
+                borderTop: '1px solid #E4E4E7',
                 flexWrap: 'wrap',
                 gap: '0.75rem'
               }}>
@@ -806,7 +806,7 @@ export default function QuizzesPage({ onNavigate, onOpenAI }) {
                       alignItems: 'center',
                       gap: '0.4rem',
                       backgroundColor: isMarked ? '#EDE9FE' : '#FFFFFF',
-                      border: `1.5px solid ${isMarked ? '#8B5CF6' : '#E2D9C8'}`,
+                      border: `1.5px solid ${isMarked ? '#8B5CF6' : '#E4E4E7'}`,
                       color: isMarked ? '#6D28D9' : '#475569',
                       borderRadius: '9999px',
                       padding: '0.55rem 1rem',
@@ -848,7 +848,7 @@ export default function QuizzesPage({ onNavigate, onOpenAI }) {
                       alignItems: 'center',
                       gap: '0.35rem',
                       backgroundColor: '#FFFFFF',
-                      border: '1.5px solid #E2D9C8',
+                      border: '1.5px solid #E4E4E7',
                       color: currentQuestionIndex === 0 ? '#94A3B8' : '#1C1E21',
                       borderRadius: '9999px',
                       padding: '0.55rem 1.15rem',
@@ -869,7 +869,7 @@ export default function QuizzesPage({ onNavigate, onOpenAI }) {
                         display: 'inline-flex',
                         alignItems: 'center',
                         gap: '0.35rem',
-                        backgroundColor: '#781416',
+                        backgroundColor: '#111111',
                         color: '#FFFFFF',
                         border: 'none',
                         borderRadius: '9999px',
@@ -877,10 +877,10 @@ export default function QuizzesPage({ onNavigate, onOpenAI }) {
                         fontSize: '0.86rem',
                         fontWeight: 800,
                         cursor: 'pointer',
-                        boxShadow: '0 4px 12px rgba(120, 20, 22, 0.2)'
+                        boxShadow: '0 4px 12px rgba(17, 17, 17, 0.2)'
                       }}
-                      onMouseEnter={(e) => e.currentTarget.style.backgroundColor = '#9F1239'}
-                      onMouseLeave={(e) => e.currentTarget.style.backgroundColor = '#781416'}
+                      onMouseEnter={(e) => e.currentTarget.style.backgroundColor = '#27272A'}
+                      onMouseLeave={(e) => e.currentTarget.style.backgroundColor = '#111111'}
                     >
                       <span>Save & Next</span>
                       <ArrowRight size={15} />
@@ -918,7 +918,7 @@ export default function QuizzesPage({ onNavigate, onOpenAI }) {
           >
             <div style={{
               backgroundColor: '#FFFFFF',
-              border: '1.5px solid #E8E2D5',
+              border: '1.5px solid #E4E4E7',
               borderRadius: '24px',
               padding: '1.5rem',
               boxShadow: '0 4px 20px rgba(35,30,25,0.04)',
@@ -944,7 +944,7 @@ export default function QuizzesPage({ onNavigate, onOpenAI }) {
                   <span>Answered ({answeredCount})</span>
                 </div>
                 <div style={{ display: 'flex', alignItems: 'center', gap: '0.4rem' }}>
-                  <div style={{ width: '12px', height: '12px', borderRadius: '50%', backgroundColor: '#E2D9C8' }} />
+                  <div style={{ width: '12px', height: '12px', borderRadius: '50%', backgroundColor: '#E4E4E7' }} />
                   <span>Unanswered ({unansweredCount})</span>
                 </div>
                 <div style={{ display: 'flex', alignItems: 'center', gap: '0.4rem' }}>
@@ -972,9 +972,9 @@ export default function QuizzesPage({ onNavigate, onOpenAI }) {
                   const isRev = markedForReview.has(q.id);
                   const isCurrent = currentQuestionIndex === qIndex;
 
-                  let bg = '#FAF7F2';
+                  let bg = '#FFFFFF';
                   let text = '#475569';
-                  let border = '1px solid #E2D9C8';
+                  let border = '1px solid #E4E4E7';
 
                   if (hasAnswer) {
                     bg = '#ECFDF5';
@@ -1030,13 +1030,13 @@ export default function QuizzesPage({ onNavigate, onOpenAI }) {
                   width: '100%',
                   padding: '0.75rem',
                   borderRadius: '12px',
-                  backgroundColor: '#781416',
+                  backgroundColor: '#111111',
                   color: '#FFFFFF',
                   border: 'none',
                   fontSize: '0.88rem',
                   fontWeight: 800,
                   cursor: 'pointer',
-                  boxShadow: '0 4px 14px rgba(120, 20, 22, 0.2)'
+                  boxShadow: '0 4px 14px rgba(17, 17, 17, 0.2)'
                 }}
               >
                 Submit Test
@@ -1067,15 +1067,15 @@ export default function QuizzesPage({ onNavigate, onOpenAI }) {
               maxWidth: '460px',
               width: '100%',
               boxShadow: '0 20px 48px rgba(0,0,0,0.2)',
-              border: '1.5px solid #E8E2D5',
+              border: '1.5px solid #E4E4E7',
               textAlign: 'center'
             }}>
               <div style={{
                 width: '54px',
                 height: '54px',
                 borderRadius: '50%',
-                backgroundColor: '#FEF2F2',
-                color: '#781416',
+                backgroundColor: '#F4F4F5',
+                color: '#111111',
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',
@@ -1095,7 +1095,7 @@ export default function QuizzesPage({ onNavigate, onOpenAI }) {
                 backgroundColor: 'transparent',
                 borderRadius: '16px',
                 padding: '1rem',
-                border: '1px solid #E8E2D5',
+                border: '1px solid #E4E4E7',
                 display: 'grid',
                 gridTemplateColumns: 'repeat(3, 1fr)',
                 gap: '0.5rem',
@@ -1125,7 +1125,7 @@ export default function QuizzesPage({ onNavigate, onOpenAI }) {
                     padding: '0.75rem',
                     borderRadius: '12px',
                     backgroundColor: 'transparent',
-                    border: '1.5px solid #E2D9C8',
+                    border: '1.5px solid #E4E4E7',
                     color: '#475569',
                     fontSize: '0.88rem',
                     fontWeight: 700,
@@ -1141,13 +1141,13 @@ export default function QuizzesPage({ onNavigate, onOpenAI }) {
                     flex: 1,
                     padding: '0.75rem',
                     borderRadius: '12px',
-                    backgroundColor: '#781416',
+                    backgroundColor: '#111111',
                     border: 'none',
                     color: '#FFFFFF',
                     fontSize: '0.88rem',
                     fontWeight: 800,
                     cursor: 'pointer',
-                    boxShadow: '0 4px 12px rgba(120, 20, 22, 0.25)'
+                    boxShadow: '0 4px 12px rgba(17, 17, 17, 0.25)'
                   }}
                 >
                   Confirm Submit
@@ -1190,7 +1190,7 @@ export default function QuizzesPage({ onNavigate, onOpenAI }) {
                 alignItems: 'center',
                 gap: '0.45rem',
                 backgroundColor: '#FFFFFF',
-                border: '1.5px solid #E2D9C8',
+                border: '1.5px solid #E4E4E7',
                 borderRadius: '9999px',
                 padding: '0.5rem 1.15rem',
                 fontSize: '0.86rem',
@@ -1210,7 +1210,7 @@ export default function QuizzesPage({ onNavigate, onOpenAI }) {
                 display: 'inline-flex',
                 alignItems: 'center',
                 gap: '0.45rem',
-                backgroundColor: '#781416',
+                backgroundColor: '#111111',
                 color: '#FFFFFF',
                 border: 'none',
                 borderRadius: '9999px',
@@ -1218,7 +1218,7 @@ export default function QuizzesPage({ onNavigate, onOpenAI }) {
                 fontSize: '0.86rem',
                 fontWeight: 800,
                 cursor: 'pointer',
-                boxShadow: '0 4px 12px rgba(120, 20, 22, 0.2)'
+                boxShadow: '0 4px 12px rgba(17, 17, 17, 0.2)'
               }}
             >
               <RotateCcw size={15} />
@@ -1229,7 +1229,7 @@ export default function QuizzesPage({ onNavigate, onOpenAI }) {
           {/* SCORE CARD BANNER */}
           <div style={{
             backgroundColor: '#FFFFFF',
-            border: '1.5px solid #E8E2D5',
+            border: '1.5px solid #E4E4E7',
             borderRadius: '28px',
             padding: 'clamp(2rem, 4vw, 3rem)',
             boxShadow: '0 12px 36px rgba(35,30,25,0.06)',
@@ -1300,25 +1300,25 @@ export default function QuizzesPage({ onNavigate, onOpenAI }) {
 
             {/* Core Metrics Grid */}
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4" style={{ marginBottom: '2rem' }}>
-              <div style={{ backgroundColor: 'transparent', border: '1px solid #E8E2D5', borderRadius: '18px', padding: '1rem' }}>
+              <div style={{ backgroundColor: 'transparent', border: '1px solid #E4E4E7', borderRadius: '18px', padding: '1rem' }}>
                 <div style={{ fontSize: '0.74rem', color: '#64748B', fontWeight: 600 }}>Percentage</div>
                 <div style={{ fontSize: '1.45rem', fontWeight: 900, color: '#1C1E21', marginTop: '0.15rem' }}>
                   {quizResult.percentage}%
                 </div>
               </div>
-              <div style={{ backgroundColor: 'transparent', border: '1px solid #E8E2D5', borderRadius: '18px', padding: '1rem' }}>
+              <div style={{ backgroundColor: 'transparent', border: '1px solid #E4E4E7', borderRadius: '18px', padding: '1rem' }}>
                 <div style={{ fontSize: '0.74rem', color: '#64748B', fontWeight: 600 }}>Accuracy</div>
                 <div style={{ fontSize: '1.45rem', fontWeight: 900, color: '#059669', marginTop: '0.15rem' }}>
                   {quizResult.accuracy}%
                 </div>
               </div>
-              <div style={{ backgroundColor: 'transparent', border: '1px solid #E8E2D5', borderRadius: '18px', padding: '1rem' }}>
+              <div style={{ backgroundColor: 'transparent', border: '1px solid #E4E4E7', borderRadius: '18px', padding: '1rem' }}>
                 <div style={{ fontSize: '0.74rem', color: '#64748B', fontWeight: 600 }}>Time Taken</div>
                 <div style={{ fontSize: '1.45rem', fontWeight: 900, color: '#2563EB', marginTop: '0.15rem' }}>
                   {formatTime(quizResult.timeTakenSeconds)}
                 </div>
               </div>
-              <div style={{ backgroundColor: 'transparent', border: '1px solid #E8E2D5', borderRadius: '18px', padding: '1rem' }}>
+              <div style={{ backgroundColor: 'transparent', border: '1px solid #E4E4E7', borderRadius: '18px', padding: '1rem' }}>
                 <div style={{ fontSize: '0.74rem', color: '#64748B', fontWeight: 600 }}>Avg / Question</div>
                 <div style={{ fontSize: '1.45rem', fontWeight: 900, color: '#7C3AED', marginTop: '0.15rem' }}>
                   {quizResult.totalQuestions > 0 ? Math.round(quizResult.timeTakenSeconds / quizResult.totalQuestions) : 0}s
@@ -1329,7 +1329,7 @@ export default function QuizzesPage({ onNavigate, onOpenAI }) {
             {/* Answer Breakdown Strip */}
             <div style={{
               backgroundColor: 'transparent',
-              border: '1px solid #E8E2D5',
+              border: '1px solid #E4E4E7',
               borderRadius: '16px',
               padding: '0.85rem 1.25rem',
               display: 'flex',
@@ -1367,7 +1367,7 @@ export default function QuizzesPage({ onNavigate, onOpenAI }) {
               </div>
 
               {/* Review Filter Pills */}
-              <div style={{ display: 'flex', gap: '0.4rem', backgroundColor: '#FFFFFF', padding: '0.25rem', borderRadius: '9999px', border: '1px solid #E2D9C8' }}>
+              <div style={{ display: 'flex', gap: '0.4rem', backgroundColor: '#FFFFFF', padding: '0.25rem', borderRadius: '9999px', border: '1px solid #E4E4E7' }}>
                 <button
                   type="button"
                   onClick={() => setReviewFilter('all')}
@@ -1378,7 +1378,7 @@ export default function QuizzesPage({ onNavigate, onOpenAI }) {
                     fontSize: '0.78rem',
                     fontWeight: 700,
                     cursor: 'pointer',
-                    backgroundColor: reviewFilter === 'all' ? '#781416' : 'transparent',
+                    backgroundColor: reviewFilter === 'all' ? '#111111' : 'transparent',
                     color: reviewFilter === 'all' ? '#FFFFFF' : '#475569'
                   }}
                 >
@@ -1428,7 +1428,7 @@ export default function QuizzesPage({ onNavigate, onOpenAI }) {
                     key={item.questionId}
                     style={{
                       backgroundColor: '#FFFFFF',
-                      border: '1.5px solid #E8E2D5',
+                      border: '1.5px solid #E4E4E7',
                       borderRadius: '20px',
                       padding: '1.5rem clamp(1.25rem, 3vw, 1.75rem)',
                       boxShadow: '0 4px 14px rgba(35,30,25,0.03)'
@@ -1506,8 +1506,8 @@ export default function QuizzesPage({ onNavigate, onOpenAI }) {
                         const isCorrectOption = oIdx === item.correctAnswer;
                         const isStudentChoice = oIdx === item.studentAnswer;
 
-                        let optBg = '#FAF7F2';
-                        let optBorder = '1px solid #E8E2D5';
+                        let optBg = '#FFFFFF';
+                        let optBorder = '1px solid #E4E4E7';
                         let optText = '#475569';
 
                         if (isCorrectOption) {
@@ -1558,7 +1558,7 @@ export default function QuizzesPage({ onNavigate, onOpenAI }) {
                     {/* Explanation Box */}
                     <div style={{
                       backgroundColor: 'transparent',
-                      border: '1px solid #E8E2D5',
+                      border: '1px solid #E4E4E7',
                       borderRadius: '12px',
                       padding: '0.85rem 1rem',
                       fontSize: '0.84rem',
@@ -1664,7 +1664,7 @@ export default function QuizzesPage({ onNavigate, onOpenAI }) {
         <div style={{ display: 'flex', justifyContent: 'center', marginBottom: '2rem' }}>
           <div style={{
             backgroundColor: '#FFFFFF',
-            border: '1.5px solid #E2D9C8',
+            border: '1.5px solid #E4E4E7',
             borderRadius: '9999px',
             padding: '0.35rem',
             display: 'inline-flex',
@@ -1675,7 +1675,7 @@ export default function QuizzesPage({ onNavigate, onOpenAI }) {
               type="button"
               onClick={() => setActiveCatalogTab('quizzes')}
               style={{
-                backgroundColor: activeCatalogTab === 'quizzes' ? '#781416' : 'transparent',
+                backgroundColor: activeCatalogTab === 'quizzes' ? '#111111' : 'transparent',
                 color: activeCatalogTab === 'quizzes' ? '#FFFFFF' : '#475569',
                 border: 'none',
                 borderRadius: '9999px',
@@ -1692,7 +1692,7 @@ export default function QuizzesPage({ onNavigate, onOpenAI }) {
               type="button"
               onClick={() => setActiveCatalogTab('history')}
               style={{
-                backgroundColor: activeCatalogTab === 'history' ? '#781416' : 'transparent',
+                backgroundColor: activeCatalogTab === 'history' ? '#111111' : 'transparent',
                 color: activeCatalogTab === 'history' ? '#FFFFFF' : '#475569',
                 border: 'none',
                 borderRadius: '9999px',
@@ -1719,7 +1719,7 @@ export default function QuizzesPage({ onNavigate, onOpenAI }) {
               <div style={{
                 backgroundColor: '#FFFFFF',
                 borderRadius: '24px',
-                border: '1.5px solid #E8E2D5',
+                border: '1.5px solid #E4E4E7',
                 padding: '3rem 2rem',
                 textAlign: 'center'
               }}>
@@ -1734,7 +1734,7 @@ export default function QuizzesPage({ onNavigate, onOpenAI }) {
                   type="button"
                   onClick={() => setActiveCatalogTab('quizzes')}
                   style={{
-                    backgroundColor: '#781416',
+                    backgroundColor: '#111111',
                     color: '#FFFFFF',
                     border: 'none',
                     borderRadius: '9999px',
@@ -1754,7 +1754,7 @@ export default function QuizzesPage({ onNavigate, onOpenAI }) {
                     key={aidx}
                     style={{
                       backgroundColor: '#FFFFFF',
-                      border: '1.5px solid #E8E2D5',
+                      border: '1.5px solid #E4E4E7',
                       borderRadius: '20px',
                       padding: '1.25rem 1.5rem',
                       display: 'flex',
@@ -1766,7 +1766,7 @@ export default function QuizzesPage({ onNavigate, onOpenAI }) {
                     }}
                   >
                     <div>
-                      <div style={{ fontSize: '0.74rem', color: '#781416', fontWeight: 800, textTransform: 'uppercase' }}>
+                      <div style={{ fontSize: '0.74rem', color: '#111111', fontWeight: 800, textTransform: 'uppercase' }}>
                         {att.course} • {att.subject}
                       </div>
                       <div style={{ fontSize: '1.05rem', fontWeight: 800, color: '#1C1E21', marginTop: '0.15rem' }}>
@@ -1796,7 +1796,7 @@ export default function QuizzesPage({ onNavigate, onOpenAI }) {
                         }}
                         style={{
                           backgroundColor: 'transparent',
-                          border: '1.5px solid #E2D9C8',
+                          border: '1.5px solid #E4E4E7',
                           color: '#1C1E21',
                           borderRadius: '9999px',
                           padding: '0.5rem 1rem',
@@ -1836,8 +1836,8 @@ export default function QuizzesPage({ onNavigate, onOpenAI }) {
                       style={{
                         padding: '0.45rem 1.15rem',
                         borderRadius: '9999px',
-                        border: isSel ? '1.5px solid #781416' : '1.5px solid #E2D9C8',
-                        backgroundColor: isSel ? '#781416' : '#FFFFFF',
+                        border: isSel ? '1.5px solid #111111' : '1.5px solid #E4E4E7',
+                        backgroundColor: isSel ? '#111111' : '#FFFFFF',
                         color: isSel ? '#FFFFFF' : '#1C1E21',
                         fontSize: '0.86rem',
                         fontWeight: 700,
@@ -1869,7 +1869,7 @@ export default function QuizzesPage({ onNavigate, onOpenAI }) {
                         style={{
                           padding: '0.35rem 0.95rem',
                           borderRadius: '9999px',
-                          border: isSel ? '1.5px solid #C88D2D' : '1.5px solid #E8E2D5',
+                          border: isSel ? '1.5px solid #C88D2D' : '1.5px solid #E4E4E7',
                           backgroundColor: isSel ? '#FFFBEB' : '#FFFFFF',
                           color: isSel ? '#B45309' : '#475569',
                           fontSize: '0.82rem',
@@ -1888,7 +1888,7 @@ export default function QuizzesPage({ onNavigate, onOpenAI }) {
             {/* CATEGORY & SEARCH BAR STRIP */}
             <div style={{
               backgroundColor: '#FFFFFF',
-              border: '1.5px solid #E8E2D5',
+              border: '1.5px solid #E4E4E7',
               borderRadius: '20px',
               padding: '1.25rem',
               boxShadow: '0 4px 18px rgba(35,30,25,0.04)',
@@ -1911,8 +1911,8 @@ export default function QuizzesPage({ onNavigate, onOpenAI }) {
                       style={{
                         padding: '0.35rem 0.85rem',
                         borderRadius: '9999px',
-                        border: isSel ? '1.5px solid #781416' : '1px solid #E8E2D5',
-                        backgroundColor: isSel ? '#781416' : '#FAF7F2',
+                        border: isSel ? '1.5px solid #111111' : '1px solid #E4E4E7',
+                        backgroundColor: isSel ? '#111111' : '#FFFFFF',
                         color: isSel ? '#FFFFFF' : '#475569',
                         fontSize: '0.78rem',
                         fontWeight: 700,
@@ -1930,7 +1930,7 @@ export default function QuizzesPage({ onNavigate, onOpenAI }) {
                 display: 'flex',
                 alignItems: 'center',
                 backgroundColor: 'transparent',
-                border: '1.5px solid #E2D9C8',
+                border: '1.5px solid #E4E4E7',
                 borderRadius: '9999px',
                 padding: '0.35rem 0.85rem',
                 minWidth: '260px'
@@ -1958,7 +1958,7 @@ export default function QuizzesPage({ onNavigate, onOpenAI }) {
               <div style={{
                 backgroundColor: '#FFFFFF',
                 borderRadius: '24px',
-                border: '1.5px solid #E8E2D5',
+                border: '1.5px solid #E4E4E7',
                 padding: '4rem 2rem',
                 textAlign: 'center',
                 boxShadow: '0 4px 18px rgba(35,30,25,0.03)'
@@ -1991,7 +1991,7 @@ export default function QuizzesPage({ onNavigate, onOpenAI }) {
                     setSearchQuery('');
                   }}
                   style={{
-                    backgroundColor: '#781416',
+                    backgroundColor: '#111111',
                     color: '#FFFFFF',
                     border: 'none',
                     borderRadius: '9999px',
@@ -2011,7 +2011,7 @@ export default function QuizzesPage({ onNavigate, onOpenAI }) {
                     key={quiz.id}
                     style={{
                       backgroundColor: '#FFFFFF',
-                      border: '1.5px solid #E8E2D5',
+                      border: '1.5px solid #E4E4E7',
                       borderRadius: '24px',
                       padding: '1.75rem',
                       display: 'flex',
@@ -2028,7 +2028,7 @@ export default function QuizzesPage({ onNavigate, onOpenAI }) {
                     onMouseLeave={(e) => {
                       e.currentTarget.style.transform = 'none';
                       e.currentTarget.style.boxShadow = '0 4px 16px rgba(35,30,25,0.04)';
-                      e.currentTarget.style.borderColor = '#E8E2D5';
+                      e.currentTarget.style.borderColor = '#E4E4E7';
                     }}
                   >
                     {/* Top Badges */}
@@ -2059,7 +2059,7 @@ export default function QuizzesPage({ onNavigate, onOpenAI }) {
                     </div>
 
                     {/* Subject & Code */}
-                    <div style={{ fontSize: '0.78rem', color: '#781416', fontWeight: 800, textTransform: 'uppercase', marginBottom: '0.25rem' }}>
+                    <div style={{ fontSize: '0.78rem', color: '#111111', fontWeight: 800, textTransform: 'uppercase', marginBottom: '0.25rem' }}>
                       {quiz.course} • {quiz.subject} {quiz.subjectCode ? `(${quiz.subjectCode})` : ''}
                     </div>
 
@@ -2112,7 +2112,7 @@ export default function QuizzesPage({ onNavigate, onOpenAI }) {
                         width: '100%',
                         padding: '0.75rem',
                         borderRadius: '12px',
-                        backgroundColor: '#781416',
+                        backgroundColor: '#111111',
                         color: '#FFFFFF',
                         border: 'none',
                         fontSize: '0.88rem',
@@ -2122,11 +2122,11 @@ export default function QuizzesPage({ onNavigate, onOpenAI }) {
                         alignItems: 'center',
                         justifyContent: 'center',
                         gap: '0.45rem',
-                        boxShadow: '0 4px 14px rgba(120, 20, 22, 0.2)',
+                        boxShadow: '0 4px 14px rgba(17, 17, 17, 0.2)',
                         transition: 'all 0.15s ease'
                       }}
-                      onMouseEnter={(e) => e.currentTarget.style.backgroundColor = '#9F1239'}
-                      onMouseLeave={(e) => e.currentTarget.style.backgroundColor = '#781416'}
+                      onMouseEnter={(e) => e.currentTarget.style.backgroundColor = '#27272A'}
+                      onMouseLeave={(e) => e.currentTarget.style.backgroundColor = '#111111'}
                     >
                       <span>Start Quiz</span>
                       <ArrowRight size={15} />

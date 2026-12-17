@@ -30,10 +30,10 @@ export default function ResumeLandingHub({
   onNavigate
 }) {
   return (
-    <div style={{ backgroundColor: '#FAF7F2', minHeight: '100vh', fontFamily: "'Plus Jakarta Sans', sans-serif", color: '#1F2421' }}>
+    <div style={{ backgroundColor: '#FFFFFF', minHeight: '100vh', fontFamily: "'Plus Jakarta Sans', sans-serif", color: '#1F2421' }}>
       
       {/* 1. TOP BREADCRUMB */}
-      <div style={{ borderBottom: '1px solid #E8E2D5', backgroundColor: '#FFFFFF' }}>
+      <div style={{ borderBottom: '1px solid #E4E4E7', backgroundColor: '#FFFFFF' }}>
         <div style={{ maxWidth: '1280px', margin: '0 auto', padding: '0.65rem 1.25rem', display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', fontSize: '0.82rem', color: '#78716C' }}>
             <span 
@@ -52,7 +52,7 @@ export default function ResumeLandingHub({
               More Tools
             </span>
             <span>/</span>
-            <span style={{ color: '#781416', fontWeight: 800 }}>
+            <span style={{ color: '#111111', fontWeight: 800 }}>
               AI Resume Maker
             </span>
           </div>
@@ -64,7 +64,7 @@ export default function ResumeLandingHub({
               display: 'inline-flex',
               alignItems: 'center',
               gap: '0.4rem',
-              backgroundColor: '#FAF5ED',
+              backgroundColor: '#FAFAFA',
               border: '1.5px solid #C88D2D',
               borderRadius: '9999px',
               padding: '0.35rem 0.85rem',
@@ -83,14 +83,14 @@ export default function ResumeLandingHub({
       {/* 2. HERO SECTION */}
       <section style={{
         position: 'relative',
-        backgroundColor: '#FAF7F2',
+        backgroundColor: '#FFFFFF',
         backgroundImage: `
           radial-gradient(circle at 15% 20%, rgba(200, 141, 45, 0.08), transparent 45%),
-          radial-gradient(circle at 85% 80%, rgba(120, 20, 22, 0.05), transparent 50%),
-          linear-gradient(180deg, #FDFBF8 0%, #FAF7F2 100%)
+          radial-gradient(circle at 85% 80%, rgba(17, 17, 17, 0.05), transparent 50%),
+          linear-gradient(180deg, #FDFBF8 0%, #FFFFFF 100%)
         `,
         padding: '3rem 1.25rem 2.5rem',
-        borderBottom: '1px solid #E8E2D5',
+        borderBottom: '1px solid #E4E4E7',
         textAlign: 'center'
       }}>
         <div style={{ maxWidth: '860px', margin: '0 auto' }}>
@@ -99,7 +99,7 @@ export default function ResumeLandingHub({
             display: 'inline-flex',
             alignItems: 'center',
             gap: '0.45rem',
-            backgroundColor: '#FDF6E8',
+            backgroundColor: '#F4F4F5',
             border: '1px solid #E8CD97',
             padding: '0.3rem 0.95rem',
             borderRadius: '9999px',
@@ -122,7 +122,7 @@ export default function ResumeLandingHub({
             letterSpacing: '-0.025em',
             fontFamily: "'Outfit', 'Plus Jakarta Sans', sans-serif"
           }}>
-            Create Your Next <span style={{ color: '#781416' }}>Career-Winning Resume</span>
+            Create Your Next <span style={{ color: '#111111' }}>Career-Winning Resume</span>
           </h1>
 
           <p style={{
@@ -149,7 +149,7 @@ export default function ResumeLandingHub({
                 alignItems: 'center',
                 gap: '0.35rem',
                 backgroundColor: '#FFFFFF',
-                border: '1.5px solid #E8E2D5',
+                border: '1.5px solid #E4E4E7',
                 borderRadius: '9999px',
                 padding: '0.35rem 0.85rem',
                 fontSize: '0.76rem',
@@ -180,7 +180,7 @@ export default function ResumeLandingHub({
             style={{
               backgroundColor: '#FFFFFF',
               borderRadius: '20px',
-              border: '2px solid #E8E2D5',
+              border: '2px solid #E4E4E7',
               padding: '1.75rem 1.5rem',
               display: 'flex',
               flexDirection: 'column',
@@ -191,12 +191,12 @@ export default function ResumeLandingHub({
               position: 'relative'
             }}
             onMouseEnter={e => {
-              e.currentTarget.style.borderColor = '#781416';
+              e.currentTarget.style.borderColor = '#111111';
               e.currentTarget.style.transform = 'translateY(-3px)';
-              e.currentTarget.style.boxShadow = '0 12px 28px rgba(120,20,22,0.1)';
+              e.currentTarget.style.boxShadow = '0 12px 28px rgba(17, 17, 17,0.1)';
             }}
             onMouseLeave={e => {
-              e.currentTarget.style.borderColor = '#E8E2D5';
+              e.currentTarget.style.borderColor = '#E4E4E7';
               e.currentTarget.style.transform = 'translateY(0)';
               e.currentTarget.style.boxShadow = '0 4px 20px rgba(0,0,0,0.03)';
             }}
@@ -207,7 +207,7 @@ export default function ResumeLandingHub({
                 alignItems: 'center',
                 gap: '0.35rem',
                 backgroundColor: '#FDF0F0',
-                color: '#781416',
+                color: '#111111',
                 borderRadius: '9999px',
                 padding: '0.25rem 0.75rem',
                 fontSize: '0.72rem',
@@ -222,7 +222,7 @@ export default function ResumeLandingHub({
                 height: '52px',
                 borderRadius: '14px',
                 backgroundColor: '#FAF0F0',
-                color: '#781416',
+                color: '#111111',
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',
@@ -246,7 +246,7 @@ export default function ResumeLandingHub({
               justifyContent: 'space-between',
               paddingTop: '1rem',
               borderTop: '1px solid #F5F0E8',
-              color: '#781416',
+              color: '#111111',
               fontWeight: 800,
               fontSize: '0.86rem'
             }}>
@@ -261,7 +261,7 @@ export default function ResumeLandingHub({
             style={{
               backgroundColor: '#FFFFFF',
               borderRadius: '20px',
-              border: '2px solid #E8E2D5',
+              border: '2px solid #E4E4E7',
               padding: '1.75rem 1.5rem',
               display: 'flex',
               flexDirection: 'column',
@@ -277,7 +277,7 @@ export default function ResumeLandingHub({
               e.currentTarget.style.boxShadow = '0 12px 28px rgba(200,141,45,0.12)';
             }}
             onMouseLeave={e => {
-              e.currentTarget.style.borderColor = '#E8E2D5';
+              e.currentTarget.style.borderColor = '#E4E4E7';
               e.currentTarget.style.transform = 'translateY(0)';
               e.currentTarget.style.boxShadow = '0 4px 20px rgba(0,0,0,0.03)';
             }}
@@ -287,7 +287,7 @@ export default function ResumeLandingHub({
                 display: 'inline-flex',
                 alignItems: 'center',
                 gap: '0.35rem',
-                backgroundColor: '#FEF9EE',
+                backgroundColor: '#FAFAFA',
                 color: '#8A5D00',
                 borderRadius: '9999px',
                 padding: '0.25rem 0.75rem',
@@ -302,7 +302,7 @@ export default function ResumeLandingHub({
                 width: '52px',
                 height: '52px',
                 borderRadius: '14px',
-                backgroundColor: '#FEF9EE',
+                backgroundColor: '#FAFAFA',
                 color: '#C88D2D',
                 display: 'flex',
                 alignItems: 'center',
@@ -342,7 +342,7 @@ export default function ResumeLandingHub({
             style={{
               backgroundColor: '#FFFFFF',
               borderRadius: '20px',
-              border: '2px solid #E8E2D5',
+              border: '2px solid #E4E4E7',
               padding: '1.75rem 1.5rem',
               display: 'flex',
               flexDirection: 'column',
@@ -358,7 +358,7 @@ export default function ResumeLandingHub({
               e.currentTarget.style.boxShadow = '0 12px 28px rgba(5,150,105,0.12)';
             }}
             onMouseLeave={e => {
-              e.currentTarget.style.borderColor = '#E8E2D5';
+              e.currentTarget.style.borderColor = '#E4E4E7';
               e.currentTarget.style.transform = 'translateY(0)';
               e.currentTarget.style.boxShadow = '0 4px 20px rgba(0,0,0,0.03)';
             }}
@@ -423,7 +423,7 @@ export default function ResumeLandingHub({
             style={{
               backgroundColor: '#FFFFFF',
               borderRadius: '20px',
-              border: '2px solid #E8E2D5',
+              border: '2px solid #E4E4E7',
               padding: '1.75rem 1.5rem',
               display: 'flex',
               flexDirection: 'column',
@@ -439,7 +439,7 @@ export default function ResumeLandingHub({
               e.currentTarget.style.boxShadow = '0 12px 28px rgba(37,99,235,0.12)';
             }}
             onMouseLeave={e => {
-              e.currentTarget.style.borderColor = '#E8E2D5';
+              e.currentTarget.style.borderColor = '#E4E4E7';
               e.currentTarget.style.transform = 'translateY(0)';
               e.currentTarget.style.boxShadow = '0 4px 20px rgba(0,0,0,0.03)';
             }}
@@ -504,7 +504,7 @@ export default function ResumeLandingHub({
         <div style={{
           backgroundColor: '#FFFFFF',
           borderRadius: '20px',
-          border: '1.5px solid #E8E2D5',
+          border: '1.5px solid #E4E4E7',
           padding: '1.75rem',
           display: 'flex',
           flexWrap: 'wrap',
@@ -533,8 +533,8 @@ export default function ResumeLandingHub({
                 display: 'inline-flex',
                 alignItems: 'center',
                 gap: '0.45rem',
-                backgroundColor: '#781416',
-                backgroundImage: 'linear-gradient(135deg, #8C2232 0%, #681520 100%)',
+                backgroundColor: '#111111',
+                backgroundImage: 'linear-gradient(135deg, #111111 0%, #27272A 100%)',
                 color: '#FFFFFF',
                 border: 'none',
                 borderRadius: '12px',
@@ -542,7 +542,7 @@ export default function ResumeLandingHub({
                 fontSize: '0.86rem',
                 fontWeight: 800,
                 cursor: 'pointer',
-                boxShadow: '0 4px 14px rgba(120, 20, 22, 0.25)'
+                boxShadow: '0 4px 14px rgba(17, 17, 17, 0.25)'
               }}
             >
               <Award size={15} />
@@ -556,9 +556,9 @@ export default function ResumeLandingHub({
                 display: 'inline-flex',
                 alignItems: 'center',
                 gap: '0.45rem',
-                backgroundColor: '#FAF5ED',
-                color: '#781416',
-                border: '1.5px solid #781416',
+                backgroundColor: '#FAFAFA',
+                color: '#111111',
+                border: '1.5px solid #111111',
                 borderRadius: '12px',
                 padding: '0.65rem 1.25rem',
                 fontSize: '0.86rem',

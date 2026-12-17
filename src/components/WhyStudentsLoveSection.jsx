@@ -51,7 +51,7 @@ export default function WhyStudentsLoveSection() {
       style={{
         backgroundColor: 'transparent',
         padding: '3.5rem 0 2.5rem 0',
-        borderBottom: isDark ? '1px solid rgba(255, 255, 255, 0.08)' : '1px solid #E8E2D5'
+        borderBottom: isDark ? '1px solid rgba(255, 255, 255, 0.08)' : '1px solid #E4E4E7'
       }}
     >
       <div className="container pv-main-container" style={{ maxWidth: 'min(1560px, 94vw)', margin: '0 auto', paddingInline: 'clamp(1rem, 2.5vw, 2.5rem)' }}>
@@ -69,7 +69,7 @@ export default function WhyStudentsLoveSection() {
             marginBottom: '0.45rem'
           }}>
             <span>💡</span>
-            <h2>Why Students Love <span style={{ color: isDark ? '#FFB800' : '#861820' }}>ProfessorVirus</span>?</h2>
+            <h2>Why Students Love <span style={{ color: isDark ? '#FFB800' : '#111111' }}>ProfessorVirus</span>?</h2>
           </div>
           <p style={{
             fontSize: '0.95rem',
@@ -93,7 +93,7 @@ export default function WhyStudentsLoveSection() {
                 key={f.id}
                 style={{
                   backgroundColor: isDark ? '#0B0B0B' : '#FFFFFF',
-                  border: isDark ? '1px solid rgba(255, 255, 255, 0.08)' : '1px solid #E8E2D5',
+                  border: isDark ? '1px solid rgba(255, 255, 255, 0.08)' : '1px solid #E4E4E7',
                   borderRadius: '20px',
                   padding: '1.75rem 1.35rem',
                   display: 'flex',
@@ -111,7 +111,7 @@ export default function WhyStudentsLoveSection() {
                 }}
                 onMouseLeave={(e) => {
                   e.currentTarget.style.transform = 'none';
-                  e.currentTarget.style.borderColor = isDark ? 'rgba(255, 255, 255, 0.08)' : '#E8E2D5';
+                  e.currentTarget.style.borderColor = isDark ? 'rgba(255, 255, 255, 0.08)' : '#E4E4E7';
                   e.currentTarget.style.boxShadow = isDark ? '0 8px 24px rgba(0, 0, 0, 0.5)' : '0 8px 24px rgba(0, 0, 0, 0.04)';
                 }}
               >

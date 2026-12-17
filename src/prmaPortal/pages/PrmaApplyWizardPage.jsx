@@ -557,7 +557,7 @@ export default function PrmaApplyWizardPage({ navigateToTab, onNavigate }) {
             <div className="prma-success-id-box">
               <div className="prma-id-row">
                 <span style={{ color: '#64748B', fontWeight: 600 }}>Application ID:</span>
-                <span style={{ fontFamily: 'monospace', fontWeight: 900, color: '#881337', fontSize: '0.95rem' }}>{submissionResult.applicationId}</span>
+                <span style={{ fontFamily: 'monospace', fontWeight: 900, color: '#111111', fontSize: '0.95rem' }}>{submissionResult.applicationId}</span>
               </div>
               <div className="prma-id-row">
                 <span style={{ color: '#64748B', fontWeight: 600 }}>Track Domain:</span>
@@ -702,7 +702,7 @@ export default function PrmaApplyWizardPage({ navigateToTab, onNavigate }) {
                   <PrmaDomainIcon iconType={activeDomain.iconType} className="w-7 h-7" color={activeDomain.color} />
                 </div>
                 <div>
-                  <span style={{ fontSize: '0.72rem', fontWeight: 800, textTransform: 'uppercase', letterSpacing: '0.04em', color: '#881337', display: 'block' }}>
+                  <span style={{ fontSize: '0.72rem', fontWeight: 800, textTransform: 'uppercase', letterSpacing: '0.04em', color: '#111111', display: 'block' }}>
                     Applying For Track:
                   </span>
                   <div className="prma-domain-active-title">
@@ -891,7 +891,7 @@ export default function PrmaApplyWizardPage({ navigateToTab, onNavigate }) {
                       <button
                         type="button"
                         onClick={() => setIsCustomCollege(!isCustomCollege)}
-                        style={{ background: 'none', border: 'none', color: '#881337', fontSize: '0.74rem', fontWeight: 700, cursor: 'pointer', padding: 0 }}
+                        style={{ background: 'none', border: 'none', color: '#111111', fontSize: '0.74rem', fontWeight: 700, cursor: 'pointer', padding: 0 }}
                       >
                         {isCustomCollege ? 'Search suggestions' : 'Not listed? Enter custom'}
                       </button>
@@ -947,7 +947,7 @@ export default function PrmaApplyWizardPage({ navigateToTab, onNavigate }) {
                       <button
                         type="button"
                         onClick={() => setIsCustomUniversity(!isCustomUniversity)}
-                        style={{ background: 'none', border: 'none', color: '#881337', fontSize: '0.74rem', fontWeight: 700, cursor: 'pointer', padding: 0 }}
+                        style={{ background: 'none', border: 'none', color: '#111111', fontSize: '0.74rem', fontWeight: 700, cursor: 'pointer', padding: 0 }}
                       >
                         {isCustomUniversity ? 'Search suggestions' : 'Not listed? Enter custom'}
                       </button>
@@ -1213,11 +1213,11 @@ export default function PrmaApplyWizardPage({ navigateToTab, onNavigate }) {
                     className="prma-upload-zone"
                     onClick={() => fileInputRef.current?.click()}
                   >
-                    <div style={{ width: '48px', height: '48px', borderRadius: '50%', background: '#FFF1F2', color: '#881337', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+                    <div style={{ width: '48px', height: '48px', borderRadius: '50%', background: '#F4F4F5', color: '#111111', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
                       <UploadCloud size={24} />
                     </div>
                     <div>
-                      <span style={{ fontSize: '0.88rem', fontWeight: 800, color: '#881337', display: 'block' }}>
+                      <span style={{ fontSize: '0.88rem', fontWeight: 800, color: '#111111', display: 'block' }}>
                         Click to Upload Resume (PDF)
                       </span>
                       <span style={{ fontSize: '0.74rem', color: '#64748B' }}>
@@ -1552,18 +1552,18 @@ export default function PrmaApplyWizardPage({ navigateToTab, onNavigate }) {
                       setIsDomainPickerOpen(false);
                     }}
                   >
-                    <div style={{ width: '38px', height: '38px', borderRadius: '10px', background: `${d.color || '#881337'}15`, display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0 }}>
+                    <div style={{ width: '38px', height: '38px', borderRadius: '10px', background: `${d.color || '#111111'}15`, display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0 }}>
                       <PrmaDomainIcon iconType={d.iconType} className="w-5 h-5" color={d.color} />
                     </div>
                     <div style={{ minWidth: 0, flex: 1 }}>
                       <div style={{ fontSize: '0.88rem', fontWeight: 800, color: '#0F172A', lineHeight: 1.25 }}>{d.title}</div>
-                      <div style={{ fontSize: '0.72rem', color: '#881337', fontWeight: 600, marginTop: '2px' }}>{d.category}</div>
+                      <div style={{ fontSize: '0.72rem', color: '#111111', fontWeight: 600, marginTop: '2px' }}>{d.category}</div>
                       <div style={{ fontSize: '0.7rem', color: '#94A3B8', marginTop: '2px', textOverflow: 'ellipsis', overflow: 'hidden', whiteSpace: 'nowrap' }}>
                         {d.technologies.slice(0, 3).join(', ')}
                       </div>
                     </div>
                     {activeDomain.id === d.id && (
-                      <CheckCircle2 size={16} color="#881337" style={{ flexShrink: 0, marginTop: '2px' }} />
+                      <CheckCircle2 size={16} color="#111111" style={{ flexShrink: 0, marginTop: '2px' }} />
                     )}
                   </div>
                 ))}

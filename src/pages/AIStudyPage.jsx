@@ -100,7 +100,7 @@ export default function AIStudyPage({ onNavigate }) {
       title: 'Solve Question',
       desc: 'Get step-by-step solutions with explanation.',
       icon: Calculator,
-      bgColor: '#ffe4e6',
+      bgColor: '#F4F4F5',
       iconColor: '#e11d48',
       promptPlaceholder: 'Solve binary search tree insertion example step by step...'
     },
@@ -145,8 +145,8 @@ export default function AIStudyPage({ onNavigate }) {
       title: 'Career Guidance',
       desc: 'Get guidance on skills, careers and more.',
       icon: Target,
-      bgColor: '#ffe4e6',
-      iconColor: '#be123c',
+      bgColor: '#F4F4F5',
+      iconColor: '#27272A',
       promptPlaceholder: 'What skills should a 3rd year CSE student focus on for placements?'
     },
   ];
@@ -207,19 +207,19 @@ export default function AIStudyPage({ onNavigate }) {
   };
 
   return (
-    <div style={{ backgroundColor: '#FAF7F2', minHeight: '100vh', color: '#1F2421' }}>
+    <div style={{ backgroundColor: '#FFFFFF', minHeight: '100vh', color: '#1F2421' }}>
       
       {/* 1. LARGE ILLUSTRATED AI STUDY HERO BANNER */}
       <section style={{
         position: 'relative',
-        backgroundColor: '#FAF7F2',
+        backgroundColor: '#FFFFFF',
         backgroundImage: `
           radial-gradient(rgba(31, 36, 33, 0.04) 1.5px, transparent 1.5px),
-          linear-gradient(180deg, #F6F2E9 0%, #FAF7F2 100%)
+          linear-gradient(180deg, #F4F4F5 0%, #FFFFFF 100%)
         `,
         backgroundSize: '24px 24px, 100% 100%',
         padding: '1.75rem 0 2rem 0',
-        borderBottom: '2px solid #E8E2D5',
+        borderBottom: '2px solid #E4E4E7',
         overflow: 'hidden',
         boxShadow: '0 4px 20px rgba(0, 0, 0, 0.03)'
       }}>
@@ -246,7 +246,7 @@ export default function AIStudyPage({ onNavigate }) {
                 borderRadius: '16px',
                 padding: '0.6rem 0.85rem',
                 marginBottom: '0.5rem',
-                border: '2px solid #E8D3B0',
+                border: '2px solid #E4E4E7',
                 boxShadow: '0 8px 20px rgba(0,0,0,0.06)',
                 fontSize: '0.85rem',
                 fontWeight: 700,
@@ -269,7 +269,7 @@ export default function AIStudyPage({ onNavigate }) {
                   width: 0, height: 0,
                   borderLeft: '7px solid transparent',
                   borderRight: '7px solid transparent',
-                  borderTop: '10px solid #E8D3B0'
+                  borderTop: '10px solid #E4E4E7'
                 }} />
               </div>
 
@@ -354,7 +354,7 @@ export default function AIStudyPage({ onNavigate }) {
                   borderRadius: '9999px',
                   padding: '0.35rem 0.4rem 0.35rem 1.25rem',
                   boxShadow: '0 4px 16px rgba(0,0,0,0.06), 0 0 0 2px rgba(200,141,45,0.2)',
-                  border: '1px solid #E8E2D5'
+                  border: '1px solid #E4E4E7'
                 }}>
                   <Search size={18} style={{ color: '#64748b', marginRight: '0.6rem', flexShrink: 0 }} />
                   <input
@@ -407,7 +407,7 @@ export default function AIStudyPage({ onNavigate }) {
       </section>
 
       {/* 2. HORIZONTAL AI TOOL STRIP */}
-      <section style={{ backgroundColor: '#ffffff', padding: '1.25rem 0', borderBottom: '1px solid #E8E2D5' }}>
+      <section style={{ backgroundColor: '#ffffff', padding: '1.25rem 0', borderBottom: '1px solid #E4E4E7' }}>
         <div className="container">
           <div style={{
             display: 'grid',
@@ -463,7 +463,7 @@ export default function AIStudyPage({ onNavigate }) {
                   <div style={{
                     fontSize: '0.68rem',
                     fontWeight: 500,
-                    color: isActive ? '#FDF6E8' : '#64748b',
+                    color: isActive ? '#F4F4F5' : '#64748b',
                     marginTop: '0.1rem'
                   }}>
                     {tool.desc.split('.')[0]}
@@ -488,7 +488,7 @@ export default function AIStudyPage({ onNavigate }) {
           <aside style={{
             backgroundColor: '#ffffff',
             borderRadius: '20px',
-            border: '1px solid #E8E2D5',
+            border: '1px solid #E4E4E7',
             padding: '1.25rem',
             boxShadow: '0 4px 16px rgba(0,0,0,0.03)',
             position: 'sticky',
@@ -499,7 +499,7 @@ export default function AIStudyPage({ onNavigate }) {
               alignItems: 'center',
               justifyContent: 'space-between',
               paddingBottom: '0.75rem',
-              borderBottom: '1px solid #F6F2E9',
+              borderBottom: '1px solid #F4F4F5',
               marginBottom: '1rem'
             }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '0.4rem', fontWeight: 800, fontSize: '1rem', color: '#1F2421' }}>
@@ -538,7 +538,7 @@ export default function AIStudyPage({ onNavigate }) {
               <div style={filterTitleStyle}>SELECT YEAR</div>
               <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '0.5rem' }}>
                 {[
-                  { name: '1st Year', sem: 'Sem 1 & 2', color: '#FDF6E8', text: '#C88D2D' },
+                  { name: '1st Year', sem: 'Sem 1 & 2', color: '#F4F4F5', text: '#C88D2D' },
                   { name: '2nd Year', sem: 'Sem 3 & 4', color: '#fffbeb', text: '#d97706' },
                   { name: '3rd Year', sem: 'Sem 5 & 6', color: '#fef2f2', text: '#dc2626' },
                   { name: '4th Year', sem: 'Sem 7 & 8', color: '#f5f3ff', text: '#7c3aed' }
@@ -553,7 +553,7 @@ export default function AIStudyPage({ onNavigate }) {
                       padding: '0.6rem 0.4rem',
                       textAlign: 'center',
                       cursor: 'pointer',
-                      border: '1px solid #E8E2D5',
+                      border: '1px solid #E4E4E7',
                       transition: 'all 0.2s ease'
                     }}
                   >
@@ -708,7 +708,7 @@ export default function AIStudyPage({ onNavigate }) {
               <div style={{
                 backgroundColor: '#ffffff',
                 borderRadius: '24px',
-                border: '1.5px solid #E8E2D5',
+                border: '1.5px solid #E4E4E7',
                 padding: '1.5rem',
                 boxShadow: '0 8px 24px rgba(0,0,0,0.04)'
               }}>
@@ -716,7 +716,7 @@ export default function AIStudyPage({ onNavigate }) {
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'space-between',
-                  borderBottom: '1.5px solid #E8D3B0',
+                  borderBottom: '1.5px solid #E4E4E7',
                   paddingBottom: '0.85rem',
                   marginBottom: '1rem'
                 }}>
@@ -757,9 +757,9 @@ export default function AIStudyPage({ onNavigate }) {
                   flexDirection: 'column',
                   gap: '0.85rem',
                   padding: '1rem',
-                  backgroundColor: '#FAF7F2',
+                  backgroundColor: '#FFFFFF',
                   borderRadius: '16px',
-                  border: '1px solid #E8E2D5',
+                  border: '1px solid #E4E4E7',
                   marginBottom: '1rem'
                 }}>
                   {chatMessages.map((m, idx) => (
@@ -770,7 +770,7 @@ export default function AIStudyPage({ onNavigate }) {
                         maxWidth: '85%',
                         backgroundColor: m.sender === 'user' ? '#1F2421' : '#ffffff',
                         color: m.sender === 'user' ? '#ffffff' : '#1F2421',
-                        border: m.sender === 'user' ? 'none' : '1px solid #E8E2D5',
+                        border: m.sender === 'user' ? 'none' : '1px solid #E4E4E7',
                         padding: '0.85rem 1.1rem',
                         borderRadius: m.sender === 'user' ? '18px 18px 2px 18px' : '18px 18px 18px 2px',
                         fontSize: '0.9rem',
@@ -806,7 +806,7 @@ export default function AIStudyPage({ onNavigate }) {
                     style={{
                       flex: 1,
                       backgroundColor: '#ffffff',
-                      border: '1px solid #E8E2D5',
+                      border: '1px solid #E4E4E7',
                       borderRadius: '9999px',
                       padding: '0.65rem 1.1rem',
                       fontSize: '0.9rem',
@@ -828,9 +828,9 @@ export default function AIStudyPage({ onNavigate }) {
             <div style={{
               marginTop: '2.5rem',
               borderRadius: '24px',
-              backgroundColor: '#F6F2E9',
-              backgroundImage: `linear-gradient(135deg, #FAF7F2 0%, #F0E9DA 100%)`,
-              border: '2px solid #E8E2D5',
+              backgroundColor: '#F4F4F5',
+              backgroundImage: `linear-gradient(135deg, #FFFFFF 0%, #F0E9DA 100%)`,
+              border: '2px solid #E4E4E7',
               boxShadow: '0 10px 28px rgba(0,0,0,0.05)',
               padding: '1.25rem 1.5rem',
               display: 'grid',
@@ -883,7 +883,7 @@ export default function AIStudyPage({ onNavigate }) {
                 gap: '0.45rem',
                 backgroundColor: 'rgba(255, 255, 255, 0.85)',
                 backdropFilter: 'blur(8px)',
-                border: '1px solid #E8E2D5',
+                border: '1px solid #E4E4E7',
                 borderRadius: '16px',
                 padding: '0.85rem 1.25rem',
                 boxShadow: '0 4px 12px rgba(0,0,0,0.03)'
@@ -959,7 +959,7 @@ export default function AIStudyPage({ onNavigate }) {
             <div style={{
               backgroundColor: '#ffffff',
               borderRadius: '20px',
-              border: '1px solid #E8E2D5',
+              border: '1px solid #E4E4E7',
               padding: '1.25rem',
               boxShadow: '0 4px 14px rgba(0,0,0,0.03)'
             }}>
@@ -1010,7 +1010,7 @@ export default function AIStudyPage({ onNavigate }) {
             <div style={{
               backgroundColor: '#ffffff',
               borderRadius: '20px',
-              border: '1px solid #E8E2D5',
+              border: '1px solid #E4E4E7',
               padding: '1.35rem',
               boxShadow: '0 4px 14px rgba(0,0,0,0.03)'
             }}>
@@ -1040,15 +1040,15 @@ export default function AIStudyPage({ onNavigate }) {
                       fontWeight: 600,
                       padding: '0.45rem 0.65rem',
                       borderRadius: '8px',
-                      backgroundColor: '#FAF7F2',
+                      backgroundColor: '#FFFFFF',
                       cursor: 'pointer',
                       transition: 'all 0.2s ease'
                     }}
                     onMouseEnter={(e) => {
-                      e.currentTarget.style.backgroundColor = '#FDF6E8';
+                      e.currentTarget.style.backgroundColor = '#F4F4F5';
                     }}
                     onMouseLeave={(e) => {
-                      e.currentTarget.style.backgroundColor = '#FAF7F2';
+                      e.currentTarget.style.backgroundColor = '#FFFFFF';
                     }}
                   >
                     <span style={{ overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>{rq}</span>
@@ -1062,7 +1062,7 @@ export default function AIStudyPage({ onNavigate }) {
             <div style={{
               backgroundColor: '#ffffff',
               borderRadius: '20px',
-              border: '1px solid #E8E2D5',
+              border: '1px solid #E4E4E7',
               padding: '1.35rem',
               boxShadow: '0 4px 14px rgba(0,0,0,0.03)'
             }}>

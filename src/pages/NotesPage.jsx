@@ -394,7 +394,7 @@ export default function NotesPage({ onNavigate, onOpenAuth, searchQuery, onClear
 
   // 4 STANDARD NOTE SOURCES (AND DYNAMIC SOURCE SUPPORT)
   const NOTE_SOURCES = [
-    { id: 'quantum', name: 'Quantum Notes', color: '#C88D2D', bg: '#FDF6E8', border: '#E8D3B0', badge: 'Popular' },
+    { id: 'quantum', name: 'Quantum Notes', color: '#C88D2D', bg: '#F4F4F5', border: '#E4E4E7', badge: 'Popular' },
     { id: 'gateway_classes', name: 'Gateway Classes Notes', color: '#0284c7', bg: '#e0f2fe', border: '#bae6fd', badge: 'Recommended' },
     { id: 'faculty_notes', name: 'Faculty Lecture Notes', color: '#1e40af', bg: '#eff6ff', border: '#bfdbfe', badge: 'Curriculum' },
     { id: 'aktu_solved_papers', name: 'AKTU Solved Papers', color: '#7e22ce', bg: '#faf5ff', border: '#e9d5ff', badge: 'Exam Prep' }
@@ -404,15 +404,15 @@ export default function NotesPage({ onNavigate, onOpenAuth, searchQuery, onClear
   const getSourceMeta = (sourceName) => {
     const s = String(sourceName || '').toLowerCase();
     if (s.includes('gateway')) return { id: 'gateway_classes', name: 'Gateway Classes', color: '#0284c7', bg: '#e0f2fe', border: '#bae6fd', badge: 'Recommended' };
-    if (s.includes('quantum')) return { id: 'quantum', name: sourceName || 'Quantum Series', color: '#C88D2D', bg: '#FDF6E8', border: '#E8D3B0', badge: 'Popular' };
+    if (s.includes('quantum')) return { id: 'quantum', name: sourceName || 'Quantum Series', color: '#C88D2D', bg: '#F4F4F5', border: '#E4E4E7', badge: 'Popular' };
     if (s.includes('edushine') || s.includes('rrsimt')) return { id: 'edushine', name: 'EduShine Classes', color: '#0891b2', bg: '#ecfeff', border: '#a5f3fc', badge: 'EduShine' };
     if (s.includes('knowledge gate')) return { id: 'knowledge_gate', name: 'Knowledge Gate', color: '#d97706', bg: '#fef3c7', border: '#fde68a', badge: 'Knowledge Gate' };
     if (s.includes('coreconcept') || s.includes('core concept')) return { id: 'core_concepts', name: 'Core Concepts', color: '#4f46e5', bg: '#e0e7ff', border: '#c7d2fe', badge: 'Core Concepts' };
     if (s.includes('engineering being') || s.includes('eiov')) return { id: 'engineering_being', name: 'Engineering Being', color: '#ea580c', bg: '#fff7ed', border: '#ffedd5', badge: 'Engineering Being' };
     if (s.includes('bitwise')) return { id: 'bitwise_learning', name: 'Bitwise Learning', color: '#7c3aed', bg: '#f3e8ff', border: '#ddd6fe', badge: 'Detailed' };
     if (s.includes('multi')) return { id: 'multi_atom', name: 'Multi Atoms', color: '#db2777', bg: '#fce7f3', border: '#fbcfe8', badge: 'Multi Atoms' };
-    if (s.includes('lakshya')) return { id: 'lakshya', name: 'Lakshya Academy', color: '#B37D28', bg: '#FDF6E8', border: '#E8D3B0', badge: 'Lakshya Academy' };
-    if (s.includes('handwritten')) return { id: 'handwritten', name: 'Handwritten Notes', color: '#7A5835', bg: '#F6F2E9', border: '#E8E2D5', badge: 'Handwritten' };
+    if (s.includes('lakshya')) return { id: 'lakshya', name: 'Lakshya Academy', color: '#B37D28', bg: '#F4F4F5', border: '#E4E4E7', badge: 'Lakshya Academy' };
+    if (s.includes('handwritten')) return { id: 'handwritten', name: 'Handwritten Notes', color: '#7A5835', bg: '#F4F4F5', border: '#E4E4E7', badge: 'Handwritten' };
     if (s.includes('solved') || s.includes('pyq') || s.includes('paper')) return { id: 'aktu_solved_papers', name: 'AKTU Solved Papers', color: '#7e22ce', bg: '#faf5ff', border: '#e9d5ff', badge: 'Solved Papers' };
     if (s.includes('printed')) return { id: 'faculty_printed', name: 'Faculty Printed Notes', color: '#2563eb', bg: '#eff6ff', border: '#bfdbfe', badge: 'Printed Notes' };
     if (s.includes('priyanshi')) return { id: 'priyanshi', name: 'Priyanshi Notes', color: '#be185d', bg: '#fdf2f8', border: '#fbcfe8', badge: 'Faculty' };
@@ -544,7 +544,7 @@ export default function NotesPage({ onNavigate, onOpenAuth, searchQuery, onClear
     { id: 'AI & ML', name: 'AI & ML', fullName: 'Artificial Intelligence & Machine Learning', icon: Sparkles, color: '#2563eb', bg: '#dbeafe' },
     { id: 'DS', name: 'DS', fullName: 'Data Science & Analytics', icon: Layers, color: '#0891b2', bg: '#ecfeff' },
     { id: 'CE', name: 'CE', fullName: 'Civil Engineering', icon: Building2, color: '#0d9488', bg: '#ccfbf1' },
-    { id: 'Maths', name: 'Maths', fullName: 'Applied Sciences & Mathematics', icon: Sigma, color: '#e11d48', bg: '#ffe4e6' }
+    { id: 'Maths', name: 'Maths', fullName: 'Applied Sciences & Mathematics', icon: Sigma, color: '#e11d48', bg: '#F4F4F5' }
   ];
 
   // COMPUTE AVAILABLE SUBJECTS FOR ACTIVE BRANCH + B.TECH YEAR
@@ -1038,7 +1038,7 @@ export default function NotesPage({ onNavigate, onOpenAuth, searchQuery, onClear
   if (!selectedCourseData) {
     const validCourses = Object.keys(courses).filter(c => !c.includes('.'));
     return (
-      <div className="p-8 text-center min-h-[60vh] flex flex-col items-center justify-center font-['Plus_Jakarta_Sans',sans-serif] bg-[#FAF7F2]">
+      <div className="p-8 text-center min-h-[60vh] flex flex-col items-center justify-center font-['Plus_Jakarta_Sans',sans-serif] bg-[#FFFFFF]">
         <h2 className="text-2xl font-black text-[#1F2421] mb-2">Course "{courseParam}" not found</h2>
         <div className="mb-4">
           <ComingSoonBadge variant="badge" />
@@ -1046,7 +1046,7 @@ export default function NotesPage({ onNavigate, onOpenAuth, searchQuery, onClear
         <p className="text-stone-600 mb-6">Available: {validCourses.join(', ')}</p>
         <div className="flex gap-2 justify-center flex-wrap max-w-lg">
           {validCourses.map(c => (
-            <button key={c} onClick={() => window.location.href = `/notes?course=${c}`} className="px-5 py-2.5 bg-[#7A2327] hover:bg-[#5C1A1D] text-white rounded-xl font-bold shadow-md transition-all">{c}</button>
+            <button key={c} onClick={() => window.location.href = `/notes?course=${c}`} className="px-5 py-2.5 bg-[#111111] hover:bg-[#09090B] text-white rounded-xl font-bold shadow-md transition-all">{c}</button>
           ))}
         </div>
       </div>
@@ -1092,8 +1092,8 @@ export default function NotesPage({ onNavigate, onOpenAuth, searchQuery, onClear
         
         {/* 0. COURSE SELECTOR TABS (B.Tech | MCA | MBA | B.Pharm) */}
         <div style={{
-          backgroundColor: isDark ? '#0B0B0B' : '#FCFAF6',
-        borderBottom: isDark ? '1px solid rgba(255, 255, 255, 0.08)' : '1.5px solid #E8E2D5',
+          backgroundColor: isDark ? '#0B0B0B' : '#FFFFFF',
+        borderBottom: isDark ? '1px solid rgba(255, 255, 255, 0.08)' : '1.5px solid #E4E4E7',
         padding: '0.75rem 0',
         boxShadow: isDark ? '0 2px 8px rgba(0,0,0,0.4)' : '0 2px 8px rgba(35,30,25,0.02)'
       }}>
@@ -1105,7 +1105,7 @@ export default function NotesPage({ onNavigate, onOpenAuth, searchQuery, onClear
           gap: '0.75rem'
         }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', flexShrink: 0 }}>
-            <span style={{ fontSize: '0.78rem', fontWeight: 800, textTransform: 'uppercase', color: isDark ? '#FFB800' : '#861820', letterSpacing: '0.04em' }}>
+            <span style={{ fontSize: '0.78rem', fontWeight: 800, textTransform: 'uppercase', color: isDark ? '#FFB800' : '#111111', letterSpacing: '0.04em' }}>
               Curriculum:
             </span>
           </div>
@@ -1119,8 +1119,8 @@ export default function NotesPage({ onNavigate, onOpenAuth, searchQuery, onClear
                   style={{
                     padding: '0.4rem 0.9rem',
                     borderRadius: '9999px',
-                    border: isSelected ? (isDark ? '2px solid #FFB800' : '2px solid #861820') : (isDark ? '1.5px solid rgba(255, 255, 255, 0.12)' : '1.5px solid #E8E2D5'),
-                    backgroundColor: isSelected ? (isDark ? '#FFB800' : '#861820') : (isDark ? '#141414' : '#ffffff'),
+                    border: isSelected ? (isDark ? '2px solid #FFB800' : '2px solid #111111') : (isDark ? '1.5px solid rgba(255, 255, 255, 0.12)' : '1.5px solid #E4E4E7'),
+                    backgroundColor: isSelected ? (isDark ? '#FFB800' : '#111111') : (isDark ? '#141414' : '#ffffff'),
                     color: isSelected ? (isDark ? '#000000' : '#ffffff') : (isDark ? '#D4D4D8' : '#3A3530'),
                     fontWeight: isSelected ? 800 : 600,
                     fontSize: '0.78rem',
@@ -1128,7 +1128,7 @@ export default function NotesPage({ onNavigate, onOpenAuth, searchQuery, onClear
                     display: 'flex',
                     alignItems: 'center',
                     gap: '0.35rem',
-                    boxShadow: isSelected ? '0 4px 12px rgba(122,35,39,0.3)' : '0 1px 3px rgba(0,0,0,0.04)',
+                    boxShadow: isSelected ? '0 4px 12px rgba(17, 17, 17,0.3)' : '0 1px 3px rgba(0,0,0,0.04)',
                     transition: 'all 0.2s ease',
                     whiteSpace: 'nowrap'
                   }}

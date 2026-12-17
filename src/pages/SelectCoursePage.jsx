@@ -127,7 +127,7 @@ export default function SelectCoursePage({ onNavigate }) {
           <nav aria-label="Breadcrumb" className="text-xs font-semibold text-stone-500 flex items-center gap-1.5">
             <span className="hover:text-stone-800 cursor-pointer" onClick={() => onNavigate && onNavigate('home')}>Home</span>
             <span>&gt;</span>
-            <span className="text-[#7A2327]">Courses Directory</span>
+            <span className="text-[#111111]">Courses Directory</span>
           </nav>
         </div>
 
@@ -144,7 +144,7 @@ export default function SelectCoursePage({ onNavigate }) {
       {/* SEARCH AND CATEGORY FILTER TABS */}
       <div className="z-10 mb-6">
         {/* Search Input */}
-        <div className="relative flex items-center bg-[#0B0B0B] rounded-2xl border border-stone-200/90 shadow-xs mb-4 max-w-xl mx-auto focus-within:border-[#7A2327] transition-all">
+        <div className="relative flex items-center bg-[#0B0B0B] rounded-2xl border border-stone-200/90 shadow-xs mb-4 max-w-xl mx-auto focus-within:border-[#111111] transition-all">
           <div className="pl-4 text-stone-400">
             <Search size={18} />
           </div>
@@ -181,7 +181,7 @@ export default function SelectCoursePage({ onNavigate }) {
                 onClick={() => setSelectedCategory(cat)}
                 className={`px-3.5 py-1.5 rounded-full text-xs font-bold transition-all cursor-pointer ${
                   isSelected 
-                    ? 'bg-[#7A2327] text-white shadow-sm' 
+                    ? 'bg-[#111111] text-white shadow-sm' 
                     : 'bg-[#0B0B0B] text-stone-700 border border-stone-200/80 hover:bg-stone-50'
                 }`}
               >
@@ -201,7 +201,7 @@ export default function SelectCoursePage({ onNavigate }) {
             <p className="text-xs text-stone-500 mt-1">Try searching by degree name (e.g. BTech, Pharmacy, Design) or reset category filter.</p>
             <button
               onClick={() => { setSearchQuery(''); setSelectedCategory('All'); }}
-              className="mt-4 px-4 py-1.5 bg-[#7A2327] text-white text-xs font-bold rounded-full cursor-pointer hover:bg-[#631c20]"
+              className="mt-4 px-4 py-1.5 bg-[#111111] text-white text-xs font-bold rounded-full cursor-pointer hover:bg-[#27272A]"
             >
               Reset Filters
             </button>
@@ -214,7 +214,7 @@ export default function SelectCoursePage({ onNavigate }) {
                 <div
                   key={c.id}
                   onClick={() => handleSelect(c)}
-                  className="bg-[#0B0B0B] rounded-2xl p-4 border border-stone-200/90 shadow-xs hover:border-[#7A2327] hover:shadow-md transition-all flex items-center justify-between cursor-pointer group active:scale-[0.99]"
+                  className="bg-[#0B0B0B] rounded-2xl p-4 border border-stone-200/90 shadow-xs hover:border-[#111111] hover:shadow-md transition-all flex items-center justify-between cursor-pointer group active:scale-[0.99]"
                 >
                   <div className="flex items-center gap-3.5 min-w-0">
                     <div 
@@ -229,7 +229,7 @@ export default function SelectCoursePage({ onNavigate }) {
                     </div>
                     <div className="min-w-0 pr-1">
                       <div className="flex items-center gap-1.5">
-                        <span className="font-['Outfit',sans-serif] font-extrabold text-base sm:text-lg text-stone-900 group-hover:text-[#7A2327] transition-colors truncate">
+                        <span className="font-['Outfit',sans-serif] font-extrabold text-base sm:text-lg text-stone-900 group-hover:text-[#111111] transition-colors truncate">
                           {c.name}
                         </span>
                         <span 
@@ -250,7 +250,7 @@ export default function SelectCoursePage({ onNavigate }) {
                     </div>
                   </div>
 
-                  <div className="w-8 h-8 rounded-full flex items-center justify-center text-stone-300 group-hover:text-[#7A2327] group-hover:bg-rose-50 transition-colors flex-shrink-0">
+                  <div className="w-8 h-8 rounded-full flex items-center justify-center text-stone-300 group-hover:text-[#111111] group-hover:bg-zinc-100 transition-colors flex-shrink-0">
                     <ChevronRight size={18} strokeWidth={2.4} />
                   </div>
                 </div>
@@ -262,7 +262,7 @@ export default function SelectCoursePage({ onNavigate }) {
         {/* EDUCATIONAL DIRECTORY FAQS */}
         <div className="mt-12 bg-[#0B0B0B] rounded-3xl p-6 sm:p-8 border border-stone-200/90 shadow-xs">
           <div className="flex items-center gap-2 mb-4">
-            <HelpCircle size={20} className="text-[#7A2327]" />
+            <HelpCircle size={20} className="text-[#111111]" />
             <h2 className="font-['Outfit',sans-serif] font-bold text-xl text-stone-900">
               Frequently Asked Questions — AKTU Course Directory
             </h2>

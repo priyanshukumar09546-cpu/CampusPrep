@@ -83,7 +83,7 @@ export default function FinalCtaSection({ onNavigate }) {
       style={{
         backgroundColor: 'transparent',
         padding: '3.5rem 0 4rem 0',
-        borderBottom: isDark ? '1px solid rgba(255, 255, 255, 0.08)' : '1px solid #E8E2D5'
+        borderBottom: isDark ? '1px solid rgba(255, 255, 255, 0.08)' : '1px solid #E4E4E7'
       }}
     >
       <div
@@ -109,8 +109,8 @@ export default function FinalCtaSection({ onNavigate }) {
               backgroundColor: isDark ? '#0B0B0B' : '#FFFFFF',
               backgroundImage: isDark
                 ? 'radial-gradient(circle at 10% 20%, rgba(255, 184, 0, 0.08) 0%, transparent 50%), linear-gradient(135deg, #0F0F0F 0%, #080808 100%)'
-                : 'radial-gradient(circle at 10% 20%, rgba(255, 184, 0, 0.05) 0%, transparent 50%)',
-              border: isDark ? '1.5px solid rgba(255, 184, 0, 0.35)' : '1.5px solid #FDE68A',
+                : 'none',
+              border: isDark ? '1.5px solid rgba(255, 184, 0, 0.35)' : '1.5px solid #E4E4E7',
               borderRadius: '26px',
               padding: 'clamp(1.75rem, 3vw, 2.75rem)',
               boxShadow: isDark
@@ -131,9 +131,9 @@ export default function FinalCtaSection({ onNavigate }) {
                   gap: '0.45rem',
                   padding: '0.35rem 0.85rem',
                   borderRadius: '9999px',
-                  backgroundColor: 'rgba(255, 184, 0, 0.12)',
-                  border: '1px solid rgba(255, 184, 0, 0.35)',
-                  color: isDark ? '#FFB800' : '#B45309',
+                  backgroundColor: isDark ? 'rgba(255, 184, 0, 0.12)' : '#F4F4F5',
+                  border: isDark ? '1px solid rgba(255, 184, 0, 0.35)' : '1px solid #E4E4E7',
+                  color: isDark ? '#FFB800' : '#09090B',
                   fontSize: '0.75rem',
                   fontWeight: 800,
                   marginBottom: '1rem',
@@ -155,7 +155,7 @@ export default function FinalCtaSection({ onNavigate }) {
                   margin: '0 0 0.85rem 0'
                 }}
               >
-                Ready to Study <span style={{ color: '#FFB800' }}>Smarter?</span>
+                Ready to Study <span style={{ color: isDark ? '#FFB800' : '#09090B', textDecoration: 'underline', textDecorationThickness: '3px', textUnderlineOffset: '4px' }}>Smarter?</span>
               </h3>
 
               <p
@@ -179,7 +179,7 @@ export default function FinalCtaSection({ onNavigate }) {
                 style={{
                   padding: '0.8rem 1.6rem',
                   borderRadius: '9999px',
-                  backgroundColor: isDark ? '#FFB800' : '#861820',
+                  backgroundColor: isDark ? '#FFB800' : '#111111',
                   color: isDark ? '#0B0B0B' : '#FFFFFF',
                   border: 'none',
                   fontFamily: "'Plus Jakarta Sans', sans-serif",
@@ -189,7 +189,7 @@ export default function FinalCtaSection({ onNavigate }) {
                   display: 'inline-flex',
                   alignItems: 'center',
                   gap: '0.55rem',
-                  boxShadow: '0 6px 20px rgba(255, 184, 0, 0.25)',
+                  boxShadow: isDark ? '0 6px 20px rgba(255, 184, 0, 0.25)' : '0 6px 20px rgba(0, 0, 0, 0.16)',
                   transition: 'all 0.2s ease'
                 }}
                 onMouseEnter={(e) => {
@@ -394,7 +394,7 @@ export default function FinalCtaSection({ onNavigate }) {
                 key={val.id}
                 style={{
                   backgroundColor: isDark ? '#0B0B0B' : '#FFFFFF',
-                  border: isDark ? '1px solid rgba(255, 255, 255, 0.08)' : '1.5px solid #E8E2D5',
+                  border: isDark ? '1px solid rgba(255, 255, 255, 0.08)' : '1.5px solid #E4E4E7',
                   borderRadius: '18px',
                   padding: '1.4rem 1.25rem',
                   display: 'flex',

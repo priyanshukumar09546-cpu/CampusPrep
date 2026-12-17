@@ -133,7 +133,7 @@ export default function PrmaDomainsPage({ navigateToTab, onNavigate }) {
         {/* Controls: Search & Category Filter */}
         <div className="prma-catalog-controls">
           <div>
-            <span style={{ fontSize: '0.74rem', fontWeight: 800, textTransform: 'uppercase', letterSpacing: '0.06em', color: '#881337', display: 'block', marginBottom: '2px' }}>
+            <span style={{ fontSize: '0.74rem', fontWeight: 800, textTransform: 'uppercase', letterSpacing: '0.06em', color: '#111111', display: 'block', marginBottom: '2px' }}>
               Step 1 of 2 &bull; Choose Domain
             </span>
             <h2 style={{ fontFamily: "'Outfit', sans-serif", fontSize: '1.5rem', fontWeight: 900, color: '#0F172A', margin: 0 }}>
@@ -189,7 +189,7 @@ export default function PrmaDomainsPage({ navigateToTab, onNavigate }) {
               <div>
                 {/* Top Row: Icon + Badges */}
                 <div style={{ display: 'flex', alignItems: 'flex-start', justifyContent: 'space-between', gap: '0.75rem', marginBottom: '0.85rem' }}>
-                  <div style={{ width: '48px', height: '48px', borderRadius: '12px', background: `${domain.color || '#881337'}15`, display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0 }}>
+                  <div style={{ width: '48px', height: '48px', borderRadius: '12px', background: `${domain.color || '#111111'}15`, display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0 }}>
                     <PrmaDomainIcon iconType={domain.iconType} className="w-8 h-8" color={domain.color} />
                   </div>
                   <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-end', gap: '4px' }}>
@@ -202,7 +202,7 @@ export default function PrmaDomainsPage({ navigateToTab, onNavigate }) {
                 <h3 style={{ fontFamily: "'Outfit', sans-serif", fontSize: '1.15rem', fontWeight: 800, color: '#0F172A', margin: '0 0 0.25rem', lineHeight: 1.3 }}>
                   {domain.title}
                 </h3>
-                <div style={{ fontSize: '0.75rem', fontWeight: 700, color: '#881337', marginBottom: '0.5rem' }}>
+                <div style={{ fontSize: '0.75rem', fontWeight: 700, color: '#111111', marginBottom: '0.5rem' }}>
                   {domain.category}
                 </div>
 
@@ -257,7 +257,7 @@ export default function PrmaDomainsPage({ navigateToTab, onNavigate }) {
           <div className="prma-modal-window">
             <div className="prma-modal-header">
               <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem' }}>
-                <div style={{ width: '42px', height: '42px', borderRadius: '10px', background: `${detailModalDomain.color || '#881337'}18`, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+                <div style={{ width: '42px', height: '42px', borderRadius: '10px', background: `${detailModalDomain.color || '#111111'}18`, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
                   <PrmaDomainIcon iconType={detailModalDomain.iconType} className="w-6 h-6" color={detailModalDomain.color} />
                 </div>
                 <div>
@@ -295,11 +295,11 @@ export default function PrmaDomainsPage({ navigateToTab, onNavigate }) {
               </div>
 
               {/* Capstone Project */}
-              <div style={{ background: '#FFF1F2', border: '1.5px solid #FECDD3', borderRadius: '14px', padding: '1rem', marginBottom: '1.25rem' }}>
-                <span style={{ fontSize: '0.76rem', fontWeight: 800, textTransform: 'uppercase', color: '#881337', display: 'block', marginBottom: '0.25rem' }}>
+              <div style={{ background: '#F4F4F5', border: '1.5px solid #E4E4E7', borderRadius: '14px', padding: '1rem', marginBottom: '1.25rem' }}>
+                <span style={{ fontSize: '0.76rem', fontWeight: 800, textTransform: 'uppercase', color: '#111111', display: 'block', marginBottom: '0.25rem' }}>
                   Capstone Practical Project
                 </span>
-                <p style={{ margin: 0, fontSize: '0.85rem', color: '#70102B', fontWeight: 600, lineHeight: 1.45 }}>
+                <p style={{ margin: 0, fontSize: '0.85rem', color: '#27272A', fontWeight: 600, lineHeight: 1.45 }}>
                   {detailModalDomain.project}
                 </p>
               </div>

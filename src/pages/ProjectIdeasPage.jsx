@@ -95,7 +95,7 @@ export default function ProjectIdeasPage({ onNavigate, onOpenAuth }) {
 
   // Domains list with icons and matching colors
   const domainMetadata = [
-    { name: 'All Domains', id: 'all', icon: LayoutGrid, color: '#C88D2D', bgColor: '#FEF9EE' },
+    { name: 'All Domains', id: 'all', icon: LayoutGrid, color: '#C88D2D', bgColor: '#FAFAFA' },
     { name: 'Web Development', id: 'web-development', icon: Globe, color: '#0284c7', bgColor: '#F0F9FF' },
     { name: 'AI / Machine Learning', id: 'ai-machine-learning', icon: Brain, color: '#9333ea', bgColor: '#FAF5FF' },
     { name: 'Computer Vision', id: 'computer-vision', icon: Eye, color: '#059669', bgColor: '#ECFDF5' },
@@ -106,7 +106,7 @@ export default function ProjectIdeasPage({ onNavigate, onOpenAuth }) {
     { name: 'Cloud & Distributed Systems', id: 'cloud-distributed-systems', icon: Server, color: '#7c3aed', bgColor: '#F5F3FF' },
     { name: 'Blockchain & Web3', id: 'blockchain-web3', icon: Boxes, color: '#ea580c', bgColor: '#FFF7ED' },
     { name: 'Data Science', id: 'data-science', icon: BarChart3, color: '#0d9488', bgColor: '#F0FDFA' },
-    { name: 'College & Academic', id: 'college-academic', icon: GraduationCap, color: '#e11d48', bgColor: '#FFF1F2' },
+    { name: 'College & Academic', id: 'college-academic', icon: GraduationCap, color: '#e11d48', bgColor: '#F4F4F5' },
     { name: 'Game Development', id: 'game-development', icon: Gamepad2, color: '#c026d3', bgColor: '#FDF4FF' },
     { name: 'Electrical & Power Systems', id: 'electrical-power-systems', icon: Zap, color: '#d97706', bgColor: '#FFFBEB' },
     { name: 'Electronics & Embedded Systems', id: 'electronics-embedded-systems', icon: Cpu, color: '#0891b2', bgColor: '#ECFEFF' },
@@ -310,7 +310,7 @@ export default function ProjectIdeasPage({ onNavigate, onOpenAuth }) {
       {/* DESKTOP VIEW (>= 1024px) — 100% UNTOUCHED ORIGINAL */}
       <div className="pv-projects-desktop-only">
         {/* 1. BREADCRUMB */}
-      <div style={{ borderBottom: '1px solid #E8E2D5', backgroundColor: '#FFFFFF' }}>
+      <div style={{ borderBottom: '1px solid #E4E4E7', backgroundColor: '#FFFFFF' }}>
         <div className="container" style={{ padding: '0.65rem 1rem' }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', fontSize: '0.82rem', color: '#78716C' }}>
             <span 
@@ -329,7 +329,7 @@ export default function ProjectIdeasPage({ onNavigate, onOpenAuth }) {
               More
             </span>
             <span>/</span>
-            <span style={{ color: '#781416', fontWeight: 700 }}>
+            <span style={{ color: '#111111', fontWeight: 700 }}>
               Project Ideas
             </span>
           </div>
@@ -342,11 +342,11 @@ export default function ProjectIdeasPage({ onNavigate, onOpenAuth }) {
         backgroundColor: 'transparent',
         backgroundImage: `
           radial-gradient(circle at 15% 20%, rgba(200, 141, 45, 0.08), transparent 45%),
-          radial-gradient(circle at 85% 80%, rgba(120, 20, 22, 0.05), transparent 50%),
-          linear-gradient(180deg, #FDFBF8 0%, #FAF7F2 100%)
+          radial-gradient(circle at 85% 80%, rgba(17, 17, 17, 0.05), transparent 50%),
+          linear-gradient(180deg, #FDFBF8 0%, #FFFFFF 100%)
         `,
         padding: '2.5rem 1rem 2.25rem',
-        borderBottom: '1px solid #E8E2D5'
+        borderBottom: '1px solid #E4E4E7'
       }}>
         <div className="container">
           <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '2rem' }}>
@@ -357,7 +357,7 @@ export default function ProjectIdeasPage({ onNavigate, onOpenAuth }) {
                 display: 'inline-flex',
                 alignItems: 'center',
                 gap: '0.45rem',
-                backgroundColor: '#FDF6E8',
+                backgroundColor: '#F4F4F5',
                 border: '1px solid #E8CD97',
                 padding: '0.28rem 0.85rem',
                 borderRadius: '9999px',
@@ -380,7 +380,7 @@ export default function ProjectIdeasPage({ onNavigate, onOpenAuth }) {
                 letterSpacing: '-0.02em',
                 fontFamily: "'Outfit', 'Plus Jakarta Sans', sans-serif"
               }}>
-                Project <span style={{ color: '#781416' }}>Ideas</span>
+                Project <span style={{ color: '#111111' }}>Ideas</span>
               </h1>
 
               <p style={{
@@ -407,7 +407,7 @@ export default function ProjectIdeasPage({ onNavigate, onOpenAuth }) {
                     alignItems: 'center',
                     gap: '0.35rem',
                     backgroundColor: '#FFFFFF',
-                    border: '1.5px solid #E8E2D5',
+                    border: '1.5px solid #E4E4E7',
                     borderRadius: '9999px',
                     padding: '0.35rem 0.85rem',
                     fontSize: '0.78rem',
@@ -426,13 +426,13 @@ export default function ProjectIdeasPage({ onNavigate, onOpenAuth }) {
             <div style={{ flex: '0 0 auto', display: 'flex', flexDirection: 'column', alignItems: 'center', position: 'relative' }}>
               {/* Speech Bubble */}
               <div style={{
-                backgroundColor: '#781416',
+                backgroundColor: '#111111',
                 color: '#FFFFFF',
                 padding: '0.55rem 1rem',
                 borderRadius: '14px',
                 fontSize: '0.84rem',
                 fontWeight: 800,
-                boxShadow: '0 8px 20px rgba(120, 20, 22, 0.28)',
+                boxShadow: '0 8px 20px rgba(17, 17, 17, 0.28)',
                 marginBottom: '0.75rem',
                 position: 'relative',
                 whiteSpace: 'nowrap',
@@ -449,7 +449,7 @@ export default function ProjectIdeasPage({ onNavigate, onOpenAuth }) {
                   height: 0,
                   borderLeft: '7px solid transparent',
                   borderRight: '7px solid transparent',
-                  borderTop: '7px solid #781416'
+                  borderTop: '7px solid #111111'
                 }} />
               </div>
 
@@ -490,7 +490,7 @@ export default function ProjectIdeasPage({ onNavigate, onOpenAuth }) {
                   <span style={{
                     fontSize: '0.68rem',
                     fontWeight: 800,
-                    color: '#781416',
+                    color: '#111111',
                     display: 'block',
                     marginTop: '4px',
                     letterSpacing: '0.04em'
@@ -506,7 +506,7 @@ export default function ProjectIdeasPage({ onNavigate, onOpenAuth }) {
       </section>
 
       {/* 3. SEARCH & MULTI-FILTER BAR */}
-      <section style={{ backgroundColor: '#FFFFFF', borderBottom: '1px solid #E8E2D5', padding: '1rem' }}>
+      <section style={{ backgroundColor: '#FFFFFF', borderBottom: '1px solid #E4E4E7', padding: '1rem' }}>
         <div className="container">
           <div style={{
             display: 'flex',
@@ -527,7 +527,7 @@ export default function ProjectIdeasPage({ onNavigate, onOpenAuth }) {
                   width: '100%',
                   padding: '0.62rem 1rem 0.62rem 2.45rem',
                   borderRadius: '12px',
-                  border: '1.5px solid #E8E2D5',
+                  border: '1.5px solid #E4E4E7',
                   fontSize: '0.88rem',
                   backgroundColor: 'transparent',
                   color: '#1F2421',
@@ -651,7 +651,7 @@ export default function ProjectIdeasPage({ onNavigate, onOpenAuth }) {
                 style={{
                   background: 'none',
                   border: 'none',
-                  color: '#781416',
+                  color: '#111111',
                   fontWeight: 700,
                   cursor: 'pointer',
                   fontSize: '0.78rem',
@@ -676,7 +676,7 @@ export default function ProjectIdeasPage({ onNavigate, onOpenAuth }) {
             <aside style={{
               backgroundColor: '#FFFFFF',
               borderRadius: '16px',
-              border: '1.5px solid #E8E2D5',
+              border: '1.5px solid #E4E4E7',
               padding: '1.25rem 0.85rem',
               boxShadow: '0 4px 16px rgba(0,0,0,0.03)'
             }}>
@@ -713,8 +713,8 @@ export default function ProjectIdeasPage({ onNavigate, onOpenAuth }) {
                         padding: '0.6rem 0.75rem',
                         borderRadius: '10px',
                         border: isSelected ? '1.5px solid #C88D2D' : '1px solid transparent',
-                        backgroundColor: isSelected ? '#FEF9EE' : 'transparent',
-                        color: isSelected ? '#781416' : '#292524',
+                        backgroundColor: isSelected ? '#FAFAFA' : 'transparent',
+                        color: isSelected ? '#111111' : '#292524',
                         fontWeight: isSelected ? 800 : 600,
                         fontSize: '0.84rem',
                         cursor: 'pointer',
@@ -722,7 +722,7 @@ export default function ProjectIdeasPage({ onNavigate, onOpenAuth }) {
                         textAlign: 'left'
                       }}
                       onMouseEnter={e => {
-                        if (!isSelected) e.currentTarget.style.backgroundColor = '#FAF7F2';
+                        if (!isSelected) e.currentTarget.style.backgroundColor = '#FFFFFF';
                       }}
                       onMouseLeave={e => {
                         if (!isSelected) e.currentTarget.style.backgroundColor = 'transparent';
@@ -750,7 +750,7 @@ export default function ProjectIdeasPage({ onNavigate, onOpenAuth }) {
                         fontWeight: 700,
                         padding: '0.12rem 0.5rem',
                         borderRadius: '9999px',
-                        backgroundColor: isSelected ? '#781416' : '#F5F5F4',
+                        backgroundColor: isSelected ? '#111111' : '#F5F5F4',
                         color: isSelected ? '#FFFFFF' : '#78716C',
                         minWidth: '22px',
                         textAlign: 'center'
@@ -773,8 +773,8 @@ export default function ProjectIdeasPage({ onNavigate, onOpenAuth }) {
                     width: '42px',
                     height: '42px',
                     borderRadius: '50%',
-                    border: '3px solid #E8E2D5',
-                    borderTopColor: '#781416',
+                    border: '3px solid #E4E4E7',
+                    borderTopColor: '#111111',
                     animation: 'spin 0.8s linear infinite',
                     margin: '0 auto 1rem'
                   }} />
@@ -798,7 +798,7 @@ export default function ProjectIdeasPage({ onNavigate, onOpenAuth }) {
                 <div style={{
                   backgroundColor: '#FFFFFF',
                   borderRadius: '16px',
-                  border: '1.5px solid #E8E2D5',
+                  border: '1.5px solid #E4E4E7',
                   padding: '3rem 2rem',
                   textAlign: 'center'
                 }}>
@@ -829,7 +829,7 @@ export default function ProjectIdeasPage({ onNavigate, onOpenAuth }) {
                       setSelectedTech('all');
                     }}
                     style={{
-                      backgroundColor: '#781416',
+                      backgroundColor: '#111111',
                       color: '#FFFFFF',
                       border: 'none',
                       padding: '0.55rem 1.25rem',
@@ -859,7 +859,7 @@ export default function ProjectIdeasPage({ onNavigate, onOpenAuth }) {
                         style={{
                           backgroundColor: '#FFFFFF',
                           borderRadius: '16px',
-                          border: '1.5px solid #E8E2D5',
+                          border: '1.5px solid #E4E4E7',
                           overflow: 'hidden',
                           boxShadow: '0 4px 12px rgba(0,0,0,0.03)',
                           display: 'flex',
@@ -876,7 +876,7 @@ export default function ProjectIdeasPage({ onNavigate, onOpenAuth }) {
                         onMouseLeave={e => {
                           e.currentTarget.style.transform = 'translateY(0)';
                           e.currentTarget.style.boxShadow = '0 4px 12px rgba(0,0,0,0.03)';
-                          e.currentTarget.style.borderColor = '#E8E2D5';
+                          e.currentTarget.style.borderColor = '#E4E4E7';
                         }}
                       >
                         {/* Thumbnail / Header Banner */}
@@ -927,7 +927,7 @@ export default function ProjectIdeasPage({ onNavigate, onOpenAuth }) {
                                 width: '32px',
                                 height: '32px',
                                 borderRadius: '50%',
-                                backgroundColor: isBookmarked ? '#781416' : 'rgba(255, 255, 255, 0.9)',
+                                backgroundColor: isBookmarked ? '#111111' : 'rgba(255, 255, 255, 0.9)',
                                 color: isBookmarked ? '#FFFFFF' : '#44403C',
                                 border: 'none',
                                 display: 'flex',
@@ -1042,7 +1042,7 @@ export default function ProjectIdeasPage({ onNavigate, onOpenAuth }) {
                               gap: '0.25rem',
                               fontSize: '0.8rem',
                               fontWeight: 800,
-                              color: '#781416'
+                              color: '#111111'
                             }}>
                               View Project <ArrowRight size={14} />
                             </span>
@@ -1065,7 +1065,7 @@ export default function ProjectIdeasPage({ onNavigate, onOpenAuth }) {
                   padding: '1rem',
                   backgroundColor: '#FFFFFF',
                   borderRadius: '16px',
-                  border: '1.5px solid #E8E2D5',
+                  border: '1.5px solid #E4E4E7',
                   boxShadow: '0 2px 8px rgba(0,0,0,0.03)'
                 }}>
                   <button
@@ -1074,7 +1074,7 @@ export default function ProjectIdeasPage({ onNavigate, onOpenAuth }) {
                     style={{
                       padding: '0.45rem 0.9rem',
                       borderRadius: '8px',
-                      border: '1px solid #E8E2D5',
+                      border: '1px solid #E4E4E7',
                       backgroundColor: currentPage <= 1 ? '#F5F5F4' : '#FFFFFF',
                       color: currentPage <= 1 ? '#A8A29E' : '#1F2421',
                       fontWeight: 700,
@@ -1096,8 +1096,8 @@ export default function ProjectIdeasPage({ onNavigate, onOpenAuth }) {
                           width: '34px',
                           height: '34px',
                           borderRadius: '8px',
-                          border: isCurrent ? 'none' : '1px solid #E8E2D5',
-                          backgroundColor: isCurrent ? '#781416' : '#FFFFFF',
+                          border: isCurrent ? 'none' : '1px solid #E4E4E7',
+                          backgroundColor: isCurrent ? '#111111' : '#FFFFFF',
                           color: isCurrent ? '#FFFFFF' : '#1F2421',
                           fontWeight: 800,
                           fontSize: '0.8rem',
@@ -1119,7 +1119,7 @@ export default function ProjectIdeasPage({ onNavigate, onOpenAuth }) {
                     style={{
                       padding: '0.45rem 0.9rem',
                       borderRadius: '8px',
-                      border: '1px solid #E8E2D5',
+                      border: '1px solid #E4E4E7',
                       backgroundColor: currentPage >= totalPages ? '#F5F5F4' : '#FFFFFF',
                       color: currentPage >= totalPages ? '#A8A29E' : '#1F2421',
                       fontWeight: 700,
@@ -1143,7 +1143,7 @@ export default function ProjectIdeasPage({ onNavigate, onOpenAuth }) {
               <div style={{
                 backgroundColor: '#FFFFFF',
                 borderRadius: '16px',
-                border: '1.5px solid #E8E2D5',
+                border: '1.5px solid #E4E4E7',
                 padding: '1.25rem',
                 boxShadow: '0 4px 16px rgba(0,0,0,0.03)'
               }}>
@@ -1180,7 +1180,7 @@ export default function ProjectIdeasPage({ onNavigate, onOpenAuth }) {
               <div style={{
                 backgroundColor: '#FFFFFF',
                 borderRadius: '16px',
-                border: '1.5px solid #E8E2D5',
+                border: '1.5px solid #E4E4E7',
                 padding: '1.25rem',
                 boxShadow: '0 4px 16px rgba(0,0,0,0.03)'
               }}>
@@ -1193,7 +1193,7 @@ export default function ProjectIdeasPage({ onNavigate, onOpenAuth }) {
                   alignItems: 'center',
                   gap: '0.45rem'
                 }}>
-                  <BookOpen size={16} color="#781416" /> Project Ideas Guide
+                  <BookOpen size={16} color="#111111" /> Project Ideas Guide
                 </h4>
 
                 <div style={{ display: 'flex', flexDirection: 'column', gap: '0.5rem' }}>
@@ -1210,11 +1210,11 @@ export default function ProjectIdeasPage({ onNavigate, onOpenAuth }) {
                         transition: 'all 0.15s ease'
                       }}
                       onMouseEnter={e => {
-                        e.currentTarget.style.backgroundColor = '#FEF9EE';
+                        e.currentTarget.style.backgroundColor = '#FAFAFA';
                         e.currentTarget.style.borderColor = '#E4CDA1';
                       }}
                       onMouseLeave={e => {
-                        e.currentTarget.style.backgroundColor = '#FAF7F2';
+                        e.currentTarget.style.backgroundColor = '#FFFFFF';
                         e.currentTarget.style.borderColor = '#F5F5F4';
                       }}
                     >
@@ -1225,7 +1225,7 @@ export default function ProjectIdeasPage({ onNavigate, onOpenAuth }) {
                         <span style={{ display: 'inline-flex', alignItems: 'center', gap: '0.25rem' }}>
                           <Clock size={12} /> {guide.readTime}
                         </span>
-                        <span style={{ color: '#781416', fontWeight: 700 }}>Read Guide →</span>
+                        <span style={{ color: '#111111', fontWeight: 700 }}>Read Guide →</span>
                       </div>
                     </div>
                   ))}
@@ -1234,11 +1234,11 @@ export default function ProjectIdeasPage({ onNavigate, onOpenAuth }) {
 
               {/* CARD 3: SUBMIT YOUR PROJECT IDEA CTA */}
               <div style={{
-                background: 'linear-gradient(135deg, #781416 0%, #520d0f 100%)',
+                background: 'linear-gradient(135deg, #111111 0%, #09090B 100%)',
                 color: '#FFFFFF',
                 borderRadius: '16px',
                 padding: '1.4rem',
-                boxShadow: '0 8px 24px rgba(120, 20, 22, 0.25)',
+                boxShadow: '0 8px 24px rgba(17, 17, 17, 0.25)',
                 textAlign: 'center'
               }}>
                 <div style={{
@@ -1332,13 +1332,13 @@ export default function ProjectIdeasPage({ onNavigate, onOpenAuth }) {
             width: '46px',
             height: '46px',
             borderRadius: '12px',
-            backgroundColor: '#781416',
+            backgroundColor: '#111111',
             display: 'flex',
             alignItems: 'center',
             justifyContent: 'center',
             color: '#FFFFFF',
             flexShrink: 0,
-            boxShadow: '0 4px 12px rgba(120, 20, 22, 0.22)'
+            boxShadow: '0 4px 12px rgba(17, 17, 17, 0.22)'
           }}>
             <Code2 size={22} strokeWidth={2.4} />
           </div>
@@ -1531,7 +1531,7 @@ export default function ProjectIdeasPage({ onNavigate, onOpenAuth }) {
           </div>
 
           <div style={{ marginTop: '0.4rem', fontSize: '0.74rem', color: '#64748B' }}>
-            Showing <span style={{ color: '#781416', fontWeight: 800 }}>{totalProjects > mobileDisplayProjects.length ? `${mobileDisplayProjects.length} of ${totalProjects}` : totalProjects}</span> verified projects
+            Showing <span style={{ color: '#111111', fontWeight: 800 }}>{totalProjects > mobileDisplayProjects.length ? `${mobileDisplayProjects.length} of ${totalProjects}` : totalProjects}</span> verified projects
           </div>
         </div>
 
@@ -1598,7 +1598,7 @@ export default function ProjectIdeasPage({ onNavigate, onOpenAuth }) {
                 >
                   <div style={{ display: 'flex', alignItems: 'center', gap: '0.45rem', minWidth: 0, flex: 1 }}>
                     <div style={{
-                      color: isSelected ? '#781416' : '#334155',
+                      color: isSelected ? '#111111' : '#334155',
                       display: 'flex',
                       alignItems: 'center',
                       justifyContent: 'center',
@@ -1609,7 +1609,7 @@ export default function ProjectIdeasPage({ onNavigate, onOpenAuth }) {
                     <span style={{
                       fontSize: '0.72rem',
                       fontWeight: 800,
-                      color: isSelected ? '#781416' : '#0F172A',
+                      color: isSelected ? '#111111' : '#0F172A',
                       whiteSpace: 'nowrap',
                       overflow: 'hidden',
                       textOverflow: 'ellipsis',
@@ -1635,7 +1635,7 @@ export default function ProjectIdeasPage({ onNavigate, onOpenAuth }) {
                     <span style={{
                       fontSize: '0.70rem',
                       fontWeight: 700,
-                      color: isSelected ? '#781416' : '#64748B',
+                      color: isSelected ? '#111111' : '#64748B',
                       flexShrink: 0
                     }}>
                       {domain.count}
@@ -1662,7 +1662,7 @@ export default function ProjectIdeasPage({ onNavigate, onOpenAuth }) {
                 width: '32px',
                 height: '32px',
                 border: '3px solid #E2E8F0',
-                borderTopColor: '#781416',
+                borderTopColor: '#111111',
                 borderRadius: '50%',
                 animation: 'spin 0.8s linear infinite',
                 margin: '0 auto 0.75rem'
@@ -1694,7 +1694,7 @@ export default function ProjectIdeasPage({ onNavigate, onOpenAuth }) {
                   padding: '0.45rem 1rem',
                   borderRadius: '10px',
                   border: 'none',
-                  backgroundColor: '#781416',
+                  backgroundColor: '#111111',
                   color: '#FFFFFF',
                   fontSize: '0.78rem',
                   fontWeight: 700,
@@ -1792,11 +1792,11 @@ export default function ProjectIdeasPage({ onNavigate, onOpenAuth }) {
                           background: 'none',
                           border: 'none',
                           cursor: 'pointer',
-                          color: isBookmarked ? '#781416' : '#94A3B8',
+                          color: isBookmarked ? '#111111' : '#94A3B8',
                           padding: '2px'
                         }}
                       >
-                        <Bookmark size={18} fill={isBookmarked ? '#781416' : 'none'} strokeWidth={2} />
+                        <Bookmark size={18} fill={isBookmarked ? '#111111' : 'none'} strokeWidth={2} />
                       </button>
                     </div>
 
@@ -1884,7 +1884,7 @@ export default function ProjectIdeasPage({ onNavigate, onOpenAuth }) {
                         style={{
                           background: 'none',
                           border: 'none',
-                          color: '#781416',
+                          color: '#111111',
                           fontSize: '0.76rem',
                           fontWeight: 800,
                           cursor: 'pointer',
@@ -1999,7 +1999,7 @@ export default function ProjectIdeasPage({ onNavigate, onOpenAuth }) {
           boxShadow: '0 2px 8px rgba(0,0,0,0.03)'
         }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: '0.45rem', marginBottom: '0.75rem' }}>
-            <BookOpen size={18} color="#781416" />
+            <BookOpen size={18} color="#111111" />
             <h4 style={{ margin: 0, fontSize: '0.90rem', fontWeight: 900, color: '#0F172A' }}>
               Project Ideas Guide
             </h4>
@@ -2037,15 +2037,15 @@ export default function ProjectIdeasPage({ onNavigate, onOpenAuth }) {
 
         {/* I. Submit Your Project Idea Banner */}
         <div style={{
-          backgroundColor: '#781416',
-          backgroundImage: 'linear-gradient(135deg, #781416 0%, #520d0f 100%)',
+          backgroundColor: '#111111',
+          backgroundImage: 'linear-gradient(135deg, #111111 0%, #09090B 100%)',
           borderRadius: '16px',
           padding: '1rem',
           display: 'flex',
           alignItems: 'center',
           justifyContent: 'space-between',
           gap: '0.75rem',
-          boxShadow: '0 4px 14px rgba(120, 20, 22, 0.25)'
+          boxShadow: '0 4px 14px rgba(17, 17, 17, 0.25)'
         }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: '0.65rem', minWidth: 0 }}>
             <div style={{
@@ -2053,7 +2053,7 @@ export default function ProjectIdeasPage({ onNavigate, onOpenAuth }) {
               height: '38px',
               borderRadius: '10px',
               backgroundColor: '#FFFFFF',
-              color: '#781416',
+              color: '#111111',
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'center',
@@ -2076,7 +2076,7 @@ export default function ProjectIdeasPage({ onNavigate, onOpenAuth }) {
             onClick={() => setSubmitModalOpen(true)}
             style={{
               backgroundColor: '#F59E0B',
-              color: '#781416',
+              color: '#111111',
               padding: '0.45rem 0.85rem',
               borderRadius: '8px',
               border: 'none',
@@ -2124,7 +2124,7 @@ export default function ProjectIdeasPage({ onNavigate, onOpenAuth }) {
 const filterSelectStyle = {
   padding: '0.6rem 0.85rem',
   borderRadius: '10px',
-  border: '1.5px solid #E8E2D5',
+  border: '1.5px solid #E4E4E7',
   fontSize: '0.82rem',
   fontWeight: 600,
   backgroundColor: 'transparent',

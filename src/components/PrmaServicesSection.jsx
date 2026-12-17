@@ -194,7 +194,7 @@ export default function PrmaServicesSection({ onNavigate }) {
                 onClick={() => openWhatsAppInquiry(srv.title)}
                 style={{
                   backgroundColor: isDark ? '#0B0B0B' : '#FFFFFF',
-                  border: isDark ? '1px solid rgba(255, 255, 255, 0.08)' : '1.5px solid #E8E2D5',
+                  border: isDark ? '1px solid rgba(255, 255, 255, 0.08)' : '1.5px solid #E4E4E7',
                   borderRadius: '22px',
                   padding: '1.65rem 1.4rem',
                   display: 'flex',
@@ -212,7 +212,7 @@ export default function PrmaServicesSection({ onNavigate }) {
                 }}
                 onMouseLeave={(e) => {
                   e.currentTarget.style.transform = 'translateY(0)';
-                  e.currentTarget.style.borderColor = isDark ? 'rgba(255, 255, 255, 0.08)' : '#E8E2D5';
+                  e.currentTarget.style.borderColor = isDark ? 'rgba(255, 255, 255, 0.08)' : '#E4E4E7';
                   e.currentTarget.style.boxShadow = isDark ? '0 8px 24px rgba(0, 0, 0, 0.5)' : '0 4px 16px rgba(0, 0, 0, 0.03)';
                 }}
               >

@@ -174,7 +174,7 @@ export default function SubjectDetailPage({
         <p className="text-stone-600 mb-6">Available: {available.join(', ')}</p>
         <div className="flex gap-2 justify-center flex-wrap max-w-lg">
           {available.map(c => (
-            <button key={c} onClick={() => window.location.href = `/subject/${c}?course=${courseParam}`} className="px-4 py-2 bg-[#7A2327] hover:bg-[#5C1A1D] text-white rounded-xl font-bold text-sm shadow-md transition-all">
+            <button key={c} onClick={() => window.location.href = `/subject/${c}?course=${courseParam}`} className="px-4 py-2 bg-[#111111] hover:bg-[#09090B] text-white rounded-xl font-bold text-sm shadow-md transition-all">
               {c}
             </button>
           ))}
@@ -219,10 +219,10 @@ export default function SubjectDetailPage({
               </button>
               <button 
                 onClick={() => setBookmarked(!bookmarked)}
-                className={`p-1.5 transition-colors cursor-pointer ${bookmarked ? 'text-[#7A2327] fill-current' : 'text-stone-700 hover:text-stone-900'}`}
+                className={`p-1.5 transition-colors cursor-pointer ${bookmarked ? 'text-[#111111] fill-current' : 'text-stone-700 hover:text-stone-900'}`}
                 aria-label="Bookmark"
               >
-                <Bookmark size={19} className={bookmarked ? 'fill-[#7A2327]' : ''} />
+                <Bookmark size={19} className={bookmarked ? 'fill-[#111111]' : ''} />
               </button>
             </div>
           </div>
@@ -230,7 +230,7 @@ export default function SubjectDetailPage({
           {/* Title & Hierarchy Breadcrumb */}
           <div className="mb-3">
             <div className="flex items-center gap-2">
-              <span className="bg-[#7A2327]/10 text-[#7A2327] font-bold text-xs px-2.5 py-0.5 rounded-full">
+              <span className="bg-[#111111]/10 text-[#111111] font-bold text-xs px-2.5 py-0.5 rounded-full">
                 {code}
               </span>
               <span className="text-xs text-stone-500 font-medium">Official Curriculum</span>
@@ -239,7 +239,7 @@ export default function SubjectDetailPage({
               {subjectName}
             </h1>
             <div className="flex items-center gap-1.5 text-xs text-stone-500 font-medium mt-1">
-              <GraduationCap size={15} className="text-[#7A2327]" />
+              <GraduationCap size={15} className="text-[#111111]" />
               <nav aria-label="Breadcrumb" className="inline-flex items-center gap-1">
                 <span className="hover:text-stone-800 cursor-pointer" onClick={() => onNavigate && onNavigate('courses')}>Courses</span>
                 <span>&gt;</span>
@@ -296,12 +296,12 @@ export default function SubjectDetailPage({
 
       {/* 3 TABS PILL TOGGLE (Notes / PYQs / Syllabus) */}
       <div className="mb-4 z-10">
-        <div className="bg-[#EFEAE2] p-1 rounded-full flex items-center shadow-inner max-w-md mx-auto">
+        <div className="bg-[#E4E4E7] p-1 rounded-full flex items-center shadow-inner max-w-md mx-auto">
           <button
             onClick={() => setActiveTab('notes')}
             className={`flex-1 py-2 text-xs font-bold rounded-full transition-all text-center cursor-pointer ${
               activeTab === 'notes'
-                ? 'bg-[#7A2327] text-white shadow-sm'
+                ? 'bg-[#111111] text-white shadow-sm'
                 : 'text-stone-600 hover:text-stone-900'
             }`}
           >
@@ -311,7 +311,7 @@ export default function SubjectDetailPage({
             onClick={() => setActiveTab('pyqs')}
             className={`flex-1 py-2 text-xs font-bold rounded-full transition-all text-center cursor-pointer ${
               activeTab === 'pyqs'
-                ? 'bg-[#7A2327] text-white shadow-sm'
+                ? 'bg-[#111111] text-white shadow-sm'
                 : 'text-stone-600 hover:text-stone-900'
             }`}
           >
@@ -321,7 +321,7 @@ export default function SubjectDetailPage({
             onClick={() => setActiveTab('syllabus')}
             className={`flex-1 py-2 text-xs font-bold rounded-full transition-all text-center cursor-pointer ${
               activeTab === 'syllabus'
-                ? 'bg-[#7A2327] text-white shadow-sm'
+                ? 'bg-[#111111] text-white shadow-sm'
                 : 'text-stone-600 hover:text-stone-900'
             }`}
           >
@@ -349,7 +349,7 @@ export default function SubjectDetailPage({
               {notes.length > 0 && (
                 <button 
                   onClick={() => handleOpenResource(notes[0])}
-                  className="text-xs font-bold text-[#7A2327] hover:underline cursor-pointer flex items-center gap-1"
+                  className="text-xs font-bold text-[#111111] hover:underline cursor-pointer flex items-center gap-1"
                 >
                   Download Top Note
                 </button>
@@ -372,19 +372,19 @@ export default function SubjectDetailPage({
                   >
                     <div className="flex items-start sm:items-center gap-3">
                       {/* PDF Icon Badge */}
-                      <div className="w-11 h-11 rounded-xl flex items-center justify-center font-bold text-xs bg-rose-100 text-rose-600 flex-shrink-0">
+                      <div className="w-11 h-11 rounded-xl flex items-center justify-center font-bold text-xs bg-zinc-100 text-zinc-900 flex-shrink-0">
                         <FileText size={22} />
                       </div>
                       <div>
                         <div className="flex items-center gap-2">
-                          <span className="text-[11px] font-bold text-[#7A2327] uppercase tracking-wider bg-rose-50 px-2 py-0.5 rounded">
+                          <span className="text-[11px] font-bold text-[#111111] uppercase tracking-wider bg-zinc-100 px-2 py-0.5 rounded">
                             Unit {item.unit || (idx + 1)}
                           </span>
                           <span className="text-[11px] text-stone-400 font-medium">
                             PDF • {item.size || '2.8 MB'}
                           </span>
                         </div>
-                        <div className="font-['Outfit',sans-serif] font-bold text-sm sm:text-base text-stone-900 mt-0.5 group-hover:text-[#7A2327] transition-colors">
+                        <div className="font-['Outfit',sans-serif] font-bold text-sm sm:text-base text-stone-900 mt-0.5 group-hover:text-[#111111] transition-colors">
                           {item.title}
                         </div>
                         {item.desc && (
@@ -398,7 +398,7 @@ export default function SubjectDetailPage({
                     {/* Download / Open Action */}
                     <button 
                       onClick={() => handleOpenResource(item)}
-                      className="px-3.5 py-1.5 rounded-full flex items-center gap-1.5 text-xs font-bold text-white bg-[#7A2327] hover:bg-[#631c20] transition-colors cursor-pointer flex-shrink-0 shadow-sm ml-2"
+                      className="px-3.5 py-1.5 rounded-full flex items-center gap-1.5 text-xs font-bold text-white bg-[#111111] hover:bg-[#27272A] transition-colors cursor-pointer flex-shrink-0 shadow-sm ml-2"
                       aria-label={`Open ${item.title}`}
                     >
                       <Download size={14} strokeWidth={2.4} />
@@ -451,7 +451,7 @@ export default function SubjectDetailPage({
                         <File size={22} />
                       </div>
                       <div>
-                        <div className="font-['Outfit',sans-serif] font-bold text-sm sm:text-base text-stone-900 group-hover:text-[#7A2327] transition-colors">
+                        <div className="font-['Outfit',sans-serif] font-bold text-sm sm:text-base text-stone-900 group-hover:text-[#111111] transition-colors">
                           {item.year || `AKTU ${item.examYear || 'Paper'}`}
                         </div>
                         <div className="text-xs text-stone-500 font-medium">
@@ -462,7 +462,7 @@ export default function SubjectDetailPage({
 
                     <button 
                       onClick={() => handleOpenResource(item)}
-                      className="px-3.5 py-1.5 rounded-full flex items-center gap-1.5 text-xs font-bold text-white bg-[#7A2327] hover:bg-[#631c20] transition-colors cursor-pointer flex-shrink-0 shadow-sm ml-2"
+                      className="px-3.5 py-1.5 rounded-full flex items-center gap-1.5 text-xs font-bold text-white bg-[#111111] hover:bg-[#27272A] transition-colors cursor-pointer flex-shrink-0 shadow-sm ml-2"
                       aria-label={`Open ${item.year}`}
                     >
                       <Download size={14} strokeWidth={2.4} />
@@ -485,7 +485,7 @@ export default function SubjectDetailPage({
               </div>
               <div className="bg-[#0B0B0B] rounded-2xl p-4 border border-orange-100/70 shadow-xs flex items-center justify-between">
                 <div className="flex items-center gap-3">
-                  <div className="w-11 h-11 rounded-xl flex items-center justify-center font-bold text-xs bg-rose-100 text-rose-600 flex-shrink-0">
+                  <div className="w-11 h-11 rounded-xl flex items-center justify-center font-bold text-xs bg-zinc-100 text-zinc-900 flex-shrink-0">
                     <FileText size={22} />
                   </div>
                   <div>
@@ -500,7 +500,7 @@ export default function SubjectDetailPage({
 
                 <button 
                   onClick={() => handleOpenResource(notes[0])}
-                  className="bg-[#7A2327] text-white text-xs font-bold px-4 py-2 rounded-full shadow-xs hover:bg-[#631c20] transition-colors cursor-pointer"
+                  className="bg-[#111111] text-white text-xs font-bold px-4 py-2 rounded-full shadow-xs hover:bg-[#27272A] transition-colors cursor-pointer"
                 >
                   View Outline
                 </button>
@@ -533,7 +533,7 @@ export default function SubjectDetailPage({
                         className="w-full p-3.5 flex items-center justify-between text-left cursor-pointer hover:bg-stone-50/50"
                       >
                         <div className="flex items-center gap-2.5">
-                          <FileText size={17} className="text-[#7A2327]" />
+                          <FileText size={17} className="text-[#111111]" />
                           <span className="font-['Outfit',sans-serif] font-bold text-xs sm:text-sm text-stone-800">
                             Unit {unitNum}: {item.title || item.desc}
                           </span>
@@ -549,7 +549,7 @@ export default function SubjectDetailPage({
                         <div className="px-5 pb-3.5 pt-1 border-t border-stone-100 bg-[#FDFBF9] text-xs text-stone-600 space-y-2">
                           {topicsList.map((t, tIdx) => (
                             <div key={tIdx} className="flex items-start gap-2">
-                              <span className="text-[#7A2327] font-bold">•</span>
+                              <span className="text-[#111111] font-bold">•</span>
                               <span className="leading-snug">{t}</span>
                             </div>
                           ))}

@@ -341,7 +341,7 @@ export default function InterviewConfirmPage({ onNavigate, onOpenAuth }) {
       icon: FileText,
       iconBg: '#FCE7D8',
       iconColor: '#9A3412',
-      numberColor: '#781416'
+      numberColor: '#111111'
     },
     {
       step: 2,
@@ -459,13 +459,13 @@ export default function InterviewConfirmPage({ onNavigate, onOpenAuth }) {
   };
 
   return (
-    <div style={{ backgroundColor: '#FAF7F2', minHeight: '100vh', color: '#1F1A14', fontFamily: "'Plus Jakarta Sans', sans-serif" }}>
+    <div style={{ backgroundColor: '#FFFFFF', minHeight: '100vh', color: '#1F1A14', fontFamily: "'Plus Jakarta Sans', sans-serif" }}>
 
       {/* =========================================================================
           1. INTERVIEW PRO HERO BANNER
           ========================================================================= */}
       <section style={{
-        backgroundColor: '#FAF5ED',
+        backgroundColor: '#FAFAFA',
         backgroundImage: `
           radial-gradient(rgba(180, 140, 80, 0.08) 1.5px, transparent 1.5px),
           linear-gradient(180deg, #FBF8F2 0%, #F5EFE3 100%)
@@ -488,10 +488,10 @@ export default function InterviewConfirmPage({ onNavigate, onOpenAuth }) {
                   display: 'flex',
                   alignItems: 'center',
                   gap: '0.35rem',
-                  backgroundColor: '#781416',
+                  backgroundColor: '#111111',
                   borderRadius: '10px',
                   padding: '0.45rem 0.55rem',
-                  boxShadow: '0 2px 6px rgba(120, 20, 22, 0.2)'
+                  boxShadow: '0 2px 6px rgba(17, 17, 17, 0.2)'
                 }}>
                   <Briefcase size={22} color="#FFFFFF" />
                 </div>
@@ -554,7 +554,7 @@ export default function InterviewConfirmPage({ onNavigate, onOpenAuth }) {
           ========================================================================= */}
       <section style={{
         backgroundColor: '#FFFFFF',
-        borderBottom: '1.5px solid #EDE5D6',
+        borderBottom: '1.5px solid #E4E4E7',
         padding: '0.75rem 0',
         boxShadow: '0 2px 8px rgba(35, 30, 25, 0.02)'
       }}>
@@ -580,7 +580,7 @@ export default function InterviewConfirmPage({ onNavigate, onOpenAuth }) {
                   width: '24px',
                   height: '24px',
                   borderRadius: '50%',
-                  backgroundColor: '#781416',
+                  backgroundColor: '#111111',
                   color: '#FFFFFF',
                   display: 'flex',
                   alignItems: 'center',
@@ -596,7 +596,7 @@ export default function InterviewConfirmPage({ onNavigate, onOpenAuth }) {
               </div>
 
               {/* Connector Line */}
-              <div style={{ width: '48px', height: '2px', backgroundColor: '#781416' }} className="stepper-line" />
+              <div style={{ width: '48px', height: '2px', backgroundColor: '#111111' }} className="stepper-line" />
 
               {/* Step 2: Current / Confirm Details */}
               <div style={{ display: 'flex', alignItems: 'center', gap: '0.45rem' }}>
@@ -620,7 +620,7 @@ export default function InterviewConfirmPage({ onNavigate, onOpenAuth }) {
               </div>
 
               {/* Inactive Connector Line */}
-              <div style={{ width: '48px', height: '2px', backgroundColor: '#EDE5D6' }} className="stepper-line" />
+              <div style={{ width: '48px', height: '2px', backgroundColor: '#E4E4E7' }} className="stepper-line" />
 
               {/* Step 3: Inactive / Test Instructions */}
               <div style={{ display: 'flex', alignItems: 'center', gap: '0.45rem', opacity: 0.65 }}>
@@ -644,7 +644,7 @@ export default function InterviewConfirmPage({ onNavigate, onOpenAuth }) {
               </div>
 
               {/* Inactive Connector Line */}
-              <div style={{ width: '48px', height: '2px', backgroundColor: '#EDE5D6' }} className="stepper-line" />
+              <div style={{ width: '48px', height: '2px', backgroundColor: '#E4E4E7' }} className="stepper-line" />
 
               {/* Step 4: Inactive / Start Test */}
               <div style={{ display: 'flex', alignItems: 'center', gap: '0.45rem', opacity: 0.65 }}>
@@ -674,7 +674,7 @@ export default function InterviewConfirmPage({ onNavigate, onOpenAuth }) {
               <div style={{ fontSize: '0.86rem', fontWeight: 800, color: '#1C1814' }}>
                 Step 2 of 4
               </div>
-              <div style={{ fontSize: '0.72rem', fontWeight: 600, color: '#781416' }}>
+              <div style={{ fontSize: '0.72rem', fontWeight: 600, color: '#111111' }}>
                 Almost there!
               </div>
             </div>
@@ -700,8 +700,8 @@ export default function InterviewConfirmPage({ onNavigate, onOpenAuth }) {
               LEFT COLUMN: YOUR PROFILE (BLANK INITIAL STATE + REAL CASCADING)
               ===================================================================== */}
           <div style={{
-            backgroundColor: '#FCFAF6',
-            border: '1.5px solid #EBE4D5',
+            backgroundColor: '#FFFFFF',
+            border: '1.5px solid #E4E4E7',
             borderRadius: '16px',
             padding: '1.25rem',
             boxShadow: '0 4px 16px rgba(35, 30, 25, 0.03)'
@@ -712,7 +712,7 @@ export default function InterviewConfirmPage({ onNavigate, onOpenAuth }) {
                 width: '32px',
                 height: '32px',
                 borderRadius: '8px',
-                backgroundColor: '#781416',
+                backgroundColor: '#111111',
                 color: '#FFFFFF',
                 display: 'flex',
                 alignItems: 'center',
@@ -727,7 +727,7 @@ export default function InterviewConfirmPage({ onNavigate, onOpenAuth }) {
                   fontFamily: "'Outfit', sans-serif",
                   fontSize: '1.22rem',
                   fontWeight: 900,
-                  color: '#781416',
+                  color: '#111111',
                   margin: 0,
                   lineHeight: 1.15
                 }}>
@@ -742,7 +742,7 @@ export default function InterviewConfirmPage({ onNavigate, onOpenAuth }) {
             {/* Course Selector (Required *) */}
             <div ref={courseRef} style={{ marginBottom: '1rem' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '0.35rem', marginBottom: '0.35rem' }}>
-                <GraduationCap size={15} color="#781416" />
+                <GraduationCap size={15} color="#111111" />
                 <label style={{ fontSize: '0.8rem', fontWeight: 800, color: '#1C1814' }}>
                   Course <span style={{ color: '#DC2626', fontWeight: 900 }}>*</span>
                 </label>
@@ -766,8 +766,8 @@ export default function InterviewConfirmPage({ onNavigate, onOpenAuth }) {
                       style={{
                         padding: '0.52rem 0.35rem',
                         borderRadius: '8px',
-                        border: isSelected ? '1.5px solid #781416' : '1.5px solid #EDE5D6',
-                        backgroundColor: isSelected ? '#781416' : '#FFFFFF',
+                        border: isSelected ? '1.5px solid #111111' : '1.5px solid #E4E4E7',
+                        backgroundColor: isSelected ? '#111111' : '#FFFFFF',
                         color: isSelected ? '#FFFFFF' : '#2D261E',
                         fontWeight: isSelected ? 800 : 600,
                         fontSize: '0.82rem',
@@ -791,7 +791,7 @@ export default function InterviewConfirmPage({ onNavigate, onOpenAuth }) {
             {/* Branch Selector (Required * — Cascades from Course) */}
             <div ref={branchRef} style={{ marginBottom: '1rem' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '0.35rem', marginBottom: '0.35rem' }}>
-                <Building2 size={15} color="#781416" />
+                <Building2 size={15} color="#111111" />
                 <label style={{ fontSize: '0.8rem', fontWeight: 800, color: '#1C1814' }}>
                   Branch <span style={{ color: '#DC2626', fontWeight: 900 }}>*</span>
                 </label>
@@ -806,7 +806,7 @@ export default function InterviewConfirmPage({ onNavigate, onOpenAuth }) {
                     width: '100%',
                     padding: '0.58rem 2rem 0.58rem 0.75rem',
                     borderRadius: '8px',
-                    border: errors.branch ? '1.5px solid #DC2626' : '1.5px solid #EDE5D6',
+                    border: errors.branch ? '1.5px solid #DC2626' : '1.5px solid #E4E4E7',
                     backgroundColor: course ? '#FFFFFF' : '#F5EFE7',
                     color: course ? '#1C1814' : '#8A8074',
                     fontSize: '0.82rem',
@@ -835,7 +835,7 @@ export default function InterviewConfirmPage({ onNavigate, onOpenAuth }) {
             {/* Year Selector (Required * — Cascades from Course) */}
             <div ref={yearRef} style={{ marginBottom: '1rem' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '0.35rem', marginBottom: '0.35rem' }}>
-                <Cog size={15} color="#781416" />
+                <Cog size={15} color="#111111" />
                 <label style={{ fontSize: '0.8rem', fontWeight: 800, color: '#1C1814' }}>
                   Year <span style={{ color: '#DC2626', fontWeight: 900 }}>*</span>
                 </label>
@@ -860,9 +860,9 @@ export default function InterviewConfirmPage({ onNavigate, onOpenAuth }) {
                         style={{
                           padding: '0.52rem 0.25rem',
                           borderRadius: '8px',
-                          border: isSelected ? '1.5px solid #781416' : '1.5px solid #EDE5D6',
+                          border: isSelected ? '1.5px solid #111111' : '1.5px solid #E4E4E7',
                           backgroundColor: isSelected ? '#FAF0F0' : '#FFFFFF',
-                          color: isSelected ? '#781416' : '#2D261E',
+                          color: isSelected ? '#111111' : '#2D261E',
                           fontWeight: isSelected ? 800 : 600,
                           fontSize: '0.78rem',
                           cursor: 'pointer',
@@ -877,7 +877,7 @@ export default function InterviewConfirmPage({ onNavigate, onOpenAuth }) {
                           width: '12px',
                           height: '12px',
                           borderRadius: '50%',
-                          border: isSelected ? '4px solid #781416' : '1.5px solid #A89F91',
+                          border: isSelected ? '4px solid #111111' : '1.5px solid #A89F91',
                           backgroundColor: isSelected ? '#FFFFFF' : 'transparent',
                           display: 'inline-block'
                         }} />
@@ -902,14 +902,14 @@ export default function InterviewConfirmPage({ onNavigate, onOpenAuth }) {
             {/* Target Role Selector (Required *) */}
             <div ref={roleRef} style={{ marginBottom: '1rem' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '0.35rem', marginBottom: '0.35rem' }}>
-                <User size={15} color="#781416" />
+                <User size={15} color="#111111" />
                 <label style={{ fontSize: '0.8rem', fontWeight: 800, color: '#1C1814' }}>
                   Target Role <span style={{ color: '#DC2626', fontWeight: 900 }}>*</span>
                 </label>
               </div>
 
               <div style={{ position: 'relative' }}>
-                <div style={{ position: 'absolute', left: '10px', top: '50%', transform: 'translateY(-50%)', pointerEvents: 'none', color: '#781416' }}>
+                <div style={{ position: 'absolute', left: '10px', top: '50%', transform: 'translateY(-50%)', pointerEvents: 'none', color: '#111111' }}>
                   <Briefcase size={14} />
                 </div>
                 <select
@@ -919,7 +919,7 @@ export default function InterviewConfirmPage({ onNavigate, onOpenAuth }) {
                     width: '100%',
                     padding: '0.58rem 2rem 0.58rem 2rem',
                     borderRadius: '8px',
-                    border: errors.targetRole ? '1.5px solid #DC2626' : '1.5px solid #EDE5D6',
+                    border: errors.targetRole ? '1.5px solid #DC2626' : '1.5px solid #E4E4E7',
                     backgroundColor: '#FFFFFF',
                     color: '#1C1814',
                     fontSize: '0.82rem',
@@ -948,7 +948,7 @@ export default function InterviewConfirmPage({ onNavigate, onOpenAuth }) {
             {/* Key Skills (OPTIONAL - NO RED *) */}
             <div style={{ marginBottom: '1.15rem' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '0.35rem', marginBottom: '0.35rem' }}>
-                <CheckSquare size={15} color="#781416" />
+                <CheckSquare size={15} color="#111111" />
                 <label style={{ fontSize: '0.8rem', fontWeight: 800, color: '#1C1814' }}>
                   Your Key Skills <span style={{ fontWeight: 500, color: '#7A6F62' }}>(Optional)</span>
                 </label>
@@ -956,7 +956,7 @@ export default function InterviewConfirmPage({ onNavigate, onOpenAuth }) {
 
               <div style={{
                 backgroundColor: '#FFFFFF',
-                border: '1.5px solid #EDE5D6',
+                border: '1.5px solid #E4E4E7',
                 borderRadius: '8px',
                 padding: '0.55rem',
                 display: 'flex',
@@ -979,7 +979,7 @@ export default function InterviewConfirmPage({ onNavigate, onOpenAuth }) {
                           padding: '0.2rem 0.5rem',
                           fontSize: '0.76rem',
                           fontWeight: 700,
-                          color: '#781416'
+                          color: '#111111'
                         }}
                       >
                         <span>{s}</span>
@@ -991,7 +991,7 @@ export default function InterviewConfirmPage({ onNavigate, onOpenAuth }) {
                             border: 'none',
                             cursor: 'pointer',
                             padding: 0,
-                            color: '#781416',
+                            color: '#111111',
                             display: 'flex',
                             alignItems: 'center'
                           }}
@@ -1033,7 +1033,7 @@ export default function InterviewConfirmPage({ onNavigate, onOpenAuth }) {
                         padding: '0.25rem 0.65rem',
                         borderRadius: '6px',
                         border: 'none',
-                        backgroundColor: '#781416',
+                        backgroundColor: '#111111',
                         color: '#FFFFFF',
                         fontSize: '0.72rem',
                         fontWeight: 700,
@@ -1054,14 +1054,14 @@ export default function InterviewConfirmPage({ onNavigate, onOpenAuth }) {
             <div ref={resumeRef} style={{ marginBottom: '0.5rem' }}>
               <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '0.35rem' }}>
                 <div style={{ display: 'flex', alignItems: 'center', gap: '0.35rem' }}>
-                  <FilePlus size={15} color="#781416" />
+                  <FilePlus size={15} color="#111111" />
                   <label style={{ fontSize: '0.8rem', fontWeight: 800, color: '#1C1814' }}>
                     Resume <span style={{ color: '#DC2626', fontWeight: 900 }}>*</span>
                   </label>
                 </div>
 
                 {/* Mode Selector Pill */}
-                <div style={{ display: 'flex', backgroundColor: '#EDE5D6', borderRadius: '6px', padding: '2px' }}>
+                <div style={{ display: 'flex', backgroundColor: '#E4E4E7', borderRadius: '6px', padding: '2px' }}>
                   <button
                     type="button"
                     onClick={() => setResumeMode('upload')}
@@ -1069,7 +1069,7 @@ export default function InterviewConfirmPage({ onNavigate, onOpenAuth }) {
                       padding: '0.2rem 0.55rem',
                       borderRadius: '5px',
                       border: 'none',
-                      backgroundColor: resumeMode === 'upload' ? '#781416' : 'transparent',
+                      backgroundColor: resumeMode === 'upload' ? '#111111' : 'transparent',
                       color: resumeMode === 'upload' ? '#FFFFFF' : '#4A4036',
                       fontSize: '0.7rem',
                       fontWeight: 700,
@@ -1085,7 +1085,7 @@ export default function InterviewConfirmPage({ onNavigate, onOpenAuth }) {
                       padding: '0.2rem 0.55rem',
                       borderRadius: '5px',
                       border: 'none',
-                      backgroundColor: resumeMode === 'existing' ? '#781416' : 'transparent',
+                      backgroundColor: resumeMode === 'existing' ? '#111111' : 'transparent',
                       color: resumeMode === 'existing' ? '#FFFFFF' : '#4A4036',
                       fontSize: '0.7rem',
                       fontWeight: 700,
@@ -1101,7 +1101,7 @@ export default function InterviewConfirmPage({ onNavigate, onOpenAuth }) {
               {resumeMode === 'upload' && (
                 <div style={{
                   backgroundColor: '#FFFFFF',
-                  border: errors.resume ? '1.5px solid #DC2626' : '1.5px solid #EDE5D6',
+                  border: errors.resume ? '1.5px solid #DC2626' : '1.5px solid #E4E4E7',
                   borderRadius: '8px',
                   padding: '0.75rem',
                   display: 'flex',
@@ -1115,18 +1115,18 @@ export default function InterviewConfirmPage({ onNavigate, onOpenAuth }) {
                     gap: '0.5rem'
                   }}>
                     <div style={{ display: 'flex', alignItems: 'center', gap: '0.4rem', fontSize: '0.74rem', color: '#6A6054', fontWeight: 500 }}>
-                      <UploadCloud size={16} color="#781416" />
+                      <UploadCloud size={16} color="#111111" />
                       <span>Upload resume (PDF, DOC, DOCX)</span>
                     </div>
 
                     <label style={{
                       backgroundColor: '#FFFFFF',
-                      border: '1.5px solid #781416',
+                      border: '1.5px solid #111111',
                       borderRadius: '6px',
                       padding: '0.3rem 0.65rem',
                       fontSize: '0.74rem',
                       fontWeight: 700,
-                      color: '#781416',
+                      color: '#111111',
                       cursor: 'pointer',
                       boxShadow: '0 1px 3px rgba(35,30,25,0.03)'
                     }}>
@@ -1143,7 +1143,7 @@ export default function InterviewConfirmPage({ onNavigate, onOpenAuth }) {
                   {/* Attached File Chip */}
                   {uploadedResume && (
                     <div style={{
-                      backgroundColor: '#FAF7F2',
+                      backgroundColor: '#FFFFFF',
                       border: '1px solid #E8E0D0',
                       borderRadius: '6px',
                       padding: '0.45rem 0.65rem',
@@ -1203,7 +1203,7 @@ export default function InterviewConfirmPage({ onNavigate, onOpenAuth }) {
               {resumeMode === 'existing' && (
                 <div style={{
                   backgroundColor: '#FFFFFF',
-                  border: errors.resume ? '1.5px solid #DC2626' : '1.5px solid #EDE5D6',
+                  border: errors.resume ? '1.5px solid #DC2626' : '1.5px solid #E4E4E7',
                   borderRadius: '8px',
                   padding: '0.75rem',
                   display: 'flex',
@@ -1236,8 +1236,8 @@ export default function InterviewConfirmPage({ onNavigate, onOpenAuth }) {
                             style={{
                               padding: '0.5rem 0.65rem',
                               borderRadius: '6px',
-                              border: isSelected ? '1.5px solid #781416' : '1px solid #E8E0D0',
-                              backgroundColor: isSelected ? '#FFF8F8' : '#FAF7F2',
+                              border: isSelected ? '1.5px solid #111111' : '1px solid #E8E0D0',
+                              backgroundColor: isSelected ? '#FFF8F8' : '#FFFFFF',
                               display: 'flex',
                               alignItems: 'center',
                               justifyContent: 'space-between',
@@ -1250,7 +1250,7 @@ export default function InterviewConfirmPage({ onNavigate, onOpenAuth }) {
                                 type="radio"
                                 checked={isSelected}
                                 onChange={() => {}}
-                                style={{ accentColor: '#781416', cursor: 'pointer' }}
+                                style={{ accentColor: '#111111', cursor: 'pointer' }}
                               />
                               <div>
                                 <div style={{ fontSize: '0.8rem', fontWeight: 800, color: '#1C1814' }}>
@@ -1379,7 +1379,7 @@ export default function InterviewConfirmPage({ onNavigate, onOpenAuth }) {
               {/* CTA Card: Don't have a resume yet? Create in 2 minutes */}
               <div style={{
                 marginTop: '0.75rem',
-                backgroundColor: '#FAF5ED',
+                backgroundColor: '#FAFAFA',
                 border: '1.5px dashed #D48816',
                 borderRadius: '10px',
                 padding: '0.75rem 0.85rem',
@@ -1401,7 +1401,7 @@ export default function InterviewConfirmPage({ onNavigate, onOpenAuth }) {
                   type="button"
                   onClick={handleNavigateToResumeMaker}
                   style={{
-                    backgroundColor: '#781416',
+                    backgroundColor: '#111111',
                     color: '#FFFFFF',
                     border: 'none',
                     borderRadius: '6px',
@@ -1413,7 +1413,7 @@ export default function InterviewConfirmPage({ onNavigate, onOpenAuth }) {
                     display: 'flex',
                     alignItems: 'center',
                     gap: '0.3rem',
-                    boxShadow: '0 2px 6px rgba(120, 20, 22, 0.25)'
+                    boxShadow: '0 2px 6px rgba(17, 17, 17, 0.25)'
                   }}
                 >
                   <span>Make Resume in 2 Min</span>
@@ -1429,8 +1429,8 @@ export default function InterviewConfirmPage({ onNavigate, onOpenAuth }) {
               CENTER COLUMN: YOUR ASSESSMENT IS READY! & DYNAMIC TEST PROFILE
               ===================================================================== */}
           <div style={{
-            backgroundColor: '#FCFAF6',
-            border: '1.5px solid #EBE4D5',
+            backgroundColor: '#FFFFFF',
+            border: '1.5px solid #E4E4E7',
             borderRadius: '16px',
             padding: '1.35rem',
             boxShadow: '0 4px 16px rgba(35, 30, 25, 0.03)'
@@ -1447,7 +1447,7 @@ export default function InterviewConfirmPage({ onNavigate, onOpenAuth }) {
                 width: '32px',
                 height: '32px',
                 borderRadius: '50%',
-                backgroundColor: '#781416',
+                backgroundColor: '#111111',
                 color: '#FFFFFF',
                 display: 'flex',
                 alignItems: 'center',
@@ -1462,7 +1462,7 @@ export default function InterviewConfirmPage({ onNavigate, onOpenAuth }) {
                   fontFamily: "'Outfit', sans-serif",
                   fontSize: '1.35rem',
                   fontWeight: 900,
-                  color: '#781416',
+                  color: '#111111',
                   margin: 0,
                   lineHeight: 1.15
                 }}>
@@ -1476,7 +1476,7 @@ export default function InterviewConfirmPage({ onNavigate, onOpenAuth }) {
 
             {/* DYNAMIC PROFILE SUMMARY CARD */}
             <div style={{
-              backgroundColor: '#FEF9EE',
+              backgroundColor: '#FAFAFA',
               border: '1.5px solid #F5E6C8',
               borderRadius: '12px',
               padding: '0.9rem 1.15rem',
@@ -1492,7 +1492,7 @@ export default function InterviewConfirmPage({ onNavigate, onOpenAuth }) {
                   height: '42px',
                   borderRadius: '10px',
                   backgroundColor: '#FDEECA',
-                  color: '#781416',
+                  color: '#111111',
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'center',
@@ -1510,7 +1510,7 @@ export default function InterviewConfirmPage({ onNavigate, onOpenAuth }) {
                   <div style={{ fontSize: '0.8rem', color: '#4A4036', fontWeight: 600, marginTop: '2px' }}>
                     Target Role:{' '}
                     {targetRole ? (
-                      <strong style={{ color: '#781416' }}>{targetRole}</strong>
+                      <strong style={{ color: '#111111' }}>{targetRole}</strong>
                     ) : (
                       <span style={{ color: '#9E9486', fontStyle: 'italic' }}>Not selected yet</span>
                     )}
@@ -1528,8 +1528,8 @@ export default function InterviewConfirmPage({ onNavigate, onOpenAuth }) {
                   alignItems: 'center',
                   gap: '0.35rem',
                   backgroundColor: '#FFFFFF',
-                  border: '1.5px solid #781416',
-                  color: '#781416',
+                  border: '1.5px solid #111111',
+                  color: '#111111',
                   padding: '0.45rem 0.85rem',
                   borderRadius: '8px',
                   fontSize: '0.8rem',
@@ -1550,17 +1550,17 @@ export default function InterviewConfirmPage({ onNavigate, onOpenAuth }) {
               gap: '0.5rem',
               marginBottom: '1.25rem'
             }}>
-              <div style={{ backgroundColor: '#FAF5ED', border: '1px solid #EADBCE', borderRadius: '8px', padding: '0.5rem 0.65rem' }}>
+              <div style={{ backgroundColor: '#FAFAFA', border: '1px solid #EADBCE', borderRadius: '8px', padding: '0.5rem 0.65rem' }}>
                 <div style={{ fontSize: '0.67rem', color: '#70675D', fontWeight: 700, textTransform: 'uppercase' }}>Difficulty</div>
-                <div style={{ fontSize: '0.78rem', fontWeight: 800, color: '#781416' }}>{difficulty}</div>
+                <div style={{ fontSize: '0.78rem', fontWeight: 800, color: '#111111' }}>{difficulty}</div>
               </div>
-              <div style={{ backgroundColor: '#FAF5ED', border: '1px solid #EADBCE', borderRadius: '8px', padding: '0.5rem 0.65rem' }}>
+              <div style={{ backgroundColor: '#FAFAFA', border: '1px solid #EADBCE', borderRadius: '8px', padding: '0.5rem 0.65rem' }}>
                 <div style={{ fontSize: '0.67rem', color: '#70675D', fontWeight: 700, textTransform: 'uppercase' }}>Resume Status</div>
                 <div style={{ fontSize: '0.78rem', fontWeight: 800, color: activeResumeInfo ? '#16A34A' : '#DC2626' }}>
                   {activeResumeInfo ? '✓ Attached' : 'Missing *'}
                 </div>
               </div>
-              <div style={{ backgroundColor: '#FAF5ED', border: '1px solid #EADBCE', borderRadius: '8px', padding: '0.5rem 0.65rem' }}>
+              <div style={{ backgroundColor: '#FAFAFA', border: '1px solid #EADBCE', borderRadius: '8px', padding: '0.5rem 0.65rem' }}>
                 <div style={{ fontSize: '0.67rem', color: '#70675D', fontWeight: 700, textTransform: 'uppercase' }}>Skills Included</div>
                 <div style={{ fontSize: '0.78rem', fontWeight: 800, color: '#1C1814' }}>
                   {skills.length > 0 ? `${skills.length} Skills` : 'None (Optional)'}
@@ -1590,7 +1590,7 @@ export default function InterviewConfirmPage({ onNavigate, onOpenAuth }) {
                     key={item.step}
                     style={{
                       backgroundColor: '#FFFFFF',
-                      border: '1.5px solid #EDE5D6',
+                      border: '1.5px solid #E4E4E7',
                       borderRadius: '10px',
                       padding: '0.75rem 0.85rem',
                       display: 'flex',
@@ -1716,7 +1716,7 @@ export default function InterviewConfirmPage({ onNavigate, onOpenAuth }) {
                 onClick={handleContinue}
                 style={{
                   width: '100%',
-                  backgroundColor: '#781416',
+                  backgroundColor: '#111111',
                   color: '#FFFFFF',
                   border: 'none',
                   borderRadius: '10px',
@@ -1728,15 +1728,15 @@ export default function InterviewConfirmPage({ onNavigate, onOpenAuth }) {
                   alignItems: 'center',
                   justifyContent: 'center',
                   gap: '0.55rem',
-                  boxShadow: '0 6px 20px rgba(120, 20, 22, 0.35)',
+                  boxShadow: '0 6px 20px rgba(17, 17, 17, 0.35)',
                   transition: 'all 0.2s ease'
                 }}
                 onMouseEnter={(e) => {
-                  e.currentTarget.style.backgroundColor = '#631012';
+                  e.currentTarget.style.backgroundColor = '#27272A';
                   e.currentTarget.style.transform = 'translateY(-1px)';
                 }}
                 onMouseLeave={(e) => {
-                  e.currentTarget.style.backgroundColor = '#781416';
+                  e.currentTarget.style.backgroundColor = '#111111';
                   e.currentTarget.style.transform = 'translateY(0)';
                 }}
               >
@@ -1754,8 +1754,8 @@ export default function InterviewConfirmPage({ onNavigate, onOpenAuth }) {
 
             {/* Why This Test? Card */}
             <div style={{
-              backgroundColor: '#FCFAF6',
-              border: '1.5px solid #EBE4D5',
+              backgroundColor: '#FFFFFF',
+              border: '1.5px solid #E4E4E7',
               borderRadius: '16px',
               padding: '1.15rem',
               boxShadow: '0 4px 16px rgba(35, 30, 25, 0.03)'
@@ -1765,7 +1765,7 @@ export default function InterviewConfirmPage({ onNavigate, onOpenAuth }) {
                   width: '28px',
                   height: '28px',
                   borderRadius: '6px',
-                  backgroundColor: '#781416',
+                  backgroundColor: '#111111',
                   color: '#FFFFFF',
                   display: 'flex',
                   alignItems: 'center',
@@ -1778,7 +1778,7 @@ export default function InterviewConfirmPage({ onNavigate, onOpenAuth }) {
                   fontFamily: "'Outfit', sans-serif",
                   fontSize: '1.08rem',
                   fontWeight: 900,
-                  color: '#781416',
+                  color: '#111111',
                   margin: 0
                 }}>
                   Why This Test?
@@ -1789,7 +1789,7 @@ export default function InterviewConfirmPage({ onNavigate, onOpenAuth }) {
               <div style={{ display: 'flex', flexDirection: 'column', gap: '0.6rem' }}>
                 {[
                   { icon: Briefcase, color: '#B45309', text: 'Real exam pattern like top companies' },
-                  { icon: Cog, color: '#781416', text: 'Customized questions for your profile' },
+                  { icon: Cog, color: '#111111', text: 'Customized questions for your profile' },
                   { icon: Bot, color: '#2563EB', text: 'AI-powered interview experience' },
                   { icon: FileText, color: '#059669', text: 'Detailed performance report' },
                   { icon: GraduationCap, color: '#7C2D12', text: 'Helps you get placement ready' }
@@ -1801,8 +1801,8 @@ export default function InterviewConfirmPage({ onNavigate, onOpenAuth }) {
                         width: '22px',
                         height: '22px',
                         borderRadius: '6px',
-                        backgroundColor: '#FAF5ED',
-                        border: '1px solid #E8DFCF',
+                        backgroundColor: '#FAFAFA',
+                        border: '1px solid #E4E4E7',
                         display: 'flex',
                         alignItems: 'center',
                         justifyContent: 'center',
@@ -1843,9 +1843,9 @@ export default function InterviewConfirmPage({ onNavigate, onOpenAuth }) {
 
             {/* Bottom Card: Quote Card */}
             <div style={{
-              backgroundColor: '#FAF5ED',
+              backgroundColor: '#FAFAFA',
               borderRadius: '12px',
-              border: '1.5px solid #E8DFCF',
+              border: '1.5px solid #E4E4E7',
               padding: '0.85rem 1rem',
               boxShadow: '0 2px 6px rgba(35, 30, 25, 0.03)'
             }}>
@@ -1915,7 +1915,7 @@ export default function InterviewConfirmPage({ onNavigate, onOpenAuth }) {
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'space-between',
-              backgroundColor: '#FAF5ED'
+              backgroundColor: '#FAFAFA'
             }}>
               <div style={{ fontWeight: 800, fontSize: '0.92rem', color: '#1C1814' }}>
                 Preview: {previewResumeModal.title || 'Resume'}

@@ -29,13 +29,13 @@ export default function ProjectGuideModal({ guide, isOpen, onClose }) {
         maxHeight: '90vh',
         overflowY: 'auto',
         boxShadow: '0 24px 48px rgba(0,0,0,0.2)',
-        border: '1px solid #E8E2D5',
+        border: '1px solid #E4E4E7',
         position: 'relative'
       }}>
         {/* Header */}
         <div style={{
           padding: '1.5rem 2rem 1.25rem',
-          borderBottom: '1px solid #E8E2D5',
+          borderBottom: '1px solid #E4E4E7',
           backgroundColor: 'transparent',
           borderTopLeftRadius: '20px',
           borderTopRightRadius: '20px',
@@ -62,7 +62,7 @@ export default function ProjectGuideModal({ guide, isOpen, onClose }) {
             display: 'inline-flex',
             alignItems: 'center',
             gap: '0.4rem',
-            backgroundColor: '#FDF6E8',
+            backgroundColor: '#F4F4F5',
             color: '#B45309',
             fontSize: '0.74rem',
             fontWeight: 800,
@@ -114,7 +114,7 @@ export default function ProjectGuideModal({ guide, isOpen, onClose }) {
               <h3 style={{
                 fontSize: '1.12rem',
                 fontWeight: 800,
-                color: '#781416',
+                color: '#111111',
                 marginBottom: '0.65rem',
                 paddingBottom: '0.35rem',
                 borderBottom: '1px dashed #E7E5E4'
@@ -142,7 +142,7 @@ export default function ProjectGuideModal({ guide, isOpen, onClose }) {
             <button
               onClick={onClose}
               style={{
-                backgroundColor: '#781416',
+                backgroundColor: '#111111',
                 color: '#FFFFFF',
                 border: 'none',
                 borderRadius: '8px',

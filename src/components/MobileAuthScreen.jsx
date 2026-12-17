@@ -357,7 +357,7 @@ export default function MobileAuthScreen({
               <span style={{ fontSize: '18px', fontWeight: 900, color: '#14243D', letterSpacing: '-0.01em' }}>
                 PROFESSOR
               </span>
-              <span style={{ fontSize: '18px', fontWeight: 900, color: '#861820', letterSpacing: '-0.01em' }}>
+              <span style={{ fontSize: '18px', fontWeight: 900, color: '#111111', letterSpacing: '-0.01em' }}>
                 VIRUS
               </span>
             </div>
@@ -397,7 +397,7 @@ export default function MobileAuthScreen({
               justifyContent: 'center',
               position: 'relative',
               cursor: 'pointer',
-              boxShadow: '0 2px 6px rgba(134, 24, 32, 0.04)'
+              boxShadow: '0 2px 6px rgba(17, 17, 17, 0.04)'
             }}
           >
             <Bell size={20} color="#14243D" strokeWidth={2.2} />
@@ -455,8 +455,8 @@ export default function MobileAuthScreen({
                   }}
                 >
                   Welcome<br />
-                  Back <span style={{ color: '#861820' }}>Student</span>{' '}
-                  <span style={{ display: 'inline-flex', verticalAlign: 'middle', marginLeft: '2px', color: '#861820' }}>
+                  Back <span style={{ color: '#111111' }}>Student</span>{' '}
+                  <span style={{ display: 'inline-flex', verticalAlign: 'middle', marginLeft: '2px', color: '#111111' }}>
                     <GraduationCap size={26} strokeWidth={2.4} />
                   </span>
                 </h1>
@@ -486,8 +486,8 @@ export default function MobileAuthScreen({
                   }}
                 >
                   Create Your<br />
-                  <span style={{ color: '#861820' }}>Student Account</span>{' '}
-                  <span style={{ display: 'inline-flex', verticalAlign: 'middle', marginLeft: '2px', color: '#861820' }}>
+                  <span style={{ color: '#111111' }}>Student Account</span>{' '}
+                  <span style={{ display: 'inline-flex', verticalAlign: 'middle', marginLeft: '2px', color: '#111111' }}>
                     <GraduationCap size={26} strokeWidth={2.4} />
                   </span>
                 </h1>
@@ -540,7 +540,7 @@ export default function MobileAuthScreen({
                 objectFit: 'contain',
                 position: 'relative',
                 zIndex: 2,
-                filter: 'drop-shadow(0 10px 20px rgba(134, 24, 32, 0.16))'
+                filter: 'drop-shadow(0 10px 20px rgba(17, 17, 17, 0.16))'
               }}
             />
 
@@ -599,13 +599,13 @@ export default function MobileAuthScreen({
                 width: '42px',
                 height: '42px',
                 borderRadius: '12px',
-                backgroundColor: '#FFFDF9',
+                backgroundColor: '#FFFFFF',
                 border: '1.5px solid #F0DDCF',
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',
-                color: '#861820',
-                boxShadow: '0 2px 5px rgba(134, 24, 32, 0.04)'
+                color: '#111111',
+                boxShadow: '0 2px 5px rgba(17, 17, 17, 0.04)'
               }}
             >
               <BookOpen size={20} strokeWidth={2.2} />
@@ -634,13 +634,13 @@ export default function MobileAuthScreen({
                 width: '42px',
                 height: '42px',
                 borderRadius: '12px',
-                backgroundColor: '#FFFDF9',
+                backgroundColor: '#FFFFFF',
                 border: '1.5px solid #F0DDCF',
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',
-                color: '#861820',
-                boxShadow: '0 2px 5px rgba(134, 24, 32, 0.04)'
+                color: '#111111',
+                boxShadow: '0 2px 5px rgba(17, 17, 17, 0.04)'
               }}
             >
               <FileText size={20} strokeWidth={2.2} />
@@ -669,13 +669,13 @@ export default function MobileAuthScreen({
                 width: '42px',
                 height: '42px',
                 borderRadius: '12px',
-                backgroundColor: '#FFFDF9',
+                backgroundColor: '#FFFFFF',
                 border: '1.5px solid #F0DDCF',
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',
-                color: '#861820',
-                boxShadow: '0 2px 5px rgba(134, 24, 32, 0.04)'
+                color: '#111111',
+                boxShadow: '0 2px 5px rgba(17, 17, 17, 0.04)'
               }}
             >
               <Wrench size={20} strokeWidth={2.2} />
@@ -704,13 +704,13 @@ export default function MobileAuthScreen({
                 width: '42px',
                 height: '42px',
                 borderRadius: '12px',
-                backgroundColor: '#FFFDF9',
+                backgroundColor: '#FFFFFF',
                 border: '1.5px solid #F0DDCF',
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',
-                color: '#861820',
-                boxShadow: '0 2px 5px rgba(134, 24, 32, 0.04)'
+                color: '#111111',
+                boxShadow: '0 2px 5px rgba(17, 17, 17, 0.04)'
               }}
             >
               <BarChart3 size={20} strokeWidth={2.2} />
@@ -732,7 +732,7 @@ export default function MobileAuthScreen({
             backgroundColor: '#FFFFFF',
             borderRadius: '22px',
             border: '1.5px solid #F0DDCF',
-            boxShadow: '0 10px 30px rgba(134, 24, 32, 0.06), 0 2px 6px rgba(0, 0, 0, 0.03)',
+            boxShadow: '0 10px 30px rgba(17, 17, 17, 0.06), 0 2px 6px rgba(0, 0, 0, 0.03)',
             padding: '22px 18px 24px 18px',
             position: 'relative'
           }}
@@ -749,7 +749,7 @@ export default function MobileAuthScreen({
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'center',
-              color: '#861820'
+              color: '#111111'
             }}
           >
             {mode === 'signin' ? (
@@ -772,11 +772,11 @@ export default function MobileAuthScreen({
             >
               {mode === 'signin' ? (
                 <>
-                  <span style={{ color: '#861820' }}>Student</span> Sign In
+                  <span style={{ color: '#111111' }}>Student</span> Sign In
                 </>
               ) : (
                 <>
-                  Create <span style={{ color: '#861820' }}>Student Account</span>
+                  Create <span style={{ color: '#111111' }}>Student Account</span>
                 </>
               )}
             </h2>
@@ -867,7 +867,7 @@ export default function MobileAuthScreen({
                     gap: '10px'
                   }}
                 >
-                  <Mail size={18} color="#861820" strokeWidth={2.2} />
+                  <Mail size={18} color="#111111" strokeWidth={2.2} />
                   <input
                     type="text"
                     name="mobile_student_login_id"
@@ -911,7 +911,7 @@ export default function MobileAuthScreen({
                       border: 'none',
                       fontSize: '12px',
                       fontWeight: 700,
-                      color: '#861820',
+                      color: '#111111',
                       cursor: 'pointer',
                       padding: 0
                     }}
@@ -931,7 +931,7 @@ export default function MobileAuthScreen({
                     gap: '10px'
                   }}
                 >
-                  <Lock size={18} color="#861820" strokeWidth={2.2} />
+                  <Lock size={18} color="#111111" strokeWidth={2.2} />
                   <input
                     type={showPassword ? 'text' : 'password'}
                     name="mobile_student_login_password"
@@ -995,8 +995,8 @@ export default function MobileAuthScreen({
                       width: '18px',
                       height: '18px',
                       borderRadius: '5px',
-                      backgroundColor: keepSignedIn ? '#861820' : '#FFFFFF',
-                      border: keepSignedIn ? '1.5px solid #861820' : '1.5px solid #D1D5DB',
+                      backgroundColor: keepSignedIn ? '#111111' : '#FFFFFF',
+                      border: keepSignedIn ? '1.5px solid #111111' : '1.5px solid #D1D5DB',
                       display: 'flex',
                       alignItems: 'center',
                       justifyContent: 'center',
@@ -1023,7 +1023,7 @@ export default function MobileAuthScreen({
                   width: '100%',
                   height: '48px',
                   borderRadius: '12px',
-                  background: 'linear-gradient(135deg, #861820 0%, #681016 100%)',
+                  background: 'linear-gradient(135deg, #111111 0%, #27272A 100%)',
                   border: 'none',
                   color: '#FFFFFF',
                   fontSize: '15px',
@@ -1033,7 +1033,7 @@ export default function MobileAuthScreen({
                   justifyContent: 'center',
                   gap: '8px',
                   cursor: loading ? 'not-allowed' : 'pointer',
-                  boxShadow: '0 4px 14px rgba(134, 24, 32, 0.35)',
+                  boxShadow: '0 4px 14px rgba(17, 17, 17, 0.35)',
                   marginTop: '4px',
                   transition: 'transform 0.1s ease, box-shadow 0.1s ease'
                 }}
@@ -1089,7 +1089,7 @@ export default function MobileAuthScreen({
                     border: 'none',
                     fontSize: '13px',
                     fontWeight: 700,
-                    color: '#861820',
+                    color: '#111111',
                     cursor: 'pointer',
                     padding: 0
                   }}
@@ -1128,7 +1128,7 @@ export default function MobileAuthScreen({
                     gap: '10px'
                   }}
                 >
-                  <User size={18} color="#861820" strokeWidth={2.2} />
+                  <User size={18} color="#111111" strokeWidth={2.2} />
                   <input
                     type="text"
                     name="mobile_student_name"
@@ -1176,7 +1176,7 @@ export default function MobileAuthScreen({
                     gap: '10px'
                   }}
                 >
-                  <Mail size={18} color="#861820" strokeWidth={2.2} />
+                  <Mail size={18} color="#111111" strokeWidth={2.2} />
                   <input
                     type="email"
                     name="mobile_student_register_email"
@@ -1224,7 +1224,7 @@ export default function MobileAuthScreen({
                     gap: '10px'
                   }}
                 >
-                  <Phone size={18} color="#861820" strokeWidth={2.2} />
+                  <Phone size={18} color="#111111" strokeWidth={2.2} />
                   <input
                     type="tel"
                     name="mobile_student_phone"
@@ -1271,7 +1271,7 @@ export default function MobileAuthScreen({
                     gap: '10px'
                   }}
                 >
-                  <Lock size={18} color="#861820" strokeWidth={2.2} />
+                  <Lock size={18} color="#111111" strokeWidth={2.2} />
                   <input
                     type={showPassword ? 'text' : 'password'}
                     name="mobile_student_register_password"
@@ -1335,7 +1335,7 @@ export default function MobileAuthScreen({
                     gap: '10px'
                   }}
                 >
-                  <Lock size={18} color="#861820" strokeWidth={2.2} />
+                  <Lock size={18} color="#111111" strokeWidth={2.2} />
                   <input
                     type={showConfirmPassword ? 'text' : 'password'}
                     name="mobile_student_register_confirm_password"
@@ -1382,8 +1382,8 @@ export default function MobileAuthScreen({
                     width: '18px',
                     height: '18px',
                     borderRadius: '5px',
-                    backgroundColor: agreeTerms ? '#861820' : '#FFFFFF',
-                    border: agreeTerms ? '1.5px solid #861820' : '1.5px solid #D1D5DB',
+                    backgroundColor: agreeTerms ? '#111111' : '#FFFFFF',
+                    border: agreeTerms ? '1.5px solid #111111' : '1.5px solid #D1D5DB',
                     display: 'flex',
                     alignItems: 'center',
                     justifyContent: 'center',
@@ -1405,7 +1405,7 @@ export default function MobileAuthScreen({
                       border: 'none',
                       padding: 0,
                       fontWeight: 700,
-                      color: '#861820',
+                      color: '#111111',
                       cursor: 'pointer'
                     }}
                   >
@@ -1420,7 +1420,7 @@ export default function MobileAuthScreen({
                       border: 'none',
                       padding: 0,
                       fontWeight: 700,
-                      color: '#861820',
+                      color: '#111111',
                       cursor: 'pointer'
                     }}
                   >
@@ -1437,7 +1437,7 @@ export default function MobileAuthScreen({
                   width: '100%',
                   height: '48px',
                   borderRadius: '12px',
-                  background: 'linear-gradient(135deg, #861820 0%, #681016 100%)',
+                  background: 'linear-gradient(135deg, #111111 0%, #27272A 100%)',
                   border: 'none',
                   color: '#FFFFFF',
                   fontSize: '15px',
@@ -1447,7 +1447,7 @@ export default function MobileAuthScreen({
                   justifyContent: 'center',
                   gap: '8px',
                   cursor: loading ? 'not-allowed' : 'pointer',
-                  boxShadow: '0 4px 14px rgba(134, 24, 32, 0.35)',
+                  boxShadow: '0 4px 14px rgba(17, 17, 17, 0.35)',
                   marginTop: '4px',
                   transition: 'transform 0.1s ease, box-shadow 0.1s ease'
                 }}
@@ -1503,7 +1503,7 @@ export default function MobileAuthScreen({
                     border: 'none',
                     fontSize: '13px',
                     fontWeight: 700,
-                    color: '#861820',
+                    color: '#111111',
                     cursor: 'pointer',
                     padding: 0
                   }}
@@ -1520,10 +1520,10 @@ export default function MobileAuthScreen({
       <section style={{ position: 'relative', zIndex: 10, padding: '0 16px', marginTop: '14px', marginBottom: '8px' }}>
         <div
           style={{
-            backgroundColor: '#FFFDF9',
+            backgroundColor: '#FFFFFF',
             borderRadius: '16px',
             border: '1.5px solid #F0DDCF',
-            boxShadow: '0 2px 8px rgba(134, 24, 32, 0.03)',
+            boxShadow: '0 2px 8px rgba(17, 17, 17, 0.03)',
             padding: '12px 6px',
             display: 'grid',
             gridTemplateColumns: 'repeat(4, 1fr)',
@@ -1532,7 +1532,7 @@ export default function MobileAuthScreen({
         >
           {/* Benefit 1 */}
           <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', textAlign: 'center', padding: '0 2px' }}>
-            <ShieldCheck size={20} color="#861820" strokeWidth={2.3} />
+            <ShieldCheck size={20} color="#111111" strokeWidth={2.3} />
             <div style={{ fontSize: '11px', fontWeight: 800, color: '#14243D', marginTop: '5px', lineHeight: 1 }}>
               100% Free
             </div>
@@ -1552,7 +1552,7 @@ export default function MobileAuthScreen({
               borderLeft: '1px solid #F0DDCF'
             }}
           >
-            <Users size={20} color="#861820" strokeWidth={2.3} />
+            <Users size={20} color="#111111" strokeWidth={2.3} />
             <div style={{ fontSize: '11px', fontWeight: 800, color: '#14243D', marginTop: '5px', lineHeight: 1 }}>
               No Fake Data
             </div>
@@ -1572,7 +1572,7 @@ export default function MobileAuthScreen({
               borderLeft: '1px solid #F0DDCF'
             }}
           >
-            <BarChart3 size={20} color="#861820" strokeWidth={2.3} />
+            <BarChart3 size={20} color="#111111" strokeWidth={2.3} />
             <div style={{ fontSize: '11px', fontWeight: 800, color: '#14243D', marginTop: '5px', lineHeight: 1 }}>
               Track Progress
             </div>
@@ -1592,7 +1592,7 @@ export default function MobileAuthScreen({
               borderLeft: '1px solid #F0DDCF'
             }}
           >
-            <Star size={20} color="#861820" strokeWidth={2.3} />
+            <Star size={20} color="#111111" strokeWidth={2.3} />
             <div style={{ fontSize: '11px', fontWeight: 800, color: '#14243D', marginTop: '5px', lineHeight: 1 }}>
               Student Community
             </div>
@@ -1675,7 +1675,7 @@ export default function MobileAuthScreen({
                     display: 'flex',
                     alignItems: 'center',
                     justifyContent: 'center',
-                    color: '#861820',
+                    color: '#111111',
                     marginBottom: '12px'
                   }}
                 >
@@ -1724,7 +1724,7 @@ export default function MobileAuthScreen({
                         gap: '10px'
                       }}
                     >
-                      <Mail size={18} color="#861820" />
+                      <Mail size={18} color="#111111" />
                       <input
                         type="email"
                         required
@@ -1746,7 +1746,7 @@ export default function MobileAuthScreen({
                       style={{
                         height: '44px',
                         borderRadius: '12px',
-                        backgroundColor: '#861820',
+                        backgroundColor: '#111111',
                         border: 'none',
                         color: '#FFFFFF',
                         fontSize: '14px',

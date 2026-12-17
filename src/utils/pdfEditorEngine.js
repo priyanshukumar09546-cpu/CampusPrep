@@ -568,7 +568,7 @@ export async function exportEditedPdf({
           y: ayBottom,
           width: aw,
           height: ah,
-          borderColor: hexToPdfRgb(ann.strokeColor || '#861820'),
+          borderColor: hexToPdfRgb(ann.strokeColor || '#111111'),
           borderWidth: ann.strokeWidth ?? 2,
           color: ann.fillColor && ann.fillColor !== 'transparent' ? hexToPdfRgb(ann.fillColor) : undefined,
           opacity: ann.fillColor && ann.fillColor !== 'transparent' ? (ann.fillOpacity ?? 0.2) : 1,
@@ -580,7 +580,7 @@ export async function exportEditedPdf({
           y: ayBottom + ah / 2,
           xScale: aw / 2,
           yScale: ah / 2,
-          borderColor: hexToPdfRgb(ann.strokeColor || '#861820'),
+          borderColor: hexToPdfRgb(ann.strokeColor || '#111111'),
           borderWidth: ann.strokeWidth ?? 2,
           color: ann.fillColor && ann.fillColor !== 'transparent' ? hexToPdfRgb(ann.fillColor) : undefined,
           opacity: ann.fillColor && ann.fillColor !== 'transparent' ? (ann.fillOpacity ?? 0.2) : 1,
@@ -591,7 +591,7 @@ export async function exportEditedPdf({
         const sy = vHeight - ((ann.y1Pct ?? ann.yPct) / 100) * vHeight;
         const ex = ((ann.x2Pct ?? (ann.xPct + (ann.wPct || 15))) / 100) * vWidth;
         const ey = vHeight - ((ann.y2Pct ?? (ann.yPct + (ann.hPct || 0))) / 100) * vHeight;
-        const strokeColor = hexToPdfRgb(ann.strokeColor || '#861820');
+        const strokeColor = hexToPdfRgb(ann.strokeColor || '#111111');
         const sw = ann.strokeWidth ?? 2.5;
         outPage.drawLine({
           start: { x: sx, y: sy },
@@ -621,7 +621,7 @@ export async function exportEditedPdf({
           });
         }
       } else if (ann.type === 'draw' && Array.isArray(ann.points) && ann.points.length >= 2) {
-        const strokeColor = hexToPdfRgb(ann.strokeColor || '#861820');
+        const strokeColor = hexToPdfRgb(ann.strokeColor || '#111111');
         const sw = ann.strokeWidth ?? 2.5;
         for (let k = 1; k < ann.points.length; k++) {
           const p0 = ann.points[k - 1];
@@ -818,7 +818,7 @@ export async function exportEditedPdf({
         y: Math.max(40, (vHeight - textWidth * Math.sin((angle * Math.PI) / 180)) / 2),
         size: fSize,
         font,
-        color: hexToPdfRgb(watermarkConfig.color || '#861820'),
+        color: hexToPdfRgb(watermarkConfig.color || '#111111'),
         opacity: Number(watermarkConfig.opacity) || 0.2,
         rotate: degrees(angle),
       });

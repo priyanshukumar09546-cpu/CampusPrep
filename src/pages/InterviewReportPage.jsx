@@ -195,7 +195,7 @@ export default function InterviewReportPage({ onNavigate, onOpenAuth }) {
 
   return (
     <div style={{
-      backgroundColor: '#FAF7F2',
+      backgroundColor: '#FFFFFF',
       minHeight: '100vh',
       color: '#1F1A14',
       fontFamily: "'Plus Jakarta Sans', sans-serif"
@@ -206,7 +206,7 @@ export default function InterviewReportPage({ onNavigate, onOpenAuth }) {
           ========================================================================= */}
       <section style={{
         backgroundColor: '#FFFFFF',
-        borderBottom: '1.5px solid #EDE5D6',
+        borderBottom: '1.5px solid #E4E4E7',
         padding: '1.5rem 0',
         boxShadow: '0 2px 8px rgba(35, 30, 25, 0.04)'
       }}>
@@ -221,7 +221,7 @@ export default function InterviewReportPage({ onNavigate, onOpenAuth }) {
             <div>
               <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginBottom: '0.35rem' }}>
                 <span style={{
-                  backgroundColor: '#781416',
+                  backgroundColor: '#111111',
                   color: '#FFFFFF',
                   fontSize: '0.7rem',
                   fontWeight: 800,
@@ -280,7 +280,7 @@ export default function InterviewReportPage({ onNavigate, onOpenAuth }) {
                 type="button"
                 onClick={handleStartNewAttempt}
                 style={{
-                  backgroundColor: '#781416',
+                  backgroundColor: '#111111',
                   color: '#FFFFFF',
                   border: 'none',
                   borderRadius: '8px',
@@ -291,7 +291,7 @@ export default function InterviewReportPage({ onNavigate, onOpenAuth }) {
                   display: 'flex',
                   alignItems: 'center',
                   gap: '0.45rem',
-                  boxShadow: '0 4px 14px rgba(120, 20, 22, 0.3)'
+                  boxShadow: '0 4px 14px rgba(17, 17, 17, 0.3)'
                 }}
               >
                 <RotateCcw size={15} />
@@ -315,7 +315,7 @@ export default function InterviewReportPage({ onNavigate, onOpenAuth }) {
           {/* Main Overall Badge Card */}
           <div style={{
             backgroundColor: '#FFFFFF',
-            border: '2px solid #EDE5D6',
+            border: '2px solid #E4E4E7',
             borderRadius: '14px',
             padding: '1.5rem',
             display: 'flex',
@@ -330,7 +330,7 @@ export default function InterviewReportPage({ onNavigate, onOpenAuth }) {
                   height: '32px',
                   borderRadius: '8px',
                   backgroundColor: '#FAF0EE',
-                  color: '#781416',
+                  color: '#111111',
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'center'
@@ -352,7 +352,7 @@ export default function InterviewReportPage({ onNavigate, onOpenAuth }) {
                   fontFamily: "'Outfit', sans-serif",
                   fontSize: '3.6rem',
                   fontWeight: 900,
-                  color: '#781416',
+                  color: '#111111',
                   lineHeight: 1
                 }}>
                   {finalOverallScore}
@@ -403,7 +403,7 @@ export default function InterviewReportPage({ onNavigate, onOpenAuth }) {
             {/* Round 1: Aptitude */}
             <div style={{
               backgroundColor: '#FFFFFF',
-              border: '1.5px solid #EDE5D6',
+              border: '1.5px solid #E4E4E7',
               borderRadius: '12px',
               padding: '1.15rem',
               display: 'flex',
@@ -412,7 +412,7 @@ export default function InterviewReportPage({ onNavigate, onOpenAuth }) {
             }}>
               <div>
                 <div style={{ display: 'flex', alignItems: 'center', gap: '0.4rem', marginBottom: '0.5rem' }}>
-                  <FileText size={16} color="#781416" />
+                  <FileText size={16} color="#111111" />
                   <span style={{ fontSize: '0.78rem', fontWeight: 800, color: '#1C1814' }}>Round 1: Aptitude</span>
                 </div>
                 <div style={{ fontSize: '1.8rem', fontWeight: 900, color: '#1C1814', lineHeight: 1.1 }}>
@@ -434,7 +434,7 @@ export default function InterviewReportPage({ onNavigate, onOpenAuth }) {
             {/* Round 2: Coding */}
             <div style={{
               backgroundColor: '#FFFFFF',
-              border: '1.5px solid #EDE5D6',
+              border: '1.5px solid #E4E4E7',
               borderRadius: '12px',
               padding: '1.15rem',
               display: 'flex',
@@ -465,7 +465,7 @@ export default function InterviewReportPage({ onNavigate, onOpenAuth }) {
             {/* Round 3: AI Technical Interview */}
             <div style={{
               backgroundColor: '#FFFFFF',
-              border: '1.5px solid #EDE5D6',
+              border: '1.5px solid #E4E4E7',
               borderRadius: '12px',
               padding: '1.15rem',
               display: 'flex',
@@ -494,7 +494,7 @@ export default function InterviewReportPage({ onNavigate, onOpenAuth }) {
             {/* Round 4: AI HR / Behavioral Interview */}
             <div style={{
               backgroundColor: '#FFFFFF',
-              border: '1.5px solid #EDE5D6',
+              border: '1.5px solid #E4E4E7',
               borderRadius: '12px',
               padding: '1.15rem',
               display: 'flex',
@@ -530,7 +530,7 @@ export default function InterviewReportPage({ onNavigate, onOpenAuth }) {
         <div style={{
           display: 'flex',
           gap: '0.5rem',
-          borderBottom: '2px solid #EDE5D6',
+          borderBottom: '2px solid #E4E4E7',
           paddingBottom: '0.25rem',
           overflowX: 'auto'
         }}>
@@ -547,7 +547,7 @@ export default function InterviewReportPage({ onNavigate, onOpenAuth }) {
               type="button"
               onClick={() => setActiveTab(tab.id)}
               style={{
-                backgroundColor: activeTab === tab.id ? '#781416' : 'transparent',
+                backgroundColor: activeTab === tab.id ? '#111111' : 'transparent',
                 color: activeTab === tab.id ? '#FFFFFF' : '#4A4036',
                 border: 'none',
                 borderRadius: '8px',
@@ -577,7 +577,7 @@ export default function InterviewReportPage({ onNavigate, onOpenAuth }) {
             <div style={{
               backgroundColor: '#FFFFFF',
               borderRadius: '12px',
-              border: '1.5px solid #EDE5D6',
+              border: '1.5px solid #E4E4E7',
               padding: '1.15rem 1.25rem',
               display: 'flex',
               alignItems: 'center',
@@ -600,14 +600,14 @@ export default function InterviewReportPage({ onNavigate, onOpenAuth }) {
 
               <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem' }}>
                 <div style={{
-                  backgroundColor: '#FAF7F2',
-                  border: '1px solid #EDE5D6',
+                  backgroundColor: '#FFFFFF',
+                  border: '1px solid #E4E4E7',
                   borderRadius: '8px',
                   padding: '0.4rem 0.75rem',
                   fontSize: '0.72rem',
                   color: '#5A4E42'
                 }}>
-                  Evaluation Source: <strong style={{ color: '#781416' }}>{personalizedReport?.source === 'gemini' ? 'AI Evaluation + Test Engine' : 'Deterministic Evidence Engine'}</strong>
+                  Evaluation Source: <strong style={{ color: '#111111' }}>{personalizedReport?.source === 'gemini' ? 'AI Evaluation + Test Engine' : 'Deterministic Evidence Engine'}</strong>
                 </div>
               </div>
             </div>
@@ -715,7 +715,7 @@ export default function InterviewReportPage({ onNavigate, onOpenAuth }) {
             <div style={{
               backgroundColor: '#FFFFFF',
               borderRadius: '12px',
-              border: '1.5px solid #EDE5D6',
+              border: '1.5px solid #E4E4E7',
               padding: '1.5rem'
             }}>
               <h3 style={{ fontSize: '1.1rem', fontWeight: 900, color: '#1C1814', marginTop: 0, marginBottom: '0.75rem' }}>
@@ -729,8 +729,8 @@ export default function InterviewReportPage({ onNavigate, onOpenAuth }) {
               ) : (personalizedReport?.actionableRoadmap && personalizedReport.actionableRoadmap.length > 0) ? (
                 <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '1rem' }}>
                   {personalizedReport.actionableRoadmap.map((stepItem, idx) => (
-                    <div key={idx} style={{ backgroundColor: '#FAF7F2', padding: '1rem', borderRadius: '8px', border: '1px solid #EDE5D6' }}>
-                      <div style={{ fontSize: '0.8rem', fontWeight: 800, color: '#781416', marginBottom: '0.35rem' }}>
+                    <div key={idx} style={{ backgroundColor: '#FFFFFF', padding: '1rem', borderRadius: '8px', border: '1px solid #E4E4E7' }}>
+                      <div style={{ fontSize: '0.8rem', fontWeight: 800, color: '#111111', marginBottom: '0.35rem' }}>
                         {stepItem.step || `${idx + 1}.`} {stepItem.title}
                       </div>
                       <p style={{ margin: 0, fontSize: '0.78rem', color: '#5A4E42', lineHeight: 1.45 }}>
@@ -777,7 +777,7 @@ export default function InterviewReportPage({ onNavigate, onOpenAuth }) {
           <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
             <div style={{
               backgroundColor: '#FFFFFF',
-              border: '1.5px solid #EDE5D6',
+              border: '1.5px solid #E4E4E7',
               borderRadius: '12px',
               padding: '1.25rem'
             }}>
@@ -862,7 +862,7 @@ export default function InterviewReportPage({ onNavigate, onOpenAuth }) {
                                   padding: '0.35rem 0.65rem',
                                   borderRadius: '4px',
                                   backgroundColor: Number(q.correctAnswer) === oIdx ? '#DCFCE7' : Number(q.userAnswer) === oIdx ? '#FEE2E2' : '#F8FAFC',
-                                  border: '1px solid #EDE5D6',
+                                  border: '1px solid #E4E4E7',
                                   fontSize: '0.78rem'
                                 }}
                               >
@@ -873,7 +873,7 @@ export default function InterviewReportPage({ onNavigate, onOpenAuth }) {
                             ))}
                           </div>
                           {q.explanation && (
-                            <div style={{ backgroundColor: '#FAF7F2', padding: '0.55rem', borderRadius: '6px', color: '#5A4E42', fontSize: '0.76rem' }}>
+                            <div style={{ backgroundColor: '#FFFFFF', padding: '0.55rem', borderRadius: '6px', color: '#5A4E42', fontSize: '0.76rem' }}>
                               <strong>Explanation:</strong> {q.explanation}
                             </div>
                           )}
@@ -895,7 +895,7 @@ export default function InterviewReportPage({ onNavigate, onOpenAuth }) {
         {activeTab === 'coding' && (
           <div style={{
             backgroundColor: '#FFFFFF',
-            border: '1.5px solid #EDE5D6',
+            border: '1.5px solid #E4E4E7',
             borderRadius: '12px',
             padding: '1.25rem'
           }}>
@@ -940,8 +940,8 @@ export default function InterviewReportPage({ onNavigate, onOpenAuth }) {
             {personalizedReport?.codingAnalysis && (
               <div style={{
                 marginTop: '1rem',
-                backgroundColor: '#FAF7F2',
-                border: '1.5px solid #EDE5D6',
+                backgroundColor: '#FFFFFF',
+                border: '1.5px solid #E4E4E7',
                 borderRadius: '8px',
                 padding: '1rem',
                 display: 'flex',
@@ -959,15 +959,15 @@ export default function InterviewReportPage({ onNavigate, onOpenAuth }) {
                   fontSize: '0.78rem'
                 }}>
                   <div style={{ backgroundColor: '#FFFFFF', padding: '0.6rem 0.75rem', borderRadius: '6px', border: '1px solid #E8E0D2' }}>
-                    <div style={{ fontSize: '0.68rem', fontWeight: 800, color: '#781416', textTransform: 'uppercase' }}>Time Complexity</div>
+                    <div style={{ fontSize: '0.68rem', fontWeight: 800, color: '#111111', textTransform: 'uppercase' }}>Time Complexity</div>
                     <div style={{ fontWeight: 700, color: '#1C1814', marginTop: '0.15rem' }}>{personalizedReport.codingAnalysis.timeComplexity || '—'}</div>
                   </div>
                   <div style={{ backgroundColor: '#FFFFFF', padding: '0.6rem 0.75rem', borderRadius: '6px', border: '1px solid #E8E0D2' }}>
-                    <div style={{ fontSize: '0.68rem', fontWeight: 800, color: '#781416', textTransform: 'uppercase' }}>Space Complexity</div>
+                    <div style={{ fontSize: '0.68rem', fontWeight: 800, color: '#111111', textTransform: 'uppercase' }}>Space Complexity</div>
                     <div style={{ fontWeight: 700, color: '#1C1814', marginTop: '0.15rem' }}>{personalizedReport.codingAnalysis.spaceComplexity || '—'}</div>
                   </div>
                   <div style={{ backgroundColor: '#FFFFFF', padding: '0.6rem 0.75rem', borderRadius: '6px', border: '1px solid #E8E0D2' }}>
-                    <div style={{ fontSize: '0.68rem', fontWeight: 800, color: '#781416', textTransform: 'uppercase' }}>Algorithmic Approach</div>
+                    <div style={{ fontSize: '0.68rem', fontWeight: 800, color: '#111111', textTransform: 'uppercase' }}>Algorithmic Approach</div>
                     <div style={{ fontWeight: 700, color: '#1C1814', marginTop: '0.15rem' }}>{personalizedReport.codingAnalysis.approach || '—'}</div>
                   </div>
                 </div>
@@ -1013,7 +1013,7 @@ export default function InterviewReportPage({ onNavigate, onOpenAuth }) {
           <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
             <div style={{
               backgroundColor: '#FFFFFF',
-              border: '1.5px solid #EDE5D6',
+              border: '1.5px solid #E4E4E7',
               borderRadius: '12px',
               padding: '1.25rem'
             }}>
@@ -1022,8 +1022,8 @@ export default function InterviewReportPage({ onNavigate, onOpenAuth }) {
                 display: 'flex',
                 alignItems: 'center',
                 gap: '0.85rem',
-                backgroundColor: '#FAF7F2',
-                border: '1px solid #EDE5D6',
+                backgroundColor: '#FFFFFF',
+                border: '1px solid #E4E4E7',
                 borderRadius: '10px',
                 padding: '0.75rem 1rem',
                 marginBottom: '1.25rem'
@@ -1063,7 +1063,7 @@ export default function InterviewReportPage({ onNavigate, onOpenAuth }) {
                     <div
                       key={idx}
                       style={{
-                        border: '1px solid #EDE5D6',
+                        border: '1px solid #E4E4E7',
                         borderRadius: '8px',
                         padding: '1rem',
                         backgroundColor: '#FFFFFF'
@@ -1090,7 +1090,7 @@ export default function InterviewReportPage({ onNavigate, onOpenAuth }) {
                       </div>
 
                       <div style={{
-                        backgroundColor: '#FAF7F2',
+                        backgroundColor: '#FFFFFF',
                         borderLeft: '3px solid #0D9488',
                         padding: '0.55rem 0.75rem',
                         fontSize: '0.8rem',
@@ -1130,7 +1130,7 @@ export default function InterviewReportPage({ onNavigate, onOpenAuth }) {
           <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
             <div style={{
               backgroundColor: '#FFFFFF',
-              border: '1.5px solid #EDE5D6',
+              border: '1.5px solid #E4E4E7',
               borderRadius: '12px',
               padding: '1.25rem'
             }}>
@@ -1139,8 +1139,8 @@ export default function InterviewReportPage({ onNavigate, onOpenAuth }) {
                 display: 'flex',
                 alignItems: 'center',
                 gap: '0.85rem',
-                backgroundColor: '#FAF7F2',
-                border: '1px solid #EDE5D6',
+                backgroundColor: '#FFFFFF',
+                border: '1px solid #E4E4E7',
                 borderRadius: '10px',
                 padding: '0.75rem 1rem',
                 marginBottom: '1.25rem'
@@ -1180,7 +1180,7 @@ export default function InterviewReportPage({ onNavigate, onOpenAuth }) {
                     <div
                       key={idx}
                       style={{
-                        border: '1px solid #EDE5D6',
+                        border: '1px solid #E4E4E7',
                         borderRadius: '8px',
                         padding: '1rem',
                         backgroundColor: '#FFFFFF'
@@ -1207,7 +1207,7 @@ export default function InterviewReportPage({ onNavigate, onOpenAuth }) {
                       </div>
 
                       <div style={{
-                        backgroundColor: '#FAF7F2',
+                        backgroundColor: '#FFFFFF',
                         borderLeft: '3px solid #DB2777',
                         padding: '0.55rem 0.75rem',
                         fontSize: '0.8rem',
@@ -1241,7 +1241,7 @@ export default function InterviewReportPage({ onNavigate, onOpenAuth }) {
         {activeTab === 'transcript' && (
           <div style={{
             backgroundColor: '#FFFFFF',
-            border: '1.5px solid #EDE5D6',
+            border: '1.5px solid #E4E4E7',
             borderRadius: '12px',
             padding: '1.25rem'
           }}>
@@ -1267,12 +1267,12 @@ export default function InterviewReportPage({ onNavigate, onOpenAuth }) {
                     style={{
                       padding: '0.65rem 0.85rem',
                       borderRadius: '8px',
-                      backgroundColor: msg.sender === 'AI' ? '#FAF7F2' : '#FFFFFF',
-                      border: '1px solid #EDE5D6'
+                      backgroundColor: msg.sender === 'AI' ? '#FFFFFF' : '#FFFFFF',
+                      border: '1px solid #E4E4E7'
                     }}
                   >
                     <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '0.2rem' }}>
-                      <span style={{ fontSize: '0.72rem', fontWeight: 800, color: msg.sender === 'AI' ? '#781416' : '#2563EB' }}>
+                      <span style={{ fontSize: '0.72rem', fontWeight: 800, color: msg.sender === 'AI' ? '#111111' : '#2563EB' }}>
                         {msg.sender === 'AI' ? 'AI INTERVIEWER' : 'CANDIDATE'}
                       </span>
                       <span style={{ fontSize: '0.68rem', color: '#9CA3AF' }}>

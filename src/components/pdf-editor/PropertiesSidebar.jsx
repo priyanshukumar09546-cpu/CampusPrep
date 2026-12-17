@@ -17,7 +17,7 @@ import {
 
 const PRESET_COLORS = [
   '#111827',
-  '#861820',
+  '#111111',
   '#DC2626',
   '#2563EB',
   '#16A34A',
@@ -59,8 +59,8 @@ export default function PropertiesSidebar({
         width: '264px',
         minWidth: '264px',
         height: '100%',
-        backgroundColor: '#FCFAF6',
-        borderLeft: '1.5px solid #E8E2D5',
+        backgroundColor: '#FFFFFF',
+        borderLeft: '1.5px solid #E4E4E7',
         display: 'flex',
         flexDirection: 'column',
         overflow: 'hidden',
@@ -70,7 +70,7 @@ export default function PropertiesSidebar({
       <div
         style={{
           display: 'flex',
-          borderBottom: '1px solid #E8E2D5',
+          borderBottom: '1px solid #E4E4E7',
           backgroundColor: '#FFFFFF',
           padding: '6px 8px',
           gap: '6px',
@@ -88,7 +88,7 @@ export default function PropertiesSidebar({
             padding: '6px 8px',
             borderRadius: '8px',
             border: 'none',
-            backgroundColor: tab === 'properties' ? '#861820' : '#FAF7F2',
+            backgroundColor: tab === 'properties' ? '#111111' : '#FFFFFF',
             color: tab === 'properties' ? '#FFFFFF' : '#44403C',
             fontSize: '0.74rem',
             fontWeight: 800,
@@ -110,7 +110,7 @@ export default function PropertiesSidebar({
             padding: '6px 8px',
             borderRadius: '8px',
             border: 'none',
-            backgroundColor: tab === 'comments' ? '#861820' : '#FAF7F2',
+            backgroundColor: tab === 'comments' ? '#111111' : '#FFFFFF',
             color: tab === 'comments' ? '#FFFFFF' : '#44403C',
             fontSize: '0.74rem',
             fontWeight: 800,
@@ -133,7 +133,7 @@ export default function PropertiesSidebar({
                 color: '#64748B',
                 backgroundColor: '#FFFFFF',
                 borderRadius: '14px',
-                border: '1px dashed #D5CEBF',
+                border: '1px dashed #D4D4D8',
               }}
             >
               <MessageSquare size={26} color="#D6A13D" style={{ margin: '0 auto 8px' }} />
@@ -175,13 +175,13 @@ export default function PropertiesSidebar({
             <div
               style={{
                 backgroundColor: '#FFFFFF',
-                border: '1px solid #E8E2D5',
+                border: '1px solid #E4E4E7',
                 borderRadius: '12px',
                 padding: '10px 12px',
               }}
             >
               <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '8px' }}>
-                <span style={{ fontSize: '0.74rem', fontWeight: 800, color: '#861820', textTransform: 'uppercase' }}>
+                <span style={{ fontSize: '0.74rem', fontWeight: 800, color: '#111111', textTransform: 'uppercase' }}>
                   Selected: {selectedAnnotation.type}
                 </span>
                 <div style={{ display: 'flex', gap: '4px' }}>
@@ -347,8 +347,8 @@ export default function PropertiesSidebar({
                       borderRadius: '7px',
                       border:
                         !selectedAnnotation.bgColor || selectedAnnotation.bgColor === 'transparent'
-                          ? '1.5px solid #861820'
-                          : '1px solid #D5CEBF',
+                          ? '1.5px solid #111111'
+                          : '1px solid #D4D4D8',
                       fontSize: '0.72rem',
                       fontWeight: 700,
                       backgroundColor: '#FFFFFF',
@@ -363,7 +363,7 @@ export default function PropertiesSidebar({
                     style={{
                       padding: '4px 8px',
                       borderRadius: '7px',
-                      border: selectedAnnotation.bgColor === '#FFFFFF' ? '1.5px solid #861820' : '1px solid #D5CEBF',
+                      border: selectedAnnotation.bgColor === '#FFFFFF' ? '1.5px solid #111111' : '1px solid #D4D4D8',
                       fontSize: '0.72rem',
                       fontWeight: 700,
                       backgroundColor: '#FFFFFF',
@@ -378,7 +378,7 @@ export default function PropertiesSidebar({
                     style={{
                       padding: '4px 8px',
                       borderRadius: '7px',
-                      border: selectedAnnotation.bgColor === '#FEF9C3' ? '1.5px solid #861820' : '1px solid #D5CEBF',
+                      border: selectedAnnotation.bgColor === '#FEF9C3' ? '1.5px solid #111111' : '1px solid #D4D4D8',
                       fontSize: '0.72rem',
                       fontWeight: 700,
                       backgroundColor: '#FEF9C3',
@@ -414,7 +414,7 @@ export default function PropertiesSidebar({
                   ))}
                   <input
                     type="color"
-                    value={selectedAnnotation.strokeColor || '#861820'}
+                    value={selectedAnnotation.strokeColor || '#111111'}
                     onChange={(e) => onUpdateAnnotation(selectedAnnotation.id, { strokeColor: e.target.value })}
                   />
                 </div>
@@ -441,8 +441,8 @@ export default function PropertiesSidebar({
                           borderRadius: '6px',
                           border:
                             !selectedAnnotation.fillColor || selectedAnnotation.fillColor === 'transparent'
-                              ? '1.5px solid #861820'
-                              : '1px solid #D5CEBF',
+                              ? '1.5px solid #111111'
+                              : '1px solid #D4D4D8',
                           fontSize: '0.72rem',
                           fontWeight: 700,
                           cursor: 'pointer',
@@ -490,7 +490,7 @@ export default function PropertiesSidebar({
                         height: '24px',
                         borderRadius: '50%',
                         backgroundColor: hex,
-                        border: selectedAnnotation.color === hex ? '2.5px solid #861820' : '2px solid #FFF',
+                        border: selectedAnnotation.color === hex ? '2.5px solid #111111' : '2px solid #FFF',
                         boxShadow: '0 0 0 1px #CBD5E1',
                         cursor: 'pointer',
                       }}
@@ -538,8 +538,8 @@ export default function PropertiesSidebar({
                             flex: 1,
                             padding: '6px',
                             borderRadius: '8px',
-                            border: selectedAnnotation.stampKind === k.id ? '1.5px solid #861820' : '1px solid #D5CEBF',
-                            backgroundColor: selectedAnnotation.stampKind === k.id ? '#FDF2F2' : '#FFFFFF',
+                            border: selectedAnnotation.stampKind === k.id ? '1.5px solid #111111' : '1px solid #D4D4D8',
+                            backgroundColor: selectedAnnotation.stampKind === k.id ? '#F4F4F5' : '#FFFFFF',
                             fontSize: '0.72rem',
                             fontWeight: 700,
                             cursor: 'pointer',
@@ -579,7 +579,7 @@ export default function PropertiesSidebar({
           <>
             <div style={cardStyle}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '6px', marginBottom: '4px' }}>
-                <Sparkles size={14} color="#861820" />
+                <Sparkles size={14} color="#111111" />
                 <span style={{ fontSize: '0.76rem', fontWeight: 800, color: '#1F2421' }}>
                   Active Tool: {activeTool}
                 </span>
@@ -642,7 +642,7 @@ export default function PropertiesSidebar({
             {selectedPage && (
               <div style={cardStyle}>
                 <div style={{ display: 'flex', alignItems: 'center', gap: '6px', marginBottom: '4px' }}>
-                  <FileText size={14} color="#861820" />
+                  <FileText size={14} color="#111111" />
                   <span style={{ fontSize: '0.76rem', fontWeight: 800, color: '#1F2421' }}>
                     Current Page #{selectedPageIndex + 1}
                   </span>
@@ -667,8 +667,8 @@ export default function PropertiesSidebar({
               style={{
                 padding: '9px 12px',
                 borderRadius: '10px',
-                border: '1px solid #E8D3B0',
-                backgroundColor: '#FEF9EE',
+                border: '1px solid #E4E4E7',
+                backgroundColor: '#FAFAFA',
                 color: '#8A5D00',
                 fontSize: '0.76rem',
                 fontWeight: 800,
@@ -687,7 +687,7 @@ export default function PropertiesSidebar({
 
 const cardStyle = {
   backgroundColor: '#FFFFFF',
-  border: '1px solid #E8E2D5',
+  border: '1px solid #E4E4E7',
   borderRadius: '12px',
   padding: '12px',
   display: 'flex',
@@ -708,7 +708,7 @@ const inputStyle = {
   width: '100%',
   padding: '7px 9px',
   borderRadius: '8px',
-  border: '1.5px solid #E8E2D5',
+  border: '1.5px solid #E4E4E7',
   backgroundColor: '#FFFCF7',
   fontSize: '0.8rem',
   fontWeight: 600,
@@ -721,8 +721,8 @@ const iconMiniBtn = {
   width: '26px',
   height: '26px',
   borderRadius: '7px',
-  border: '1px solid #E8E2D5',
-  backgroundColor: '#FAF7F2',
+  border: '1px solid #E4E4E7',
+  backgroundColor: '#FFFFFF',
   color: '#44403C',
   display: 'inline-flex',
   alignItems: 'center',
@@ -734,8 +734,8 @@ const toggleBtnStyle = (active) => ({
   flex: 1,
   height: '30px',
   borderRadius: '8px',
-  border: active ? '1.5px solid #861820' : '1px solid #E8E2D5',
-  backgroundColor: active ? '#861820' : '#FAF7F2',
+  border: active ? '1.5px solid #111111' : '1px solid #E4E4E7',
+  backgroundColor: active ? '#111111' : '#FFFFFF',
   color: active ? '#FFFFFF' : '#44403C',
   display: 'inline-flex',
   alignItems: 'center',

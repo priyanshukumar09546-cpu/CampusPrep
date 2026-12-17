@@ -79,7 +79,7 @@ export default function AtsScoreModal({
 
   const score = analysis?.overallScore ?? 0;
   const scoreColor = score >= 80 ? '#059669' : score >= 60 ? '#C88D2D' : '#DC2626';
-  const scoreBg = score >= 80 ? '#ECFDF5' : score >= 60 ? '#FEF9EE' : '#FEF2F2';
+  const scoreBg = score >= 80 ? '#ECFDF5' : score >= 60 ? '#FAFAFA' : '#FEF2F2';
   const scoreBadgeText = score >= 80 ? 'Excellent ATS Pass Rate' : score >= 60 ? 'Moderate - Key Improvements Recommended' : 'High Rejection Risk - Needs Re-alignment';
 
   return (
@@ -102,7 +102,7 @@ export default function AtsScoreModal({
         width: '100%',
         maxHeight: '92vh',
         boxShadow: '0 25px 60px rgba(0,0,0,0.3)',
-        border: '1.5px solid #EDE5D6',
+        border: '1.5px solid #E4E4E7',
         display: 'flex',
         flexDirection: 'column',
         overflow: 'hidden'
@@ -143,8 +143,8 @@ export default function AtsScoreModal({
                   onNavigate('ats-checker');
                 }}
                 style={{
-                  backgroundColor: '#781416',
-                  backgroundImage: 'linear-gradient(135deg, #8C1C24 0%, #781416 100%)',
+                  backgroundColor: '#111111',
+                  backgroundImage: 'linear-gradient(135deg, #111111 0%, #111111 100%)',
                   border: '1px solid rgba(255, 209, 102, 0.45)',
                   borderRadius: '8px',
                   padding: '0.4rem 0.85rem',
@@ -207,8 +207,8 @@ export default function AtsScoreModal({
 
         {/* Target Role Input Strip */}
         <div style={{
-          backgroundColor: '#FAF7F2',
-          borderBottom: '1px solid #EDE5D6',
+          backgroundColor: '#FFFFFF',
+          borderBottom: '1px solid #E4E4E7',
           padding: '0.75rem 1.5rem',
           display: 'flex',
           alignItems: 'center',
@@ -229,7 +229,7 @@ export default function AtsScoreModal({
               style={{
                 padding: '0.4rem 0.75rem',
                 borderRadius: '8px',
-                border: '1.5px solid #E8E2D5',
+                border: '1.5px solid #E4E4E7',
                 fontSize: '0.82rem',
                 fontWeight: 700,
                 color: '#1F2421',
@@ -253,9 +253,9 @@ export default function AtsScoreModal({
                 style={{
                   padding: '0.35rem 0.75rem',
                   borderRadius: '8px',
-                  border: activeTab === tab.id ? '1.5px solid #781416' : '1px solid transparent',
+                  border: activeTab === tab.id ? '1.5px solid #111111' : '1px solid transparent',
                   backgroundColor: activeTab === tab.id ? '#FAF0F0' : 'transparent',
-                  color: activeTab === tab.id ? '#781416' : '#66615B',
+                  color: activeTab === tab.id ? '#111111' : '#66615B',
                   fontSize: '0.78rem',
                   fontWeight: activeTab === tab.id ? 800 : 600,
                   cursor: 'pointer'
@@ -348,7 +348,7 @@ export default function AtsScoreModal({
                       type="button"
                       onClick={() => setActiveTab('suggestions')}
                       style={{
-                        backgroundColor: '#781416',
+                        backgroundColor: '#111111',
                         color: '#FFFFFF',
                         border: 'none',
                         borderRadius: '12px',
@@ -423,7 +423,7 @@ export default function AtsScoreModal({
                   {analysis.missingKeywords && analysis.missingKeywords.length > 0 && (
                     <div style={{
                       backgroundColor: '#FFFFFF',
-                      border: '1.5px solid #E8E2D5',
+                      border: '1.5px solid #E4E4E7',
                       borderRadius: '16px',
                       padding: '1.25rem',
                       marginBottom: '1rem'
@@ -484,7 +484,7 @@ export default function AtsScoreModal({
                     return (
                       <div key={cat.key} style={{
                         backgroundColor: '#FFFFFF',
-                        border: '1.5px solid #E8E2D5',
+                        border: '1.5px solid #E4E4E7',
                         borderRadius: '16px',
                         padding: '1rem'
                       }}>
@@ -517,14 +517,14 @@ export default function AtsScoreModal({
                       return (
                         <div key={sug.id} style={{
                           backgroundColor: isApplied ? '#F0FDF4' : '#FFFFFF',
-                          border: isApplied ? '1.5px solid #86EFAC' : '1.5px solid #E8E2D5',
+                          border: isApplied ? '1.5px solid #86EFAC' : '1.5px solid #E4E4E7',
                           borderRadius: '16px',
                           padding: '1.25rem',
                           boxShadow: '0 2px 8px rgba(0,0,0,0.02)'
                         }}>
                           <div style={{ display: 'flex', alignItems: 'flex-start', justifyContent: 'space-between', gap: '1rem', marginBottom: '0.5rem' }}>
                             <div>
-                              <div style={{ fontSize: '0.72rem', fontWeight: 800, color: '#781416', textTransform: 'uppercase', letterSpacing: '0.04em' }}>
+                              <div style={{ fontSize: '0.72rem', fontWeight: 800, color: '#111111', textTransform: 'uppercase', letterSpacing: '0.04em' }}>
                                 {sug.section} Optimization
                               </div>
                               <h4 style={{ fontSize: '0.98rem', fontWeight: 800, color: '#1F2421', margin: '0.2rem 0' }}>
@@ -538,7 +538,7 @@ export default function AtsScoreModal({
                                 onClick={() => handleApply(sug)}
                                 disabled={isApplied}
                                 style={{
-                                  backgroundColor: isApplied ? '#059669' : '#781416',
+                                  backgroundColor: isApplied ? '#059669' : '#111111',
                                   color: '#FFFFFF',
                                   border: 'none',
                                   borderRadius: '8px',
@@ -563,8 +563,8 @@ export default function AtsScoreModal({
 
                           {sug.suggestedText && (
                             <div style={{
-                              backgroundColor: '#FAF7F2',
-                              border: '1px solid #E8DFCF',
+                              backgroundColor: '#FFFFFF',
+                              border: '1px solid #E4E4E7',
                               borderRadius: '10px',
                               padding: '0.75rem',
                               fontSize: '0.82rem',

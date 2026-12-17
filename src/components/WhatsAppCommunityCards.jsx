@@ -21,7 +21,7 @@ export default function WhatsAppCommunityCards({ isMobile = false }) {
       buttonText: 'JOIN PROFESSORVIRUS',
       url: 'https://whatsapp.com/channel/0029VbDAFGO77qVYFLIhGn1G',
       badgeText: 'Official Channel',
-      primaryColor: '#861820',
+      primaryColor: '#111111',
       accentColor: '#25D366',
       btnGradient: 'linear-gradient(135deg, #15803D 0%, #166534 100%)',
       btnHoverShadow: '0 8px 20px rgba(22, 101, 52, 0.4)'
@@ -162,7 +162,7 @@ export default function WhatsAppCommunityCards({ isMobile = false }) {
               style={{
                 fontSize: isMobile ? '0.74rem' : '0.68rem',
                 fontWeight: 700,
-                color: '#861820',
+                color: '#111111',
                 lineHeight: 1.25,
                 marginBottom: '0.35rem'
               }}

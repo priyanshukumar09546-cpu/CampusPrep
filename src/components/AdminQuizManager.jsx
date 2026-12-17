@@ -438,7 +438,7 @@ export default function AdminQuizManager({ adminToken, onNavigate }) {
         padding: '1.25rem 1.5rem',
         backgroundColor: '#FFFFFF',
         borderRadius: '16px',
-        border: '1.5px solid #E8E2D5',
+        border: '1.5px solid #E4E4E7',
         boxShadow: '0 2px 10px rgba(0,0,0,0.02)'
       }}>
         <div>
@@ -497,12 +497,12 @@ export default function AdminQuizManager({ adminToken, onNavigate }) {
               padding: '0.55rem 1.15rem',
               borderRadius: '10px',
               border: 'none',
-              backgroundColor: '#7A2327',
+              backgroundColor: '#111111',
               color: '#FFFFFF',
               fontSize: '0.84rem',
               fontWeight: 800,
               cursor: 'pointer',
-              boxShadow: '0 2px 8px rgba(122,35,39,0.25)'
+              boxShadow: '0 2px 8px rgba(17, 17, 17,0.25)'
             }}
           >
             <Plus size={16} />
@@ -721,7 +721,7 @@ export default function AdminQuizManager({ adminToken, onNavigate }) {
       <div style={{
         backgroundColor: '#FFFFFF',
         borderRadius: '16px',
-        border: '1.5px solid #E8E2D5',
+        border: '1.5px solid #E4E4E7',
         overflow: 'hidden',
         boxShadow: '0 2px 10px rgba(0,0,0,0.02)'
       }}>
@@ -759,7 +759,7 @@ export default function AdminQuizManager({ adminToken, onNavigate }) {
                         borderBottom: '1px solid #F1F5F9',
                         transition: 'background-color 0.15s'
                       }}
-                      onMouseEnter={(e) => e.currentTarget.style.backgroundColor = '#FAF7F2'}
+                      onMouseEnter={(e) => e.currentTarget.style.backgroundColor = '#FFFFFF'}
                       onMouseLeave={(e) => e.currentTarget.style.backgroundColor = '#FFFFFF'}
                     >
                       {/* Title & Subject */}
@@ -768,7 +768,7 @@ export default function AdminQuizManager({ adminToken, onNavigate }) {
                           {quiz.title}
                         </div>
                         <div style={{ display: 'flex', alignItems: 'center', gap: '0.4rem', marginTop: '0.2rem' }}>
-                          <span style={{ color: '#7A2327', fontWeight: 700, fontSize: '0.78rem' }}>
+                          <span style={{ color: '#111111', fontWeight: 700, fontSize: '0.78rem' }}>
                             {quiz.subject}
                           </span>
                           {quiz.subjectCode && (
@@ -873,9 +873,9 @@ export default function AdminQuizManager({ adminToken, onNavigate }) {
                               gap: '0.25rem',
                               padding: '0.35rem 0.65rem',
                               borderRadius: '6px',
-                              border: '1px solid #7A2327',
+                              border: '1px solid #111111',
                               backgroundColor: '#FFF7ED',
-                              color: '#7A2327',
+                              color: '#111111',
                               fontWeight: 700,
                               fontSize: '0.75rem',
                               cursor: 'pointer'
@@ -934,14 +934,14 @@ export default function AdminQuizManager({ adminToken, onNavigate }) {
             {/* Drawer Header */}
             <div style={{
               padding: '1.25rem 1.5rem',
-              borderBottom: '1.5px solid #E8E2D5',
+              borderBottom: '1.5px solid #E4E4E7',
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'space-between',
-              backgroundColor: '#FAF7F2'
+              backgroundColor: '#FFFFFF'
             }}>
               <div>
-                <div style={{ fontSize: '0.72rem', fontWeight: 800, color: '#7A2327', textTransform: 'uppercase' }}>
+                <div style={{ fontSize: '0.72rem', fontWeight: 800, color: '#111111', textTransform: 'uppercase' }}>
                   {manageQuestionsQuiz.course} • {manageQuestionsQuiz.subject}
                 </div>
                 <h3 style={{ fontSize: '1.15rem', fontWeight: 900, color: '#1F2421', margin: '0.2rem 0 0 0' }}>
@@ -1009,7 +1009,7 @@ export default function AdminQuizManager({ adminToken, onNavigate }) {
                     padding: '0.4rem 0.85rem',
                     borderRadius: '8px',
                     border: 'none',
-                    backgroundColor: '#7A2327',
+                    backgroundColor: '#111111',
                     color: '#FFFFFF',
                     fontSize: '0.76rem',
                     fontWeight: 800,
@@ -1047,7 +1047,7 @@ export default function AdminQuizManager({ adminToken, onNavigate }) {
                     <div style={{ display: 'flex', alignItems: 'flex-start', justifyContent: 'space-between', gap: '0.5rem' }}>
                       <div style={{ display: 'flex', alignItems: 'center', gap: '0.4rem', flexWrap: 'wrap' }}>
                         <span style={{
-                          backgroundColor: '#7A2327',
+                          backgroundColor: '#111111',
                           color: '#FFFFFF',
                           fontWeight: 800,
                           fontSize: '0.68rem',
@@ -1123,9 +1123,9 @@ export default function AdminQuizManager({ adminToken, onNavigate }) {
                       <div style={{
                         marginTop: '0.6rem',
                         padding: '0.4rem 0.6rem',
-                        backgroundColor: '#FAF7F2',
+                        backgroundColor: '#FFFFFF',
                         borderRadius: '6px',
-                        borderLeft: '3px solid #7A2327',
+                        borderLeft: '3px solid #111111',
                         fontSize: '0.72rem',
                         color: '#475569'
                       }}>
@@ -1388,7 +1388,7 @@ export default function AdminQuizManager({ adminToken, onNavigate }) {
                 <button
                   type="submit"
                   disabled={isSubmitting}
-                  style={{ padding: '0.55rem 1.25rem', borderRadius: '8px', border: 'none', backgroundColor: '#7A2327', color: '#FFFFFF', fontSize: '0.82rem', fontWeight: 800, cursor: 'pointer' }}
+                  style={{ padding: '0.55rem 1.25rem', borderRadius: '8px', border: 'none', backgroundColor: '#111111', color: '#FFFFFF', fontSize: '0.82rem', fontWeight: 800, cursor: 'pointer' }}
                 >
                   {isSubmitting ? 'Creating...' : 'Create Quiz'}
                 </button>
@@ -1426,10 +1426,10 @@ export default function AdminQuizManager({ adminToken, onNavigate }) {
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'space-between',
-              backgroundColor: '#FAF7F2'
+              backgroundColor: '#FFFFFF'
             }}>
               <div>
-                <span style={{ fontSize: '0.72rem', fontWeight: 800, color: '#7A2327', textTransform: 'uppercase' }}>
+                <span style={{ fontSize: '0.72rem', fontWeight: 800, color: '#111111', textTransform: 'uppercase' }}>
                   {selectedQuiz.title}
                 </span>
                 <h3 style={{ fontSize: '1.15rem', fontWeight: 900, color: '#1E293B', margin: '0.15rem 0 0 0' }}>
@@ -1564,7 +1564,7 @@ export default function AdminQuizManager({ adminToken, onNavigate }) {
                 <button
                   type="submit"
                   disabled={isSubmitting}
-                  style={{ padding: '0.55rem 1.25rem', borderRadius: '8px', border: 'none', backgroundColor: '#7A2327', color: '#FFFFFF', fontSize: '0.82rem', fontWeight: 800, cursor: 'pointer' }}
+                  style={{ padding: '0.55rem 1.25rem', borderRadius: '8px', border: 'none', backgroundColor: '#111111', color: '#FFFFFF', fontSize: '0.82rem', fontWeight: 800, cursor: 'pointer' }}
                 >
                   {isSubmitting ? 'Saving...' : 'Add Question'}
                 </button>
@@ -1604,7 +1604,7 @@ export default function AdminQuizManager({ adminToken, onNavigate }) {
               justifyContent: 'space-between'
             }}>
               <div>
-                <span style={{ fontSize: '0.72rem', fontWeight: 800, color: '#7A2327', textTransform: 'uppercase' }}>
+                <span style={{ fontSize: '0.72rem', fontWeight: 800, color: '#111111', textTransform: 'uppercase' }}>
                   Target: {selectedQuiz.title}
                 </span>
                 <h3 style={{ fontSize: '1.15rem', fontWeight: 900, color: '#1E293B', margin: '0.15rem 0 0 0' }}>
@@ -1646,9 +1646,9 @@ export default function AdminQuizManager({ adminToken, onNavigate }) {
                 style={{
                   padding: '0.5rem 1rem',
                   borderRadius: '8px',
-                  border: '1px solid #7A2327',
+                  border: '1px solid #111111',
                   backgroundColor: '#FFF7ED',
-                  color: '#7A2327',
+                  color: '#111111',
                   fontWeight: 800,
                   fontSize: '0.8rem',
                   cursor: 'pointer'

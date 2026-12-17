@@ -28,7 +28,7 @@ export default function ComingSoonBadge({
           alignItems: 'center',
           justifyContent: 'center',
           gap: '0.75rem',
-          boxShadow: '0 2px 10px rgba(122, 35, 39, 0.03)',
+          boxShadow: '0 2px 10px rgba(17, 17, 17, 0.03)',
           margin: '0.75rem 0',
           ...style
         }}
@@ -43,7 +43,7 @@ export default function ComingSoonBadge({
             display: 'flex',
             alignItems: 'center',
             justifyContent: 'center',
-            color: '#7A2327'
+            color: '#111111'
           }}
         >
           <Clock size={22} strokeWidth={2.4} />
@@ -59,12 +59,12 @@ export default function ComingSoonBadge({
             borderRadius: '9999px',
             backgroundColor: '#FFFBEB',
             border: '1.5px solid #FCD34D',
-            color: '#7A2327',
+            color: '#111111',
             fontFamily: "'Outfit', sans-serif",
             fontWeight: 800,
             fontSize: '0.85rem',
             letterSpacing: '-0.01em',
-            boxShadow: '0 2px 6px rgba(122, 35, 39, 0.05)'
+            boxShadow: '0 2px 6px rgba(17, 17, 17, 0.05)'
           }}
         >
           <Sparkles size={14} color="#C88D2D" />
@@ -104,7 +104,7 @@ export default function ComingSoonBadge({
           borderRadius: '9999px',
           backgroundColor: '#FFFBEB',
           border: '1px solid #FCD34D',
-          color: '#7A2327',
+          color: '#111111',
           fontFamily: "'Outfit', sans-serif",
           fontWeight: 800,
           fontSize: '0.68rem',
@@ -137,13 +137,13 @@ export default function ComingSoonBadge({
         borderRadius: '9999px',
         backgroundColor: '#FFFBEB',
         border: '1px solid #FCD34D',
-        color: '#7A2327',
+        color: '#111111',
         fontFamily: "'Outfit', sans-serif",
         fontWeight: 800,
         fontSize: isPill ? '0.72rem' : '0.78rem',
         letterSpacing: '-0.01em',
         lineHeight: 1.3,
-        boxShadow: '0 1px 3px rgba(122, 35, 39, 0.04)',
+        boxShadow: '0 1px 3px rgba(17, 17, 17, 0.04)',
         whiteSpace: 'normal',
         wordBreak: 'break-word',
         ...style

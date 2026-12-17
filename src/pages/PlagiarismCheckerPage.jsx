@@ -263,14 +263,14 @@ export default function PlagiarismCheckerPage({ onNavigate, onOpenAuth }) {
             More
           </button>
           <span>/</span>
-          <span style={{ fontWeight: 700, color: '#7A2327' }}>AI Plagiarism Checker</span>
+          <span style={{ fontWeight: 700, color: '#111111' }}>AI Plagiarism Checker</span>
         </div>
 
         {/* Header Hero Card with Badges */}
         <div style={{
           backgroundColor: '#FFFFFF',
           borderRadius: '24px',
-          border: '1.5px solid #E8E2D5',
+          border: '1.5px solid #E4E4E7',
           padding: '1.75rem',
           boxShadow: '0 4px 20px rgba(35,30,25,0.03)',
           display: 'flex',
@@ -317,7 +317,7 @@ export default function PlagiarismCheckerPage({ onNavigate, onOpenAuth }) {
           <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem', flexWrap: 'wrap' }}>
             <div style={{
               display: 'flex', alignItems: 'center', gap: '0.6rem', backgroundColor: 'transparent',
-              border: '1px solid #E8E2D5', padding: '0.65rem 0.95rem', borderRadius: '16px'
+              border: '1px solid #E4E4E7', padding: '0.65rem 0.95rem', borderRadius: '16px'
             }}>
               <Sparkles size={20} style={{ color: '#DC2626' }} />
               <div>
@@ -328,7 +328,7 @@ export default function PlagiarismCheckerPage({ onNavigate, onOpenAuth }) {
 
             <div style={{
               display: 'flex', alignItems: 'center', gap: '0.6rem', backgroundColor: 'transparent',
-              border: '1px solid #E8E2D5', padding: '0.65rem 0.95rem', borderRadius: '16px'
+              border: '1px solid #E4E4E7', padding: '0.65rem 0.95rem', borderRadius: '16px'
             }}>
               <FileText size={20} style={{ color: '#2563EB' }} />
               <div>
@@ -339,7 +339,7 @@ export default function PlagiarismCheckerPage({ onNavigate, onOpenAuth }) {
 
             <div style={{
               display: 'flex', alignItems: 'center', gap: '0.6rem', backgroundColor: 'transparent',
-              border: '1px solid #E8E2D5', padding: '0.65rem 0.95rem', borderRadius: '16px'
+              border: '1px solid #E4E4E7', padding: '0.65rem 0.95rem', borderRadius: '16px'
             }}>
               <CheckCircle2 size={20} style={{ color: '#10B981' }} />
               <div>
@@ -365,7 +365,7 @@ export default function PlagiarismCheckerPage({ onNavigate, onOpenAuth }) {
           <div style={{
             backgroundColor: '#FFFFFF',
             borderRadius: '24px',
-            border: '1.5px solid #E8E2D5',
+            border: '1.5px solid #E4E4E7',
             padding: '1.5rem',
             boxShadow: '0 4px 20px rgba(35,30,25,0.03)',
             display: 'flex',
@@ -379,7 +379,7 @@ export default function PlagiarismCheckerPage({ onNavigate, onOpenAuth }) {
                 backgroundColor: 'transparent',
                 borderRadius: '14px',
                 padding: '0.3rem',
-                border: '1px solid #E8E2D5',
+                border: '1px solid #E4E4E7',
                 marginBottom: '1.25rem',
                 gap: '0.25rem'
               }}>
@@ -395,7 +395,7 @@ export default function PlagiarismCheckerPage({ onNavigate, onOpenAuth }) {
                     borderRadius: '10px',
                     border: 'none',
                     backgroundColor: activeTab === 'text' ? '#FFFFFF' : 'transparent',
-                    color: activeTab === 'text' ? '#7A2327' : '#64748B',
+                    color: activeTab === 'text' ? '#111111' : '#64748B',
                     fontWeight: activeTab === 'text' ? 800 : 600,
                     fontSize: '0.82rem',
                     cursor: 'pointer',
@@ -418,7 +418,7 @@ export default function PlagiarismCheckerPage({ onNavigate, onOpenAuth }) {
                     borderRadius: '10px',
                     border: 'none',
                     backgroundColor: activeTab === 'file' ? '#FFFFFF' : 'transparent',
-                    color: activeTab === 'file' ? '#7A2327' : '#64748B',
+                    color: activeTab === 'file' ? '#111111' : '#64748B',
                     fontWeight: activeTab === 'file' ? 800 : 600,
                     fontSize: '0.82rem',
                     cursor: 'pointer',
@@ -441,7 +441,7 @@ export default function PlagiarismCheckerPage({ onNavigate, onOpenAuth }) {
                     borderRadius: '10px',
                     border: 'none',
                     backgroundColor: activeTab === 'url' ? '#FFFFFF' : 'transparent',
-                    color: activeTab === 'url' ? '#7A2327' : '#64748B',
+                    color: activeTab === 'url' ? '#111111' : '#64748B',
                     fontWeight: activeTab === 'url' ? 800 : 600,
                     fontSize: '0.82rem',
                     cursor: 'pointer',
@@ -475,7 +475,7 @@ export default function PlagiarismCheckerPage({ onNavigate, onOpenAuth }) {
                       boxSizing: 'border-box',
                       padding: '0.9rem',
                       borderRadius: '16px',
-                      border: '1.5px solid #E8E2D5',
+                      border: '1.5px solid #E4E4E7',
                       backgroundColor: 'transparent',
                       fontSize: '0.88rem',
                       lineHeight: 1.6,
@@ -500,7 +500,7 @@ export default function PlagiarismCheckerPage({ onNavigate, onOpenAuth }) {
                         style={{
                           padding: '0.25rem 0.65rem',
                           borderRadius: '999px',
-                          border: '1px solid #E8E2D5',
+                          border: '1px solid #E4E4E7',
                           backgroundColor: '#FFFFFF',
                           fontSize: '0.72rem',
                           fontWeight: 700,
@@ -544,11 +544,11 @@ export default function PlagiarismCheckerPage({ onNavigate, onOpenAuth }) {
                     onDrop={handleDrop}
                     onClick={() => fileInputRef.current && fileInputRef.current.click()}
                     style={{
-                      border: isDragging ? '2px dashed #7A2327' : '2px dashed #D6D3D1',
+                      border: isDragging ? '2px dashed #111111' : '2px dashed #D6D3D1',
                       borderRadius: '18px',
                       padding: '2rem 1.5rem',
                       textAlign: 'center',
-                      backgroundColor: isDragging ? '#FEF2F2' : '#FAF7F2',
+                      backgroundColor: isDragging ? '#FEF2F2' : '#FFFFFF',
                       cursor: 'pointer',
                       transition: 'all 0.2s ease',
                       marginBottom: '1rem'
@@ -574,7 +574,7 @@ export default function PlagiarismCheckerPage({ onNavigate, onOpenAuth }) {
                       alignItems: 'center',
                       justifyContent: 'center',
                       margin: '0 auto 0.75rem auto',
-                      color: '#7A2327',
+                      color: '#111111',
                       boxShadow: '0 4px 12px rgba(0,0,0,0.05)'
                     }}>
                       <UploadCloud size={26} />
@@ -597,7 +597,7 @@ export default function PlagiarismCheckerPage({ onNavigate, onOpenAuth }) {
                       alignItems: 'center',
                       justifyContent: 'space-between',
                       backgroundColor: 'transparent',
-                      border: '1.5px solid #E8E2D5',
+                      border: '1.5px solid #E4E4E7',
                       borderRadius: '14px',
                       padding: '0.75rem 1rem'
                     }}>
@@ -640,7 +640,7 @@ export default function PlagiarismCheckerPage({ onNavigate, onOpenAuth }) {
                         boxSizing: 'border-box',
                         padding: '0.75rem 1rem 0.75rem 2.4rem',
                         borderRadius: '14px',
-                        border: '1.5px solid #E8E2D5',
+                        border: '1.5px solid #E4E4E7',
                         backgroundColor: 'transparent',
                         fontSize: '0.85rem',
                         color: '#1F2421',
@@ -668,7 +668,7 @@ export default function PlagiarismCheckerPage({ onNavigate, onOpenAuth }) {
                     border: 'none',
                     fontSize: '0.78rem',
                     fontWeight: 700,
-                    color: '#7A2327',
+                    color: '#111111',
                     cursor: 'pointer',
                     padding: 0
                   }}
@@ -689,7 +689,7 @@ export default function PlagiarismCheckerPage({ onNavigate, onOpenAuth }) {
                         boxSizing: 'border-box',
                         padding: '0.65rem',
                         borderRadius: '12px',
-                        border: '1.5px solid #E8E2D5',
+                        border: '1.5px solid #E4E4E7',
                         backgroundColor: 'transparent',
                         fontSize: '0.82rem',
                         color: '#1F2421',
@@ -733,7 +733,7 @@ export default function PlagiarismCheckerPage({ onNavigate, onOpenAuth }) {
                   padding: '0.85rem 1.25rem',
                   borderRadius: '16px',
                   border: 'none',
-                  backgroundColor: '#7A2327',
+                  backgroundColor: '#111111',
                   color: '#FFFFFF',
                   fontWeight: 800,
                   fontSize: '0.95rem',
@@ -742,7 +742,7 @@ export default function PlagiarismCheckerPage({ onNavigate, onOpenAuth }) {
                   alignItems: 'center',
                   justifyContent: 'center',
                   gap: '0.5rem',
-                  boxShadow: '0 6px 18px rgba(122,35,39,0.25)',
+                  boxShadow: '0 6px 18px rgba(17, 17, 17,0.25)',
                   opacity: isAnalyzing ? 0.8 : 1,
                   transition: 'all 0.2s ease'
                 }}
@@ -772,7 +772,7 @@ export default function PlagiarismCheckerPage({ onNavigate, onOpenAuth }) {
           <div ref={resultsRef} style={{
             backgroundColor: '#FFFFFF',
             borderRadius: '24px',
-            border: '1.5px solid #E8E2D5',
+            border: '1.5px solid #E4E4E7',
             padding: '1.5rem',
             boxShadow: '0 4px 20px rgba(35,30,25,0.03)',
             display: 'flex',
@@ -817,7 +817,7 @@ export default function PlagiarismCheckerPage({ onNavigate, onOpenAuth }) {
                   height: '64px',
                   borderRadius: '50%',
                   border: '4px solid #FEE2E2',
-                  borderTopColor: '#7A2327',
+                  borderTopColor: '#111111',
                   animation: 'spin 1s linear infinite',
                   marginBottom: '1.25rem'
                 }} />
@@ -835,7 +835,7 @@ export default function PlagiarismCheckerPage({ onNavigate, onOpenAuth }) {
                   height: '64px',
                   borderRadius: '20px',
                   backgroundColor: 'transparent',
-                  border: '1.5px solid #E8E2D5',
+                  border: '1.5px solid #E4E4E7',
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'center',
@@ -861,7 +861,7 @@ export default function PlagiarismCheckerPage({ onNavigate, onOpenAuth }) {
                   padding: '1rem',
                   backgroundColor: 'transparent',
                   borderRadius: '20px',
-                  border: '1.5px solid #E8E2D5',
+                  border: '1.5px solid #E4E4E7',
                   marginBottom: '1.25rem'
                 }} className="plagiarism-gauge-row">
                   {/* Circular SVG Gauge */}
@@ -872,7 +872,7 @@ export default function PlagiarismCheckerPage({ onNavigate, onOpenAuth }) {
                         cy="50"
                         r="40"
                         fill="none"
-                        stroke="#E8E2D5"
+                        stroke="#E4E4E7"
                         strokeWidth="8"
                       />
                       <circle
@@ -967,16 +967,16 @@ export default function PlagiarismCheckerPage({ onNavigate, onOpenAuth }) {
 
                   {/* Stat 2: Similar Content */}
                   <div style={{
-                    backgroundColor: '#FFF1F2',
-                    border: '1px solid #FECDD3',
+                    backgroundColor: '#F4F4F5',
+                    border: '1px solid #E4E4E7',
                     borderRadius: '14px',
                     padding: '0.75rem 0.65rem',
                     textAlign: 'center'
                   }}>
-                    <div style={{ fontSize: '1.25rem', fontWeight: 900, color: '#BE123C' }}>
+                    <div style={{ fontSize: '1.25rem', fontWeight: 900, color: '#27272A' }}>
                       {analysisResult.similarityScore}%
                     </div>
-                    <div style={{ fontSize: '0.68rem', fontWeight: 800, color: '#9F1239', textTransform: 'uppercase' }}>
+                    <div style={{ fontSize: '0.68rem', fontWeight: 800, color: '#27272A', textTransform: 'uppercase' }}>
                       Similar Content
                     </div>
                   </div>
@@ -1026,7 +1026,7 @@ export default function PlagiarismCheckerPage({ onNavigate, onOpenAuth }) {
           <div style={{
             backgroundColor: '#FFFFFF',
             borderRadius: '24px',
-            border: '1.5px solid #E8E2D5',
+            border: '1.5px solid #E4E4E7',
             padding: '1.5rem',
             boxShadow: '0 4px 20px rgba(35,30,25,0.03)',
             display: 'flex',
@@ -1060,7 +1060,7 @@ export default function PlagiarismCheckerPage({ onNavigate, onOpenAuth }) {
                     padding: '0.75rem 1rem',
                     borderRadius: '14px',
                     border: 'none',
-                    backgroundColor: analysisResult ? '#7A2327' : '#FAF7F2',
+                    backgroundColor: analysisResult ? '#111111' : '#FFFFFF',
                     color: analysisResult ? '#FFFFFF' : '#A8A29E',
                     fontSize: '0.85rem',
                     fontWeight: 800,
@@ -1084,7 +1084,7 @@ export default function PlagiarismCheckerPage({ onNavigate, onOpenAuth }) {
                     width: '100%',
                     padding: '0.75rem 1rem',
                     borderRadius: '14px',
-                    border: '1.5px solid #E8E2D5',
+                    border: '1.5px solid #E4E4E7',
                     backgroundColor: '#FFFFFF',
                     color: analysisResult ? '#1F2421' : '#A8A29E',
                     fontSize: '0.85rem',
@@ -1108,7 +1108,7 @@ export default function PlagiarismCheckerPage({ onNavigate, onOpenAuth }) {
                     width: '100%',
                     padding: '0.75rem 1rem',
                     borderRadius: '14px',
-                    border: '1.5px solid #E8E2D5',
+                    border: '1.5px solid #E4E4E7',
                     backgroundColor: 'transparent',
                     color: '#44403C',
                     fontSize: '0.85rem',
@@ -1135,7 +1135,7 @@ export default function PlagiarismCheckerPage({ onNavigate, onOpenAuth }) {
               backgroundColor: 'transparent',
               padding: '0.75rem',
               borderRadius: '14px',
-              border: '1px solid #E8E2D5',
+              border: '1px solid #E4E4E7',
               marginTop: '1.5rem'
             }}>
               <CheckCircle2 size={16} style={{ color: '#10B981', flexShrink: 0 }} />
@@ -1164,7 +1164,7 @@ export default function PlagiarismCheckerPage({ onNavigate, onOpenAuth }) {
               <div style={{
                 backgroundColor: '#FFFFFF',
                 borderRadius: '24px',
-                border: '1.5px solid #E8E2D5',
+                border: '1.5px solid #E4E4E7',
                 padding: '1.5rem',
                 boxShadow: '0 4px 20px rgba(35,30,25,0.03)'
               }}>
@@ -1199,7 +1199,7 @@ export default function PlagiarismCheckerPage({ onNavigate, onOpenAuth }) {
                         style={{
                           backgroundColor: 'transparent',
                           borderRadius: '16px',
-                          border: '1px solid #E8E2D5',
+                          border: '1px solid #E4E4E7',
                           padding: '0.85rem 1rem'
                         }}
                       >
@@ -1265,7 +1265,7 @@ export default function PlagiarismCheckerPage({ onNavigate, onOpenAuth }) {
               <div style={{
                 backgroundColor: '#FFFFFF',
                 borderRadius: '24px',
-                border: '1.5px solid #E8E2D5',
+                border: '1.5px solid #E4E4E7',
                 padding: '1.5rem',
                 boxShadow: '0 4px 20px rgba(35,30,25,0.03)'
               }}>
@@ -1298,7 +1298,7 @@ export default function PlagiarismCheckerPage({ onNavigate, onOpenAuth }) {
                   maxHeight: '420px',
                   overflowY: 'auto',
                   backgroundColor: 'transparent',
-                  border: '1.5px solid #E8E2D5',
+                  border: '1.5px solid #E4E4E7',
                   borderRadius: '16px',
                   padding: '1.15rem',
                   fontSize: '0.88rem',
@@ -1325,7 +1325,7 @@ export default function PlagiarismCheckerPage({ onNavigate, onOpenAuth }) {
                   <div style={{
                     marginTop: '0.85rem',
                     backgroundColor: '#FEF2F2',
-                    border: '1.5px solid #FECDD3',
+                    border: '1.5px solid #E4E4E7',
                     borderRadius: '14px',
                     padding: '0.85rem 1rem',
                     fontSize: '0.8rem'
@@ -1354,7 +1354,7 @@ export default function PlagiarismCheckerPage({ onNavigate, onOpenAuth }) {
               <div style={{
                 backgroundColor: '#FFFFFF',
                 borderRadius: '24px',
-                border: '1.5px solid #E8E2D5',
+                border: '1.5px solid #E4E4E7',
                 padding: '1.5rem',
                 boxShadow: '0 4px 20px rgba(35,30,25,0.03)'
               }}>
@@ -1444,13 +1444,13 @@ export default function PlagiarismCheckerPage({ onNavigate, onOpenAuth }) {
             <div style={{
               backgroundColor: '#FFFFFF',
               borderRadius: '20px',
-              border: '1.5px solid #E8E2D5',
+              border: '1.5px solid #E4E4E7',
               padding: '1.25rem 1.5rem',
               display: 'flex',
               alignItems: 'flex-start',
               gap: '0.85rem'
             }}>
-              <Info size={20} style={{ color: '#7A2327', flexShrink: 0, marginTop: '2px' }} />
+              <Info size={20} style={{ color: '#111111', flexShrink: 0, marginTop: '2px' }} />
               <div>
                 <div style={{ fontSize: '0.85rem', fontWeight: 800, color: '#1F2421', marginBottom: '0.2rem' }}>
                   Academic Integrity &amp; Methodology Disclosure
@@ -1525,8 +1525,8 @@ function renderHighlightedContent(fullText, highlights, onSelectHighlight) {
         onClick={() => onSelectHighlight && onSelectHighlight(hl)}
         title={`Matched in: ${hl.sourceTitle} (${hl.similarity}%)`}
         style={{
-          backgroundColor: '#FFE4E6',
-          color: '#9F1239',
+          backgroundColor: '#F4F4F5',
+          color: '#27272A',
           borderBottom: '2px solid #F43F5E',
           borderRadius: '4px',
           padding: '0 2px',

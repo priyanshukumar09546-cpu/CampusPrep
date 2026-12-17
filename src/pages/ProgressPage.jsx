@@ -343,7 +343,7 @@ export default function ProgressPage({ onNavigate, onOpenAuth }) {
 
       <div className="pv-desktop-progress-view">
         {!isLoggedIn ? (
-          <div style={{ minHeight: '100vh', background: '#FAF7F2', fontFamily: "'Plus Jakarta Sans', sans-serif" }}>
+          <div style={{ minHeight: '100vh', background: '#FFFFFF', fontFamily: "'Plus Jakarta Sans', sans-serif" }}>
             <div style={{ maxWidth: 640, margin: '0 auto', padding: '100px 24px', textAlign: 'center' }}>
               <div style={{
                 width: 80, height: 80, borderRadius: '50%', background: 'linear-gradient(135deg, #FDE68A 0%, #F59E0B 100%)',
@@ -352,7 +352,7 @@ export default function ProgressPage({ onNavigate, onOpenAuth }) {
               }}>
                 📊
               </div>
-              <h2 style={{ fontSize: '2rem', fontWeight: 900, color: '#7A2327', marginBottom: 14 }}>
+              <h2 style={{ fontSize: '2rem', fontWeight: 900, color: '#111111', marginBottom: 14 }}>
                 Student Progress & Analytics
               </h2>
               <p style={{ color: '#64748B', fontSize: '1.05rem', lineHeight: 1.65, marginBottom: 36 }}>
@@ -362,9 +362,9 @@ export default function ProgressPage({ onNavigate, onOpenAuth }) {
                 <button
                   onClick={() => onOpenAuth?.({ mode: 'login' })}
                   style={{
-                    padding: '14px 36px', background: '#7A2327', color: '#fff', border: 'none',
+                    padding: '14px 36px', background: '#111111', color: '#fff', border: 'none',
                     borderRadius: 12, fontSize: '1rem', fontWeight: 700, cursor: 'pointer',
-                    boxShadow: '0 4px 16px rgba(122, 35, 39, 0.25)', transition: 'all 0.2s'
+                    boxShadow: '0 4px 16px rgba(17, 17, 17, 0.25)', transition: 'all 0.2s'
                   }}
                 >
                   Sign In to View Progress
@@ -372,7 +372,7 @@ export default function ProgressPage({ onNavigate, onOpenAuth }) {
                 <button
                   onClick={() => onOpenAuth?.({ mode: 'signup' })}
                   style={{
-                    padding: '14px 28px', background: '#fff', color: '#7A2327', border: '1.5px solid #7A2327',
+                    padding: '14px 28px', background: '#fff', color: '#111111', border: '1.5px solid #111111',
                     borderRadius: 12, fontSize: '1rem', fontWeight: 700, cursor: 'pointer'
                   }}
                 >
@@ -382,26 +382,26 @@ export default function ProgressPage({ onNavigate, onOpenAuth }) {
             </div>
           </div>
         ) : loading ? (
-          <div style={{ minHeight: '100vh', background: '#FAF7F2', display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: "'Plus Jakarta Sans', sans-serif" }}>
+          <div style={{ minHeight: '100vh', background: '#FFFFFF', display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: "'Plus Jakarta Sans', sans-serif" }}>
             <div style={{ textAlign: 'center' }}>
               <div style={{
-                width: 52, height: 52, border: '4px solid #E5D5C0', borderTopColor: '#7A2327',
+                width: 52, height: 52, border: '4px solid #E4E4E7', borderTopColor: '#111111',
                 borderRadius: '50%', animation: 'pvSpin 0.8s linear infinite', margin: '0 auto 18px'
               }} />
-              <h3 style={{ color: '#7A2327', fontWeight: 800, margin: '0 0 6px' }}>Loading Your Progress</h3>
+              <h3 style={{ color: '#111111', fontWeight: 800, margin: '0 0 6px' }}>Loading Your Progress</h3>
               <p style={{ color: '#94A3B8', fontSize: '0.85rem', margin: 0 }}>Aggregating study records & activity logs...</p>
               <style>{`@keyframes pvSpin { to { transform: rotate(360deg); } }`}</style>
             </div>
           </div>
         ) : (
-          <div style={{ minHeight: '100vh', background: '#FAF7F2', fontFamily: "'Plus Jakarta Sans', 'Outfit', sans-serif", color: '#1E293B' }}>
+          <div style={{ minHeight: '100vh', background: '#FFFFFF', fontFamily: "'Plus Jakarta Sans', 'Outfit', sans-serif", color: '#1E293B' }}>
 
       {/* Top Breadcrumb */}
       <div style={{ maxWidth: 1440, margin: '0 auto', padding: '16px 24px 0' }}>
         <div style={{ display: 'flex', alignItems: 'center', gap: 8, fontSize: '0.85rem', color: '#94A3B8' }}>
           <span style={{ cursor: 'pointer', color: '#64748B' }} onClick={() => onNavigate('home')}>🏠 Home</span>
           <ChevronRight size={14} />
-          <span style={{ color: '#7A2327', fontWeight: 700 }}>Student Analytics</span>
+          <span style={{ color: '#111111', fontWeight: 700 }}>Student Analytics</span>
         </div>
       </div>
 
@@ -436,9 +436,9 @@ export default function ProgressPage({ onNavigate, onOpenAuth }) {
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: 16, marginBottom: 24 }}>
           {/* Streak Card */}
           <div style={{
-            background: 'linear-gradient(135deg, #7A2327 0%, #9B3A3E 100%)', borderRadius: 18, padding: '22px 26px',
+            background: 'linear-gradient(135deg, #111111 0%, #9B3A3E 100%)', borderRadius: 18, padding: '22px 26px',
             color: '#fff', display: 'flex', alignItems: 'center', justifyContent: 'space-between',
-            boxShadow: '0 8px 24px rgba(122, 35, 39, 0.22)'
+            boxShadow: '0 8px 24px rgba(17, 17, 17, 0.22)'
           }}>
             <div>
               <div style={{ fontSize: '0.82rem', opacity: 0.85, fontWeight: 600, letterSpacing: '0.5px', textTransform: 'uppercase', marginBottom: 4 }}>
@@ -460,7 +460,7 @@ export default function ProgressPage({ onNavigate, onOpenAuth }) {
 
           {/* Study Session Card */}
           <div style={{
-            background: '#fff', borderRadius: 18, padding: '22px 26px', border: '1px solid #E5D5C0',
+            background: '#fff', borderRadius: 18, padding: '22px 26px', border: '1px solid #E4E4E7',
             display: 'flex', alignItems: 'center', justifyContent: 'space-between',
             boxShadow: '0 4px 16px rgba(0,0,0,0.03)'
           }}>
@@ -490,7 +490,7 @@ export default function ProgressPage({ onNavigate, onOpenAuth }) {
                     onChange={e => setSessionSubject(e.target.value)}
                     style={{
                       width: '100%', maxWidth: 260, padding: '6px 10px', fontSize: '0.8rem',
-                      border: '1px solid #E2D5C3', borderRadius: 8, background: '#FAF7F2'
+                      border: '1px solid #E2D5C3', borderRadius: 8, background: '#FFFFFF'
                     }}
                   />
                 </>
@@ -517,7 +517,7 @@ export default function ProgressPage({ onNavigate, onOpenAuth }) {
           {[
             {
               label: 'Total Study Time', value: fmtMinutes(s.totalStudyMinutes || 0),
-              icon: <Clock size={20} />, color: '#7A2327', bg: '#FEF2F2',
+              icon: <Clock size={20} />, color: '#111111', bg: '#F4F4F5',
               sub: s.studyTimeChange !== null && s.studyTimeChange !== undefined
                 ? `${s.studyTimeChange > 0 ? '+' : ''}${s.studyTimeChange}% vs last week`
                 : `${s.thisWeekMinutes ? fmtMinutes(s.thisWeekMinutes) : '0 min'} this week`,
@@ -553,7 +553,7 @@ export default function ProgressPage({ onNavigate, onOpenAuth }) {
             }
           ].map((card, i) => (
             <div key={i} style={{
-              background: '#fff', borderRadius: 16, padding: '20px 18px', border: '1px solid #E5D5C0',
+              background: '#fff', borderRadius: 16, padding: '20px 18px', border: '1px solid #E4E4E7',
               boxShadow: '0 2px 8px rgba(0,0,0,0.02)', position: 'relative'
             }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: 10, marginBottom: 12 }}>
@@ -588,7 +588,7 @@ export default function ProgressPage({ onNavigate, onOpenAuth }) {
           {/* Left Navigation Sidebar */}
           <div className="progress-sidebar" style={{ display: 'flex', flexDirection: 'column', gap: 6 }}>
             <div style={{
-              background: '#fff', borderRadius: 16, padding: '10px', border: '1px solid #E5D5C0',
+              background: '#fff', borderRadius: 16, padding: '10px', border: '1px solid #E4E4E7',
               boxShadow: '0 2px 8px rgba(0,0,0,0.02)'
             }}>
               {NAV_ITEMS.map(item => {
@@ -601,7 +601,7 @@ export default function ProgressPage({ onNavigate, onOpenAuth }) {
                     style={{
                       width: '100%', display: 'flex', alignItems: 'center', gap: 12, padding: '12px 14px',
                       border: 'none', borderRadius: 10, cursor: 'pointer', textAlign: 'left',
-                      background: active ? '#7A2327' : 'transparent',
+                      background: active ? '#111111' : 'transparent',
                       color: active ? '#fff' : '#64748B',
                       fontWeight: active ? 800 : 600, fontSize: '0.88rem',
                       transition: 'all 0.15s ease', marginBottom: 2
@@ -633,7 +633,7 @@ export default function ProgressPage({ onNavigate, onOpenAuth }) {
             {activeSection === 'overview' && (
               <div>
                 {/* Study Time Trend */}
-                <div style={{ background: '#fff', borderRadius: 18, padding: '24px', border: '1px solid #E5D5C0', marginBottom: 22, boxShadow: '0 2px 8px rgba(0,0,0,0.02)' }}>
+                <div style={{ background: '#fff', borderRadius: 18, padding: '24px', border: '1px solid #E4E4E7', marginBottom: 22, boxShadow: '0 2px 8px rgba(0,0,0,0.02)' }}>
                   <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: 20 }}>
                     <div>
                       <h3 style={{ margin: 0, fontSize: '1.15rem', fontWeight: 800, color: '#1E293B', display: 'flex', alignItems: 'center', gap: 8 }}>
@@ -679,7 +679,7 @@ export default function ProgressPage({ onNavigate, onOpenAuth }) {
                                 {d.minutes > 0 && (
                                   <div style={{
                                     position: 'absolute', top: -20, left: '50%', transform: 'translateX(-50%)',
-                                    fontSize: '0.62rem', color: '#7A2327', fontWeight: 800, whiteSpace: 'nowrap'
+                                    fontSize: '0.62rem', color: '#111111', fontWeight: 800, whiteSpace: 'nowrap'
                                   }}>
                                     {fmtMinutes(d.minutes)}
                                   </div>
@@ -687,14 +687,14 @@ export default function ProgressPage({ onNavigate, onOpenAuth }) {
                                 <div style={{
                                   width: '100%', height: barH, borderRadius: '6px 6px 2px 2px',
                                   background: isToday
-                                    ? 'linear-gradient(180deg, #7A2327 0%, #B84C50 100%)'
+                                    ? 'linear-gradient(180deg, #111111 0%, #B84C50 100%)'
                                     : d.minutes > 0
                                       ? 'linear-gradient(180deg, #F59E0B 0%, #FCD34D 100%)'
                                       : '#E2E8F0',
                                   transition: 'height 0.4s ease'
                                 }} />
                               </div>
-                              <span style={{ fontSize: '0.6rem', color: isToday ? '#7A2327' : '#94A3B8', fontWeight: isToday ? 800 : 500, whiteSpace: 'nowrap' }}>
+                              <span style={{ fontSize: '0.6rem', color: isToday ? '#111111' : '#94A3B8', fontWeight: isToday ? 800 : 500, whiteSpace: 'nowrap' }}>
                                 {fmtDateShort(d.date)}
                               </span>
                             </div>
@@ -714,12 +714,12 @@ export default function ProgressPage({ onNavigate, onOpenAuth }) {
                 {/* Subject-wise Progress & Topic Donut */}
                 <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: 20, marginBottom: 22 }}>
                   {/* Subject-wise Progress */}
-                  <div style={{ background: '#fff', borderRadius: 18, padding: '22px', border: '1px solid #E5D5C0', boxShadow: '0 2px 8px rgba(0,0,0,0.02)' }}>
+                  <div style={{ background: '#fff', borderRadius: 18, padding: '22px', border: '1px solid #E4E4E7', boxShadow: '0 2px 8px rgba(0,0,0,0.02)' }}>
                     <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 16 }}>
                       <h3 style={{ margin: 0, fontSize: '1.05rem', fontWeight: 800, color: '#1E293B', display: 'flex', alignItems: 'center', gap: 6 }}>
                         <span>📘</span> Subject-wise Progress
                       </h3>
-                      <button onClick={() => setActiveSection('subject-progress')} style={{ background: 'none', border: 'none', color: '#7A2327', fontSize: '0.78rem', fontWeight: 700, cursor: 'pointer' }}>
+                      <button onClick={() => setActiveSection('subject-progress')} style={{ background: 'none', border: 'none', color: '#111111', fontSize: '0.78rem', fontWeight: 700, cursor: 'pointer' }}>
                         View All →
                       </button>
                     </div>
@@ -736,7 +736,7 @@ export default function ProgressPage({ onNavigate, onOpenAuth }) {
                               <div style={{ height: 8, background: '#F1F5F9', borderRadius: 4 }}>
                                 <div style={{
                                   height: '100%', borderRadius: 4, width: `${pct}%`, transition: 'width 0.5s',
-                                  background: pct >= 75 ? '#059669' : pct >= 40 ? '#F59E0B' : '#7A2327'
+                                  background: pct >= 75 ? '#059669' : pct >= 40 ? '#F59E0B' : '#111111'
                                 }} />
                               </div>
                             </div>
@@ -753,12 +753,12 @@ export default function ProgressPage({ onNavigate, onOpenAuth }) {
                   </div>
 
                   {/* Topic Completion Donut */}
-                  <div style={{ background: '#fff', borderRadius: 18, padding: '22px', border: '1px solid #E5D5C0', boxShadow: '0 2px 8px rgba(0,0,0,0.02)' }}>
+                  <div style={{ background: '#fff', borderRadius: 18, padding: '22px', border: '1px solid #E4E4E7', boxShadow: '0 2px 8px rgba(0,0,0,0.02)' }}>
                     <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 16 }}>
                       <h3 style={{ margin: 0, fontSize: '1.05rem', fontWeight: 800, color: '#1E293B', display: 'flex', alignItems: 'center', gap: 6 }}>
                         <span>📋</span> Topic Completion
                       </h3>
-                      <button onClick={() => setActiveSection('topics-progress')} style={{ background: 'none', border: 'none', color: '#7A2327', fontSize: '0.78rem', fontWeight: 700, cursor: 'pointer' }}>
+                      <button onClick={() => setActiveSection('topics-progress')} style={{ background: 'none', border: 'none', color: '#111111', fontSize: '0.78rem', fontWeight: 700, cursor: 'pointer' }}>
                         Manage →
                       </button>
                     </div>
@@ -806,7 +806,7 @@ export default function ProgressPage({ onNavigate, onOpenAuth }) {
                 {/* Bottom Row: Recent Activity & Goals */}
                 <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: 20 }}>
                   {/* Recent Activity */}
-                  <div style={{ background: '#fff', borderRadius: 18, padding: '22px', border: '1px solid #E5D5C0', boxShadow: '0 2px 8px rgba(0,0,0,0.02)' }}>
+                  <div style={{ background: '#fff', borderRadius: 18, padding: '22px', border: '1px solid #E4E4E7', boxShadow: '0 2px 8px rgba(0,0,0,0.02)' }}>
                     <h3 style={{ margin: '0 0 14px', fontSize: '1.05rem', fontWeight: 800, color: '#1E293B', display: 'flex', alignItems: 'center', gap: 6 }}>
                       <span>📌</span> Recent Activity
                     </h3>
@@ -839,7 +839,7 @@ export default function ProgressPage({ onNavigate, onOpenAuth }) {
                   </div>
 
                   {/* Upcoming Targets */}
-                  <div style={{ background: '#fff', borderRadius: 18, padding: '22px', border: '1px solid #E5D5C0', boxShadow: '0 2px 8px rgba(0,0,0,0.02)' }}>
+                  <div style={{ background: '#fff', borderRadius: 18, padding: '22px', border: '1px solid #E4E4E7', boxShadow: '0 2px 8px rgba(0,0,0,0.02)' }}>
                     <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 14 }}>
                       <h3 style={{ margin: 0, fontSize: '1.05rem', fontWeight: 800, color: '#1E293B', display: 'flex', alignItems: 'center', gap: 6 }}>
                         <span>🎯</span> Upcoming Targets
@@ -847,7 +847,7 @@ export default function ProgressPage({ onNavigate, onOpenAuth }) {
                       <button
                         onClick={() => setShowGoalModal(true)}
                         style={{
-                          padding: '5px 12px', background: '#7A2327', color: '#fff', border: 'none',
+                          padding: '5px 12px', background: '#111111', color: '#fff', border: 'none',
                           borderRadius: 8, fontSize: '0.75rem', fontWeight: 700, cursor: 'pointer',
                           display: 'flex', alignItems: 'center', gap: 4
                         }}
@@ -906,7 +906,7 @@ export default function ProgressPage({ onNavigate, onOpenAuth }) {
 
             {/* 2. STUDY TIME VIEW */}
             {activeSection === 'study-time' && (
-              <div style={{ background: '#fff', borderRadius: 18, padding: '26px', border: '1px solid #E5D5C0' }}>
+              <div style={{ background: '#fff', borderRadius: 18, padding: '26px', border: '1px solid #E4E4E7' }}>
                 <h2 style={{ fontSize: '1.4rem', fontWeight: 900, color: '#1E293B', margin: '0 0 6px' }}>
                   ⏱️ Study Time Tracker & Session History
                 </h2>
@@ -916,8 +916,8 @@ export default function ProgressPage({ onNavigate, onOpenAuth }) {
 
                 {/* Big Timer Console */}
                 <div style={{
-                  background: 'linear-gradient(135deg, #FAF7F2 0%, #F5EFEB 100%)', borderRadius: 16,
-                  padding: 24, border: '1px solid #E5D5C0', display: 'flex', alignItems: 'center',
+                  background: 'linear-gradient(135deg, #FFFFFF 0%, #F5EFEB 100%)', borderRadius: 16,
+                  padding: 24, border: '1px solid #E4E4E7', display: 'flex', alignItems: 'center',
                   justifyContent: 'space-between', flexWrap: 'wrap', gap: 20, marginBottom: 28
                 }}>
                   <div>
@@ -956,10 +956,10 @@ export default function ProgressPage({ onNavigate, onOpenAuth }) {
                 <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(110px, 1fr))', gap: 8, marginBottom: 28 }}>
                   {trendData.slice(-14).map((d, i) => (
                     <div key={i} style={{
-                      padding: 12, borderRadius: 10, background: '#FAF7F2', border: '1px solid #E5D5C0', textAlign: 'center'
+                      padding: 12, borderRadius: 10, background: '#FFFFFF', border: '1px solid #E4E4E7', textAlign: 'center'
                     }}>
                       <div style={{ fontSize: '0.72rem', color: '#94A3B8' }}>{fmtDateShort(d.date)}</div>
-                      <div style={{ fontSize: '1.1rem', fontWeight: 800, color: d.minutes > 0 ? '#7A2327' : '#94A3B8', marginTop: 4 }}>
+                      <div style={{ fontSize: '1.1rem', fontWeight: 800, color: d.minutes > 0 ? '#111111' : '#94A3B8', marginTop: 4 }}>
                         {fmtMinutes(d.minutes)}
                       </div>
                     </div>
@@ -970,7 +970,7 @@ export default function ProgressPage({ onNavigate, onOpenAuth }) {
 
             {/* 3. SUBJECT PROGRESS VIEW */}
             {activeSection === 'subject-progress' && (
-              <div style={{ background: '#fff', borderRadius: 18, padding: '26px', border: '1px solid #E5D5C0' }}>
+              <div style={{ background: '#fff', borderRadius: 18, padding: '26px', border: '1px solid #E4E4E7' }}>
                 <h2 style={{ fontSize: '1.4rem', fontWeight: 900, color: '#1E293B', margin: '0 0 6px' }}>
                   📘 Subject-wise Preparation Progress
                 </h2>
@@ -984,7 +984,7 @@ export default function ProgressPage({ onNavigate, onOpenAuth }) {
                       const pct = data.total > 0 ? Math.round((data.completed / data.total) * 100) : 0;
                       return (
                         <div key={subjName} style={{
-                          padding: 20, borderRadius: 14, border: '1px solid #E5D5C0', background: '#FAF7F2'
+                          padding: 20, borderRadius: 14, border: '1px solid #E4E4E7', background: '#FFFFFF'
                         }}>
                           <h4 style={{ margin: '0 0 8px', fontSize: '1.05rem', fontWeight: 800, color: '#1E293B' }}>{subjName}</h4>
                           <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.82rem', color: '#64748B', marginBottom: 6 }}>
@@ -992,7 +992,7 @@ export default function ProgressPage({ onNavigate, onOpenAuth }) {
                             <strong>{pct}% ({data.completed}/{data.total})</strong>
                           </div>
                           <div style={{ height: 8, background: '#E2E8F0', borderRadius: 4, marginBottom: 12 }}>
-                            <div style={{ height: '100%', borderRadius: 4, width: `${pct}%`, background: pct >= 75 ? '#059669' : pct >= 40 ? '#F59E0B' : '#7A2327' }} />
+                            <div style={{ height: '100%', borderRadius: 4, width: `${pct}%`, background: pct >= 75 ? '#059669' : pct >= 40 ? '#F59E0B' : '#111111' }} />
                           </div>
                           <div style={{ display: 'flex', gap: 14, fontSize: '0.78rem', color: '#64748B' }}>
                             <span>📖 Notes: <strong>{data.notesRead || 0}</strong></span>
@@ -1014,7 +1014,7 @@ export default function ProgressPage({ onNavigate, onOpenAuth }) {
 
             {/* 4. TOPICS PROGRESS VIEW */}
             {activeSection === 'topics-progress' && (
-              <div style={{ background: '#fff', borderRadius: 18, padding: '26px', border: '1px solid #E5D5C0' }}>
+              <div style={{ background: '#fff', borderRadius: 18, padding: '26px', border: '1px solid #E4E4E7' }}>
                 <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 14, marginBottom: 20 }}>
                   <div>
                     <h2 style={{ fontSize: '1.4rem', fontWeight: 900, color: '#1E293B', margin: '0 0 6px' }}>
@@ -1056,7 +1056,7 @@ export default function ProgressPage({ onNavigate, onOpenAuth }) {
                           style={{
                             padding: '16px 20px', borderRadius: 12, cursor: 'pointer',
                             border: `1.5px solid ${isDone ? '#86EFAC' : '#E2E8F0'}`,
-                            background: isDone ? '#F0FDF4' : '#FAF7F2',
+                            background: isDone ? '#F0FDF4' : '#FFFFFF',
                             display: 'flex', alignItems: 'center', justifyContent: 'space-between',
                             transition: 'all 0.2s'
                           }}
@@ -1098,7 +1098,7 @@ export default function ProgressPage({ onNavigate, onOpenAuth }) {
 
             {/* 5. NOTES ACTIVITY VIEW */}
             {activeSection === 'notes-activity' && (
-              <div style={{ background: '#fff', borderRadius: 18, padding: '26px', border: '1px solid #E5D5C0' }}>
+              <div style={{ background: '#fff', borderRadius: 18, padding: '26px', border: '1px solid #E4E4E7' }}>
                 <h2 style={{ fontSize: '1.4rem', fontWeight: 900, color: '#1E293B', margin: '0 0 6px' }}>
                   📖 Notes Activity & Reading Log
                 </h2>
@@ -1110,7 +1110,7 @@ export default function ProgressPage({ onNavigate, onOpenAuth }) {
                   <div style={{ overflowX: 'auto' }}>
                     <table style={{ width: '100%', borderCollapse: 'collapse', textAlign: 'left', fontSize: '0.85rem' }}>
                       <thead>
-                        <tr style={{ borderBottom: '2px solid #E5D5C0', color: '#64748B' }}>
+                        <tr style={{ borderBottom: '2px solid #E4E4E7', color: '#64748B' }}>
                           <th style={{ padding: '10px 12px' }}>Note Title</th>
                           <th style={{ padding: '10px 12px' }}>Subject</th>
                           <th style={{ padding: '10px 12px' }}>Views</th>
@@ -1146,7 +1146,7 @@ export default function ProgressPage({ onNavigate, onOpenAuth }) {
                     <button
                       onClick={() => onNavigate('notes')}
                       style={{
-                        marginTop: 12, padding: '8px 20px', background: '#7A2327', color: '#fff',
+                        marginTop: 12, padding: '8px 20px', background: '#111111', color: '#fff',
                         border: 'none', borderRadius: 8, fontSize: '0.85rem', fontWeight: 700, cursor: 'pointer'
                       }}
                     >
@@ -1159,7 +1159,7 @@ export default function ProgressPage({ onNavigate, onOpenAuth }) {
 
             {/* 6. PYQS SOLVED VIEW */}
             {activeSection === 'pyqs-solved' && (
-              <div style={{ background: '#fff', borderRadius: 18, padding: '26px', border: '1px solid #E5D5C0' }}>
+              <div style={{ background: '#fff', borderRadius: 18, padding: '26px', border: '1px solid #E4E4E7' }}>
                 <h2 style={{ fontSize: '1.4rem', fontWeight: 900, color: '#1E293B', margin: '0 0 6px' }}>
                   📝 Question Papers (PYQs) Practice Log
                 </h2>
@@ -1171,7 +1171,7 @@ export default function ProgressPage({ onNavigate, onOpenAuth }) {
                   <div style={{ overflowX: 'auto' }}>
                     <table style={{ width: '100%', borderCollapse: 'collapse', textAlign: 'left', fontSize: '0.85rem' }}>
                       <thead>
-                        <tr style={{ borderBottom: '2px solid #E5D5C0', color: '#64748B' }}>
+                        <tr style={{ borderBottom: '2px solid #E4E4E7', color: '#64748B' }}>
                           <th style={{ padding: '10px 12px' }}>Paper Name</th>
                           <th style={{ padding: '10px 12px' }}>Subject</th>
                           <th style={{ padding: '10px 12px' }}>Year</th>
@@ -1207,7 +1207,7 @@ export default function ProgressPage({ onNavigate, onOpenAuth }) {
                     <button
                       onClick={() => onNavigate('pyqs')}
                       style={{
-                        marginTop: 12, padding: '8px 20px', background: '#7A2327', color: '#fff',
+                        marginTop: 12, padding: '8px 20px', background: '#111111', color: '#fff',
                         border: 'none', borderRadius: 8, fontSize: '0.85rem', fontWeight: 700, cursor: 'pointer'
                       }}
                     >
@@ -1220,7 +1220,7 @@ export default function ProgressPage({ onNavigate, onOpenAuth }) {
 
             {/* 7. QUIZZES VIEW */}
             {activeSection === 'quizzes' && (
-              <div style={{ background: '#fff', borderRadius: 18, padding: '26px', border: '1px solid #E5D5C0' }}>
+              <div style={{ background: '#fff', borderRadius: 18, padding: '26px', border: '1px solid #E4E4E7' }}>
                 <h2 style={{ fontSize: '1.4rem', fontWeight: 900, color: '#1E293B', margin: '0 0 6px' }}>
                   🎯 Quizzes & Practice Tests
                 </h2>
@@ -1231,15 +1231,15 @@ export default function ProgressPage({ onNavigate, onOpenAuth }) {
                 {quizAttempts.length > 0 ? (
                   <div style={{ display: 'flex', flexDirection: 'column', gap: 20 }}>
                     <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(160px, 1fr))', gap: 12 }}>
-                      <div style={{ padding: 14, background: '#FAF7F2', borderRadius: 10, border: '1px solid #E5D5C0' }}>
+                      <div style={{ padding: 14, background: '#FFFFFF', borderRadius: 10, border: '1px solid #E4E4E7' }}>
                         <div style={{ fontSize: '0.75rem', color: '#94A3B8' }}>Total Attempts</div>
                         <div style={{ fontSize: '1.5rem', fontWeight: 900, color: '#1E293B', marginTop: 2 }}>{s.quizAttempts}</div>
                       </div>
-                      <div style={{ padding: 14, background: '#FAF7F2', borderRadius: 10, border: '1px solid #E5D5C0' }}>
+                      <div style={{ padding: 14, background: '#FFFFFF', borderRadius: 10, border: '1px solid #E4E4E7' }}>
                         <div style={{ fontSize: '0.75rem', color: '#94A3B8' }}>Average Score</div>
                         <div style={{ fontSize: '1.5rem', fontWeight: 900, color: '#059669', marginTop: 2 }}>{s.avgQuizScore}%</div>
                       </div>
-                      <div style={{ padding: 14, background: '#FAF7F2', borderRadius: 10, border: '1px solid #E5D5C0' }}>
+                      <div style={{ padding: 14, background: '#FFFFFF', borderRadius: 10, border: '1px solid #E4E4E7' }}>
                         <div style={{ fontSize: '0.75rem', color: '#94A3B8' }}>Best Score</div>
                         <div style={{ fontSize: '1.5rem', fontWeight: 900, color: '#D97706', marginTop: 2 }}>{s.bestQuizScore}%</div>
                       </div>
@@ -1248,7 +1248,7 @@ export default function ProgressPage({ onNavigate, onOpenAuth }) {
                     <div style={{ overflowX: 'auto' }}>
                       <table style={{ width: '100%', borderCollapse: 'collapse', textAlign: 'left', fontSize: '0.85rem' }}>
                         <thead>
-                          <tr style={{ borderBottom: '2px solid #E5D5C0', color: '#64748B' }}>
+                          <tr style={{ borderBottom: '2px solid #E4E4E7', color: '#64748B' }}>
                             <th style={{ padding: '10px 12px' }}>Quiz Title</th>
                             <th style={{ padding: '10px 12px' }}>Subject</th>
                             <th style={{ padding: '10px 12px' }}>Score</th>
@@ -1285,7 +1285,7 @@ export default function ProgressPage({ onNavigate, onOpenAuth }) {
                     <button
                       onClick={() => onNavigate('quizzes')}
                       style={{
-                        marginTop: 12, padding: '8px 20px', background: '#7A2327', color: '#fff',
+                        marginTop: 12, padding: '8px 20px', background: '#111111', color: '#fff',
                         border: 'none', borderRadius: 8, fontSize: '0.85rem', fontWeight: 700, cursor: 'pointer'
                       }}
                     >
@@ -1298,7 +1298,7 @@ export default function ProgressPage({ onNavigate, onOpenAuth }) {
 
             {/* 8. GOALS VIEW */}
             {activeSection === 'goals' && (
-              <div style={{ background: '#fff', borderRadius: 18, padding: '26px', border: '1px solid #E5D5C0' }}>
+              <div style={{ background: '#fff', borderRadius: 18, padding: '26px', border: '1px solid #E4E4E7' }}>
                 <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 20 }}>
                   <div>
                     <h2 style={{ fontSize: '1.4rem', fontWeight: 900, color: '#1E293B', margin: '0 0 4px' }}>
@@ -1311,7 +1311,7 @@ export default function ProgressPage({ onNavigate, onOpenAuth }) {
                   <button
                     onClick={() => setShowGoalModal(true)}
                     style={{
-                      padding: '9px 18px', background: '#7A2327', color: '#fff', border: 'none',
+                      padding: '9px 18px', background: '#111111', color: '#fff', border: 'none',
                       borderRadius: 10, fontSize: '0.85rem', fontWeight: 700, cursor: 'pointer',
                       display: 'flex', alignItems: 'center', gap: 6
                     }}
@@ -1328,7 +1328,7 @@ export default function ProgressPage({ onNavigate, onOpenAuth }) {
                       onClick={() => setGoalsFilter(tab)}
                       style={{
                         padding: '6px 14px', borderRadius: 8, border: 'none', cursor: 'pointer',
-                        background: goalsFilter === tab ? '#7A2327' : '#F1F5F9',
+                        background: goalsFilter === tab ? '#111111' : '#F1F5F9',
                         color: goalsFilter === tab ? '#fff' : '#64748B',
                         fontSize: '0.8rem', fontWeight: 700, textTransform: 'capitalize'
                       }}
@@ -1345,7 +1345,7 @@ export default function ProgressPage({ onNavigate, onOpenAuth }) {
                       <div
                         key={goal.id}
                         style={{
-                          padding: 16, borderRadius: 12, border: '1px solid #E5D5C0', background: '#FAF7F2',
+                          padding: 16, borderRadius: 12, border: '1px solid #E4E4E7', background: '#FFFFFF',
                           display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 14
                         }}
                       >
@@ -1410,7 +1410,7 @@ export default function ProgressPage({ onNavigate, onOpenAuth }) {
 
             {/* 9. CALENDAR VIEW */}
             {activeSection === 'calendar' && (
-              <div style={{ background: '#fff', borderRadius: 18, padding: '26px', border: '1px solid #E5D5C0' }}>
+              <div style={{ background: '#fff', borderRadius: 18, padding: '26px', border: '1px solid #E4E4E7' }}>
                 <h2 style={{ fontSize: '1.4rem', fontWeight: 900, color: '#1E293B', margin: '0 0 6px' }}>
                   📅 Study Activity Heatmap & Calendar
                 </h2>
@@ -1421,7 +1421,7 @@ export default function ProgressPage({ onNavigate, onOpenAuth }) {
                 {/* Heatmap Grid */}
                 <div style={{
                   display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(36px, 1fr))', gap: 6,
-                  padding: 16, background: '#FAF7F2', borderRadius: 14, border: '1px solid #E5D5C0', marginBottom: 24
+                  padding: 16, background: '#FFFFFF', borderRadius: 14, border: '1px solid #E4E4E7', marginBottom: 24
                 }}>
                   {calendarData.slice(-60).map((d, i) => {
                     const hasActivity = (d.count || 0) > 0 || (d.minutes || 0) > 0;
@@ -1432,7 +1432,7 @@ export default function ProgressPage({ onNavigate, onOpenAuth }) {
                         style={{
                           height: 36, borderRadius: 6, cursor: 'pointer',
                           background: hasActivity
-                            ? d.minutes > 60 ? '#7A2327' : d.minutes > 0 ? '#B84C50' : '#059669'
+                            ? d.minutes > 60 ? '#111111' : d.minutes > 0 ? '#B84C50' : '#059669'
                             : '#E2E8F0',
                           display: 'flex', alignItems: 'center', justifyContent: 'center',
                           color: hasActivity ? '#fff' : '#94A3B8', fontSize: '0.65rem', fontWeight: 700,
@@ -1448,7 +1448,7 @@ export default function ProgressPage({ onNavigate, onOpenAuth }) {
                 </div>
 
                 {selectedCalDay && (
-                  <div style={{ padding: 16, borderRadius: 12, background: '#FAF7F2', border: '1px solid #E5D5C0' }}>
+                  <div style={{ padding: 16, borderRadius: 12, background: '#FFFFFF', border: '1px solid #E4E4E7' }}>
                     <h4 style={{ margin: '0 0 8px', fontSize: '0.95rem', fontWeight: 800 }}>
                       Activity on {fmtDate(selectedCalDay.date)}
                     </h4>
@@ -1467,7 +1467,7 @@ export default function ProgressPage({ onNavigate, onOpenAuth }) {
 
             {/* 10. INSIGHTS VIEW */}
             {activeSection === 'insights' && (
-              <div style={{ background: '#fff', borderRadius: 18, padding: '26px', border: '1px solid #E5D5C0' }}>
+              <div style={{ background: '#fff', borderRadius: 18, padding: '26px', border: '1px solid #E4E4E7' }}>
                 <h2 style={{ fontSize: '1.4rem', fontWeight: 900, color: '#1E293B', margin: '0 0 6px' }}>
                   ⚡ Preparation Insights & Analytics
                 </h2>
@@ -1476,9 +1476,9 @@ export default function ProgressPage({ onNavigate, onOpenAuth }) {
                 </p>
 
                 <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: 16 }}>
-                  <div style={{ padding: 20, borderRadius: 14, background: '#FAF7F2', border: '1px solid #E5D5C0' }}>
+                  <div style={{ padding: 20, borderRadius: 14, background: '#FFFFFF', border: '1px solid #E4E4E7' }}>
                     <div style={{ fontSize: '0.8rem', color: '#94A3B8', fontWeight: 700 }}>MOST PRODUCTIVE DAY</div>
-                    <div style={{ fontSize: '1.5rem', fontWeight: 900, color: '#7A2327', marginTop: 4 }}>
+                    <div style={{ fontSize: '1.5rem', fontWeight: 900, color: '#111111', marginTop: 4 }}>
                       {insightsData?.mostActiveDay || 'Analyzing...'}
                     </div>
                     <p style={{ fontSize: '0.78rem', color: '#64748B', margin: '6px 0 0' }}>
@@ -1486,7 +1486,7 @@ export default function ProgressPage({ onNavigate, onOpenAuth }) {
                     </p>
                   </div>
 
-                  <div style={{ padding: 20, borderRadius: 14, background: '#FAF7F2', border: '1px solid #E5D5C0' }}>
+                  <div style={{ padding: 20, borderRadius: 14, background: '#FFFFFF', border: '1px solid #E4E4E7' }}>
                     <div style={{ fontSize: '0.8rem', color: '#94A3B8', fontWeight: 700 }}>DAILY AVERAGE STUDY</div>
                     <div style={{ fontSize: '1.5rem', fontWeight: 900, color: '#059669', marginTop: 4 }}>
                       {fmtMinutes(insightsData?.avgMinutesPerActiveDay || 0)}
@@ -1496,7 +1496,7 @@ export default function ProgressPage({ onNavigate, onOpenAuth }) {
                     </p>
                   </div>
 
-                  <div style={{ padding: 20, borderRadius: 14, background: '#FAF7F2', border: '1px solid #E5D5C0' }}>
+                  <div style={{ padding: 20, borderRadius: 14, background: '#FFFFFF', border: '1px solid #E4E4E7' }}>
                     <div style={{ fontSize: '0.8rem', color: '#94A3B8', fontWeight: 700 }}>RECOMMENDED FOCUS AREA</div>
                     <div style={{ fontSize: '1.25rem', fontWeight: 900, color: '#D97706', marginTop: 4 }}>
                       {insightsData?.focusSubject || 'All tracked subjects up to date'}
@@ -1511,7 +1511,7 @@ export default function ProgressPage({ onNavigate, onOpenAuth }) {
 
             {/* 11. ACHIEVEMENTS VIEW */}
             {activeSection === 'achievements' && (
-              <div style={{ background: '#fff', borderRadius: 18, padding: '26px', border: '1px solid #E5D5C0' }}>
+              <div style={{ background: '#fff', borderRadius: 18, padding: '26px', border: '1px solid #E4E4E7' }}>
                 <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 20 }}>
                   <div>
                     <h2 style={{ fontSize: '1.4rem', fontWeight: 900, color: '#1E293B', margin: '0 0 4px' }}>
@@ -1528,7 +1528,7 @@ export default function ProgressPage({ onNavigate, onOpenAuth }) {
                         onClick={() => setAchievementsFilter(tab)}
                         style={{
                           padding: '6px 14px', borderRadius: 8, border: 'none', cursor: 'pointer',
-                          background: achievementsFilter === tab ? '#7A2327' : '#F1F5F9',
+                          background: achievementsFilter === tab ? '#111111' : '#F1F5F9',
                           color: achievementsFilter === tab ? '#fff' : '#64748B',
                           fontSize: '0.8rem', fontWeight: 700, textTransform: 'capitalize'
                         }}
@@ -1547,7 +1547,7 @@ export default function ProgressPage({ onNavigate, onOpenAuth }) {
                         key={ach.id}
                         style={{
                           padding: 18, borderRadius: 14,
-                          background: ach.unlocked ? '#FFFBEB' : '#FAF7F2',
+                          background: ach.unlocked ? '#FFFBEB' : '#FFFFFF',
                           border: `1.5px solid ${ach.unlocked ? '#FDE68A' : '#E2E8F0'}`,
                           opacity: ach.unlocked ? 1 : 0.6,
                           display: 'flex', alignItems: 'center', gap: 14,
@@ -1643,7 +1643,7 @@ export default function ProgressPage({ onNavigate, onOpenAuth }) {
                 </button>
                 <button
                   type="submit"
-                  style={{ flex: 1, padding: 12, borderRadius: 10, border: 'none', background: '#7A2327', color: '#fff', fontWeight: 700, cursor: 'pointer' }}
+                  style={{ flex: 1, padding: 12, borderRadius: 10, border: 'none', background: '#111111', color: '#fff', fontWeight: 700, cursor: 'pointer' }}
                 >
                   Save Target
                 </button>

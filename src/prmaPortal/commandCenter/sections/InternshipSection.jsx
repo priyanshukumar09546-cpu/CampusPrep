@@ -111,7 +111,7 @@ export default function InternshipSection({
             <button
               type="button"
               onClick={onOpenAddDomain}
-              className="inline-flex items-center gap-1.5 px-3.5 py-2 bg-gradient-to-r from-[#780D29] to-[#57091E] text-white text-xs font-bold rounded-xl shadow-xs hover:shadow-md border border-[#D4A63F]/30"
+              className="inline-flex items-center gap-1.5 px-3.5 py-2 bg-gradient-to-r from-[#111111] to-[#09090B] text-white text-xs font-bold rounded-xl shadow-xs hover:shadow-md border border-[#D4A63F]/30"
             >
               <Plus className="w-4 h-4 text-[#D4A63F]" />
               <span>Add New Domain</span>
@@ -122,7 +122,7 @@ export default function InternshipSection({
             <button
               type="button"
               onClick={onIssueCertificateModal}
-              className="inline-flex items-center gap-1.5 px-3.5 py-2 bg-gradient-to-r from-[#780D29] to-[#57091E] text-white text-xs font-bold rounded-xl shadow-xs hover:shadow-md border border-[#D4A63F]/30"
+              className="inline-flex items-center gap-1.5 px-3.5 py-2 bg-gradient-to-r from-[#111111] to-[#09090B] text-white text-xs font-bold rounded-xl shadow-xs hover:shadow-md border border-[#D4A63F]/30"
             >
               <Award className="w-4 h-4 text-[#D4A63F]" />
               <span>Issue Certificate</span>
@@ -135,7 +135,7 @@ export default function InternshipSection({
             className="p-2 rounded-xl text-slate-600 hover:text-slate-900 bg-slate-50 hover:bg-slate-100 border border-slate-200 transition-colors"
             title="Refresh database records"
           >
-            <RefreshCw className={`w-4 h-4 ${loading ? 'animate-spin text-[#780D29]' : ''}`} />
+            <RefreshCw className={`w-4 h-4 ${loading ? 'animate-spin text-[#111111]' : ''}`} />
           </button>
         </div>
       </div>
@@ -146,10 +146,10 @@ export default function InternshipSection({
           {domains.map((dom, idx) => (
             <div
               key={dom.id || idx}
-              className="bg-white rounded-2xl p-5 border border-slate-200 shadow-xs hover:border-[#780D29]/40 transition-all space-y-3"
+              className="bg-white rounded-2xl p-5 border border-slate-200 shadow-xs hover:border-[#111111]/40 transition-all space-y-3"
             >
               <div className="flex items-start justify-between">
-                <div className="w-10 h-10 rounded-xl bg-[#780D29]/10 text-[#780D29] flex items-center justify-center font-bold">
+                <div className="w-10 h-10 rounded-xl bg-[#111111]/10 text-[#111111] flex items-center justify-center font-bold">
                   <Layers className="w-5 h-5" />
                 </div>
                 <span className="prma-badge prma-badge-approved">ACTIVE TRACK</span>
@@ -192,7 +192,7 @@ export default function InternshipSection({
                 <tbody className="divide-y divide-slate-100 font-medium text-slate-700">
                   {certificates.map((cert, idx) => (
                     <tr key={idx} className="hover:bg-slate-50/70 transition-colors">
-                      <td className="py-3.5 px-4 font-mono font-bold text-[#780D29]">
+                      <td className="py-3.5 px-4 font-mono font-bold text-[#111111]">
                         {cert.certificateId}
                       </td>
                       <td className="py-3.5 px-4">
@@ -247,7 +247,7 @@ export default function InternshipSection({
                 value={search}
                 onChange={(e) => setSearch(e.target.value)}
                 placeholder="Search by student name, college, email, application ID..."
-                className="w-full pl-9 pr-3 py-1.5 bg-slate-50 text-xs text-slate-800 rounded-xl border border-slate-200 focus:outline-none focus:border-[#780D29]"
+                className="w-full pl-9 pr-3 py-1.5 bg-slate-50 text-xs text-slate-800 rounded-xl border border-slate-200 focus:outline-none focus:border-[#111111]"
               />
             </div>
 
@@ -373,7 +373,7 @@ export default function InternshipSection({
                               <button
                                 type="button"
                                 onClick={() => onShortlistModal(app)}
-                                className="px-2.5 py-1 rounded-lg text-xs font-bold text-white bg-gradient-to-r from-[#780D29] to-[#57091E] hover:from-[#8E1032] hover:to-[#680B24] border border-[#D4A63F]/30 shadow-xs transition-all"
+                                className="px-2.5 py-1 rounded-lg text-xs font-bold text-white bg-gradient-to-r from-[#111111] to-[#09090B] hover:from-[#111111] hover:to-[#27272A] border border-[#D4A63F]/30 shadow-xs transition-all"
                               >
                                 Approve
                               </button>

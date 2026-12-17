@@ -62,7 +62,7 @@ export default function ResumeImportReviewModal({
         width: '100%',
         maxHeight: '92vh',
         boxShadow: '0 25px 60px rgba(0,0,0,0.3)',
-        border: '1.5px solid #EDE5D6',
+        border: '1.5px solid #E4E4E7',
         display: 'flex',
         flexDirection: 'column',
         overflow: 'hidden'
@@ -127,9 +127,9 @@ export default function ResumeImportReviewModal({
           </div>
 
           {/* Personal Information */}
-          <div style={{ backgroundColor: '#FAF7F2', borderRadius: '16px', border: '1px solid #E8E2D5', padding: '1.15rem' }}>
+          <div style={{ backgroundColor: '#FFFFFF', borderRadius: '16px', border: '1px solid #E4E4E7', padding: '1.15rem' }}>
             <div style={{ fontSize: '0.82rem', fontWeight: 800, color: '#1F2421', marginBottom: '0.75rem', display: 'flex', alignItems: 'center', gap: '0.4rem' }}>
-              <User size={15} color="#781416" /> Personal Information
+              <User size={15} color="#111111" /> Personal Information
             </div>
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '0.75rem' }}>
               <div>
@@ -172,9 +172,9 @@ export default function ResumeImportReviewModal({
           </div>
 
           {/* Extracted Skills */}
-          <div style={{ backgroundColor: '#FAF7F2', borderRadius: '16px', border: '1px solid #E8E2D5', padding: '1.15rem' }}>
+          <div style={{ backgroundColor: '#FFFFFF', borderRadius: '16px', border: '1px solid #E4E4E7', padding: '1.15rem' }}>
             <div style={{ fontSize: '0.82rem', fontWeight: 800, color: '#1F2421', marginBottom: '0.5rem', display: 'flex', alignItems: 'center', gap: '0.4rem' }}>
-              <Code2 size={15} color="#781416" /> Technical Skills Identified
+              <Code2 size={15} color="#111111" /> Technical Skills Identified
             </div>
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.4rem' }}>
               {[
@@ -200,9 +200,9 @@ export default function ResumeImportReviewModal({
 
           {/* Education Entries */}
           {education.length > 0 && (
-            <div style={{ backgroundColor: '#FAF7F2', borderRadius: '16px', border: '1px solid #E8E2D5', padding: '1.15rem' }}>
+            <div style={{ backgroundColor: '#FFFFFF', borderRadius: '16px', border: '1px solid #E4E4E7', padding: '1.15rem' }}>
               <div style={{ fontSize: '0.82rem', fontWeight: 800, color: '#1F2421', marginBottom: '0.5rem', display: 'flex', alignItems: 'center', gap: '0.4rem' }}>
-                <GraduationCap size={15} color="#781416" /> Education Records ({education.length})
+                <GraduationCap size={15} color="#111111" /> Education Records ({education.length})
               </div>
               {education.map((ed, idx) => (
                 <div key={idx} style={{ fontSize: '0.78rem', color: '#44403C', marginBottom: '0.35rem' }}>
@@ -214,9 +214,9 @@ export default function ResumeImportReviewModal({
 
           {/* Projects */}
           {projects.length > 0 && (
-            <div style={{ backgroundColor: '#FAF7F2', borderRadius: '16px', border: '1px solid #E8E2D5', padding: '1.15rem' }}>
+            <div style={{ backgroundColor: '#FFFFFF', borderRadius: '16px', border: '1px solid #E4E4E7', padding: '1.15rem' }}>
               <div style={{ fontSize: '0.82rem', fontWeight: 800, color: '#1F2421', marginBottom: '0.5rem', display: 'flex', alignItems: 'center', gap: '0.4rem' }}>
-                <Briefcase size={15} color="#781416" /> Projects ({projects.length})
+                <Briefcase size={15} color="#111111" /> Projects ({projects.length})
               </div>
               {projects.map((pr, idx) => (
                 <div key={idx} style={{ fontSize: '0.78rem', color: '#44403C', marginBottom: '0.35rem' }}>
@@ -230,8 +230,8 @@ export default function ResumeImportReviewModal({
 
         {/* Footer Actions */}
         <div style={{
-          backgroundColor: '#FAF7F2',
-          borderTop: '1px solid #EDE5D6',
+          backgroundColor: '#FFFFFF',
+          borderTop: '1px solid #E4E4E7',
           padding: '1rem 1.5rem',
           display: 'flex',
           alignItems: 'center',
@@ -259,9 +259,9 @@ export default function ResumeImportReviewModal({
             type="button"
             onClick={() => handleApply(false)}
             style={{
-              backgroundColor: '#FAF5ED',
-              border: '1.5px solid #781416',
-              color: '#781416',
+              backgroundColor: '#FAFAFA',
+              border: '1.5px solid #111111',
+              color: '#111111',
               borderRadius: '10px',
               padding: '0.55rem 1.15rem',
               fontSize: '0.82rem',
@@ -276,7 +276,7 @@ export default function ResumeImportReviewModal({
             type="button"
             onClick={() => handleApply(true)}
             style={{
-              backgroundColor: '#781416',
+              backgroundColor: '#111111',
               color: '#FFFFFF',
               border: 'none',
               borderRadius: '10px',

@@ -104,7 +104,7 @@ export default function MobileQuizzesScreen({ onNavigate, onStartQuiz }) {
             onClick={() => setActiveCourse(course)}
             className={`px-3 py-1.5 rounded-full text-xs font-bold transition-all whitespace-nowrap cursor-pointer ${
               activeCourse === course
-                ? 'bg-[#7A2327] text-white shadow-xs'
+                ? 'bg-[#111111] text-white shadow-xs'
                 : 'bg-[#0B0B0B] text-stone-600 border border-stone-200 hover:bg-stone-50'
             }`}
           >
@@ -139,7 +139,7 @@ export default function MobileQuizzesScreen({ onNavigate, onStartQuiz }) {
                 if (onStartQuiz) onStartQuiz(quiz);
                 else if (onNavigate) onNavigate('quizzes');
               }}
-              className="bg-[#7A2327] text-white text-xs font-bold px-3.5 py-1.5 rounded-full shadow-xs hover:bg-[#631c20] transition-colors cursor-pointer"
+              className="bg-[#111111] text-white text-xs font-bold px-3.5 py-1.5 rounded-full shadow-xs hover:bg-[#27272A] transition-colors cursor-pointer"
             >
               Start Quiz
             </button>

@@ -201,7 +201,7 @@ export default function SplashScreen({ onFinish }) {
         width: '100vw',
         height: '100dvh',
         zIndex: 999999,
-        backgroundColor: '#FAF5ED', // Seamless match with artwork background
+        backgroundColor: '#FAFAFA', // Seamless match with artwork background
         display: 'flex',
         alignItems: 'center',
         justifyContent: 'center',
@@ -261,7 +261,7 @@ export default function SplashScreen({ onFinish }) {
               width: '18%',
               height: '22%',
               transform: 'translate(-50%, -50%)',
-              background: 'radial-gradient(circle, rgba(212, 160, 60, 0.26) 0%, rgba(123, 20, 28, 0.08) 50%, transparent 75%)',
+              background: 'radial-gradient(circle, rgba(0, 0, 0, 0.08) 0%, rgba(17, 17, 17, 0.03) 50%, transparent 75%)',
               borderRadius: '50%',
               filter: 'blur(10px)',
               pointerEvents: 'none',
@@ -278,7 +278,7 @@ export default function SplashScreen({ onFinish }) {
               width: '40.23%',
               height: '2.26%',
               minHeight: '12px',
-              backgroundColor: '#F8D8DC',
+              backgroundColor: '#E4E4E7',
               borderRadius: '9999px',
               overflow: 'hidden',
               boxShadow: 'inset 0 1px 3px rgba(0,0,0,0.12)'
@@ -289,11 +289,11 @@ export default function SplashScreen({ onFinish }) {
               style={{
                 width: `${progress}%`,
                 height: '100%',
-                background: 'linear-gradient(90deg, #5B0C12 0%, #7B141C 55%, #9E1F2A 100%)',
+                background: 'linear-gradient(90deg, #09090B 0%, #111111 55%, #27272A 100%)',
                 borderRadius: '9999px',
                 transition: 'width 0.32s cubic-bezier(0.2, 0.8, 0.2, 1)',
                 position: 'relative',
-                boxShadow: '0 0 10px rgba(123, 20, 28, 0.65)'
+                boxShadow: '0 0 10px rgba(17, 17, 17, 0.65)'
               }}
             >
               {/* Subtle Shimmer Sweep */}
@@ -301,7 +301,7 @@ export default function SplashScreen({ onFinish }) {
                 style={{
                   position: 'absolute',
                   inset: 0,
-                  background: 'linear-gradient(90deg, transparent 0%, rgba(255, 235, 180, 0.35) 50%, transparent 100%)',
+                  background: 'linear-gradient(90deg, transparent 0%, rgba(255, 255, 255, 0.35) 50%, transparent 100%)',
                   animation: 'pv-shimmer 2s infinite linear',
                   borderRadius: '9999px'
                 }}
@@ -319,7 +319,7 @@ export default function SplashScreen({ onFinish }) {
               fontFamily: "'Outfit', sans-serif",
               fontSize: 'clamp(0.74rem, 1.35vw, 0.92rem)',
               fontWeight: 900,
-              color: '#7B141C',
+              color: '#111111',
               letterSpacing: '0.02em',
               userSelect: 'none',
               whiteSpace: 'nowrap',
@@ -377,7 +377,7 @@ export default function SplashScreen({ onFinish }) {
               width: '32%',
               height: '18%',
               transform: 'translate(-50%, -50%)',
-              background: 'radial-gradient(circle, rgba(212, 160, 60, 0.28) 0%, rgba(123, 20, 28, 0.08) 50%, transparent 75%)',
+              background: 'radial-gradient(circle, rgba(0, 0, 0, 0.08) 0%, rgba(17, 17, 17, 0.03) 50%, transparent 75%)',
               borderRadius: '50%',
               filter: 'blur(10px)',
               pointerEvents: 'none',
@@ -394,7 +394,7 @@ export default function SplashScreen({ onFinish }) {
               width: '75.00%',
               height: '1.27%',
               minHeight: '11px',
-              backgroundColor: '#F8D8DC',
+              backgroundColor: '#E4E4E7',
               borderRadius: '9999px',
               overflow: 'hidden',
               boxShadow: 'inset 0 1px 3px rgba(0,0,0,0.12)'
@@ -405,11 +405,11 @@ export default function SplashScreen({ onFinish }) {
               style={{
                 width: `${progress}%`,
                 height: '100%',
-                background: 'linear-gradient(90deg, #5B0C12 0%, #7B141C 55%, #9E1F2A 100%)',
+                background: 'linear-gradient(90deg, #09090B 0%, #111111 55%, #27272A 100%)',
                 borderRadius: '9999px',
                 transition: 'width 0.32s cubic-bezier(0.2, 0.8, 0.2, 1)',
                 position: 'relative',
-                boxShadow: '0 0 10px rgba(123, 20, 28, 0.65)'
+                boxShadow: '0 0 10px rgba(17, 17, 17, 0.65)'
               }}
             >
               {/* Subtle Shimmer Sweep */}
@@ -417,7 +417,7 @@ export default function SplashScreen({ onFinish }) {
                 style={{
                   position: 'absolute',
                   inset: 0,
-                  background: 'linear-gradient(90deg, transparent 0%, rgba(255, 235, 180, 0.35) 50%, transparent 100%)',
+                  background: 'linear-gradient(90deg, transparent 0%, rgba(255, 255, 255, 0.35) 50%, transparent 100%)',
                   animation: 'pv-shimmer 2s infinite linear',
                   borderRadius: '9999px'
                 }}
@@ -435,7 +435,7 @@ export default function SplashScreen({ onFinish }) {
               fontFamily: "'Outfit', sans-serif",
               fontSize: 'clamp(0.7rem, 2.5vw, 0.86rem)',
               fontWeight: 900,
-              color: '#7B141C',
+              color: '#111111',
               letterSpacing: '0.02em',
               userSelect: 'none',
               whiteSpace: 'nowrap',

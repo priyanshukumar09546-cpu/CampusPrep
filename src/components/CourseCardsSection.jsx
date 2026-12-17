@@ -267,10 +267,10 @@ export default function CourseCardsSection({ onSelectCourse, onNavigate }) {
       category: 'Management',
       duration: '2 Years',
       icon: TrendingUp,
-      bgColor: '#FFF1F2',
+      bgColor: '#F4F4F5',
       iconBg: '#E11D48',
-      borderColor: '#FECDD3',
-      arrowBg: '#FFE4E6',
+      borderColor: '#E4E4E7',
+      arrowBg: '#F4F4F5',
       arrowColor: '#E11D48'
     },
     {
@@ -428,7 +428,7 @@ export default function CourseCardsSection({ onSelectCourse, onNavigate }) {
       style={{
         backgroundColor: 'transparent',
         padding: '3.5rem 0 3rem 0',
-        borderBottom: isDark ? '1px solid rgba(255, 255, 255, 0.08)' : '1px solid #E8E2D5'
+        borderBottom: isDark ? '1px solid rgba(255, 255, 255, 0.08)' : '1px solid #E4E4E7'
       }}
       className="pv-scroll-reveal"
     >
@@ -439,12 +439,12 @@ export default function CourseCardsSection({ onSelectCourse, onNavigate }) {
           <div 
             className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full text-xs font-bold uppercase tracking-wider mb-2.5"
             style={{
-              backgroundColor: isDark ? 'rgba(255, 184, 0, 0.15)' : '#FFF1F2',
-              color: isDark ? '#FFB800' : '#861820',
-              border: isDark ? '1px solid rgba(255, 184, 0, 0.3)' : '1px solid rgba(134, 24, 32, 0.2)'
+              backgroundColor: isDark ? 'rgba(255, 184, 0, 0.15)' : '#F4F4F5',
+              color: isDark ? '#FFB800' : '#111111',
+              border: isDark ? '1px solid rgba(255, 184, 0, 0.3)' : '1px solid rgba(17, 17, 17, 0.2)'
             }}
           >
-            <BookOpen size={13} style={{ color: isDark ? '#FFB800' : '#861820' }} />
+            <BookOpen size={13} style={{ color: isDark ? '#FFB800' : '#111111' }} />
             <span>AKTU Academic Directory</span>
           </div>
           
@@ -456,7 +456,7 @@ export default function CourseCardsSection({ onSelectCourse, onNavigate }) {
             letterSpacing: '-0.02em',
             margin: '0 0 0.5rem 0'
           }}>
-            Choose Your <span style={{ color: isDark ? '#FFB800' : '#861820' }}>Course</span>
+            Choose Your <span style={{ color: isDark ? '#FFB800' : '#111111' }}>Course</span>
           </h2>
           <p style={{
             fontSize: '0.95rem',
@@ -483,16 +483,16 @@ export default function CourseCardsSection({ onSelectCourse, onNavigate }) {
                   className="px-3.5 py-1.5 rounded-full text-xs font-bold transition-all whitespace-nowrap cursor-pointer flex items-center gap-1.5"
                   style={{
                     backgroundColor: isActive 
-                      ? (isDark ? '#FFB800' : '#861820')
+                      ? (isDark ? '#FFB800' : '#111111')
                       : (isDark ? '#0B0B0B' : '#FFFFFF'),
                     color: isActive
                       ? (isDark ? '#000000' : '#FFFFFF')
                       : (isDark ? '#D4D4D8' : '#475569'),
                     border: isActive
-                      ? (isDark ? '1px solid #FFB800' : '1px solid #861820')
-                      : (isDark ? '1px solid rgba(255, 255, 255, 0.1)' : '1px solid #E8E2D5'),
+                      ? (isDark ? '1px solid #FFB800' : '1px solid #111111')
+                      : (isDark ? '1px solid rgba(255, 255, 255, 0.1)' : '1px solid #E4E4E7'),
                     boxShadow: isActive
-                      ? (isDark ? '0 0 12px rgba(255,184,0,0.4)' : '0 4px 12px rgba(134,24,32,0.25)')
+                      ? (isDark ? '0 0 12px rgba(255,184,0,0.4)' : '0 4px 12px rgba(17, 17, 17,0.25)')
                       : 'none'
                   }}
                 >
@@ -525,7 +525,7 @@ export default function CourseCardsSection({ onSelectCourse, onNavigate }) {
               onChange={(e) => setSearchQuery(e.target.value)}
               style={{
                 backgroundColor: isDark ? '#0B0B0B' : '#FFFFFF',
-                borderColor: isDark ? 'rgba(255, 255, 255, 0.1)' : '#E8E2D5',
+                borderColor: isDark ? 'rgba(255, 255, 255, 0.1)' : '#E4E4E7',
                 color: isDark ? '#FFFFFF' : '#1F2421'
               }}
               className="w-full pl-8 pr-8 py-1.5 text-xs rounded-full border placeholder:text-zinc-500 focus:outline-none focus:ring-1 focus:ring-[#FFB800]/50 transition-all font-medium"
@@ -561,9 +561,9 @@ export default function CourseCardsSection({ onSelectCourse, onNavigate }) {
               onClick={() => { setSearchQuery(''); setActiveCategory('All'); }}
               className="mt-3.5 px-4 py-1.5 rounded-full text-xs font-bold transition-all cursor-pointer"
               style={{
-                backgroundColor: isDark ? '#FFB800' : '#861820',
+                backgroundColor: isDark ? '#FFB800' : '#111111',
                 color: isDark ? '#000000' : '#FFFFFF',
-                boxShadow: isDark ? '0 0 12px rgba(255,184,0,0.35)' : '0 4px 12px rgba(134,24,32,0.25)'
+                boxShadow: isDark ? '0 0 12px rgba(255,184,0,0.35)' : '0 4px 12px rgba(17, 17, 17,0.25)'
               }}
             >
               Reset Filters
@@ -588,7 +588,7 @@ export default function CourseCardsSection({ onSelectCourse, onNavigate }) {
                   className={`group pv-reveal-card pv-stagger-${(idx % 6) + 1}`}
                   style={{
                     backgroundColor: isDark ? '#0B0B0B' : '#FFFFFF',
-                    border: isDark ? '1px solid rgba(255, 255, 255, 0.08)' : '1px solid #E8E2D5',
+                    border: isDark ? '1px solid rgba(255, 255, 255, 0.08)' : '1px solid #E4E4E7',
                     borderRadius: '20px',
                     padding: '1.25rem 1rem 1.1rem 1rem',
                     display: 'flex',
@@ -611,13 +611,13 @@ export default function CourseCardsSection({ onSelectCourse, onNavigate }) {
                     e.currentTarget.style.transform = 'translateY(-5px)';
                     e.currentTarget.style.boxShadow = isDark 
                       ? '0 12px 28px rgba(0, 0, 0, 0.9), 0 0 16px rgba(255, 184, 0, 0.2)' 
-                      : '0 12px 28px rgba(134, 24, 32, 0.12), 0 0 16px rgba(134, 24, 32, 0.06)';
-                    e.currentTarget.style.borderColor = isDark ? '#FFB800' : '#861820';
+                      : '0 12px 28px rgba(17, 17, 17, 0.12), 0 0 16px rgba(17, 17, 17, 0.06)';
+                    e.currentTarget.style.borderColor = isDark ? '#FFB800' : '#111111';
                   }}
                   onMouseLeave={(e) => {
                     e.currentTarget.style.transform = 'none';
                     e.currentTarget.style.boxShadow = isDark ? '0 4px 14px rgba(0, 0, 0, 0.6)' : '0 4px 14px rgba(0, 0, 0, 0.03)';
-                    e.currentTarget.style.borderColor = isDark ? 'rgba(255, 255, 255, 0.08)' : '#E8E2D5';
+                    e.currentTarget.style.borderColor = isDark ? 'rgba(255, 255, 255, 0.08)' : '#E4E4E7';
                   }}
                 >
                   {/* Top Row: Icon Badge & Duration Tag */}
@@ -626,8 +626,8 @@ export default function CourseCardsSection({ onSelectCourse, onNavigate }) {
                       width: '42px',
                       height: '42px',
                       borderRadius: '13px',
-                      backgroundColor: isDark ? 'rgba(255, 255, 255, 0.05)' : (c.bgColor || '#FFF1F2'),
-                      color: isDark ? '#FFB800' : (c.iconBg || '#861820'),
+                      backgroundColor: isDark ? 'rgba(255, 255, 255, 0.05)' : (c.bgColor || '#F4F4F5'),
+                      color: isDark ? '#FFB800' : (c.iconBg || '#111111'),
                       display: 'flex',
                       alignItems: 'center',
                       justifyContent: 'center',
@@ -695,9 +695,9 @@ export default function CourseCardsSection({ onSelectCourse, onNavigate }) {
                         width: '26px',
                         height: '26px',
                         borderRadius: '50%',
-                        backgroundColor: isDark ? 'rgba(255, 184, 0, 0.12)' : '#FFF1F2',
-                        color: isDark ? '#FFB800' : '#861820',
-                        border: isDark ? '1px solid rgba(255, 184, 0, 0.3)' : '1px solid rgba(134, 24, 32, 0.2)',
+                        backgroundColor: isDark ? 'rgba(255, 184, 0, 0.12)' : '#F4F4F5',
+                        color: isDark ? '#FFB800' : '#111111',
+                        border: isDark ? '1px solid rgba(255, 184, 0, 0.3)' : '1px solid rgba(17, 17, 17, 0.2)',
                         display: 'flex',
                         alignItems: 'center',
                         justifyContent: 'center',

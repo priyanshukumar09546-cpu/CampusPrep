@@ -50,7 +50,7 @@ export function ApplicationDossierModal({
     <div className="fixed inset-0 bg-black/65 backdrop-blur-sm z-50 flex items-center justify-center p-3 sm:p-4 overflow-y-auto">
       <div className="bg-white rounded-3xl max-w-4xl w-full shadow-2xl border border-slate-200 overflow-hidden my-6 prma-modal-anim flex flex-col max-h-[90vh]">
         {/* Header */}
-        <div className="px-6 py-4 border-b border-slate-200 flex items-center justify-between bg-gradient-to-r from-[#57091E] to-[#780D29] text-white">
+        <div className="px-6 py-4 border-b border-slate-200 flex items-center justify-between bg-gradient-to-r from-[#09090B] to-[#111111] text-white">
           <div>
             <div className="flex items-center gap-2">
               <span className="text-xs font-bold text-amber-200 uppercase tracking-widest font-mono">
@@ -124,7 +124,7 @@ export function ApplicationDossierModal({
                   href={`/api/prma/admin/applications/${app.applicationId}/resume`}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold bg-[#780D29] text-white shadow-xs hover:bg-[#8E1032]"
+                  className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold bg-[#111111] text-white shadow-xs hover:bg-[#111111]"
                 >
                   <Download className="w-3.5 h-3.5" />
                   <span>Download Uploaded Resume</span>
@@ -192,7 +192,7 @@ export function ApplicationDossierModal({
               value={remarks}
               onChange={(e) => setRemarks(e.target.value)}
               placeholder="Add internal evaluation remarks or notes on student background..."
-              className="w-full p-2.5 bg-slate-50 text-xs text-slate-800 rounded-xl border border-slate-200 focus:outline-none focus:border-[#780D29]"
+              className="w-full p-2.5 bg-slate-50 text-xs text-slate-800 rounded-xl border border-slate-200 focus:outline-none focus:border-[#111111]"
             />
             <button
               type="button"
@@ -230,7 +230,7 @@ export function ApplicationDossierModal({
               <button
                 type="button"
                 onClick={() => onShortlist(app)}
-                className="px-4 py-2 bg-gradient-to-r from-[#780D29] to-[#57091E] text-white font-bold text-xs rounded-xl shadow-md border border-[#D4A63F]/30 hover:shadow-lg"
+                className="px-4 py-2 bg-gradient-to-r from-[#111111] to-[#09090B] text-white font-bold text-xs rounded-xl shadow-md border border-[#D4A63F]/30 hover:shadow-lg"
               >
                 Approve &amp; Issue Joining Letter &rarr;
               </button>
@@ -280,7 +280,7 @@ export function ShortlistModal({
       <div className="bg-white rounded-3xl max-w-lg w-full shadow-2xl border border-slate-200 p-6 prma-modal-anim space-y-5">
         <div className="flex items-start justify-between">
           <div>
-            <span className="text-[10px] font-extrabold uppercase tracking-widest text-[#780D29]">
+            <span className="text-[10px] font-extrabold uppercase tracking-widest text-[#111111]">
               Automated Internship Approval
             </span>
             <h3 className="text-base font-extrabold text-slate-900 mt-0.5">
@@ -346,7 +346,7 @@ export function ShortlistModal({
             type="button"
             onClick={() => onConfirmApproval(app.applicationId, joiningDate, duration)}
             disabled={isProcessing}
-            className="inline-flex items-center gap-2 px-5 py-2.5 bg-gradient-to-r from-[#780D29] to-[#57091E] text-white font-bold text-xs rounded-xl shadow-md border border-[#D4A63F]/30 hover:shadow-lg disabled:opacity-50"
+            className="inline-flex items-center gap-2 px-5 py-2.5 bg-gradient-to-r from-[#111111] to-[#09090B] text-white font-bold text-xs rounded-xl shadow-md border border-[#D4A63F]/30 hover:shadow-lg disabled:opacity-50"
           >
             {isProcessing ? (
               <>
@@ -383,7 +383,7 @@ export function SubmissionReviewModal({
       <div className="bg-white rounded-3xl max-w-lg w-full shadow-2xl border border-slate-200 p-6 prma-modal-anim space-y-4 text-xs">
         <div className="flex items-start justify-between">
           <div>
-            <span className="text-[10px] font-extrabold uppercase tracking-widest text-[#780D29]">
+            <span className="text-[10px] font-extrabold uppercase tracking-widest text-[#111111]">
               Mentorship Board Evaluation
             </span>
             <h3 className="text-base font-extrabold text-slate-900 mt-0.5">
@@ -433,7 +433,7 @@ export function SubmissionReviewModal({
               value={feedback}
               onChange={(e) => setFeedback(e.target.value)}
               placeholder="Provide constructive feedback for the candidate regarding architecture, tests, or documentation..."
-              className="w-full p-2.5 bg-slate-50 text-xs text-slate-800 rounded-xl border border-slate-200 focus:outline-none focus:border-[#780D29]"
+              className="w-full p-2.5 bg-slate-50 text-xs text-slate-800 rounded-xl border border-slate-200 focus:outline-none focus:border-[#111111]"
             />
           </div>
         </div>
@@ -452,7 +452,7 @@ export function SubmissionReviewModal({
             type="button"
             onClick={() => onSubmitReview(submission.submissionToken || submission.submissionId, task.weekNumber, status, feedback)}
             disabled={isSubmitting}
-            className="px-5 py-2.5 bg-gradient-to-r from-[#780D29] to-[#57091E] text-white font-bold text-xs rounded-xl shadow-md border border-[#D4A63F]/30 hover:shadow-lg disabled:opacity-50"
+            className="px-5 py-2.5 bg-gradient-to-r from-[#111111] to-[#09090B] text-white font-bold text-xs rounded-xl shadow-md border border-[#D4A63F]/30 hover:shadow-lg disabled:opacity-50"
           >
             {isSubmitting ? 'Recording Verdict...' : 'Save & Dispatch Email →'}
           </button>
@@ -508,7 +508,7 @@ export function AddEmployeeModal({
       <div className="bg-white rounded-3xl max-w-lg w-full shadow-2xl border border-slate-200 p-6 prma-modal-anim space-y-4 text-xs">
         <div className="flex items-start justify-between">
           <div>
-            <span className="text-[10px] font-extrabold uppercase tracking-widest text-[#780D29]">
+            <span className="text-[10px] font-extrabold uppercase tracking-widest text-[#111111]">
               Human Resources
             </span>
             <h3 className="text-base font-extrabold text-slate-900 mt-0.5">
@@ -630,7 +630,7 @@ export function AddEmployeeModal({
             <button
               type="submit"
               disabled={isSubmitting}
-              className="px-5 py-2.5 bg-gradient-to-r from-[#780D29] to-[#57091E] text-white font-bold text-xs rounded-xl shadow-md border border-[#D4A63F]/30 hover:shadow-lg disabled:opacity-50"
+              className="px-5 py-2.5 bg-gradient-to-r from-[#111111] to-[#09090B] text-white font-bold text-xs rounded-xl shadow-md border border-[#D4A63F]/30 hover:shadow-lg disabled:opacity-50"
             >
               {isSubmitting ? 'Creating Employee...' : 'Save Employee Record'}
             </button>
@@ -684,7 +684,7 @@ export function RecordTransactionModal({
       <div className="bg-white rounded-3xl max-w-lg w-full shadow-2xl border border-slate-200 p-6 prma-modal-anim space-y-4 text-xs">
         <div className="flex items-start justify-between">
           <div>
-            <span className="text-[10px] font-extrabold uppercase tracking-widest text-[#780D29]">
+            <span className="text-[10px] font-extrabold uppercase tracking-widest text-[#111111]">
               General Ledger
             </span>
             <h3 className="text-base font-extrabold text-slate-900 mt-0.5">
@@ -806,7 +806,7 @@ export function RecordTransactionModal({
             <button
               type="submit"
               disabled={isSubmitting}
-              className="px-5 py-2.5 bg-gradient-to-r from-[#780D29] to-[#57091E] text-white font-bold text-xs rounded-xl shadow-md border border-[#D4A63F]/30 hover:shadow-lg disabled:opacity-50"
+              className="px-5 py-2.5 bg-gradient-to-r from-[#111111] to-[#09090B] text-white font-bold text-xs rounded-xl shadow-md border border-[#D4A63F]/30 hover:shadow-lg disabled:opacity-50"
             >
               {isSubmitting ? 'Recording...' : 'Save to Ledger'}
             </button>
@@ -849,7 +849,7 @@ export function IssueCertificateModal({
       <div className="bg-white rounded-3xl max-w-md w-full shadow-2xl border border-slate-200 p-6 prma-modal-anim space-y-4 text-xs">
         <div className="flex items-start justify-between">
           <div>
-            <span className="text-[10px] font-extrabold uppercase tracking-widest text-[#780D29]">
+            <span className="text-[10px] font-extrabold uppercase tracking-widest text-[#111111]">
               Credential Authority
             </span>
             <h3 className="text-base font-extrabold text-slate-900 mt-0.5">
@@ -896,7 +896,7 @@ export function IssueCertificateModal({
             <button
               type="submit"
               disabled={isSubmitting}
-              className="px-5 py-2.5 bg-gradient-to-r from-[#780D29] to-[#57091E] text-white font-bold text-xs rounded-xl shadow-md border border-[#D4A63F]/30 hover:shadow-lg disabled:opacity-50"
+              className="px-5 py-2.5 bg-gradient-to-r from-[#111111] to-[#09090B] text-white font-bold text-xs rounded-xl shadow-md border border-[#D4A63F]/30 hover:shadow-lg disabled:opacity-50"
             >
               {isSubmitting ? 'Verifying & Generating...' : 'Issue & Verify QR'}
             </button>
@@ -937,7 +937,7 @@ export function TestSmtpModal({
       <div className="bg-white rounded-3xl max-w-md w-full shadow-2xl border border-slate-200 p-6 prma-modal-anim space-y-4 text-xs">
         <div className="flex items-start justify-between">
           <div>
-            <span className="text-[10px] font-extrabold uppercase tracking-widest text-[#780D29]">
+            <span className="text-[10px] font-extrabold uppercase tracking-widest text-[#111111]">
               Mail Infrastructure
             </span>
             <h3 className="text-base font-extrabold text-slate-900 mt-0.5">
@@ -994,7 +994,7 @@ export function TestSmtpModal({
             <button
               type="submit"
               disabled={isRunning}
-              className="inline-flex items-center gap-2 px-5 py-2.5 bg-gradient-to-r from-[#780D29] to-[#57091E] text-white font-bold text-xs rounded-xl shadow-md border border-[#D4A63F]/30 hover:shadow-lg disabled:opacity-50"
+              className="inline-flex items-center gap-2 px-5 py-2.5 bg-gradient-to-r from-[#111111] to-[#09090B] text-white font-bold text-xs rounded-xl shadow-md border border-[#D4A63F]/30 hover:shadow-lg disabled:opacity-50"
             >
               {isRunning ? (
                 <>

@@ -56,13 +56,13 @@ export default function MobileHomepageView({
     display: 'inline-flex',
     alignItems: 'center',
     gap: '3px',
-    backgroundColor: isDark ? '#141414' : '#FFF1F2',
-    border: isDark ? '1px solid rgba(255, 184, 0, 0.25)' : '1px solid #FECDD3',
+    backgroundColor: isDark ? '#141414' : '#F4F4F5',
+    border: isDark ? '1px solid rgba(255, 184, 0, 0.25)' : '1px solid #E4E4E7',
     borderRadius: '9999px',
     padding: '2px 6px',
     fontSize: '8px',
     fontWeight: 700,
-    color: isDark ? '#FFFFFF' : '#861820'
+    color: isDark ? '#FFFFFF' : '#111111'
   };
   const [selectedCourseTab, setSelectedCourseTab] = useState('B.Tech');
   const [searchQuery, setSearchQuery] = useState('');
@@ -71,31 +71,31 @@ export default function MobileHomepageView({
 
   // 24 Official AKTU Programmes in 5 columns with clean labels
   const allCourses = [
-    { id: 'btech', label: 'B.Tech', subLabel: '(All Branches)', icon: GraduationCap, iconBg: '#FDF2F2', iconColor: '#861820', courseKey: 'BTech' },
+    { id: 'btech', label: 'B.Tech', subLabel: '(All Branches)', icon: GraduationCap, iconBg: '#F4F4F5', iconColor: '#111111', courseKey: 'BTech' },
     { id: 'btech-biotech', label: 'B.Tech', subLabel: 'Biotechnology', icon: FlaskConical, iconBg: '#F0FDF4', iconColor: '#16A34A', courseKey: 'BTechBiotechnology' },
     { id: 'btech-agri', label: 'B.Tech', subLabel: 'Agriculture', icon: Leaf, iconBg: '#F0FDF4', iconColor: '#15803D', courseKey: 'BTechAgriculture' },
     { id: 'btech-lateral', label: 'B.Tech', subLabel: 'Lateral Entry', icon: FileText, iconBg: '#EFF6FF', iconColor: '#2563EB', courseKey: 'BTechLateral' },
     { id: 'bca', label: 'BCA', subLabel: '', icon: Monitor, iconBg: '#F5F3FF', iconColor: '#7C3AED', courseKey: 'BCA' },
 
-    { id: 'bba', label: 'BBA', subLabel: 'Business Admin', icon: BarChart2, iconBg: '#FFF1F2', iconColor: '#E11D48', courseKey: 'BBA' },
+    { id: 'bba', label: 'BBA', subLabel: 'Business Admin', icon: BarChart2, iconBg: '#F4F4F5', iconColor: '#E11D48', courseKey: 'BBA' },
     { id: 'bms', label: 'BMS', subLabel: 'Management Studies', icon: Briefcase, iconBg: '#FAF5FF', iconColor: '#8B5CF6', courseKey: 'BBA_BMS' },
-    { id: 'bpharm', label: 'B.Pharm', subLabel: '', icon: Pill, iconBg: '#FFF1F2', iconColor: '#DC2626', courseKey: 'BPharm' },
+    { id: 'bpharm', label: 'B.Pharm', subLabel: '', icon: Pill, iconBg: '#F4F4F5', iconColor: '#DC2626', courseKey: 'BPharm' },
     { id: 'bpharm-lateral', label: 'B.Pharm', subLabel: 'Lateral Entry', icon: FileText, iconBg: '#EFF6FF', iconColor: '#2563EB', courseKey: 'BPharmLateral' },
     { id: 'pharmd', label: 'Pharm.D', subLabel: 'Doctor of Pharmacy', icon: FlaskConical, iconBg: '#F5F3FF', iconColor: '#9333EA', courseKey: 'PharmD' },
 
     { id: 'mtech', label: 'M.Tech', subLabel: '', icon: Settings, iconBg: '#FFFBEB', iconColor: '#D97706', courseKey: 'MTech' },
-    { id: 'mpharm', label: 'M.Pharm', subLabel: '', icon: Pill, iconBg: '#FFF1F2', iconColor: '#E11D48', courseKey: 'MPharm' },
+    { id: 'mpharm', label: 'M.Pharm', subLabel: '', icon: Pill, iconBg: '#F4F4F5', iconColor: '#E11D48', courseKey: 'MPharm' },
     { id: 'mca', label: 'MCA', subLabel: '', icon: Monitor, iconBg: '#F5F3FF', iconColor: '#6366F1', courseKey: 'MCA' },
     { id: 'mca-int', label: 'MCA', subLabel: 'Integrated', icon: Layers, iconBg: '#F0FDF4', iconColor: '#16A34A', courseKey: 'MCAIntegrated' },
     { id: 'mca-lateral', label: 'MCA', subLabel: 'Lateral Entry', icon: FileText, iconBg: '#EFF6FF', iconColor: '#2563EB', courseKey: 'MCALateral' },
 
     { id: 'mba', label: 'MBA', subLabel: '', icon: BarChart2, iconBg: '#FFFBEB', iconColor: '#D97706', courseKey: 'MBA' },
-    { id: 'mba-int', label: 'MBA', subLabel: 'Integrated', icon: Users, iconBg: '#FFF1F2', iconColor: '#E11D48', courseKey: 'MBAIntegrated' },
+    { id: 'mba-int', label: 'MBA', subLabel: 'Integrated', icon: Users, iconBg: '#F4F4F5', iconColor: '#E11D48', courseKey: 'MBAIntegrated' },
     { id: 'mba-lateral', label: 'MBA', subLabel: 'Lateral Entry', icon: FileText, iconBg: '#EFF6FF', iconColor: '#2563EB', courseKey: 'MBALateral' },
     { id: 'barch', label: 'B.Arch', subLabel: '', icon: Compass, iconBg: '#F5F3FF', iconColor: '#7C3AED', courseKey: 'BArch' },
     { id: 'bdes', label: 'B.Des', subLabel: '', icon: Palette, iconBg: '#FFFBEB', iconColor: '#D97706', courseKey: 'BDes' },
 
-    { id: 'bhmct', label: 'BHMCT', subLabel: '', icon: ChefHat, iconBg: '#FFF1F2', iconColor: '#E11D48', courseKey: 'BHMCT' },
+    { id: 'bhmct', label: 'BHMCT', subLabel: '', icon: ChefHat, iconBg: '#F4F4F5', iconColor: '#E11D48', courseKey: 'BHMCT' },
     { id: 'bfad', label: 'BFAD', subLabel: '', icon: PenTool, iconBg: '#EFF6FF', iconColor: '#2563EB', courseKey: 'BFAD' },
     { id: 'bfa', label: 'BFA', subLabel: '', icon: Image, iconBg: '#F5F3FF', iconColor: '#7C3AED', courseKey: 'BFA' },
     { id: 'bvoc', label: 'B.Voc', subLabel: '', icon: Sprout, iconBg: '#F0FDF4', iconColor: '#16A34A', courseKey: 'BVoc' }
@@ -117,10 +117,10 @@ export default function MobileHomepageView({
       title: 'Notes',
       desc: 'Subject-wise notes for all years',
       icon: BookOpen,
-      iconColor: '#861820',
-      iconBg: '#F8EAC9',
+      iconColor: '#111111',
+      iconBg: '#F4F4F5',
       bg: '#FFFFFF',
-      borderColor: '#E9D9CC',
+      borderColor: '#E4E4E7',
       route: 'notes'
     },
     {
@@ -129,9 +129,9 @@ export default function MobileHomepageView({
       desc: 'Previous year question papers',
       icon: FileText,
       iconColor: '#D6A13D',
-      iconBg: '#F8EAC9',
+      iconBg: '#F4F4F5',
       bg: '#FFFFFF',
-      borderColor: '#E9D9CC',
+      borderColor: '#E4E4E7',
       route: 'pyqs'
     },
     {
@@ -139,10 +139,10 @@ export default function MobileHomepageView({
       title: 'Tools',
       desc: 'Useful tools for students',
       icon: Wrench,
-      iconColor: '#681016',
-      iconBg: '#F8EAC9',
+      iconColor: '#27272A',
+      iconBg: '#F4F4F5',
       bg: '#FFFFFF',
-      borderColor: '#E9D9CC',
+      borderColor: '#E4E4E7',
       route: 'more'
     }
   ];
@@ -156,8 +156,8 @@ export default function MobileHomepageView({
       notesCount: 152,
       pyqCount: 28,
       icon: Code2,
-      iconColor: '#861820',
-      iconBg: '#F8EAC9',
+      iconColor: '#111111',
+      iconBg: '#F4F4F5',
       subjectData: {
         name: 'Data Structures',
         code: 'KCS-301',
@@ -174,8 +174,8 @@ export default function MobileHomepageView({
       notesCount: 118,
       pyqCount: 24,
       icon: Settings,
-      iconColor: '#681016',
-      iconBg: '#F8EAC9',
+      iconColor: '#27272A',
+      iconBg: '#F4F4F5',
       subjectData: {
         name: 'Operating System',
         code: 'KCS-401',
@@ -212,10 +212,10 @@ export default function MobileHomepageView({
       title: 'LaTeX Resume in 2 Minutes',
       desc: 'Create a professional resume in seconds',
       badge: 'LaTeX',
-      badgeBg: '#F8EAC9',
-      badgeColor: '#681016',
+      badgeBg: '#F4F4F5',
+      badgeColor: '#27272A',
       bg: '#FFFFFF',
-      borderColor: '#E9D9CC',
+      borderColor: '#E4E4E7',
       route: 'resume-maker'
     },
     {
@@ -223,10 +223,10 @@ export default function MobileHomepageView({
       title: 'All Types PDF Maker',
       desc: 'Merge, Convert, Compress, Edit PDF',
       badge: 'PDF',
-      badgeBg: 'rgba(134, 24, 32, 0.08)',
-      badgeColor: '#861820',
+      badgeBg: 'rgba(17, 17, 17, 0.08)',
+      badgeColor: '#111111',
       bg: '#FFFFFF',
-      borderColor: '#E9D9CC',
+      borderColor: '#E4E4E7',
       route: 'pdf-maker'
     },
     {
@@ -234,10 +234,10 @@ export default function MobileHomepageView({
       title: 'Internship & Job',
       desc: 'Find internships & job opportunities',
       icon: Briefcase,
-      iconColor: '#861820',
-      iconBg: '#F8EAC9',
+      iconColor: '#111111',
+      iconBg: '#F4F4F5',
       bg: '#FFFFFF',
-      borderColor: '#E9D9CC',
+      borderColor: '#E4E4E7',
       route: 'internships-jobs'
     },
     {
@@ -320,8 +320,8 @@ export default function MobileHomepageView({
             position: 'relative',
             borderRadius: '20px',
             background: isDark ? 'linear-gradient(180deg, #111111 0%, #0B0B0B 100%)' : '#FFFFFF',
-            border: isDark ? '1px solid rgba(255, 184, 0, 0.35)' : '1px solid #E8E2D5',
-            boxShadow: isDark ? '0 8px 30px rgba(0, 0, 0, 0.7), 0 0 20px rgba(255, 184, 0, 0.1)' : '0 4px 20px rgba(134, 24, 32, 0.06)',
+            border: isDark ? '1px solid rgba(255, 184, 0, 0.35)' : '1px solid #E4E4E7',
+            boxShadow: isDark ? '0 8px 30px rgba(0, 0, 0, 0.7), 0 0 20px rgba(255, 184, 0, 0.1)' : '0 4px 20px rgba(17, 17, 17, 0.06)',
             padding: '11px 9px 12px',
             marginBottom: '10px',
             overflow: 'hidden'
@@ -335,7 +335,7 @@ export default function MobileHomepageView({
               left: 0,
               right: 0,
               height: '4px',
-              background: 'linear-gradient(90deg, #861820 0%, #D6A13D 100%)',
+              background: 'linear-gradient(90deg, #09090B 0%, #52525B 100%)',
               opacity: 0.95
             }} 
           />
@@ -349,17 +349,17 @@ export default function MobileHomepageView({
                 display: 'inline-flex',
                 alignItems: 'center',
                 gap: '3.5px',
-                backgroundColor: '#F8EAC9',
-                border: '1px solid #D6A13D',
+                backgroundColor: '#111111',
+                border: '1px solid #111111',
                 padding: '2px 7px',
                 borderRadius: '9999px',
                 fontSize: '8.5px',
                 fontWeight: 800,
-                color: '#FFB800',
+                color: '#FFFFFF',
                 letterSpacing: '0.02em',
                 marginBottom: '3px'
               }}>
-                <span style={{ width: '4px', height: '4px', borderRadius: '50%', backgroundColor: '#861820' }} />
+                <span style={{ width: '4px', height: '4px', borderRadius: '50%', backgroundColor: '#FFFFFF' }} />
                 PROFESSOR VIRUS
               </div>
 
@@ -367,14 +367,14 @@ export default function MobileHomepageView({
               <h1 style={{
                 fontSize: '16.5px',
                 fontWeight: 900,
-                color: isDark ? '#FFFFFF' : '#14243D',
+                color: isDark ? '#FFFFFF' : '#09090B',
                 lineHeight: 1.15,
                 margin: '0 0 5px 0',
                 letterSpacing: '-0.02em'
               }}>
                 All Course{' '}
                 <span style={{
-                  background: 'linear-gradient(90deg, #861820 0%, #D6A13D 100%)',
+                  background: 'linear-gradient(90deg, #09090B 0%, #52525B 100%)',
                   WebkitBackgroundClip: 'text',
                   WebkitTextFillColor: 'transparent'
                 }}>
@@ -386,16 +386,16 @@ export default function MobileHomepageView({
               {/* 4 Feature Badges */}
               <div style={{ display: 'flex', flexWrap: 'wrap', gap: '3px 4px' }}>
                 <span style={dynamicHeroPillStyle}>
-                  <FileText size={8.5} color="#861820" /> Subject-wise Notes
+                  <FileText size={8.5} color="#111111" /> Subject-wise Notes
                 </span>
                 <span style={dynamicHeroPillStyle}>
-                  <FileText size={8.5} color="#D6A13D" /> Previous Year Questions
+                  <FileText size={8.5} color="#111111" /> Previous Year Questions
                 </span>
                 <span style={dynamicHeroPillStyle}>
-                  <BookOpen size={8.5} color="#681016" /> Updated Syllabus
+                  <BookOpen size={8.5} color="#111111" /> Updated Syllabus
                 </span>
                 <span style={dynamicHeroPillStyle}>
-                  <Layers size={8.5} color="#861820" /> All in One Place
+                  <Layers size={8.5} color="#111111" /> All in One Place
                 </span>
               </div>
             </div>
@@ -409,8 +409,8 @@ export default function MobileHomepageView({
                     <stop offset="1" stopColor="#0F172A" />
                   </linearGradient>
                   <linearGradient id="bookNotes" x1="0" y1="0" x2="48" y2="0" gradientUnits="userSpaceOnUse">
-                    <stop stopColor="#861820" />
-                    <stop offset="1" stopColor="#681016" />
+                    <stop stopColor="#111111" />
+                    <stop offset="1" stopColor="#27272A" />
                   </linearGradient>
                   <linearGradient id="bookPyq" x1="0" y1="0" x2="52" y2="0" gradientUnits="userSpaceOnUse">
                     <stop stopColor="#D6A13D" />
@@ -420,8 +420,8 @@ export default function MobileHomepageView({
 
                 {/* Pencil Container */}
                 <rect x="6" y="32" width="14" height="24" rx="3" fill="#D6A13D" />
-                <path d="M10 20L13 32H8L10 20Z" fill="#F8EAC9" />
-                <path d="M14 23L17 32H12L14 23Z" fill="#861820" />
+                <path d="M10 20L13 32H8L10 20Z" fill="#F4F4F5" />
+                <path d="M14 23L17 32H12L14 23Z" fill="#111111" />
                 <path d="M18 22L20 32H16L18 22Z" fill="#14243D" />
 
                 {/* Stack of Books with Labels */}
@@ -444,12 +444,12 @@ export default function MobileHomepageView({
 
                 {/* Angled Whiteboard: Study Smarter Score Higher */}
                 <g transform="rotate(7 78 40)">
-                  <rect x="65" y="20" width="33" height="42" rx="3" fill="#FFFFFF" stroke="#E9D9CC" strokeWidth="1" />
+                  <rect x="65" y="20" width="33" height="42" rx="3" fill="#FFFFFF" stroke="#E4E4E7" strokeWidth="1" />
                   <rect x="67" y="22" width="29" height="38" rx="2" fill="#FFFCF7" />
-                  <text x="81.5" y="31" fontSize="4.5" fontWeight="800" fill="#861820" textAnchor="middle">Study</text>
+                  <text x="81.5" y="31" fontSize="4.5" fontWeight="800" fill="#111111" textAnchor="middle">Study</text>
                   <text x="81.5" y="38" fontSize="4.5" fontWeight="800" fill="#D6A13D" textAnchor="middle">Smarter</text>
                   <text x="81.5" y="45" fontSize="4.5" fontWeight="800" fill="#14243D" textAnchor="middle">Score</text>
-                  <text x="81.5" y="52" fontSize="4.5" fontWeight="800" fill="#681016" textAnchor="middle">Higher</text>
+                  <text x="81.5" y="52" fontSize="4.5" fontWeight="800" fill="#27272A" textAnchor="middle">Higher</text>
                 </g>
               </svg>
             </div>
@@ -475,7 +475,7 @@ export default function MobileHomepageView({
                   onKeyDown={(e) => { if (e.key === 'Enter') handleCourseClick(c); }}
                   style={{
                     backgroundColor: isDark ? '#141414' : '#FFFFFF',
-                    border: isDark ? '1px solid rgba(255, 255, 255, 0.08)' : '1px solid #E8E2D5',
+                    border: isDark ? '1px solid rgba(255, 255, 255, 0.08)' : '1px solid #E4E4E7',
                     borderRadius: '9px',
                     padding: '4px 1px 5px',
                     display: 'flex',
@@ -552,8 +552,8 @@ export default function MobileHomepageView({
           padding: '6px 4px',
           backgroundColor: isDark ? '#0B0B0B' : '#FFFFFF',
           borderRadius: '16px',
-          border: isDark ? '1px solid rgba(255, 184, 0, 0.25)' : '1.2px solid #E9D9CC',
-          boxShadow: '0 2px 10px rgba(134, 24, 32, 0.04)'
+          border: isDark ? '1px solid rgba(255, 184, 0, 0.25)' : '1.2px solid #E4E4E7',
+          boxShadow: '0 2px 10px rgba(17, 17, 17, 0.04)'
         }}>
           <GiftPromotion isMobile={true} />
         </div>
@@ -590,19 +590,19 @@ export default function MobileHomepageView({
                   gap: '5px',
                   padding: '6px 14px',
                   borderRadius: '11px',
-                  border: isActive ? 'none' : (isDark ? '1px solid rgba(255, 255, 255, 0.12)' : '1px solid #E9D9CC'),
-                  background: isActive ? (isDark ? 'linear-gradient(90deg, #FFB800 0%, #D6A13D 100%)' : 'linear-gradient(90deg, #861820 0%, #681016 100%)') : (isDark ? '#111111' : '#FFFFFF'),
+                  border: isActive ? 'none' : (isDark ? '1px solid rgba(255, 255, 255, 0.12)' : '1px solid #E4E4E7'),
+                  background: isActive ? (isDark ? 'linear-gradient(90deg, #FFB800 0%, #D6A13D 100%)' : 'linear-gradient(90deg, #111111 0%, #27272A 100%)') : (isDark ? '#111111' : '#FFFFFF'),
                   color: isActive ? (isDark ? '#030303' : '#FFFFFF') : (isDark ? '#E4E4E7' : '#14243D'),
                   fontSize: '11px',
                   fontWeight: isActive ? 800 : 700,
                   cursor: 'pointer',
                   whiteSpace: 'nowrap',
-                  boxShadow: isActive ? '0 2px 8px rgba(134, 24, 32, 0.25)' : '0 1px 2px rgba(20, 36, 61, 0.03)',
+                  boxShadow: isActive ? '0 2px 8px rgba(17, 17, 17, 0.25)' : '0 1px 2px rgba(20, 36, 61, 0.03)',
                   transition: 'all 0.15s ease',
                   flexShrink: 0
                 }}
               >
-                <TabIcon size={12.5} color={isActive ? (isDark ? '#030303' : '#FFFFFF') : (isDark ? '#FFB800' : '#861820')} />
+                <TabIcon size={12.5} color={isActive ? (isDark ? '#030303' : '#FFFFFF') : (isDark ? '#FFB800' : '#111111')} />
                 <span>{tab.label}</span>
               </button>
             );
@@ -625,8 +625,8 @@ export default function MobileHomepageView({
               alignItems: 'center',
               backgroundColor: isDark ? '#0B0B0B' : '#FFFFFF',
               borderRadius: '12px',
-              border: isSearchFocused ? (isDark ? '1.5px solid #FFB800' : '1.5px solid #861820') : (isDark ? '1.5px solid rgba(255, 255, 255, 0.15)' : '1.5px solid #E9D9CC'),
-              boxShadow: isSearchFocused ? (isDark ? '0 0 0 3px rgba(255, 184, 0, 0.15)' : '0 0 0 3px rgba(134, 24, 32, 0.12)') : '0 1px 3px rgba(20, 36, 61, 0.03)',
+              border: isSearchFocused ? (isDark ? '1.5px solid #FFB800' : '1.5px solid #111111') : (isDark ? '1.5px solid rgba(255, 255, 255, 0.15)' : '1.5px solid #E4E4E7'),
+              boxShadow: isSearchFocused ? (isDark ? '0 0 0 3px rgba(255, 184, 0, 0.15)' : '0 0 0 3px rgba(17, 17, 17, 0.12)') : '0 1px 3px rgba(20, 36, 61, 0.03)',
               transition: 'all 0.2s ease',
               padding: '2px 8px 2px 10px'
             }}>
@@ -646,7 +646,7 @@ export default function MobileHomepageView({
                   outline: 'none',
                   fontSize: '11.5px',
                   fontWeight: 600,
-                  color: isDark ? '#FFFFFF' : '#14243D',
+                  color: isDark ? '#FFFFFF' : '#09090B',
                   backgroundColor: 'transparent',
                   padding: '7px 0',
                   minWidth: 0,
@@ -684,8 +684,8 @@ export default function MobileHomepageView({
                   height: '26px',
                   borderRadius: '7px',
                   border: 'none',
-                  backgroundColor: '#F8EAC9',
-                  color: '#861820',
+                  backgroundColor: '#F4F4F5',
+                  color: '#111111',
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'center',
@@ -961,7 +961,7 @@ export default function MobileHomepageView({
             marginBottom: '7px',
             padding: '0 2px'
           }}>
-            <h2 style={{ fontSize: '14.5px', fontWeight: 900, color: isDark ? '#FFFFFF' : '#14243D', margin: 0, letterSpacing: '-0.01em' }}>
+            <h2 style={{ fontSize: '14.5px', fontWeight: 900, color: isDark ? '#FFFFFF' : '#09090B', margin: 0, letterSpacing: '-0.01em' }}>
               Popular Subjects
             </h2>
             <button
@@ -972,7 +972,7 @@ export default function MobileHomepageView({
                 border: 'none',
                 fontSize: '10.5px',
                 fontWeight: 700,
-                color: isDark ? '#FFB800' : '#861820',
+                color: isDark ? '#FFB800' : '#111111',
                 display: 'inline-flex',
                 alignItems: 'center',
                 gap: '2px',
@@ -1004,7 +1004,7 @@ export default function MobileHomepageView({
                   onKeyDown={(e) => { if (e.key === 'Enter') handleSubjectClick(sub); }}
                   style={{
                     backgroundColor: isDark ? '#0B0B0B' : '#FFFFFF',
-                    border: isDark ? '1px solid rgba(255, 255, 255, 0.08)' : '1px solid #E8E2D5',
+                    border: isDark ? '1px solid rgba(255, 255, 255, 0.08)' : '1px solid #E4E4E7',
                     borderRadius: '12px',
                     padding: '8px 7px 7px',
                     display: 'flex',
@@ -1090,7 +1090,7 @@ export default function MobileHomepageView({
             marginBottom: '7px',
             padding: '0 2px'
           }}>
-            <h2 style={{ fontSize: '14.5px', fontWeight: 900, color: isDark ? '#FFFFFF' : '#14243D', margin: 0, letterSpacing: '-0.01em' }}>
+            <h2 style={{ fontSize: '14.5px', fontWeight: 900, color: isDark ? '#FFFFFF' : '#09090B', margin: 0, letterSpacing: '-0.01em' }}>
               Most Used Tools
             </h2>
             <button
@@ -1101,7 +1101,7 @@ export default function MobileHomepageView({
                 border: 'none',
                 fontSize: '10.5px',
                 fontWeight: 700,
-                color: '#861820',
+                color: '#111111',
                 display: 'inline-flex',
                 alignItems: 'center',
                 gap: '2px',
@@ -1129,7 +1129,7 @@ export default function MobileHomepageView({
                   key={tool.id}
                   style={{
                     backgroundColor: isDark ? '#0B0B0B' : (tool.bg || '#FFFFFF'),
-                    border: isDark ? '1px solid rgba(255, 255, 255, 0.08)' : `1px solid ${tool.borderColor || '#E9D9CC'}`,
+                    border: isDark ? '1px solid rgba(255, 255, 255, 0.08)' : `1px solid ${tool.borderColor || '#E4E4E7'}`,
                     borderRadius: '12px',
                     padding: '8px 4px 7px',
                     display: 'flex',
@@ -1174,7 +1174,7 @@ export default function MobileHomepageView({
                     <div style={{
                       fontSize: '9.5px',
                       fontWeight: 800,
-                      color: isDark ? '#FFFFFF' : '#14243D',
+                      color: isDark ? '#FFFFFF' : '#09090B',
                       lineHeight: 1.15,
                       marginBottom: '2px'
                     }}>
@@ -1204,9 +1204,9 @@ export default function MobileHomepageView({
                       width: '100%',
                       padding: '4px 0',
                       borderRadius: '7px',
-                      border: isDark ? '1px solid rgba(255, 184, 0, 0.3)' : '1px solid rgba(134, 24, 32, 0.25)',
-                      backgroundColor: isDark ? '#141414' : '#FDF2F2',
-                      color: isDark ? '#FFB800' : '#861820',
+                      border: isDark ? '1px solid rgba(255, 184, 0, 0.3)' : '1px solid rgba(17, 17, 17, 0.25)',
+                      backgroundColor: isDark ? '#141414' : '#F4F4F5',
+                      color: isDark ? '#FFB800' : '#111111',
                       fontSize: '8.5px',
                       fontWeight: 800,
                       cursor: 'pointer',
@@ -1292,7 +1292,7 @@ export default function MobileHomepageView({
                   }}
                   style={{
                     backgroundColor: isDark ? '#0B0B0B' : '#FFFFFF',
-                    border: isDark ? '1px solid rgba(255, 255, 255, 0.08)' : '1px solid #E8E2D5',
+                    border: isDark ? '1px solid rgba(255, 255, 255, 0.08)' : '1px solid #E4E4E7',
                     borderRadius: '12px',
                     padding: '8px 10px',
                     display: 'flex',
@@ -1385,7 +1385,7 @@ export default function MobileHomepageView({
                 width: '100%',
                 padding: '7px 0',
                 borderRadius: '8px',
-                backgroundColor: isDark ? '#FFB800' : '#861820',
+                backgroundColor: isDark ? '#FFB800' : '#111111',
                 color: isDark ? '#0B0B0B' : '#FFFFFF',
                 border: 'none',
                 fontSize: '11px',

@@ -96,7 +96,7 @@ export default function CommandHeader({
 
         <div className="flex flex-col">
           <div className="flex items-center gap-2">
-            <span className="text-xs font-bold text-[#780D29] tracking-wider uppercase">
+            <span className="text-xs font-bold text-[#111111] tracking-wider uppercase">
               PRMA Tech
             </span>
             <span className="text-slate-300 font-bold">/</span>
@@ -122,7 +122,7 @@ export default function CommandHeader({
             value={searchQuery}
             onChange={(e) => onSearchChange(e.target.value)}
             placeholder="Search applications, interns, employees, projects, clients..."
-            className="w-full pl-9 pr-4 py-2 bg-slate-50 hover:bg-slate-100/70 focus:bg-white text-xs font-medium text-slate-800 placeholder-slate-400 border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#780D29]/20 focus:border-[#780D29] transition-all"
+            className="w-full pl-9 pr-4 py-2 bg-slate-50 hover:bg-slate-100/70 focus:bg-white text-xs font-medium text-slate-800 placeholder-slate-400 border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#111111]/20 focus:border-[#111111] transition-all"
           />
           {searchQuery && (
             <button
@@ -143,7 +143,7 @@ export default function CommandHeader({
           <button
             type="button"
             onClick={() => setShowQuickActions(!showQuickActions)}
-            className="inline-flex items-center gap-1.5 px-3 py-1.8 bg-gradient-to-r from-[#780D29] to-[#57091E] text-white text-xs font-bold rounded-xl shadow-xs hover:shadow-md border border-[#D4A63F]/30 transition-all"
+            className="inline-flex items-center gap-1.5 px-3 py-1.8 bg-gradient-to-r from-[#111111] to-[#09090B] text-white text-xs font-bold rounded-xl shadow-xs hover:shadow-md border border-[#D4A63F]/30 transition-all"
           >
             <Plus className="w-4 h-4 text-[#D4A63F]" strokeWidth={2.5} />
             <span className="hidden sm:inline">Quick Action</span>
@@ -162,9 +162,9 @@ export default function CommandHeader({
                   setShowQuickActions(false);
                   onQuickAction('add-employee');
                 }}
-                className="w-full flex items-center gap-2.5 px-3 py-2 text-xs font-semibold text-slate-700 hover:bg-slate-50 hover:text-[#780D29] text-left transition-colors"
+                className="w-full flex items-center gap-2.5 px-3 py-2 text-xs font-semibold text-slate-700 hover:bg-slate-50 hover:text-[#111111] text-left transition-colors"
               >
-                <Briefcase className="w-4 h-4 text-[#780D29]" />
+                <Briefcase className="w-4 h-4 text-[#111111]" />
                 <span>Add Employee</span>
               </button>
 
@@ -174,7 +174,7 @@ export default function CommandHeader({
                   setShowQuickActions(false);
                   onQuickAction('add-project');
                 }}
-                className="w-full flex items-center gap-2.5 px-3 py-2 text-xs font-semibold text-slate-700 hover:bg-slate-50 hover:text-[#780D29] text-left transition-colors"
+                className="w-full flex items-center gap-2.5 px-3 py-2 text-xs font-semibold text-slate-700 hover:bg-slate-50 hover:text-[#111111] text-left transition-colors"
               >
                 <Sparkles className="w-4 h-4 text-[#D4A63F]" />
                 <span>Create Project</span>
@@ -186,7 +186,7 @@ export default function CommandHeader({
                   setShowQuickActions(false);
                   onQuickAction('record-transaction');
                 }}
-                className="w-full flex items-center gap-2.5 px-3 py-2 text-xs font-semibold text-slate-700 hover:bg-slate-50 hover:text-[#780D29] text-left transition-colors"
+                className="w-full flex items-center gap-2.5 px-3 py-2 text-xs font-semibold text-slate-700 hover:bg-slate-50 hover:text-[#111111] text-left transition-colors"
               >
                 <DollarSign className="w-4 h-4 text-emerald-600" />
                 <span>Record Transaction</span>
@@ -198,7 +198,7 @@ export default function CommandHeader({
                   setShowQuickActions(false);
                   onQuickAction('add-domain');
                 }}
-                className="w-full flex items-center gap-2.5 px-3 py-2 text-xs font-semibold text-slate-700 hover:bg-slate-50 hover:text-[#780D29] text-left transition-colors"
+                className="w-full flex items-center gap-2.5 px-3 py-2 text-xs font-semibold text-slate-700 hover:bg-slate-50 hover:text-[#111111] text-left transition-colors"
               >
                 <Layers className="w-4 h-4 text-blue-600" />
                 <span>Add Internship Domain</span>
@@ -210,7 +210,7 @@ export default function CommandHeader({
                   setShowQuickActions(false);
                   onQuickAction('post-announcement');
                 }}
-                className="w-full flex items-center gap-2.5 px-3 py-2 text-xs font-semibold text-slate-700 hover:bg-slate-50 hover:text-[#780D29] text-left transition-colors"
+                className="w-full flex items-center gap-2.5 px-3 py-2 text-xs font-semibold text-slate-700 hover:bg-slate-50 hover:text-[#111111] text-left transition-colors"
               >
                 <Radio className="w-4 h-4 text-purple-600" />
                 <span>Post Announcement</span>
@@ -229,7 +229,7 @@ export default function CommandHeader({
           >
             <Bell className="w-5 h-5" />
             {unreadCount > 0 && (
-              <span className="absolute top-1 right-1 w-4 h-4 rounded-full bg-[#780D29] text-white text-[10px] font-extrabold flex items-center justify-center border-2 border-white">
+              <span className="absolute top-1 right-1 w-4 h-4 rounded-full bg-[#111111] text-white text-[10px] font-extrabold flex items-center justify-center border-2 border-white">
                 {unreadCount > 9 ? '9+' : unreadCount}
               </span>
             )}
@@ -241,7 +241,7 @@ export default function CommandHeader({
                 <span className="text-xs font-extrabold text-slate-800 uppercase tracking-wider">
                   Notifications &amp; Alerts
                 </span>
-                <span className="text-[11px] font-semibold text-[#780D29] bg-[#780D29]/10 px-2 py-0.5 rounded-full">
+                <span className="text-[11px] font-semibold text-[#111111] bg-[#111111]/10 px-2 py-0.5 rounded-full">
                   {notifications.length} Total
                 </span>
               </div>
@@ -253,7 +253,7 @@ export default function CommandHeader({
                       key={idx}
                       className="p-3 hover:bg-slate-50 transition-colors text-left flex items-start gap-3"
                     >
-                      <div className="w-8 h-8 rounded-lg bg-[#780D29]/10 text-[#780D29] flex items-center justify-center flex-shrink-0 mt-0.5">
+                      <div className="w-8 h-8 rounded-lg bg-[#111111]/10 text-[#111111] flex items-center justify-center flex-shrink-0 mt-0.5">
                         <Activity className="w-4 h-4" />
                       </div>
                       <div className="flex-1 truncate">
@@ -286,7 +286,7 @@ export default function CommandHeader({
             onClick={() => setShowProfileMenu(!showProfileMenu)}
             className="flex items-center gap-2 pl-2 pr-2.5 py-1.5 rounded-xl border border-slate-200 hover:border-slate-300 hover:bg-slate-50 transition-all"
           >
-            <div className="w-7 h-7 rounded-lg bg-gradient-to-br from-[#780D29] to-[#D4A63F] text-white font-extrabold text-xs flex items-center justify-center shadow-xs">
+            <div className="w-7 h-7 rounded-lg bg-gradient-to-br from-[#111111] to-[#D4A63F] text-white font-extrabold text-xs flex items-center justify-center shadow-xs">
               P
             </div>
             <div className="hidden xl:flex flex-col text-left">
@@ -299,13 +299,13 @@ export default function CommandHeader({
           {showProfileMenu && (
             <div className="absolute right-0 mt-2 w-64 bg-white rounded-2xl shadow-2xl border border-slate-200 py-2 z-50 prma-modal-anim">
               <div className="px-4 py-3 border-b border-slate-100 flex items-center gap-3">
-                <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[#780D29] to-[#D4A63F] text-white font-extrabold text-sm flex items-center justify-center shadow-md">
+                <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[#111111] to-[#D4A63F] text-white font-extrabold text-sm flex items-center justify-center shadow-md">
                   P
                 </div>
                 <div className="flex flex-col truncate">
                   <span className="text-xs font-extrabold text-slate-900 truncate">Priyanshu Kumar</span>
                   <span className="text-[11px] text-slate-500 truncate">Founder &amp; Authorized</span>
-                  <span className="text-[10px] font-bold text-[#780D29] mt-0.5 uppercase tracking-wider">PRMA Tech Command Center</span>
+                  <span className="text-[10px] font-bold text-[#111111] mt-0.5 uppercase tracking-wider">PRMA Tech Command Center</span>
                 </div>
               </div>
 
@@ -316,7 +316,7 @@ export default function CommandHeader({
                     setShowProfileMenu(false);
                     onOpenSettings();
                   }}
-                  className="w-full flex items-center gap-3 px-4 py-2.5 text-xs font-semibold text-slate-700 hover:bg-slate-50 hover:text-[#780D29] transition-colors text-left"
+                  className="w-full flex items-center gap-3 px-4 py-2.5 text-xs font-semibold text-slate-700 hover:bg-slate-50 hover:text-[#111111] transition-colors text-left"
                 >
                   <Settings className="w-4 h-4 text-slate-500" />
                   <span>Account &amp; Security Settings</span>
@@ -326,7 +326,7 @@ export default function CommandHeader({
                   href="/prma-tech"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-full flex items-center gap-3 px-4 py-2.5 text-xs font-semibold text-slate-700 hover:bg-slate-50 hover:text-[#780D29] transition-colors text-left"
+                  className="w-full flex items-center gap-3 px-4 py-2.5 text-xs font-semibold text-slate-700 hover:bg-slate-50 hover:text-[#111111] transition-colors text-left"
                 >
                   <ExternalLink className="w-4 h-4 text-slate-500" />
                   <span>Open Public PRMA Portal</span>

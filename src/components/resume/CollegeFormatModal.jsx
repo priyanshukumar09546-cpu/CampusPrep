@@ -146,7 +146,7 @@ export default function CollegeFormatModal({
         width: '100%',
         maxHeight: '94vh',
         boxShadow: '0 25px 60px rgba(0,0,0,0.3)',
-        border: '1.5px solid #EDE5D6',
+        border: '1.5px solid #E4E4E7',
         display: 'flex',
         flexDirection: 'column',
         overflow: 'hidden',
@@ -250,7 +250,7 @@ export default function CollegeFormatModal({
                 display: 'block',
                 border: '2px dashed #C88D2D',
                 borderRadius: '16px',
-                backgroundColor: '#FAF5ED',
+                backgroundColor: '#FAFAFA',
                 padding: '2.5rem 1.5rem',
                 cursor: uploading ? 'wait' : 'pointer',
                 transition: 'all 0.15s ease'
@@ -265,8 +265,8 @@ export default function CollegeFormatModal({
 
                 {uploading ? (
                   <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '0.5rem' }}>
-                    <RefreshCw size={28} className="animate-spin" color="#781416" />
-                    <span style={{ fontSize: '0.9rem', fontWeight: 800, color: '#781416' }}>
+                    <RefreshCw size={28} className="animate-spin" color="#111111" />
+                    <span style={{ fontSize: '0.9rem', fontWeight: 800, color: '#111111' }}>
                       Analyzing Layout & Running OCR Detection...
                     </span>
                   </div>
@@ -284,7 +284,7 @@ export default function CollegeFormatModal({
               </label>
 
               {/* Sample standard template quick pick */}
-              <div style={{ marginTop: '1.75rem', paddingTop: '1.5rem', borderTop: '1px solid #EDE5D6' }}>
+              <div style={{ marginTop: '1.75rem', paddingTop: '1.5rem', borderTop: '1px solid #E4E4E7' }}>
                 <span style={{ fontSize: '0.78rem', color: '#78716C', fontWeight: 700 }}>
                   Don't have a template file handy?
                 </span>
@@ -311,7 +311,7 @@ export default function CollegeFormatModal({
                       padding: '0.55rem 1.25rem',
                       fontSize: '0.82rem',
                       fontWeight: 800,
-                      color: '#781416',
+                      color: '#111111',
                       cursor: 'pointer'
                     }}
                   >
@@ -359,7 +359,7 @@ export default function CollegeFormatModal({
                     width: '100%',
                     padding: '0.6rem 0.85rem',
                     borderRadius: '10px',
-                    border: '1.5px solid #E8E2D5',
+                    border: '1.5px solid #E4E4E7',
                     fontSize: '0.86rem',
                     fontWeight: 700,
                     outline: 'none',
@@ -380,9 +380,9 @@ export default function CollegeFormatModal({
                       alignItems: 'center',
                       gap: '0.5rem',
                       padding: '0.45rem 0.75rem',
-                      backgroundColor: '#FAF7F2',
+                      backgroundColor: '#FFFFFF',
                       borderRadius: '8px',
-                      border: '1px solid #EDE5D6',
+                      border: '1px solid #E4E4E7',
                       fontSize: '0.80rem',
                       fontWeight: 700,
                       color: '#44403C'
@@ -417,7 +417,7 @@ export default function CollegeFormatModal({
                   onClick={handleGenerateReplicatedResume}
                   disabled={isGenerating}
                   style={{
-                    backgroundColor: '#781416',
+                    backgroundColor: '#111111',
                     color: '#FFFFFF',
                     border: 'none',
                     borderRadius: '10px',
@@ -428,7 +428,7 @@ export default function CollegeFormatModal({
                     display: 'flex',
                     alignItems: 'center',
                     gap: '0.45rem',
-                    boxShadow: '0 4px 14px rgba(120,20,22,0.2)'
+                    boxShadow: '0 4px 14px rgba(17, 17, 17,0.2)'
                   }}
                 >
                   {isGenerating ? (
@@ -456,7 +456,7 @@ export default function CollegeFormatModal({
                 justifyContent: 'space-between',
                 paddingBottom: '0.85rem',
                 marginBottom: '1rem',
-                borderBottom: '1px solid #EDE5D6'
+                borderBottom: '1px solid #E4E4E7'
               }}>
                 <div style={{ fontSize: '0.84rem', color: '#57534E' }}>
                   Comparing <strong>Original Template</strong> (Left) vs <strong>Generated Placement Resume</strong> (Right).
@@ -469,13 +469,13 @@ export default function CollegeFormatModal({
                       if (generatedPdfUrl) window.open(generatedPdfUrl, '_blank');
                     }}
                     style={{
-                      backgroundColor: '#FAF5ED',
-                      border: '1px solid #E8DFCF',
+                      backgroundColor: '#FAFAFA',
+                      border: '1px solid #E4E4E7',
                       borderRadius: '8px',
                       padding: '0.35rem 0.75rem',
                       fontSize: '0.76rem',
                       fontWeight: 700,
-                      color: '#781416',
+                      color: '#111111',
                       display: 'flex',
                       alignItems: 'center',
                       gap: '0.25rem',
@@ -513,9 +513,9 @@ export default function CollegeFormatModal({
                 {/* Left Panel: Original Template */}
                 {templateUrl && (
                   <div style={{
-                    backgroundColor: '#FAF7F2',
+                    backgroundColor: '#FFFFFF',
                     borderRadius: '16px',
-                    border: '1.5px solid #E8E2D5',
+                    border: '1.5px solid #E4E4E7',
                     overflow: 'hidden',
                     display: 'flex',
                     flexDirection: 'column'
@@ -526,7 +526,7 @@ export default function CollegeFormatModal({
                       fontSize: '0.74rem',
                       fontWeight: 800,
                       color: '#78716C',
-                      borderBottom: '1px solid #E8E2D5'
+                      borderBottom: '1px solid #E4E4E7'
                     }}>
                       ORIGINAL COLLEGE TEMPLATE
                     </div>

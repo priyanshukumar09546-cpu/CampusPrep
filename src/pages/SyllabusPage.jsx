@@ -260,11 +260,11 @@ export default function SyllabusPage({ onNavigate, onOpenAI }) {
         backgroundColor: 'transparent',
         backgroundImage: `
           radial-gradient(rgba(200, 141, 45, 0.08) 1.5px, transparent 1.5px),
-          linear-gradient(180deg, #FAF7F2 0%, #EFE8DA 100%)
+          linear-gradient(180deg, #FFFFFF 0%, #EFE8DA 100%)
         `,
         backgroundSize: '24px 24px, 100% 100%',
         padding: '1.75rem 0 2rem 0',
-        borderBottom: '2px solid #E8E2D5',
+        borderBottom: '2px solid #E4E4E7',
         overflow: 'hidden',
         boxShadow: '0 4px 20px rgba(0, 0, 0, 0.04)'
       }}>
@@ -393,7 +393,7 @@ export default function SyllabusPage({ onNavigate, onOpenAI }) {
                   borderRadius: '9999px',
                   padding: '0.35rem 0.4rem 0.35rem 1.25rem',
                   boxShadow: '0 8px 25px rgba(0,0,0,0.08)',
-                  border: '1px solid #E8E2D5'
+                  border: '1px solid #E4E4E7'
                 }}>
                   <Search size={18} style={{ color: '#7A5835', marginRight: '0.6rem', flexShrink: 0 }} />
                   <input
@@ -453,7 +453,7 @@ export default function SyllabusPage({ onNavigate, onOpenAI }) {
           <span>&gt;</span>
           <span style={{ fontWeight: 700, color: '#1F2421' }}>Syllabus</span>
           <span>&gt;</span>
-          <span style={{ fontWeight: 700, color: '#781416' }}>{selectedCourse}</span>
+          <span style={{ fontWeight: 700, color: '#111111' }}>{selectedCourse}</span>
           <span>&gt;</span>
           <span style={{ fontWeight: 700, color: '#C88D2D' }}>{selectedBranch}</span>
           <span>&gt;</span>
@@ -474,7 +474,7 @@ export default function SyllabusPage({ onNavigate, onOpenAI }) {
           <aside style={{
             backgroundColor: '#ffffff',
             borderRadius: '20px',
-            border: '1px solid #E8E2D5',
+            border: '1px solid #E4E4E7',
             padding: '1.25rem',
             boxShadow: '0 4px 14px rgba(0,0,0,0.03)'
           }}>
@@ -483,11 +483,11 @@ export default function SyllabusPage({ onNavigate, onOpenAI }) {
               alignItems: 'center',
               justifyContent: 'space-between',
               marginBottom: '1.1rem',
-              borderBottom: '2px solid #E8D3B0',
+              borderBottom: '2px solid #E4E4E7',
               paddingBottom: '0.65rem'
             }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '0.45rem' }}>
-                <Filter size={18} style={{ color: '#781416' }} />
+                <Filter size={18} style={{ color: '#111111' }} />
                 <h3 style={{ fontSize: '1rem', fontWeight: 800, color: '#1F2421', margin: 0 }}>
                   Curriculum Filters
                 </h3>
@@ -521,9 +521,9 @@ export default function SyllabusPage({ onNavigate, onOpenAI }) {
                         textAlign: 'left',
                         padding: '0.5rem 0.75rem',
                         borderRadius: '10px',
-                        border: isSel ? '1.5px solid #781416' : '1px solid #E8E2D5',
-                        backgroundColor: isSel ? '#FEF2F2' : '#FAF7F2',
-                        color: isSel ? '#781416' : '#1F2421',
+                        border: isSel ? '1.5px solid #111111' : '1px solid #E4E4E7',
+                        backgroundColor: isSel ? '#F4F4F5' : '#FFFFFF',
+                        color: isSel ? '#111111' : '#1F2421',
                         fontSize: '0.82rem',
                         fontWeight: isSel ? 800 : 600,
                         cursor: 'pointer',
@@ -534,7 +534,7 @@ export default function SyllabusPage({ onNavigate, onOpenAI }) {
                       }}
                     >
                       <span>{cName}</span>
-                      {isSel && <Check size={14} color="#781416" />}
+                      {isSel && <Check size={14} color="#111111" />}
                     </button>
                   );
                 })}
@@ -551,7 +551,7 @@ export default function SyllabusPage({ onNavigate, onOpenAI }) {
                   width: '100%',
                   padding: '0.55rem 0.75rem',
                   borderRadius: '10px',
-                  border: '1.5px solid #E8E2D5',
+                  border: '1.5px solid #E4E4E7',
                   backgroundColor: 'transparent',
                   fontSize: '0.82rem',
                   fontWeight: 700,
@@ -582,8 +582,8 @@ export default function SyllabusPage({ onNavigate, onOpenAI }) {
                         textAlign: 'left',
                         padding: '0.45rem 0.7rem',
                         borderRadius: '8px',
-                        border: isSel ? '1.5px solid #C88D2D' : '1px solid #E8E2D5',
-                        backgroundColor: isSel ? '#FEF9EE' : '#FFFFFF',
+                        border: isSel ? '1.5px solid #C88D2D' : '1px solid #E4E4E7',
+                        backgroundColor: isSel ? '#FAFAFA' : '#FFFFFF',
                         color: isSel ? '#8A5D00' : '#475569',
                         fontSize: '0.78rem',
                         fontWeight: isSel ? 800 : 600,
@@ -614,8 +614,8 @@ export default function SyllabusPage({ onNavigate, onOpenAI }) {
                       style={{
                         padding: '0.45rem 0.4rem',
                         borderRadius: '8px',
-                        border: isSemActive ? '1.5px solid #781416' : '1px solid #E8E2D5',
-                        backgroundColor: isSemActive ? '#781416' : '#FAF7F2',
+                        border: isSemActive ? '1.5px solid #111111' : '1px solid #E4E4E7',
+                        backgroundColor: isSemActive ? '#111111' : '#FFFFFF',
                         color: isSemActive ? '#FFFFFF' : '#1F2421',
                         fontSize: '0.76rem',
                         fontWeight: 700,
@@ -633,8 +633,8 @@ export default function SyllabusPage({ onNavigate, onOpenAI }) {
 
             {/* OFFICIAL PORTAL LINK */}
             <div style={{
-              backgroundColor: '#FEF9EE',
-              border: '1px solid #E8D3B0',
+              backgroundColor: '#FAFAFA',
+              border: '1px solid #E4E4E7',
               borderRadius: '12px',
               padding: '0.85rem',
               marginTop: '1rem'
@@ -653,7 +653,7 @@ export default function SyllabusPage({ onNavigate, onOpenAI }) {
                 style={{
                   fontSize: '0.74rem',
                   fontWeight: 700,
-                  color: '#781416',
+                  color: '#111111',
                   textDecoration: 'none',
                   display: 'inline-flex',
                   alignItems: 'center',
@@ -689,13 +689,13 @@ export default function SyllabusPage({ onNavigate, onOpenAI }) {
                     style={{
                       padding: '0.45rem 1.05rem',
                       borderRadius: '9999px',
-                      border: isSel ? '1.5px solid #781416' : '1px solid #E8E2D5',
-                      backgroundColor: isSel ? '#781416' : '#FFFFFF',
+                      border: isSel ? '1.5px solid #111111' : '1px solid #E4E4E7',
+                      backgroundColor: isSel ? '#111111' : '#FFFFFF',
                       color: isSel ? '#FFFFFF' : '#1F2421',
                       fontSize: '0.84rem',
                       fontWeight: 700,
                       cursor: 'pointer',
-                      boxShadow: isSel ? '0 2px 8px rgba(120,20,22,0.22)' : 'none',
+                      boxShadow: isSel ? '0 2px 8px rgba(17, 17, 17,0.22)' : 'none',
                       whiteSpace: 'nowrap',
                       transition: 'all 0.18s ease'
                     }}
@@ -710,7 +710,7 @@ export default function SyllabusPage({ onNavigate, onOpenAI }) {
             <div style={{
               backgroundColor: '#FFFFFF',
               borderRadius: '16px',
-              border: '1.5px solid #E8E2D5',
+              border: '1.5px solid #E4E4E7',
               padding: '1.25rem 1.4rem',
               marginBottom: '1.25rem',
               boxShadow: '0 2px 8px rgba(35,30,25,0.03)',
@@ -725,7 +725,7 @@ export default function SyllabusPage({ onNavigate, onOpenAI }) {
                   <span style={{
                     fontSize: '0.74rem',
                     fontWeight: 800,
-                    backgroundColor: '#781416',
+                    backgroundColor: '#111111',
                     color: '#FFFFFF',
                     padding: '0.15rem 0.6rem',
                     borderRadius: '9999px'
@@ -735,9 +735,9 @@ export default function SyllabusPage({ onNavigate, onOpenAI }) {
                   <span style={{
                     fontSize: '0.74rem',
                     fontWeight: 700,
-                    backgroundColor: '#FEF9EE',
+                    backgroundColor: '#FAFAFA',
                     color: '#8A5D00',
-                    border: '1px solid #E8D3B0',
+                    border: '1px solid #E4E4E7',
                     padding: '0.15rem 0.6rem',
                     borderRadius: '9999px',
                     display: 'inline-flex',
@@ -762,7 +762,7 @@ export default function SyllabusPage({ onNavigate, onOpenAI }) {
                 display: 'flex',
                 alignItems: 'center',
                 backgroundColor: 'transparent',
-                border: '1px solid #E8E2D5',
+                border: '1px solid #E4E4E7',
                 borderRadius: '8px',
                 padding: '0.2rem'
               }}>
@@ -809,7 +809,7 @@ export default function SyllabusPage({ onNavigate, onOpenAI }) {
             {comprehensiveDoc && (
               <div style={{
                 backgroundColor: '#FEFBF6',
-                border: '2px solid #E8D3B0',
+                border: '2px solid #E4E4E7',
                 borderRadius: '16px',
                 padding: '1.25rem',
                 marginBottom: '1.5rem',
@@ -825,9 +825,9 @@ export default function SyllabusPage({ onNavigate, onOpenAI }) {
                     width: '48px',
                     height: '48px',
                     borderRadius: '12px',
-                    backgroundColor: '#FEF2F2',
-                    border: '1.5px solid #FECACA',
-                    color: '#781416',
+                    backgroundColor: '#F4F4F5',
+                    border: '1.5px solid #E4E4E7',
+                    color: '#111111',
                     display: 'flex',
                     alignItems: 'center',
                     justifyContent: 'center',
@@ -867,7 +867,7 @@ export default function SyllabusPage({ onNavigate, onOpenAI }) {
                   <button
                     onClick={() => setActivePdfModal(comprehensiveDoc)}
                     style={{
-                      backgroundColor: '#781416',
+                      backgroundColor: '#111111',
                       color: '#FFFFFF',
                       border: 'none',
                       padding: '0.55rem 1.15rem',
@@ -878,7 +878,7 @@ export default function SyllabusPage({ onNavigate, onOpenAI }) {
                       display: 'flex',
                       alignItems: 'center',
                       gap: '0.4rem',
-                      boxShadow: '0 2px 6px rgba(120,20,22,0.25)',
+                      boxShadow: '0 2px 6px rgba(17, 17, 17,0.25)',
                       transition: 'all 0.15s ease'
                     }}
                   >
@@ -892,8 +892,8 @@ export default function SyllabusPage({ onNavigate, onOpenAI }) {
                     rel="noopener noreferrer"
                     download
                     style={{
-                      backgroundColor: '#FEF9EE',
-                      border: '1.5px solid #E8D3B0',
+                      backgroundColor: '#FAFAFA',
+                      border: '1.5px solid #E4E4E7',
                       color: '#8A5D00',
                       padding: '0.55rem 0.95rem',
                       borderRadius: '8px',
@@ -915,7 +915,7 @@ export default function SyllabusPage({ onNavigate, onOpenAI }) {
                     rel="noopener noreferrer"
                     style={{
                       backgroundColor: '#FFFFFF',
-                      border: '1px solid #E8E2D5',
+                      border: '1px solid #E4E4E7',
                       color: '#475569',
                       padding: '0.55rem 0.85rem',
                       borderRadius: '8px',
@@ -965,7 +965,7 @@ export default function SyllabusPage({ onNavigate, onOpenAI }) {
                       key={sub.id || sIdx}
                       style={{
                         backgroundColor: '#FFFFFF',
-                        border: '1.5px solid #E8E2D5',
+                        border: '1.5px solid #E4E4E7',
                         borderRadius: '16px',
                         padding: '1.25rem',
                         boxShadow: '0 3px 12px rgba(35,30,25,0.03)',
@@ -980,7 +980,7 @@ export default function SyllabusPage({ onNavigate, onOpenAI }) {
                         e.currentTarget.style.boxShadow = '0 6px 18px rgba(200, 141, 45, 0.12)';
                       }}
                       onMouseLeave={(e) => {
-                        e.currentTarget.style.borderColor = '#E8E2D5';
+                        e.currentTarget.style.borderColor = '#E4E4E7';
                         e.currentTarget.style.boxShadow = '0 3px 12px rgba(35,30,25,0.03)';
                       }}
                     >
@@ -990,8 +990,8 @@ export default function SyllabusPage({ onNavigate, onOpenAI }) {
                           <span style={{
                             fontSize: '0.72rem',
                             fontWeight: 800,
-                            color: '#781416',
-                            backgroundColor: '#FEF2F2',
+                            color: '#111111',
+                            backgroundColor: '#F4F4F5',
                             padding: '0.12rem 0.5rem',
                             borderRadius: '6px',
                             border: '1px solid #FECACA'
@@ -1003,10 +1003,10 @@ export default function SyllabusPage({ onNavigate, onOpenAI }) {
                             fontSize: '0.72rem',
                             fontWeight: 700,
                             color: '#8A5D00',
-                            backgroundColor: '#FEF9EE',
+                            backgroundColor: '#FAFAFA',
                             padding: '0.12rem 0.5rem',
                             borderRadius: '6px',
-                            border: '1px solid #E8D3B0',
+                            border: '1px solid #E4E4E7',
                             display: 'inline-flex',
                             alignItems: 'center',
                             gap: '0.25rem'
@@ -1047,7 +1047,7 @@ export default function SyllabusPage({ onNavigate, onOpenAI }) {
                                 fontSize: '0.7rem',
                                 color: '#475569',
                                 backgroundColor: 'transparent',
-                                border: '1px solid #E8E2D5',
+                                border: '1px solid #E4E4E7',
                                 borderRadius: '6px',
                                 padding: '0.15rem 0.45rem'
                               }}
@@ -1056,7 +1056,7 @@ export default function SyllabusPage({ onNavigate, onOpenAI }) {
                             </span>
                           ))}
                           {sub.units.length > 3 && (
-                            <span style={{ fontSize: '0.7rem', color: '#781416', fontWeight: 700, padding: '0.15rem 0.3rem' }}>
+                            <span style={{ fontSize: '0.7rem', color: '#111111', fontWeight: 700, padding: '0.15rem 0.3rem' }}>
                               +{sub.units.length - 3} more
                             </span>
                           )}
@@ -1065,7 +1065,7 @@ export default function SyllabusPage({ onNavigate, onOpenAI }) {
 
                       {/* ACTIONS ROW */}
                       <div style={{
-                        borderTop: '1px solid #F1ECE1',
+                        borderTop: '1px solid #E4E4E7',
                         paddingTop: '0.75rem',
                         display: 'flex',
                         alignItems: 'center',
@@ -1078,7 +1078,7 @@ export default function SyllabusPage({ onNavigate, onOpenAI }) {
                           <button
                             onClick={() => setActivePdfModal(sub)}
                             style={{
-                              backgroundColor: '#781416',
+                              backgroundColor: '#111111',
                               color: '#FFFFFF',
                               border: 'none',
                               padding: '0.42rem 0.9rem',
@@ -1089,7 +1089,7 @@ export default function SyllabusPage({ onNavigate, onOpenAI }) {
                               display: 'flex',
                               alignItems: 'center',
                               gap: '0.35rem',
-                              boxShadow: '0 2px 6px rgba(120,20,22,0.22)',
+                              boxShadow: '0 2px 6px rgba(17, 17, 17,0.22)',
                               transition: 'all 0.15s ease'
                             }}
                           >
@@ -1125,7 +1125,7 @@ export default function SyllabusPage({ onNavigate, onOpenAI }) {
                               title="Download PDF"
                               style={{
                                 backgroundColor: 'transparent',
-                                border: '1px solid #E8E2D5',
+                                border: '1px solid #E4E4E7',
                                 color: '#1F2421',
                                 padding: '0.4rem 0.55rem',
                                 borderRadius: '7px',
@@ -1144,8 +1144,8 @@ export default function SyllabusPage({ onNavigate, onOpenAI }) {
                               title="View Unit Topics Breakdown"
                               style={{
                                 backgroundColor: 'transparent',
-                                border: '1px solid #E8E2D5',
-                                color: '#781416',
+                                border: '1px solid #E4E4E7',
+                                color: '#111111',
                                 padding: '0.4rem 0.65rem',
                                 borderRadius: '7px',
                                 fontSize: '0.76rem',
@@ -1168,7 +1168,7 @@ export default function SyllabusPage({ onNavigate, onOpenAI }) {
                             title="Open Official University Source"
                             style={{
                               backgroundColor: 'transparent',
-                              border: '1px solid #E8E2D5',
+                              border: '1px solid #E4E4E7',
                               color: '#64748B',
                               padding: '0.4rem 0.55rem',
                               borderRadius: '7px',
@@ -1192,7 +1192,7 @@ export default function SyllabusPage({ onNavigate, onOpenAI }) {
                 padding: '3rem 1.5rem',
                 backgroundColor: '#FFFFFF',
                 borderRadius: '16px',
-                border: '1.5px dashed #E8E2D5'
+                border: '1.5px dashed #E4E4E7'
               }}>
                 <BookOpen size={42} color="#94A3B8" style={{ marginBottom: '0.85rem' }} />
                 <h4 style={{ fontSize: '1.1rem', fontWeight: 800, color: '#1F2421', margin: '0 0 0.4rem 0' }}>
@@ -1207,7 +1207,7 @@ export default function SyllabusPage({ onNavigate, onOpenAI }) {
                   <button
                     onClick={() => setActivePdfModal(comprehensiveDoc)}
                     style={{
-                      backgroundColor: '#781416',
+                      backgroundColor: '#111111',
                       color: '#FFFFFF',
                       border: 'none',
                       padding: '0.55rem 1.25rem',
@@ -1235,15 +1235,15 @@ export default function SyllabusPage({ onNavigate, onOpenAI }) {
             <div style={{
               backgroundColor: '#ffffff',
               borderRadius: '20px',
-              border: '1.5px solid #E8D3B0',
+              border: '1.5px solid #E4E4E7',
               padding: '1.35rem',
               boxShadow: '0 4px 14px rgba(0,0,0,0.03)'
             }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem', marginBottom: '0.75rem' }}>
                 <div style={{
                   width: '38px', height: '38px', borderRadius: '50%',
-                  backgroundColor: '#FEF9EE', display: 'flex', alignItems: 'center', justifyContent: 'center',
-                  border: '1px solid #E8D3B0', overflow: 'hidden'
+                  backgroundColor: '#FAFAFA', display: 'flex', alignItems: 'center', justifyContent: 'center',
+                  border: '1px solid #E4E4E7', overflow: 'hidden'
                 }}>
                   <img
                     src="/assets/virus_avatar.png"
@@ -1292,7 +1292,7 @@ export default function SyllabusPage({ onNavigate, onOpenAI }) {
             <div style={{
               backgroundColor: '#ffffff',
               borderRadius: '20px',
-              border: '1px solid #E8E2D5',
+              border: '1px solid #E4E4E7',
               padding: '1.35rem',
               boxShadow: '0 4px 14px rgba(0,0,0,0.03)'
             }}>
@@ -1322,7 +1322,7 @@ export default function SyllabusPage({ onNavigate, onOpenAI }) {
                       textAlign: 'left',
                       padding: '0.55rem 0.75rem',
                       borderRadius: '10px',
-                      border: '1px solid #E8E2D5',
+                      border: '1px solid #E4E4E7',
                       backgroundColor: 'transparent',
                       color: '#334155',
                       fontSize: '0.82rem',
@@ -1334,12 +1334,12 @@ export default function SyllabusPage({ onNavigate, onOpenAI }) {
                       transition: 'all 0.2s ease'
                     }}
                     onMouseEnter={(e) => {
-                      e.currentTarget.style.backgroundColor = '#FDF6E8';
+                      e.currentTarget.style.backgroundColor = '#F4F4F5';
                       e.currentTarget.style.borderColor = '#C88D2D';
                     }}
                     onMouseLeave={(e) => {
-                      e.currentTarget.style.backgroundColor = '#FAF7F2';
-                      e.currentTarget.style.borderColor = '#E8E2D5';
+                      e.currentTarget.style.backgroundColor = '#FFFFFF';
+                      e.currentTarget.style.borderColor = '#E4E4E7';
                     }}
                   >
                     <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
@@ -1380,9 +1380,9 @@ export default function SyllabusPage({ onNavigate, onOpenAI }) {
               <X size={22} />
             </button>
 
-            <div style={{ borderBottom: '2px solid #E8D3B0', paddingBottom: '0.85rem', marginBottom: '1.25rem' }}>
+            <div style={{ borderBottom: '2px solid #E4E4E7', paddingBottom: '0.85rem', marginBottom: '1.25rem' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginBottom: '0.25rem' }}>
-                <span style={{ fontSize: '0.75rem', fontWeight: 800, color: '#781416', backgroundColor: '#FEF2F2', padding: '0.15rem 0.5rem', borderRadius: '6px' }}>
+                <span style={{ fontSize: '0.75rem', fontWeight: 800, color: '#111111', backgroundColor: '#F4F4F5', padding: '0.15rem 0.5rem', borderRadius: '6px' }}>
                   {activeUnitModal.subjectCode}
                 </span>
                 <span style={{ fontSize: '0.75rem', fontWeight: 700, color: '#8A5D00' }}>
@@ -1401,7 +1401,7 @@ export default function SyllabusPage({ onNavigate, onOpenAI }) {
               {activeUnitModal.units && activeUnitModal.units.length > 0 ? (
                 activeUnitModal.units.map((u, idx) => (
                   <div key={idx} style={{
-                    backgroundColor: 'transparent', border: '1px solid #E8E2D5', borderRadius: '14px', padding: '1rem'
+                    backgroundColor: 'transparent', border: '1px solid #E4E4E7', borderRadius: '14px', padding: '1rem'
                   }}>
                     <h4 style={{ fontSize: '0.98rem', fontWeight: 800, color: '#1F2421', margin: 0 }}>
                       {u.title}
@@ -1420,7 +1420,7 @@ export default function SyllabusPage({ onNavigate, onOpenAI }) {
 
             {/* Modal Bottom Action: View Official PDF directly */}
             {activeUnitModal.officialPdfUrl && (
-              <div style={{ borderTop: '1px solid #E8E2D5', marginTop: '1.25rem', paddingTop: '1rem', display: 'flex', justifyContent: 'flex-end', gap: '0.6rem' }}>
+              <div style={{ borderTop: '1px solid #E4E4E7', marginTop: '1.25rem', paddingTop: '1rem', display: 'flex', justifyContent: 'flex-end', gap: '0.6rem' }}>
                 <button
                   onClick={() => {
                     const doc = activeUnitModal;
@@ -1428,7 +1428,7 @@ export default function SyllabusPage({ onNavigate, onOpenAI }) {
                     setActivePdfModal(doc);
                   }}
                   style={{
-                    backgroundColor: '#781416',
+                    backgroundColor: '#111111',
                     color: '#FFFFFF',
                     border: 'none',
                     padding: '0.55rem 1.15rem',

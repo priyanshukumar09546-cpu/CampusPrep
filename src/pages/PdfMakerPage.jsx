@@ -81,7 +81,7 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
   const [watermarkOpacity, setWatermarkOpacity] = useState(0.22);
   const [watermarkFontSize, setWatermarkFontSize] = useState(42);
   const [watermarkAngle, setWatermarkAngle] = useState(45);
-  const [watermarkColor, setWatermarkColor] = useState('#781416');
+  const [watermarkColor, setWatermarkColor] = useState('#111111');
 
   // Crop
   const [cropMarginPercent, setCropMarginPercent] = useState(5);
@@ -1715,7 +1715,7 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
           <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path>
         </svg>
       ),
-      iconBg: '#FDF2F2'
+      iconBg: '#F4F4F5'
     },
     {
       id: 'split',
@@ -1723,7 +1723,7 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
       desc: 'Split one PDF into multiple files.',
       icon: Scissors,
       iconColor: '#DC2626',
-      iconBg: '#FDF2F2'
+      iconBg: '#F4F4F5'
     },
     {
       id: 'organize',
@@ -1794,7 +1794,7 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
           <line x1="9" y1="15" x2="15" y2="15"></line>
         </svg>
       ),
-      iconBg: '#FDF2F2'
+      iconBg: '#F4F4F5'
     }
   ];
 
@@ -1933,7 +1933,7 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
               </h1>
             </div>
 
-            <h2 style={{ fontSize: 'clamp(1.15rem, 2vw, 1.4rem)', fontWeight: 700, margin: '0 0 0.6rem', color: '#781416' }}>
+            <h2 style={{ fontSize: 'clamp(1.15rem, 2vw, 1.4rem)', fontWeight: 700, margin: '0 0 0.6rem', color: '#111111' }}>
               Create, edit, convert & manage PDFs in seconds.
             </h2>
 
@@ -1953,12 +1953,12 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
                     padding: '0.65rem 1.25rem',
                     borderRadius: '12px',
                     border: 'none',
-                    background: 'linear-gradient(135deg, #861820 0%, #631016 100%)',
+                    background: 'linear-gradient(135deg, #111111 0%, #27272A 100%)',
                     color: '#FFFFFF',
                     fontWeight: 800,
                     fontSize: '0.88rem',
                     cursor: 'pointer',
-                    boxShadow: '0 4px 14px rgba(134, 24, 32, 0.25)',
+                    boxShadow: '0 4px 14px rgba(17, 17, 17, 0.25)',
                   }}
                 >
                   <Sparkles size={15} /> Open Interactive Full-Screen PDF Editor <ArrowRight size={15} />
@@ -1968,16 +1968,16 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
 
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.75rem' }}>
               {[
-                { title: '100% Free', subtitle: 'For All Students', icon: Plus, bg: '#FDF6E8', color: '#C88D2D' },
-                { title: '100+ Pages Supported', subtitle: 'Massive Batches', icon: ShieldCheck, bg: '#FDF6E8', color: '#C88D2D' },
-                { title: 'Mixed PDF + Images', subtitle: 'Auto-Converted', icon: Zap, bg: '#FDF6E8', color: '#C88D2D' },
-                { title: 'Works on All Devices', subtitle: 'Desktop & Mobile', icon: Smartphone, bg: '#FDF6E8', color: '#C88D2D' }
+                { title: '100% Free', subtitle: 'For All Students', icon: Plus, bg: '#F4F4F5', color: '#C88D2D' },
+                { title: '100+ Pages Supported', subtitle: 'Massive Batches', icon: ShieldCheck, bg: '#F4F4F5', color: '#C88D2D' },
+                { title: 'Mixed PDF + Images', subtitle: 'Auto-Converted', icon: Zap, bg: '#F4F4F5', color: '#C88D2D' },
+                { title: 'Works on All Devices', subtitle: 'Desktop & Mobile', icon: Smartphone, bg: '#F4F4F5', color: '#C88D2D' }
               ].map((pill, idx) => (
                 <div
                   key={idx}
                   style={{
                     backgroundColor: pill.bg,
-                    border: '1px solid #E8E2D5',
+                    border: '1px solid #E4E4E7',
                     borderRadius: '12px',
                     padding: '0.5rem 0.85rem',
                     display: 'flex',
@@ -1998,14 +1998,14 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
           <div style={{ flex: '0 1 320px', minWidth: '260px', display: 'flex', justifyContent: 'center' }}>
             <div style={{
               backgroundColor: '#ffffff',
-              border: '1.5px solid #E8E2D5',
+              border: '1.5px solid #E4E4E7',
               borderRadius: '24px',
               padding: '1.5rem',
               boxShadow: '0 10px 30px rgba(35, 30, 25, 0.06)',
               textAlign: 'center',
               width: '100%'
             }}>
-              <BookOpen size={36} color="#781416" style={{ margin: '0 auto 0.75rem' }} />
+              <BookOpen size={36} color="#111111" style={{ margin: '0 auto 0.75rem' }} />
               <h4 style={{ fontSize: '1.1rem', fontWeight: 800, margin: '0 0 0.35rem', color: '#1C1E21' }}>
                 100-Page Verified Guide
               </h4>
@@ -2017,7 +2017,7 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
                 disabled={isProcessing}
                 style={{
                   width: '100%',
-                  backgroundColor: '#781416',
+                  backgroundColor: '#111111',
                   color: '#ffffff',
                   border: 'none',
                   borderRadius: '12px',
@@ -2047,11 +2047,11 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
           onDrop={handleDrop}
           style={{
             backgroundColor: '#ffffff',
-            border: isDragOver ? '2.5px dashed #781416' : '2px dashed #D6CEC3',
+            border: isDragOver ? '2.5px dashed #111111' : '2px dashed #D4D4D8',
             borderRadius: '24px',
             padding: '2.5rem 1.5rem',
             textAlign: 'center',
-            boxShadow: isDragOver ? '0 12px 36px rgba(120, 20, 22, 0.15)' : '0 8px 30px rgba(35, 30, 25, 0.05)',
+            boxShadow: isDragOver ? '0 12px 36px rgba(17, 17, 17, 0.15)' : '0 8px 30px rgba(35, 30, 25, 0.05)',
             transition: 'all 0.2s ease',
             position: 'relative',
             overflow: 'hidden'
@@ -2120,7 +2120,7 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
                   }}>
                     PDF
                   </div>
-                  <Upload size={18} color="#781416" />
+                  <Upload size={18} color="#111111" />
                 </div>
               </div>
             </div>
@@ -2136,7 +2136,7 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
               <button
                 onClick={() => fileInputRef.current && fileInputRef.current.click()}
                 style={{
-                  backgroundColor: '#781416',
+                  backgroundColor: '#111111',
                   color: '#ffffff',
                   border: 'none',
                   borderRadius: '14px',
@@ -2147,11 +2147,11 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
                   display: 'inline-flex',
                   alignItems: 'center',
                   gap: '0.65rem',
-                  boxShadow: '0 6px 20px rgba(120, 20, 22, 0.32)',
+                  boxShadow: '0 6px 20px rgba(17, 17, 17, 0.32)',
                   transition: 'all 0.2s ease'
                 }}
-                onMouseEnter={(e) => e.currentTarget.style.backgroundColor = '#911B1E'}
-                onMouseLeave={(e) => e.currentTarget.style.backgroundColor = '#781416'}
+                onMouseEnter={(e) => e.currentTarget.style.backgroundColor = '#27272A'}
+                onMouseLeave={(e) => e.currentTarget.style.backgroundColor = '#111111'}
               >
                 <Upload size={20} />
                 <span>Choose Files</span>
@@ -2165,7 +2165,7 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
             <div style={{
               flex: '0 1 280px',
               minWidth: '240px',
-              borderLeft: '1px solid #E8E2D5',
+              borderLeft: '1px solid #E4E4E7',
               paddingLeft: '1.5rem',
               display: 'flex',
               flexDirection: 'column',
@@ -2181,7 +2181,7 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
                 onClick={() => handleOpenCloudModal('google-drive')}
                 style={{
                   backgroundColor: '#ffffff',
-                  border: '1.5px solid #E8E2D5',
+                  border: '1.5px solid #E4E4E7',
                   borderRadius: '12px',
                   padding: '0.6rem 0.9rem',
                   fontSize: '0.85rem',
@@ -2193,8 +2193,8 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
                   gap: '0.65rem',
                   transition: 'all 0.15s ease'
                 }}
-                onMouseEnter={(e) => { e.currentTarget.style.borderColor = '#C88D2D'; e.currentTarget.style.backgroundColor = '#FFFDF9'; }}
-                onMouseLeave={(e) => { e.currentTarget.style.borderColor = '#E8E2D5'; e.currentTarget.style.backgroundColor = '#ffffff'; }}
+                onMouseEnter={(e) => { e.currentTarget.style.borderColor = '#C88D2D'; e.currentTarget.style.backgroundColor = '#FFFFFF'; }}
+                onMouseLeave={(e) => { e.currentTarget.style.borderColor = '#E4E4E7'; e.currentTarget.style.backgroundColor = '#ffffff'; }}
               >
                 <Cloud size={16} color="#0066da" />
                 <span>Google Drive</span>
@@ -2219,7 +2219,7 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
                   height: '34px',
                   borderRadius: '10px',
                   backgroundColor: '#ffffff',
-                  border: '1px solid #E8E2D5',
+                  border: '1px solid #E4E4E7',
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'center',
@@ -2248,7 +2248,7 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
                     onClick={() => openTool(tool.id)}
                     style={{
                       backgroundColor: '#ffffff',
-                      border: tool.featured ? '1.5px solid #C88D2D' : '1px solid #E8E2D5',
+                      border: tool.featured ? '1.5px solid #C88D2D' : '1px solid #E4E4E7',
                       borderRadius: '16px',
                       padding: '1.25rem 1rem',
                       cursor: 'pointer',
@@ -2262,13 +2262,13 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
                     }}
                     onMouseEnter={(e) => {
                       e.currentTarget.style.transform = 'translateY(-3px)';
-                      e.currentTarget.style.boxShadow = '0 10px 24px rgba(120, 20, 22, 0.1)';
+                      e.currentTarget.style.boxShadow = '0 10px 24px rgba(17, 17, 17, 0.1)';
                       e.currentTarget.style.borderColor = '#C88D2D';
                     }}
                     onMouseLeave={(e) => {
                       e.currentTarget.style.transform = 'translateY(0)';
                       e.currentTarget.style.boxShadow = '0 4px 14px rgba(35, 30, 25, 0.04)';
-                      e.currentTarget.style.borderColor = tool.featured ? '#C88D2D' : '#E8E2D5';
+                      e.currentTarget.style.borderColor = tool.featured ? '#C88D2D' : '#E4E4E7';
                     }}
                   >
                     {tool.featured && (
@@ -2291,11 +2291,11 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
                       width: '46px',
                       height: '46px',
                       borderRadius: '12px',
-                      backgroundColor: tool.badgeColor || '#FDF6E8',
+                      backgroundColor: tool.badgeColor || '#F4F4F5',
                       display: 'flex',
                       alignItems: 'center',
                       justifyContent: 'center',
-                      color: tool.iconColor || '#781416',
+                      color: tool.iconColor || '#111111',
                       marginBottom: '0.85rem'
                     }}>
                       <tool.icon size={22} />
@@ -2337,13 +2337,13 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
               width: '46px',
               height: '46px',
               borderRadius: '12px',
-              backgroundColor: '#781416',
+              backgroundColor: '#111111',
               display: 'flex',
               flexDirection: 'column',
               alignItems: 'center',
               justifyContent: 'center',
               color: '#FFFFFF',
-              boxShadow: '0 4px 12px rgba(120, 20, 22, 0.22)',
+              boxShadow: '0 4px 12px rgba(17, 17, 17, 0.22)',
               flexShrink: 0
             }}
           >
@@ -2452,7 +2452,7 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
                 width: '22px',
                 height: '22px',
                 borderRadius: '6px',
-                backgroundColor: '#FDF2F2',
+                backgroundColor: '#F4F4F5',
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',
@@ -2492,7 +2492,7 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
                 width: '22px',
                 height: '22px',
                 borderRadius: '6px',
-                backgroundColor: '#FDF2F2',
+                backgroundColor: '#F4F4F5',
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',
@@ -2520,12 +2520,12 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
           onDrop={handleDrop}
           style={{
             backgroundColor: '#FFF9F9',
-            border: isDragOver ? '2px dashed #781416' : '1.5px dashed #D65A5A',
+            border: isDragOver ? '2px dashed #111111' : '1.5px dashed #D65A5A',
             borderRadius: '22px',
             padding: '1.45rem 1rem 1.15rem',
             textAlign: 'center',
             marginBottom: '1.25rem',
-            boxShadow: '0 4px 16px rgba(120, 20, 22, 0.04)',
+            boxShadow: '0 4px 16px rgba(17, 17, 17, 0.04)',
             width: '100%',
             boxSizing: 'border-box'
           }}
@@ -2536,15 +2536,15 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
               width: '52px',
               height: '52px',
               borderRadius: '16px',
-              backgroundColor: '#FDF2F2',
+              backgroundColor: '#F4F4F5',
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'center',
               margin: '0 auto 0.75rem',
-              boxShadow: '0 2px 8px rgba(120, 20, 22, 0.08)'
+              boxShadow: '0 2px 8px rgba(17, 17, 17, 0.08)'
             }}
           >
-            <UploadCloud size={26} color="#781416" strokeWidth={2.2} />
+            <UploadCloud size={26} color="#111111" strokeWidth={2.2} />
           </div>
 
           <h3 style={{ fontSize: '1.12rem', fontWeight: 800, color: '#1C1E21', margin: '0 0 0.3rem' }}>
@@ -2559,7 +2559,7 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
             type="button"
             onClick={() => fileInputRef.current && fileInputRef.current.click()}
             style={{
-              backgroundColor: '#781416',
+              backgroundColor: '#111111',
               color: '#FFFFFF',
               border: 'none',
               borderRadius: '10px',
@@ -2570,7 +2570,7 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
               alignItems: 'center',
               justifyContent: 'center',
               gap: '0.5rem',
-              boxShadow: '0 2px 8px rgba(120, 20, 22, 0.25)',
+              boxShadow: '0 2px 8px rgba(17, 17, 17, 0.25)',
               cursor: 'pointer'
             }}
           >
@@ -2580,11 +2580,11 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
 
           {/* OR IMPORT FROM divider */}
           <div style={{ display: 'flex', alignItems: 'center', margin: '1.2rem 0 0.95rem', gap: '0.65rem' }}>
-            <div style={{ flex: 1, height: '1px', backgroundColor: '#EDE5D6' }} />
+            <div style={{ flex: 1, height: '1px', backgroundColor: '#E4E4E7' }} />
             <span style={{ fontSize: '0.64rem', fontWeight: 800, color: '#94A3B8', letterSpacing: '0.04em' }}>
               OR IMPORT FROM
             </span>
-            <div style={{ flex: 1, height: '1px', backgroundColor: '#EDE5D6' }} />
+            <div style={{ flex: 1, height: '1px', backgroundColor: '#E4E4E7' }} />
           </div>
 
           {/* Google Drive Card */}
@@ -2635,8 +2635,8 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
             <div
               style={{
                 marginTop: '0.85rem',
-                backgroundColor: '#FDF6E8',
-                border: '1px solid #E8DFCF',
+                backgroundColor: '#F4F4F5',
+                border: '1px solid #E4E4E7',
                 borderRadius: '10px',
                 padding: '0.5rem 0.75rem',
                 display: 'flex',
@@ -2645,7 +2645,7 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
                 fontSize: '0.74rem'
               }}
             >
-              <span style={{ fontWeight: 800, color: '#781416' }}>
+              <span style={{ fontWeight: 800, color: '#111111' }}>
                 {selectedFiles.length} {selectedFiles.length === 1 ? 'file' : 'files'} selected
               </span>
               <button
@@ -2686,7 +2686,7 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
               style={{
                 background: 'none',
                 border: 'none',
-                color: '#781416',
+                color: '#111111',
                 fontWeight: 800,
                 fontSize: '0.82rem',
                 display: 'flex',
@@ -2717,7 +2717,7 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
                 onClick={() => openTool(tool.id)}
                 style={{
                   backgroundColor: '#FFFFFF',
-                  border: '1px solid #EDE5D6',
+                  border: '1px solid #E4E4E7',
                   borderRadius: '16px',
                   padding: '0.85rem 0.75rem',
                   display: 'flex',
@@ -2784,7 +2784,7 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
             alignItems: 'center',
             justifyContent: 'space-between',
             gap: '0.75rem',
-            boxShadow: '0 4px 14px rgba(120, 20, 22, 0.04)',
+            boxShadow: '0 4px 14px rgba(17, 17, 17, 0.04)',
             width: '100%',
             boxSizing: 'border-box'
           }}
@@ -2796,15 +2796,15 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
                 width: '42px',
                 height: '42px',
                 borderRadius: '12px',
-                backgroundColor: '#FDF2F2',
+                backgroundColor: '#F4F4F5',
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',
-                color: '#781416',
+                color: '#111111',
                 flexShrink: 0
               }}
             >
-              <BookOpen size={22} color="#781416" strokeWidth={2.2} />
+              <BookOpen size={22} color="#111111" strokeWidth={2.2} />
             </div>
 
             <div style={{ minWidth: 0, flex: 1 }}>
@@ -2844,7 +2844,7 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
             onClick={handleGenerate100PageNotes}
             disabled={isProcessing}
             style={{
-              backgroundColor: '#781416',
+              backgroundColor: '#111111',
               color: '#FFFFFF',
               border: 'none',
               borderRadius: '8px',
@@ -2855,7 +2855,7 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
               display: 'inline-flex',
               alignItems: 'center',
               gap: '0.35rem',
-              boxShadow: '0 2px 6px rgba(120, 20, 22, 0.25)',
+              boxShadow: '0 2px 6px rgba(17, 17, 17, 0.25)',
               cursor: 'pointer',
               flexShrink: 0
             }}
@@ -2894,14 +2894,14 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
             position: 'relative'
           }}>
             {/* Modal Header */}
-            <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', borderBottom: '1px solid #E8E2D5', paddingBottom: '1rem', marginBottom: '1.4rem' }}>
+            <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', borderBottom: '1px solid #E4E4E7', paddingBottom: '1rem', marginBottom: '1.4rem' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem' }}>
                 <div style={{
                   width: '42px',
                   height: '42px',
                   borderRadius: '12px',
-                  backgroundColor: '#FDF6E8',
-                  color: '#781416',
+                  backgroundColor: '#F4F4F5',
+                  color: '#111111',
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'center'
@@ -2992,7 +2992,7 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
             {/* Processing State */}
             {isProcessing && (
               <div style={{
-                backgroundColor: '#FFFDF9',
+                backgroundColor: '#FFFFFF',
                 border: '1.5px solid #C88D2D',
                 borderRadius: '16px',
                 padding: '1.5rem',
@@ -3000,15 +3000,15 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
                 marginBottom: '1.5rem'
               }}>
                 <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '0.65rem', marginBottom: '0.85rem' }}>
-                  <RefreshCw size={22} color="#781416" style={{ animation: 'spin 1.5s linear infinite' }} />
-                  <span style={{ fontSize: '1rem', fontWeight: 800, color: '#781416' }}>
+                  <RefreshCw size={22} color="#111111" style={{ animation: 'spin 1.5s linear infinite' }} />
+                  <span style={{ fontSize: '1rem', fontWeight: 800, color: '#111111' }}>
                     {processStatusText || 'Processing PDF...'}
                   </span>
                 </div>
                 
                 <div style={{
                   height: '10px',
-                  backgroundColor: '#E8E2D5',
+                  backgroundColor: '#E4E4E7',
                   borderRadius: '9999px',
                   overflow: 'hidden',
                   margin: '0 1rem'
@@ -3016,7 +3016,7 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
                   <div style={{
                     width: `${processProgress}%`,
                     height: '100%',
-                    backgroundColor: '#781416',
+                    backgroundColor: '#111111',
                     borderRadius: '9999px',
                     transition: 'width 0.3s ease'
                   }} />
@@ -3078,7 +3078,7 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
                 {processResult.extractedTextPreview && (
                   <div style={{
                     backgroundColor: '#ffffff',
-                    border: '1px solid #E8E2D5',
+                    border: '1px solid #E4E4E7',
                     borderRadius: '10px',
                     padding: '0.85rem',
                     textAlign: 'left',
@@ -3118,7 +3118,7 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
                     onClick={() => { setProcessResult(null); setSelectedFiles([]); }}
                     style={{
                       backgroundColor: '#ffffff',
-                      border: '1px solid #D6CEC3',
+                      border: '1px solid #D4D4D8',
                       borderRadius: '12px',
                       padding: '0.75rem 1.2rem',
                       fontSize: '0.85rem',
@@ -3170,7 +3170,7 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
                           key={idx}
                           style={{
                             backgroundColor: 'transparent',
-                            border: '1.5px solid #E8E2D5',
+                            border: '1.5px solid #E4E4E7',
                             borderRadius: '12px',
                             padding: '0.65rem 1rem',
                             display: 'flex',
@@ -3179,7 +3179,7 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
                           }}
                         >
                           <div style={{ display: 'flex', alignItems: 'center', gap: '0.65rem' }}>
-                            <span style={{ fontSize: '0.75rem', fontWeight: 800, backgroundColor: '#E8E2D5', width: '22px', height: '22px', borderRadius: '50%', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+                            <span style={{ fontSize: '0.75rem', fontWeight: 800, backgroundColor: '#E4E4E7', width: '22px', height: '22px', borderRadius: '50%', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
                               {idx + 1}
                             </span>
                             <span style={{
@@ -3187,7 +3187,7 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
                               fontWeight: 800,
                               padding: '0.15rem 0.4rem',
                               borderRadius: '4px',
-                              backgroundColor: isImageFile(file) ? '#FDF6E8' : '#FEE2E2',
+                              backgroundColor: isImageFile(file) ? '#F4F4F5' : '#FEE2E2',
                               color: isImageFile(file) ? '#C88D2D' : '#DC2626'
                             }}>
                               {isImageFile(file) ? 'IMAGE' : 'PDF'}
@@ -3248,7 +3248,7 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
                         onClick={handleMergeSubmit}
                         disabled={selectedFiles.length < 2 || isProcessing}
                         style={{
-                          backgroundColor: selectedFiles.length < 2 ? '#D6CEC3' : '#781416',
+                          backgroundColor: selectedFiles.length < 2 ? '#D4D4D8' : '#111111',
                           color: '#ffffff',
                           border: 'none',
                           borderRadius: '12px',
@@ -3271,11 +3271,11 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
                 {activeTool === 'split' && (
                   <div>
                     {selectedFiles.length === 0 ? (
-                      <div style={{ textAlign: 'center', padding: '1.5rem', backgroundColor: 'transparent', borderRadius: '16px', border: '1.5px dashed #D6CEC3' }}>
+                      <div style={{ textAlign: 'center', padding: '1.5rem', backgroundColor: 'transparent', borderRadius: '16px', border: '1.5px dashed #D4D4D8' }}>
                         <p style={{ margin: '0 0 1rem', fontSize: '0.9rem', color: '#57534E' }}>Choose a PDF file to split:</p>
                         <button
                           onClick={() => fileInputRef.current && fileInputRef.current.click()}
-                          style={{ backgroundColor: '#781416', color: '#ffffff', border: 'none', borderRadius: '10px', padding: '0.65rem 1.4rem', fontWeight: 700, cursor: 'pointer' }}
+                          style={{ backgroundColor: '#111111', color: '#ffffff', border: 'none', borderRadius: '10px', padding: '0.65rem 1.4rem', fontWeight: 700, cursor: 'pointer' }}
                         >
                           Select PDF
                         </button>
@@ -3300,15 +3300,15 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
                                 key={opt.id}
                                 onClick={() => setSplitMode(opt.id)}
                                 style={{
-                                  backgroundColor: splitMode === opt.id ? '#FFFDF9' : '#ffffff',
-                                  border: splitMode === opt.id ? '2px solid #781416' : '1px solid #E8E2D5',
+                                  backgroundColor: splitMode === opt.id ? '#FFFFFF' : '#ffffff',
+                                  border: splitMode === opt.id ? '2px solid #111111' : '1px solid #E4E4E7',
                                   borderRadius: '12px',
                                   padding: '0.65rem 0.5rem',
                                   textAlign: 'center',
                                   cursor: 'pointer'
                                 }}
                               >
-                                <div style={{ fontSize: '0.82rem', fontWeight: 800, color: splitMode === opt.id ? '#781416' : '#1F2421' }}>{opt.label}</div>
+                                <div style={{ fontSize: '0.82rem', fontWeight: 800, color: splitMode === opt.id ? '#111111' : '#1F2421' }}>{opt.label}</div>
                                 <div style={{ fontSize: '0.68rem', color: '#78716C' }}>{opt.desc}</div>
                               </button>
                             ))}
@@ -3329,7 +3329,7 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
                                 width: '100%',
                                 padding: '0.65rem 0.85rem',
                                 borderRadius: '10px',
-                                border: '1.5px solid #D6CEC3',
+                                border: '1.5px solid #D4D4D8',
                                 fontSize: '0.9rem',
                                 boxSizing: 'border-box'
                               }}
@@ -3355,7 +3355,7 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
                                 width: '120px',
                                 padding: '0.6rem',
                                 borderRadius: '10px',
-                                border: '1.5px solid #D6CEC3',
+                                border: '1.5px solid #D4D4D8',
                                 fontSize: '0.9rem'
                               }}
                             />
@@ -3367,7 +3367,7 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
                           disabled={isProcessing}
                           style={{
                             width: '100%',
-                            backgroundColor: '#781416',
+                            backgroundColor: '#111111',
                             color: '#ffffff',
                             border: 'none',
                             borderRadius: '12px',
@@ -3392,11 +3392,11 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
                 {activeTool === 'organize' && (
                   <div>
                     {selectedFiles.length === 0 ? (
-                      <div style={{ textAlign: 'center', padding: '1.5rem', backgroundColor: 'transparent', borderRadius: '16px', border: '1.5px dashed #D6CEC3' }}>
+                      <div style={{ textAlign: 'center', padding: '1.5rem', backgroundColor: 'transparent', borderRadius: '16px', border: '1.5px dashed #D4D4D8' }}>
                         <p style={{ margin: '0 0 1rem', fontSize: '0.9rem', color: '#57534E' }}>Choose a PDF file to organize:</p>
                         <button
                           onClick={() => fileInputRef.current && fileInputRef.current.click()}
-                          style={{ backgroundColor: '#781416', color: '#ffffff', border: 'none', borderRadius: '10px', padding: '0.65rem 1.4rem', fontWeight: 700, cursor: 'pointer' }}
+                          style={{ backgroundColor: '#111111', color: '#ffffff', border: 'none', borderRadius: '10px', padding: '0.65rem 1.4rem', fontWeight: 700, cursor: 'pointer' }}
                         >
                           Select PDF
                         </button>
@@ -3425,7 +3425,7 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
                                 key={pageNum}
                                 style={{
                                   backgroundColor: isDeleted ? '#FEE2E2' : '#ffffff',
-                                  border: `1.5px solid ${isDeleted ? '#FCA5A5' : '#E8E2D5'}`,
+                                  border: `1.5px solid ${isDeleted ? '#FCA5A5' : '#E4E4E7'}`,
                                   borderRadius: '12px',
                                   padding: '0.65rem 0.5rem',
                                   textAlign: 'center',
@@ -3483,7 +3483,7 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
                           disabled={isProcessing}
                           style={{
                             width: '100%',
-                            backgroundColor: '#781416',
+                            backgroundColor: '#111111',
                             color: '#ffffff',
                             border: 'none',
                             borderRadius: '12px',
@@ -3508,11 +3508,11 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
                 {activeTool === 'pdf-to-word' && (
                   <div>
                     {selectedFiles.length === 0 ? (
-                      <div style={{ textAlign: 'center', padding: '1.5rem', backgroundColor: 'transparent', borderRadius: '16px', border: '1.5px dashed #D6CEC3' }}>
+                      <div style={{ textAlign: 'center', padding: '1.5rem', backgroundColor: 'transparent', borderRadius: '16px', border: '1.5px dashed #D4D4D8' }}>
                         <p style={{ margin: '0 0 1rem', fontSize: '0.9rem', color: '#57534E' }}>Choose a PDF file to convert into Word (.docx):</p>
                         <button
                           onClick={() => fileInputRef.current && fileInputRef.current.click()}
-                          style={{ backgroundColor: '#781416', color: '#ffffff', border: 'none', borderRadius: '10px', padding: '0.65rem 1.4rem', fontWeight: 700, cursor: 'pointer' }}
+                          style={{ backgroundColor: '#111111', color: '#ffffff', border: 'none', borderRadius: '10px', padding: '0.65rem 1.4rem', fontWeight: 700, cursor: 'pointer' }}
                         >
                           Select PDF
                         </button>
@@ -3557,11 +3557,11 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
                 {activeTool === 'pdf-to-excel' && (
                   <div>
                     {selectedFiles.length === 0 ? (
-                      <div style={{ textAlign: 'center', padding: '1.5rem', backgroundColor: 'transparent', borderRadius: '16px', border: '1.5px dashed #D6CEC3' }}>
+                      <div style={{ textAlign: 'center', padding: '1.5rem', backgroundColor: 'transparent', borderRadius: '16px', border: '1.5px dashed #D4D4D8' }}>
                         <p style={{ margin: '0 0 1rem', fontSize: '0.9rem', color: '#57534E' }}>Choose a PDF file containing tables to extract to Excel:</p>
                         <button
                           onClick={() => fileInputRef.current && fileInputRef.current.click()}
-                          style={{ backgroundColor: '#781416', color: '#ffffff', border: 'none', borderRadius: '10px', padding: '0.65rem 1.4rem', fontWeight: 700, cursor: 'pointer' }}
+                          style={{ backgroundColor: '#111111', color: '#ffffff', border: 'none', borderRadius: '10px', padding: '0.65rem 1.4rem', fontWeight: 700, cursor: 'pointer' }}
                         >
                           Select PDF
                         </button>
@@ -3606,11 +3606,11 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
                 {activeTool === 'pdf-to-markdown' && (
                   <div>
                     {selectedFiles.length === 0 ? (
-                      <div style={{ textAlign: 'center', padding: '1.5rem', backgroundColor: 'transparent', borderRadius: '16px', border: '1.5px dashed #D6CEC3' }}>
+                      <div style={{ textAlign: 'center', padding: '1.5rem', backgroundColor: 'transparent', borderRadius: '16px', border: '1.5px dashed #D4D4D8' }}>
                         <p style={{ margin: '0 0 1rem', fontSize: '0.9rem', color: '#57534E' }}>Choose a PDF file to convert into Markdown:</p>
                         <button
                           onClick={() => fileInputRef.current && fileInputRef.current.click()}
-                          style={{ backgroundColor: '#781416', color: '#ffffff', border: 'none', borderRadius: '10px', padding: '0.65rem 1.4rem', fontWeight: 700, cursor: 'pointer' }}
+                          style={{ backgroundColor: '#111111', color: '#ffffff', border: 'none', borderRadius: '10px', padding: '0.65rem 1.4rem', fontWeight: 700, cursor: 'pointer' }}
                         >
                           Select PDF
                         </button>
@@ -3655,11 +3655,11 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
                 {activeTool === 'summarize' && (
                   <div>
                     {selectedFiles.length === 0 ? (
-                      <div style={{ textAlign: 'center', padding: '1.5rem', backgroundColor: 'transparent', borderRadius: '16px', border: '1.5px dashed #D6CEC3' }}>
+                      <div style={{ textAlign: 'center', padding: '1.5rem', backgroundColor: 'transparent', borderRadius: '16px', border: '1.5px dashed #D4D4D8' }}>
                         <p style={{ margin: '0 0 1rem', fontSize: '0.9rem', color: '#57534E' }}>Choose an academic PDF file to summarize with AI:</p>
                         <button
                           onClick={() => fileInputRef.current && fileInputRef.current.click()}
-                          style={{ backgroundColor: '#781416', color: '#ffffff', border: 'none', borderRadius: '10px', padding: '0.65rem 1.4rem', fontWeight: 700, cursor: 'pointer' }}
+                          style={{ backgroundColor: '#111111', color: '#ffffff', border: 'none', borderRadius: '10px', padding: '0.65rem 1.4rem', fontWeight: 700, cursor: 'pointer' }}
                         >
                           Select PDF
                         </button>
@@ -3679,7 +3679,7 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
                           disabled={isProcessing}
                           style={{
                             width: '100%',
-                            backgroundColor: '#781416',
+                            backgroundColor: '#111111',
                             color: '#ffffff',
                             border: 'none',
                             borderRadius: '12px',
@@ -3704,11 +3704,11 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
                 {activeTool === 'crop' && (
                   <div>
                     {selectedFiles.length === 0 ? (
-                      <div style={{ textAlign: 'center', padding: '1.5rem', backgroundColor: 'transparent', borderRadius: '16px', border: '1.5px dashed #D6CEC3' }}>
+                      <div style={{ textAlign: 'center', padding: '1.5rem', backgroundColor: 'transparent', borderRadius: '16px', border: '1.5px dashed #D4D4D8' }}>
                         <p style={{ margin: '0 0 1rem', fontSize: '0.9rem', color: '#57534E' }}>Choose a PDF file to crop:</p>
                         <button
                           onClick={() => fileInputRef.current && fileInputRef.current.click()}
-                          style={{ backgroundColor: '#781416', color: '#ffffff', border: 'none', borderRadius: '10px', padding: '0.65rem 1.4rem', fontWeight: 700, cursor: 'pointer' }}
+                          style={{ backgroundColor: '#111111', color: '#ffffff', border: 'none', borderRadius: '10px', padding: '0.65rem 1.4rem', fontWeight: 700, cursor: 'pointer' }}
                         >
                           Select PDF
                         </button>
@@ -3732,7 +3732,7 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
                               onChange={(e) => setCropMarginPercent(parseInt(e.target.value, 10))}
                               style={{ flex: 1 }}
                             />
-                            <span style={{ fontSize: '0.9rem', fontWeight: 800, color: '#781416', minWidth: '45px' }}>
+                            <span style={{ fontSize: '0.9rem', fontWeight: 800, color: '#111111', minWidth: '45px' }}>
                               {cropMarginPercent}%
                             </span>
                           </div>
@@ -3746,7 +3746,7 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
                           disabled={isProcessing}
                           style={{
                             width: '100%',
-                            backgroundColor: '#781416',
+                            backgroundColor: '#111111',
                             color: '#ffffff',
                             border: 'none',
                             borderRadius: '12px',
@@ -3771,11 +3771,11 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
                 {activeTool === 'rotate' && (
                   <div>
                     {selectedFiles.length === 0 ? (
-                      <div style={{ textAlign: 'center', padding: '1.5rem', backgroundColor: 'transparent', borderRadius: '16px', border: '1.5px dashed #D6CEC3' }}>
+                      <div style={{ textAlign: 'center', padding: '1.5rem', backgroundColor: 'transparent', borderRadius: '16px', border: '1.5px dashed #D4D4D8' }}>
                         <p style={{ margin: '0 0 1rem', fontSize: '0.9rem', color: '#57534E' }}>Choose a PDF file to rotate:</p>
                         <button
                           onClick={() => fileInputRef.current && fileInputRef.current.click()}
-                          style={{ backgroundColor: '#781416', color: '#ffffff', border: 'none', borderRadius: '10px', padding: '0.65rem 1.4rem', fontWeight: 700, cursor: 'pointer' }}
+                          style={{ backgroundColor: '#111111', color: '#ffffff', border: 'none', borderRadius: '10px', padding: '0.65rem 1.4rem', fontWeight: 700, cursor: 'pointer' }}
                         >
                           Select PDF
                         </button>
@@ -3796,14 +3796,14 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
                                 key={deg}
                                 onClick={() => setRotateAngle(deg)}
                                 style={{
-                                  backgroundColor: rotateAngle === deg ? '#FFFDF9' : '#ffffff',
-                                  border: rotateAngle === deg ? '2px solid #781416' : '1px solid #E8E2D5',
+                                  backgroundColor: rotateAngle === deg ? '#FFFFFF' : '#ffffff',
+                                  border: rotateAngle === deg ? '2px solid #111111' : '1px solid #E4E4E7',
                                   borderRadius: '12px',
                                   padding: '0.65rem',
                                   textAlign: 'center',
                                   cursor: 'pointer',
                                   fontWeight: 800,
-                                  color: rotateAngle === deg ? '#781416' : '#1F2421'
+                                  color: rotateAngle === deg ? '#111111' : '#1F2421'
                                 }}
                               >
                                 {deg}° Clockwise
@@ -3817,7 +3817,7 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
                           disabled={isProcessing}
                           style={{
                             width: '100%',
-                            backgroundColor: '#781416',
+                            backgroundColor: '#111111',
                             color: '#ffffff',
                             border: 'none',
                             borderRadius: '12px',
@@ -3842,11 +3842,11 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
                 {activeTool === 'page-numbers' && (
                   <div>
                     {selectedFiles.length === 0 ? (
-                      <div style={{ textAlign: 'center', padding: '1.5rem', backgroundColor: 'transparent', borderRadius: '16px', border: '1.5px dashed #D6CEC3' }}>
+                      <div style={{ textAlign: 'center', padding: '1.5rem', backgroundColor: 'transparent', borderRadius: '16px', border: '1.5px dashed #D4D4D8' }}>
                         <p style={{ margin: '0 0 1rem', fontSize: '0.9rem', color: '#57534E' }}>Choose a PDF file to add page numbers:</p>
                         <button
                           onClick={() => fileInputRef.current && fileInputRef.current.click()}
-                          style={{ backgroundColor: '#781416', color: '#ffffff', border: 'none', borderRadius: '10px', padding: '0.65rem 1.4rem', fontWeight: 700, cursor: 'pointer' }}
+                          style={{ backgroundColor: '#111111', color: '#ffffff', border: 'none', borderRadius: '10px', padding: '0.65rem 1.4rem', fontWeight: 700, cursor: 'pointer' }}
                         >
                           Select PDF
                         </button>
@@ -3864,7 +3864,7 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
                           <select
                             value={pageNumberPosition}
                             onChange={(e) => setPageNumberPosition(e.target.value)}
-                            style={{ width: '100%', padding: '0.65rem', borderRadius: '10px', border: '1.5px solid #D6CEC3', fontSize: '0.9rem' }}
+                            style={{ width: '100%', padding: '0.65rem', borderRadius: '10px', border: '1.5px solid #D4D4D8', fontSize: '0.9rem' }}
                           >
                             <option value="bottom-center">Bottom Center</option>
                             <option value="bottom-right">Bottom Right</option>
@@ -3884,7 +3884,7 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
                             value={pageNumberFormat}
                             onChange={(e) => setPageNumberFormat(e.target.value)}
                             placeholder="e.g. Page {n} of {total}"
-                            style={{ width: '100%', padding: '0.65rem', borderRadius: '10px', border: '1.5px solid #D6CEC3', fontSize: '0.9rem', boxSizing: 'border-box' }}
+                            style={{ width: '100%', padding: '0.65rem', borderRadius: '10px', border: '1.5px solid #D4D4D8', fontSize: '0.9rem', boxSizing: 'border-box' }}
                           />
                         </div>
 
@@ -3893,7 +3893,7 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
                           disabled={isProcessing}
                           style={{
                             width: '100%',
-                            backgroundColor: '#781416',
+                            backgroundColor: '#111111',
                             color: '#ffffff',
                             border: 'none',
                             borderRadius: '12px',
@@ -3918,11 +3918,11 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
                 {activeTool === 'watermark' && (
                   <div>
                     {selectedFiles.length === 0 ? (
-                      <div style={{ textAlign: 'center', padding: '1.5rem', backgroundColor: 'transparent', borderRadius: '16px', border: '1.5px dashed #D6CEC3' }}>
+                      <div style={{ textAlign: 'center', padding: '1.5rem', backgroundColor: 'transparent', borderRadius: '16px', border: '1.5px dashed #D4D4D8' }}>
                         <p style={{ margin: '0 0 1rem', fontSize: '0.9rem', color: '#57534E' }}>Choose a PDF file to watermark:</p>
                         <button
                           onClick={() => fileInputRef.current && fileInputRef.current.click()}
-                          style={{ backgroundColor: '#781416', color: '#ffffff', border: 'none', borderRadius: '10px', padding: '0.65rem 1.4rem', fontWeight: 700, cursor: 'pointer' }}
+                          style={{ backgroundColor: '#111111', color: '#ffffff', border: 'none', borderRadius: '10px', padding: '0.65rem 1.4rem', fontWeight: 700, cursor: 'pointer' }}
                         >
                           Select PDF
                         </button>
@@ -3942,7 +3942,7 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
                             value={watermarkText}
                             onChange={(e) => setWatermarkText(e.target.value)}
                             placeholder="e.g. ProfessorVirus or CONFIDENTIAL"
-                            style={{ width: '100%', padding: '0.65rem', borderRadius: '10px', border: '1.5px solid #D6CEC3', fontSize: '0.9rem', boxSizing: 'border-box' }}
+                            style={{ width: '100%', padding: '0.65rem', borderRadius: '10px', border: '1.5px solid #D4D4D8', fontSize: '0.9rem', boxSizing: 'border-box' }}
                           />
                         </div>
 
@@ -3982,7 +3982,7 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
                           disabled={isProcessing}
                           style={{
                             width: '100%',
-                            backgroundColor: '#781416',
+                            backgroundColor: '#111111',
                             color: '#ffffff',
                             border: 'none',
                             borderRadius: '12px',
@@ -4007,11 +4007,11 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
                 {activeTool === 'compress' && (
                   <div>
                     {selectedFiles.length === 0 ? (
-                      <div style={{ textAlign: 'center', padding: '1.5rem', backgroundColor: 'transparent', borderRadius: '16px', border: '1.5px dashed #D6CEC3' }}>
+                      <div style={{ textAlign: 'center', padding: '1.5rem', backgroundColor: 'transparent', borderRadius: '16px', border: '1.5px dashed #D4D4D8' }}>
                         <p style={{ margin: '0 0 1rem', fontSize: '0.9rem', color: '#57534E' }}>Choose a PDF file to compress:</p>
                         <button
                           onClick={() => fileInputRef.current && fileInputRef.current.click()}
-                          style={{ backgroundColor: '#781416', color: '#ffffff', border: 'none', borderRadius: '10px', padding: '0.65rem 1.4rem', fontWeight: 700, cursor: 'pointer' }}
+                          style={{ backgroundColor: '#111111', color: '#ffffff', border: 'none', borderRadius: '10px', padding: '0.65rem 1.4rem', fontWeight: 700, cursor: 'pointer' }}
                         >
                           Select PDF
                         </button>
@@ -4066,7 +4066,7 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
                       <select
                         value={imagePageSize}
                         onChange={(e) => setImagePageSize(e.target.value)}
-                        style={{ width: '100%', padding: '0.65rem', borderRadius: '10px', border: '1.5px solid #D6CEC3', fontSize: '0.9rem' }}
+                        style={{ width: '100%', padding: '0.65rem', borderRadius: '10px', border: '1.5px solid #D4D4D8', fontSize: '0.9rem' }}
                       >
                         <option value="a4">Standard A4 (Fit to Page, Auto-Landscape)</option>
                         <option value="letter">US Letter</option>
@@ -4078,7 +4078,7 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
                       onClick={() => imageInputRef.current && imageInputRef.current.click()}
                       style={{
                         width: '100%',
-                        backgroundColor: '#781416',
+                        backgroundColor: '#111111',
                         color: '#ffffff',
                         border: 'none',
                         borderRadius: '12px',
@@ -4101,11 +4101,11 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
                 {activeTool === 'pdf-to-text' && (
                   <div>
                     {selectedFiles.length === 0 ? (
-                      <div style={{ textAlign: 'center', padding: '1.5rem', backgroundColor: 'transparent', borderRadius: '16px', border: '1.5px dashed #D6CEC3' }}>
+                      <div style={{ textAlign: 'center', padding: '1.5rem', backgroundColor: 'transparent', borderRadius: '16px', border: '1.5px dashed #D4D4D8' }}>
                         <p style={{ margin: '0 0 1rem', fontSize: '0.9rem', color: '#57534E' }}>Choose a PDF file to extract text from:</p>
                         <button
                           onClick={() => fileInputRef.current && fileInputRef.current.click()}
-                          style={{ backgroundColor: '#781416', color: '#ffffff', border: 'none', borderRadius: '10px', padding: '0.65rem 1.4rem', fontWeight: 700, cursor: 'pointer' }}
+                          style={{ backgroundColor: '#111111', color: '#ffffff', border: 'none', borderRadius: '10px', padding: '0.65rem 1.4rem', fontWeight: 700, cursor: 'pointer' }}
                         >
                           Select PDF
                         </button>
@@ -4158,7 +4158,7 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
                         value={convertDocTitle}
                         onChange={(e) => setConvertDocTitle(e.target.value)}
                         placeholder="e.g. Operating Systems Unit 1 Notes"
-                        style={{ width: '100%', padding: '0.65rem', borderRadius: '10px', border: '1.5px solid #D6CEC3', fontSize: '0.9rem', boxSizing: 'border-box' }}
+                        style={{ width: '100%', padding: '0.65rem', borderRadius: '10px', border: '1.5px solid #D4D4D8', fontSize: '0.9rem', boxSizing: 'border-box' }}
                       />
                     </div>
 
@@ -4175,7 +4175,7 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
                           width: '100%',
                           padding: '0.75rem',
                           borderRadius: '12px',
-                          border: '1.5px solid #D6CEC3',
+                          border: '1.5px solid #D4D4D8',
                           fontSize: '0.85rem',
                           fontFamily: "'Plus Jakarta Sans', sans-serif",
                           boxSizing: 'border-box'
@@ -4188,7 +4188,7 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
                       disabled={isProcessing}
                       style={{
                         width: '100%',
-                        backgroundColor: '#781416',
+                        backgroundColor: '#111111',
                         color: '#ffffff',
                         border: 'none',
                         borderRadius: '12px',
@@ -4211,11 +4211,11 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
                 {activeTool === 'sign' && (
                   <div>
                     {selectedFiles.length === 0 ? (
-                      <div style={{ textAlign: 'center', padding: '1.5rem', backgroundColor: 'transparent', borderRadius: '16px', border: '1.5px dashed #D6CEC3' }}>
+                      <div style={{ textAlign: 'center', padding: '1.5rem', backgroundColor: 'transparent', borderRadius: '16px', border: '1.5px dashed #D4D4D8' }}>
                         <p style={{ margin: '0 0 1rem', fontSize: '0.9rem', color: '#57534E' }}>Choose a PDF file to sign:</p>
                         <button
                           onClick={() => fileInputRef.current && fileInputRef.current.click()}
-                          style={{ backgroundColor: '#781416', color: '#ffffff', border: 'none', borderRadius: '10px', padding: '0.65rem 1.4rem', fontWeight: 700, cursor: 'pointer' }}
+                          style={{ backgroundColor: '#111111', color: '#ffffff', border: 'none', borderRadius: '10px', padding: '0.65rem 1.4rem', fontWeight: 700, cursor: 'pointer' }}
                         >
                           Select PDF
                         </button>
@@ -4271,7 +4271,7 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
                               min={1}
                               value={signaturePage}
                               onChange={(e) => setSignaturePage(parseInt(e.target.value, 10) || 1)}
-                              style={{ width: '100%', padding: '0.5rem', borderRadius: '8px', border: '1px solid #D6CEC3', boxSizing: 'border-box' }}
+                              style={{ width: '100%', padding: '0.5rem', borderRadius: '8px', border: '1px solid #D4D4D8', boxSizing: 'border-box' }}
                             />
                           </div>
                           <div>
@@ -4284,7 +4284,7 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
                               max={90}
                               value={signatureXPercent}
                               onChange={(e) => setSignatureXPercent(parseInt(e.target.value, 10) || 70)}
-                              style={{ width: '100%', padding: '0.5rem', borderRadius: '8px', border: '1px solid #D6CEC3', boxSizing: 'border-box' }}
+                              style={{ width: '100%', padding: '0.5rem', borderRadius: '8px', border: '1px solid #D4D4D8', boxSizing: 'border-box' }}
                             />
                           </div>
                           <div>
@@ -4297,7 +4297,7 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
                               max={90}
                               value={signatureYPercent}
                               onChange={(e) => setSignatureYPercent(parseInt(e.target.value, 10) || 15)}
-                              style={{ width: '100%', padding: '0.5rem', borderRadius: '8px', border: '1px solid #D6CEC3', boxSizing: 'border-box' }}
+                              style={{ width: '100%', padding: '0.5rem', borderRadius: '8px', border: '1px solid #D4D4D8', boxSizing: 'border-box' }}
                             />
                           </div>
                         </div>
@@ -4332,11 +4332,11 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
                 {activeTool === 'repair' && (
                   <div>
                     {selectedFiles.length === 0 ? (
-                      <div style={{ textAlign: 'center', padding: '1.5rem', backgroundColor: 'transparent', borderRadius: '16px', border: '1.5px dashed #D6CEC3' }}>
+                      <div style={{ textAlign: 'center', padding: '1.5rem', backgroundColor: 'transparent', borderRadius: '16px', border: '1.5px dashed #D4D4D8' }}>
                         <p style={{ margin: '0 0 1rem', fontSize: '0.9rem', color: '#57534E' }}>Choose a damaged PDF file to repair:</p>
                         <button
                           onClick={() => fileInputRef.current && fileInputRef.current.click()}
-                          style={{ backgroundColor: '#781416', color: '#ffffff', border: 'none', borderRadius: '10px', padding: '0.65rem 1.4rem', fontWeight: 700, cursor: 'pointer' }}
+                          style={{ backgroundColor: '#111111', color: '#ffffff', border: 'none', borderRadius: '10px', padding: '0.65rem 1.4rem', fontWeight: 700, cursor: 'pointer' }}
                         >
                           Select PDF
                         </button>
@@ -4356,7 +4356,7 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
                           disabled={isProcessing}
                           style={{
                             width: '100%',
-                            backgroundColor: '#781416',
+                            backgroundColor: '#111111',
                             color: '#ffffff',
                             border: 'none',
                             borderRadius: '12px',
@@ -4384,7 +4384,7 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
                       width: '56px',
                       height: '56px',
                       borderRadius: '50%',
-                      backgroundColor: '#FDF6E8',
+                      backgroundColor: '#F4F4F5',
                       color: '#C88D2D',
                       display: 'flex',
                       alignItems: 'center',
@@ -4402,7 +4402,7 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
                     <button
                       onClick={() => openTool('merge')}
                       style={{
-                        backgroundColor: '#781416',
+                        backgroundColor: '#111111',
                         color: '#ffffff',
                         border: 'none',
                         borderRadius: '12px',
@@ -4430,7 +4430,7 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
                     <button
                       onClick={() => openTool('merge')}
                       style={{
-                        backgroundColor: '#781416',
+                        backgroundColor: '#111111',
                         color: '#ffffff',
                         border: 'none',
                         borderRadius: '12px',
@@ -4479,9 +4479,9 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
             boxShadow: '0 24px 60px rgba(0, 0, 0, 0.25)',
             position: 'relative'
           }}>
-            <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', borderBottom: '1px solid #E8E2D5', paddingBottom: '1rem', marginBottom: '1.25rem' }}>
+            <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', borderBottom: '1px solid #E4E4E7', paddingBottom: '1rem', marginBottom: '1.25rem' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '0.65rem' }}>
-                <Cloud size={24} color="#781416" />
+                <Cloud size={24} color="#111111" />
                 <h3 style={{ fontSize: '1.2rem', fontWeight: 800, margin: 0, color: '#1C1E21' }}>
                   Import from Google Drive
                 </h3>
@@ -4515,7 +4515,7 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
 
               {cloudLoading ? (
                 <div style={{ textAlign: 'center', padding: '2rem' }}>
-                  <RefreshCw size={24} color="#781416" style={{ animation: 'spin 1.5s linear infinite' }} />
+                  <RefreshCw size={24} color="#111111" style={{ animation: 'spin 1.5s linear infinite' }} />
                   <p style={{ fontSize: '0.85rem', color: '#78716C', marginTop: '0.5rem' }}>Loading files from your Google Drive...</p>
                 </div>
               ) : cloudFiles.length === 0 ? (
@@ -4527,7 +4527,7 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
                   </p>
                   <button
                     onClick={() => { setCloudModal(null); fileInputRef.current && fileInputRef.current.click(); }}
-                    style={{ backgroundColor: '#781416', color: '#ffffff', border: 'none', borderRadius: '10px', padding: '0.6rem 1.2rem', fontWeight: 700, cursor: 'pointer' }}
+                    style={{ backgroundColor: '#111111', color: '#ffffff', border: 'none', borderRadius: '10px', padding: '0.6rem 1.2rem', fontWeight: 700, cursor: 'pointer' }}
                   >
                     Choose from Device Instead
                   </button>
@@ -4540,7 +4540,7 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
                       onClick={() => handleImportDriveFile(file)}
                       style={{
                         backgroundColor: 'transparent',
-                        border: '1px solid #E8E2D5',
+                        border: '1px solid #E4E4E7',
                         borderRadius: '10px',
                         padding: '0.65rem 0.85rem',
                         display: 'flex',
@@ -4549,8 +4549,8 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
                         cursor: 'pointer',
                         transition: 'all 0.15s ease'
                       }}
-                      onMouseEnter={(e) => { e.currentTarget.style.backgroundColor = '#FFFDF9'; e.currentTarget.style.borderColor = '#C88D2D'; }}
-                      onMouseLeave={(e) => { e.currentTarget.style.backgroundColor = '#FAF7F2'; e.currentTarget.style.borderColor = '#E8E2D5'; }}
+                      onMouseEnter={(e) => { e.currentTarget.style.backgroundColor = '#FFFFFF'; e.currentTarget.style.borderColor = '#C88D2D'; }}
+                      onMouseLeave={(e) => { e.currentTarget.style.backgroundColor = '#FFFFFF'; e.currentTarget.style.borderColor = '#E4E4E7'; }}
                     >
                       <div style={{ display: 'flex', alignItems: 'center', gap: '0.65rem' }}>
                         <FileText size={18} color="#dc2626" />
@@ -4559,7 +4559,7 @@ export default function PdfMakerPage({ onNavigate, onOpenAuth }) {
                           <div style={{ fontSize: '0.72rem', color: '#78716C' }}>{formatSize(file.size)}</div>
                         </div>
                       </div>
-                      <span style={{ fontSize: '0.75rem', fontWeight: 700, color: '#781416' }}>
+                      <span style={{ fontSize: '0.75rem', fontWeight: 700, color: '#111111' }}>
                         Import →
                       </span>
                     </div>

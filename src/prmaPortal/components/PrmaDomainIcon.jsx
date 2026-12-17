@@ -307,7 +307,7 @@ export default function PrmaDomainIcon({ iconType, className = 'w-10 h-10', colo
           {/* AutoCAD Red Ribbon 'A' */}
           <path d="M32 14L46 48H39L35 38H29L25 48H18L32 14Z" fill="#E11D48" />
           <path d="M32 23L30 33H34L32 23Z" fill="#FFFFFF" />
-          <text x="42" y="47" fill="#9F1239" fontSize="9" fontWeight="900" fontFamily="system-ui">CAD</text>
+          <text x="42" y="47" fill="#27272A" fontSize="9" fontWeight="900" fontFamily="system-ui">CAD</text>
         </svg>
       );
 

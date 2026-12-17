@@ -56,7 +56,7 @@ export default function AdminLoginPage({ onLoginSuccess, onNavigate }) {
   return (
     <div style={{
       minHeight: '100vh',
-      backgroundColor: '#FAF7F2',
+      backgroundColor: '#FFFFFF',
       display: 'flex',
       alignItems: 'center',
       justifyContent: 'center',
@@ -69,7 +69,7 @@ export default function AdminLoginPage({ onLoginSuccess, onNavigate }) {
         backgroundColor: '#ffffff',
         borderRadius: '20px',
         boxShadow: '0 20px 40px rgba(31, 36, 33, 0.08)',
-        border: '1px solid #E8E2D5',
+        border: '1px solid #E4E4E7',
         overflow: 'hidden'
       }}>
         {/* Top Header Banner */}
@@ -126,8 +126,8 @@ export default function AdminLoginPage({ onLoginSuccess, onNavigate }) {
           {showForgotNotice && (
             <div style={{
               padding: '12px 16px',
-              backgroundColor: '#FDF6E8',
-              border: '1px solid #E8D3B0',
+              backgroundColor: '#F4F4F5',
+              border: '1px solid #E4E4E7',
               borderRadius: '12px',
               color: '#7A5835',
               fontSize: '13px',
@@ -159,7 +159,7 @@ export default function AdminLoginPage({ onLoginSuccess, onNavigate }) {
                     width: '100%',
                     padding: '12px 14px 12px 42px',
                     borderRadius: '12px',
-                    border: '1.5px solid #E8E2D5',
+                    border: '1.5px solid #E4E4E7',
                     fontSize: '14px',
                     color: '#1F2421',
                     outline: 'none',
@@ -167,7 +167,7 @@ export default function AdminLoginPage({ onLoginSuccess, onNavigate }) {
                     transition: 'all 0.2s ease'
                   }}
                   onFocus={(e) => e.target.style.borderColor = '#C88D2D'}
-                  onBlur={(e) => e.target.style.borderColor = '#E8E2D5'}
+                  onBlur={(e) => e.target.style.borderColor = '#E4E4E7'}
                 />
               </div>
             </div>
@@ -208,7 +208,7 @@ export default function AdminLoginPage({ onLoginSuccess, onNavigate }) {
                     width: '100%',
                     padding: '12px 44px 12px 42px',
                     borderRadius: '12px',
-                    border: '1.5px solid #E8E2D5',
+                    border: '1.5px solid #E4E4E7',
                     fontSize: '14px',
                     color: '#1F2421',
                     outline: 'none',
@@ -216,7 +216,7 @@ export default function AdminLoginPage({ onLoginSuccess, onNavigate }) {
                     transition: 'all 0.2s ease'
                   }}
                   onFocus={(e) => e.target.style.borderColor = '#C88D2D'}
-                  onBlur={(e) => e.target.style.borderColor = '#E8E2D5'}
+                  onBlur={(e) => e.target.style.borderColor = '#E4E4E7'}
                 />
                 <button
                   type="button"

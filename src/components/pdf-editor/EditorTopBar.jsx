@@ -58,7 +58,7 @@ export default function EditorTopBar({
         gap: '8px',
         padding: '8px 12px',
         backgroundColor: '#FFFFFF',
-        borderBottom: '1.5px solid #E8E2D5',
+        borderBottom: '1.5px solid #E4E4E7',
         boxShadow: '0 2px 8px rgba(31, 36, 33, 0.04)',
         minHeight: '54px',
         flexWrap: 'nowrap',
@@ -79,8 +79,8 @@ export default function EditorTopBar({
             gap: '5px',
             padding: '6px 10px',
             borderRadius: '10px',
-            border: '1px solid #E8E2D5',
-            backgroundColor: '#FAF7F2',
+            border: '1px solid #E4E4E7',
+            backgroundColor: '#FFFFFF',
             color: '#5A5248',
             fontSize: '0.78rem',
             fontWeight: 700,
@@ -103,9 +103,9 @@ export default function EditorTopBar({
             width: '34px',
             height: '34px',
             borderRadius: '10px',
-            border: showLeftSidebar ? '1.5px solid #861820' : '1px solid #E8E2D5',
-            backgroundColor: showLeftSidebar ? '#FDF2F2' : '#FFFFFF',
-            color: showLeftSidebar ? '#861820' : '#44403C',
+            border: showLeftSidebar ? '1.5px solid #111111' : '1px solid #E4E4E7',
+            backgroundColor: showLeftSidebar ? '#F4F4F5' : '#FFFFFF',
+            color: showLeftSidebar ? '#111111' : '#44403C',
             cursor: 'pointer',
             flexShrink: 0,
           }}
@@ -120,12 +120,12 @@ export default function EditorTopBar({
             gap: '6px',
             padding: '4px 10px',
             borderRadius: '10px',
-            backgroundColor: '#FAF7F2',
-            border: '1px solid #E8E2D5',
+            backgroundColor: '#FFFFFF',
+            border: '1px solid #E4E4E7',
             maxWidth: '220px',
           }}
         >
-          <FileText size={15} color="#861820" style={{ flexShrink: 0 }} />
+          <FileText size={15} color="#111111" style={{ flexShrink: 0 }} />
           <input
             type="text"
             value={fileName}
@@ -146,7 +146,7 @@ export default function EditorTopBar({
             style={{
               fontSize: '0.68rem',
               fontWeight: 800,
-              color: '#861820',
+              color: '#111111',
               backgroundColor: '#FDE8E8',
               padding: '2px 6px',
               borderRadius: '6px',
@@ -167,7 +167,7 @@ export default function EditorTopBar({
             gap: '5px',
             padding: '6px 10px',
             borderRadius: '10px',
-            border: '1px solid #E8E2D5',
+            border: '1px solid #E4E4E7',
             backgroundColor: '#FFFFFF',
             color: '#44403C',
             fontSize: '0.78rem',
@@ -176,7 +176,7 @@ export default function EditorTopBar({
             flexShrink: 0,
           }}
         >
-          <FolderOpen size={14} color="#861820" />
+          <FolderOpen size={14} color="#111111" />
           <span className="hidden md:inline">Open</span>
         </button>
       </div>
@@ -188,8 +188,8 @@ export default function EditorTopBar({
           style={{
             display: 'flex',
             alignItems: 'center',
-            backgroundColor: '#FAF7F2',
-            border: '1px solid #E8E2D5',
+            backgroundColor: '#FFFFFF',
+            border: '1px solid #E4E4E7',
             borderRadius: '10px',
             padding: '2px',
           }}
@@ -242,8 +242,8 @@ export default function EditorTopBar({
           style={{
             alignItems: 'center',
             gap: '2px',
-            backgroundColor: '#FAF7F2',
-            border: '1px solid #E8E2D5',
+            backgroundColor: '#FFFFFF',
+            border: '1px solid #E4E4E7',
             borderRadius: '10px',
             padding: '2px 4px',
           }}
@@ -332,8 +332,8 @@ export default function EditorTopBar({
             gap: '5px',
             padding: '6px 10px',
             borderRadius: '10px',
-            border: '1px solid #E8D3B0',
-            backgroundColor: '#FEF9EE',
+            border: '1px solid #E4E4E7',
+            backgroundColor: '#FAFAFA',
             color: '#8A5D00',
             fontSize: '0.78rem',
             fontWeight: 800,
@@ -355,7 +355,7 @@ export default function EditorTopBar({
             gap: '5px',
             padding: '6px 10px',
             borderRadius: '10px',
-            border: '1px solid #E8E2D5',
+            border: '1px solid #E4E4E7',
             backgroundColor: '#FFFFFF',
             color: '#1F2421',
             fontSize: '0.78rem',
@@ -363,7 +363,7 @@ export default function EditorTopBar({
             cursor: 'pointer',
           }}
         >
-          <Wrench size={14} color="#861820" />
+          <Wrench size={14} color="#111111" />
           <span className="hidden sm:inline">Utilities</span>
         </button>
       </div>
@@ -398,7 +398,7 @@ export default function EditorTopBar({
             gap: '5px',
             padding: '6px 11px',
             borderRadius: '10px',
-            border: '1px solid #E8E2D5',
+            border: '1px solid #E4E4E7',
             backgroundColor: hasUnsavedChanges ? '#FFFBEB' : '#FFFFFF',
             color: hasUnsavedChanges ? '#B45309' : '#15803D',
             fontSize: '0.78rem',
@@ -423,9 +423,9 @@ export default function EditorTopBar({
             width: '34px',
             height: '34px',
             borderRadius: '10px',
-            border: showRightSidebar ? '1.5px solid #861820' : '1px solid #E8E2D5',
-            backgroundColor: showRightSidebar ? '#FDF2F2' : '#FFFFFF',
-            color: showRightSidebar ? '#861820' : '#44403C',
+            border: showRightSidebar ? '1.5px solid #111111' : '1px solid #E4E4E7',
+            backgroundColor: showRightSidebar ? '#F4F4F5' : '#FFFFFF',
+            color: showRightSidebar ? '#111111' : '#44403C',
             cursor: 'pointer',
           }}
         >
@@ -443,7 +443,7 @@ export default function EditorTopBar({
             width: '34px',
             height: '34px',
             borderRadius: '10px',
-            border: '1px solid #E8E2D5',
+            border: '1px solid #E4E4E7',
             backgroundColor: '#FFFFFF',
             color: '#44403C',
             cursor: 'pointer',
@@ -463,12 +463,12 @@ export default function EditorTopBar({
             padding: '7px 14px',
             borderRadius: '10px',
             border: 'none',
-            background: 'linear-gradient(135deg, #861820 0%, #631016 100%)',
+            background: 'linear-gradient(135deg, #111111 0%, #27272A 100%)',
             color: '#FFFFFF',
             fontSize: '0.82rem',
             fontWeight: 800,
             cursor: isExporting ? 'wait' : 'pointer',
-            boxShadow: '0 3px 10px rgba(134, 24, 32, 0.25)',
+            boxShadow: '0 3px 10px rgba(17, 17, 17, 0.25)',
             whiteSpace: 'nowrap',
           }}
         >

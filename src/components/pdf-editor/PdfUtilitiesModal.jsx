@@ -318,7 +318,7 @@ export default function PdfUtilitiesModal({
         style={{
           backgroundColor: '#FFFFFF',
           borderRadius: '20px',
-          border: '1.5px solid #E8E2D5',
+          border: '1.5px solid #E4E4E7',
           width: '100%',
           maxWidth: '920px',
           maxHeight: '90vh',
@@ -335,8 +335,8 @@ export default function PdfUtilitiesModal({
             alignItems: 'center',
             justifyContent: 'space-between',
             padding: '14px 20px',
-            borderBottom: '1px solid #E8E2D5',
-            backgroundColor: '#FCFAF6',
+            borderBottom: '1px solid #E4E4E7',
+            backgroundColor: '#FFFFFF',
           }}
         >
           <div>
@@ -354,7 +354,7 @@ export default function PdfUtilitiesModal({
               width: '32px',
               height: '32px',
               borderRadius: '10px',
-              border: '1px solid #E8E2D5',
+              border: '1px solid #E4E4E7',
               backgroundColor: '#FFFFFF',
               cursor: 'pointer',
               display: 'flex',
@@ -373,8 +373,8 @@ export default function PdfUtilitiesModal({
             style={{
               width: '215px',
               minWidth: '215px',
-              backgroundColor: '#FAF7F2',
-              borderRight: '1px solid #E8E2D5',
+              backgroundColor: '#FFFFFF',
+              borderRight: '1px solid #E4E4E7',
               padding: '10px',
               display: 'flex',
               flexDirection: 'column',
@@ -400,8 +400,8 @@ export default function PdfUtilitiesModal({
                     gap: '8px',
                     padding: '9px 11px',
                     borderRadius: '10px',
-                    border: active ? '1.5px solid #861820' : '1px solid transparent',
-                    backgroundColor: active ? '#861820' : 'transparent',
+                    border: active ? '1.5px solid #111111' : '1px solid transparent',
+                    backgroundColor: active ? '#111111' : 'transparent',
                     color: active ? '#FFFFFF' : '#3A3530',
                     fontSize: '0.79rem',
                     fontWeight: active ? 800 : 600,
@@ -428,14 +428,14 @@ export default function PdfUtilitiesModal({
                   gap: '10px',
                   padding: '10px 12px',
                   borderRadius: '10px',
-                  backgroundColor: '#FAF7F2',
-                  border: '1px solid #E8E2D5',
+                  backgroundColor: '#FFFFFF',
+                  border: '1px solid #E4E4E7',
                   flexWrap: 'wrap',
                 }}
               >
                 <div style={{ fontSize: '0.78rem', fontWeight: 700, color: '#1F2421' }}>
                   Source:{' '}
-                  <span style={{ color: '#861820' }}>
+                  <span style={{ color: '#111111' }}>
                     {localPdfFile ? localPdfFile.name : currentFileName || 'No PDF open yet'}
                   </span>
                 </div>
@@ -468,12 +468,12 @@ export default function PdfUtilitiesModal({
 
             {/* Progress / Status / Error Feedback */}
             {busy && (
-              <div style={{ padding: '10px 12px', borderRadius: '10px', backgroundColor: '#FEF9EE', border: '1px solid #FDE68A' }}>
+              <div style={{ padding: '10px 12px', borderRadius: '10px', backgroundColor: '#FAFAFA', border: '1px solid #FDE68A' }}>
                 <div style={{ display: 'flex', alignItems: 'center', gap: '8px', fontSize: '0.8rem', fontWeight: 700, color: '#8A5D00', marginBottom: '6px' }}>
                   <Loader2 size={15} className="animate-spin" /> {statusMsg || 'Processing...'} ({progress}%)
                 </div>
                 <div style={{ height: '6px', backgroundColor: '#FDE68A', borderRadius: '99px', overflow: 'hidden' }}>
-                  <div style={{ width: `${Math.max(8, progress)}%`, height: '100%', backgroundColor: '#861820', transition: 'width 0.2s' }} />
+                  <div style={{ width: `${Math.max(8, progress)}%`, height: '100%', backgroundColor: '#111111', transition: 'width 0.2s' }} />
                 </div>
               </div>
             )}
@@ -507,8 +507,8 @@ export default function PdfUtilitiesModal({
                       style={{
                         padding: '12px',
                         borderRadius: '12px',
-                        border: compressQuality === q.id ? '2px solid #861820' : '1px solid #E8E2D5',
-                        backgroundColor: compressQuality === q.id ? '#FDF2F2' : '#FAF7F2',
+                        border: compressQuality === q.id ? '2px solid #111111' : '1px solid #E4E4E7',
+                        backgroundColor: compressQuality === q.id ? '#F4F4F5' : '#FFFFFF',
                         textAlign: 'left',
                         cursor: 'pointer',
                       }}
@@ -568,7 +568,7 @@ export default function PdfUtilitiesModal({
                 {imgPreviews.length > 0 && (
                   <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(120px, 1fr))', gap: '10px', marginTop: '8px' }}>
                     {imgPreviews.map((p) => (
-                      <div key={p.pageNum} style={{ border: '1px solid #E8E2D5', borderRadius: '10px', padding: '6px', textAlign: 'center' }}>
+                      <div key={p.pageNum} style={{ border: '1px solid #E4E4E7', borderRadius: '10px', padding: '6px', textAlign: 'center' }}>
                         <img src={p.dataUrl} alt={p.fileName} style={{ width: '100%', borderRadius: '6px', marginBottom: '4px' }} />
                         <button
                           type="button"
@@ -614,7 +614,7 @@ export default function PdfUtilitiesModal({
                   <>
                     <div style={{ display: 'flex', flexDirection: 'column', gap: '6px' }}>
                       {imgFiles.map((f, i) => (
-                        <div key={i} style={{ display: 'flex', justifyContent: 'space-between', padding: '7px 10px', backgroundColor: '#FAF7F2', borderRadius: '8px', fontSize: '0.78rem', fontWeight: 700 }}>
+                        <div key={i} style={{ display: 'flex', justifyContent: 'space-between', padding: '7px 10px', backgroundColor: '#FFFFFF', borderRadius: '8px', fontSize: '0.78rem', fontWeight: 700 }}>
                           <span>{i + 1}. {f.name}</span>
                           <button type="button" onClick={() => setImgFiles((prev) => prev.filter((_, idx) => idx !== i))} style={{ border: 'none', background: 'none', color: '#DC2626', cursor: 'pointer' }}>Remove</button>
                         </div>
@@ -701,7 +701,7 @@ export default function PdfUtilitiesModal({
             {activeTab === 'page-numbers' && (
               <div style={{ display: 'flex', flexDirection: 'column', gap: '12px' }}>
                 <h4 style={panelHeading}>Add Page Numbers to Document</h4>
-                <label style={{ display: 'flex', alignItems: 'center', gap: '8px', fontSize: '0.84rem', fontWeight: 800, color: '#861820' }}>
+                <label style={{ display: 'flex', alignItems: 'center', gap: '8px', fontSize: '0.84rem', fontWeight: 800, color: '#111111' }}>
                   <input
                     type="checkbox"
                     checked={Boolean(pageNumbersConfig.enabled)}
@@ -777,7 +777,7 @@ export default function PdfUtilitiesModal({
             {activeTab === 'watermark' && (
               <div style={{ display: 'flex', flexDirection: 'column', gap: '12px' }}>
                 <h4 style={panelHeading}>Customizable Watermark Overlay</h4>
-                <label style={{ display: 'flex', alignItems: 'center', gap: '8px', fontSize: '0.84rem', fontWeight: 800, color: '#861820' }}>
+                <label style={{ display: 'flex', alignItems: 'center', gap: '8px', fontSize: '0.84rem', fontWeight: 800, color: '#111111' }}>
                   <input
                     type="checkbox"
                     checked={Boolean(watermarkConfig.enabled)}
@@ -889,7 +889,7 @@ export default function PdfUtilitiesModal({
             {activeTab === 'unlock' && (
               <div style={{ display: 'flex', flexDirection: 'column', gap: '12px', maxWidth: '480px' }}>
                 <h4 style={panelHeading}>Unlock Authorized Password-Protected PDF</h4>
-                <div style={{ padding: '10px 12px', borderRadius: '10px', backgroundColor: '#FEF9EE', border: '1px solid #FDE68A', fontSize: '0.76rem', color: '#854D0E', display: 'flex', gap: '8px' }}>
+                <div style={{ padding: '10px 12px', borderRadius: '10px', backgroundColor: '#FAFAFA', border: '1px solid #FDE68A', fontSize: '0.76rem', color: '#854D0E', display: 'flex', gap: '8px' }}>
                   <ShieldCheck size={16} style={{ flexShrink: 0, marginTop: '2px' }} />
                   <span>
                     For security and legal compliance, unlocking strictly requires the valid document password and owner authorization. Password cracking or bypass is not supported.
@@ -964,7 +964,7 @@ const fieldLabel = {
 const fieldInput = {
   padding: '8px 10px',
   borderRadius: '9px',
-  border: '1.5px solid #D5CEBF',
+  border: '1.5px solid #D4D4D8',
   backgroundColor: '#FFFCF7',
   fontSize: '0.82rem',
   fontWeight: 600,
@@ -980,7 +980,7 @@ const primaryBtn = {
   padding: '9px 16px',
   borderRadius: '10px',
   border: 'none',
-  backgroundColor: '#861820',
+  backgroundColor: '#111111',
   color: '#FFFFFF',
   fontSize: '0.82rem',
   fontWeight: 800,
@@ -993,8 +993,8 @@ const secondaryBtn = {
   gap: '6px',
   padding: '8px 14px',
   borderRadius: '10px',
-  border: '1.5px solid #D5CEBF',
-  backgroundColor: '#FAF7F2',
+  border: '1.5px solid #D4D4D8',
+  backgroundColor: '#FFFFFF',
   color: '#1F2421',
   fontSize: '0.8rem',
   fontWeight: 800,
@@ -1007,7 +1007,7 @@ const miniBtn = {
   gap: '4px',
   padding: '4px 9px',
   borderRadius: '7px',
-  border: '1px solid #D5CEBF',
+  border: '1px solid #D4D4D8',
   backgroundColor: '#FFFFFF',
   color: '#1F2421',
   fontSize: '0.72rem',

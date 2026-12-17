@@ -49,10 +49,10 @@ export default function MorePage({ onNavigate }) {
       category: 'AI & Career',
       badge: 'New AI',
       badgeBg: '#FFF0E8',
-      badgeColor: '#8B101D',
+      badgeColor: '#111111',
       icon: Sparkles,
       iconBg: '#FFF0E8',
-      iconColor: '#8B101D',
+      iconColor: '#111111',
       borderColor: '#FAD6C5',
       route: 'hoollow',
       tags: ['hoollow', 'roadmap', 'ai roadmap', 'curriculum', 'learning path', 'skills', 'career']
@@ -63,12 +63,12 @@ export default function MorePage({ onNavigate }) {
       desc: 'Verified unit notes, handwritten guides, Quantum series & faculty materials.',
       category: 'Academics',
       badge: '5,000+ Docs',
-      badgeBg: '#FEF9EE',
+      badgeBg: '#FAFAFA',
       badgeColor: '#8A5D00',
       icon: BookOpen,
       iconBg: '#FEF3C7',
       iconColor: '#C88D2D',
-      borderColor: '#E8D3B0',
+      borderColor: '#E4E4E7',
       route: 'notes',
       tags: ['notes', 'quantum', 'handwritten', 'engineering', 'study material', 'faculty', 'units']
     },
@@ -78,12 +78,12 @@ export default function MorePage({ onNavigate }) {
       desc: 'Official semester question papers 2017–2026 with solutions & marking schemes.',
       category: 'Academics',
       badge: 'Exam Prep',
-      badgeBg: '#FEF2F2',
-      badgeColor: '#781416',
+      badgeBg: '#F4F4F5',
+      badgeColor: '#111111',
       icon: FileText,
       iconBg: '#FEE2E2',
-      iconColor: '#781416',
-      borderColor: '#FECACA',
+      iconColor: '#111111',
+      borderColor: '#E4E4E7',
       route: 'pyqs',
       tags: ['pyqs', 'question papers', 'past papers', 'aktu', 'previous years', 'exams', 'solutions']
     },
@@ -138,10 +138,10 @@ export default function MorePage({ onNavigate }) {
       desc: 'Verify resume compatibility against automated ATS screening systems with full 10-point rubric audits and PDF reports.',
       category: 'Career',
       badge: 'Rubric Audit',
-      badgeBg: '#FEF9EE',
+      badgeBg: '#FAFAFA',
       badgeColor: '#8A5D00',
       icon: Award,
-      iconBg: '#FEF9EE',
+      iconBg: '#FAFAFA',
       iconColor: '#C88D2D',
       borderColor: '#FCD34D',
       route: 'ats-checker',
@@ -183,12 +183,12 @@ export default function MorePage({ onNavigate }) {
       desc: 'Edit text, annotate, highlight, sign forms, reorder pages, compress & convert to Word.',
       category: 'Productivity',
       badge: 'Free Studio',
-      badgeBg: '#FEF2F2',
-      badgeColor: '#861820',
+      badgeBg: '#F4F4F5',
+      badgeColor: '#111111',
       icon: FileText,
       iconBg: '#FEE2E2',
-      iconColor: '#861820',
-      borderColor: '#FECACA',
+      iconColor: '#111111',
+      borderColor: '#E4E4E7',
       route: 'pdf-editor',
       tags: ['pdf editor', 'edit pdf', 'sign pdf', 'annotate pdf', 'fill pdf', 'compress pdf', 'pdf to word', 'merge pdf']
     },
@@ -217,12 +217,12 @@ export default function MorePage({ onNavigate }) {
       desc: 'AKTU, BCA, MCA past papers & solutions spanning all semesters.',
       category: 'Academics',
       badge: 'AKTU',
-      badgeBg: '#FEF2F2',
-      badgeColor: '#781416',
+      badgeBg: '#F4F4F5',
+      badgeColor: '#111111',
       icon: FileText,
       iconBg: '#FEE2E2',
-      iconColor: '#781416',
-      borderColor: '#FECACA',
+      iconColor: '#111111',
+      borderColor: '#E4E4E7',
       route: 'pyqs',
       tags: ['pyqs', 'question papers', 'past papers', 'aktu', 'previous years', 'exams', 'solutions']
     },
@@ -232,12 +232,12 @@ export default function MorePage({ onNavigate }) {
       desc: 'Verified handwritten, faculty notes, Quantum summaries & lecture slides.',
       category: 'Academics',
       badge: '5K+ Docs',
-      badgeBg: '#FEF9EE',
+      badgeBg: '#FAFAFA',
       badgeColor: '#8A5D00',
       icon: BookOpen,
       iconBg: '#FEF3C7',
       iconColor: '#C88D2D',
-      borderColor: '#E8D3B0',
+      borderColor: '#E4E4E7',
       route: 'notes',
       tags: ['notes', 'quantum', 'handwritten', 'study materials', 'engineering', 'faculty']
     },
@@ -341,12 +341,12 @@ export default function MorePage({ onNavigate }) {
       desc: 'Edit text, draw, highlight, add signatures, fill forms, merge, split & convert PDFs.',
       category: 'Productivity',
       badge: 'Full Editor',
-      badgeBg: '#FEF2F2',
-      badgeColor: '#861820',
+      badgeBg: '#F4F4F5',
+      badgeColor: '#111111',
       icon: FileText,
       iconBg: '#FEE2E2',
-      iconColor: '#861820',
-      borderColor: '#FECACA',
+      iconColor: '#111111',
+      borderColor: '#E4E4E7',
       route: 'pdf-editor',
       tags: ['edit pdf', 'pdf editor', 'sign pdf', 'annotate pdf', 'fill form', 'compress', 'word']
     },
@@ -420,10 +420,10 @@ export default function MorePage({ onNavigate }) {
       desc: 'Test resume compatibility with automated ATS applicant screening algorithms and generate official audit reports.',
       category: 'Career',
       badge: 'Score 0-100',
-      badgeBg: '#FEF9EE',
+      badgeBg: '#FAFAFA',
       badgeColor: '#8A5D00',
       icon: Award,
-      iconBg: '#FEF9EE',
+      iconBg: '#FAFAFA',
       iconColor: '#C88D2D',
       borderColor: '#FCD34D',
       route: 'ats-checker',
@@ -465,12 +465,12 @@ export default function MorePage({ onNavigate }) {
       desc: 'Detailed roadmaps for GATE, CAT, UPSC, ESE & PSU engineering opportunities.',
       category: 'Career',
       badge: '14+ Degrees',
-      badgeBg: '#FEF2F2',
-      badgeColor: '#781416',
+      badgeBg: '#F4F4F5',
+      badgeColor: '#111111',
       icon: Compass,
       iconBg: '#FEE2E2',
-      iconColor: '#781416',
-      borderColor: '#FECACA',
+      iconColor: '#111111',
+      borderColor: '#E4E4E7',
       route: 'competitive-exams',
       tags: ['gate', 'cat', 'upsc', 'ese', 'psu', 'career guidance', 'competitive exams', 'government jobs']
     },
@@ -499,12 +499,12 @@ export default function MorePage({ onNavigate }) {
       desc: 'Government & corporate grants with verified official portal links and eligibility.',
       category: 'Opportunities',
       badge: 'Verified Grants',
-      badgeBg: '#FEF9EE',
+      badgeBg: '#FAFAFA',
       badgeColor: '#8A5D00',
       icon: GraduationCap,
       iconBg: '#FEF3C7',
       iconColor: '#C88D2D',
-      borderColor: '#E8D3B0',
+      borderColor: '#E4E4E7',
       route: 'scholarships',
       tags: ['scholarships', 'financial aid', 'grants', 'up scholarship', 'national scholarship', 'fees']
     },
@@ -649,7 +649,7 @@ export default function MorePage({ onNavigate }) {
       {/* ========================================================================= */}
       <div
         style={{
-          borderBottom: '1px solid #E8E2D5',
+          borderBottom: '1px solid #E4E4E7',
           backgroundColor: '#FFFFFF',
           padding: '0.65rem 0'
         }}
@@ -664,7 +664,7 @@ export default function MorePage({ onNavigate }) {
               Home
             </button>
             <ChevronRight size={14} color="#A8A29E" />
-            <span style={{ color: '#781416', fontWeight: 800 }}>More Resources & Tools</span>
+            <span style={{ color: '#111111', fontWeight: 800 }}>More Resources & Tools</span>
           </div>
         </div>
       </div>
@@ -683,10 +683,10 @@ export default function MorePage({ onNavigate }) {
             style={{
               backgroundColor: '#FFFFFF',
               borderRadius: '24px',
-              border: '1.5px solid #EBE4D5',
+              border: '1.5px solid #E4E4E7',
               padding: 'clamp(2rem, 4vw, 3.5rem) clamp(1.25rem, 3.5vw, 2.5rem)',
               boxShadow: '0 10px 40px rgba(35, 30, 25, 0.05), inset 0 1px 0 rgba(255, 255, 255, 0.9)',
-              backgroundImage: 'radial-gradient(#E8E2D5 1.1px, transparent 1.1px)',
+              backgroundImage: 'radial-gradient(#E4E4E7 1.1px, transparent 1.1px)',
               backgroundSize: '20px 20px',
               textAlign: 'center',
               position: 'relative',
@@ -701,7 +701,7 @@ export default function MorePage({ onNavigate }) {
                 gap: '0.5rem',
                 padding: '0.35rem 0.9rem',
                 borderRadius: '9999px',
-                backgroundColor: '#FEF9EE',
+                backgroundColor: '#FAFAFA',
                 border: '1px solid #F5E6CC',
                 color: '#8A5D00',
                 fontSize: '0.78rem',
@@ -767,7 +767,7 @@ export default function MorePage({ onNavigate }) {
                   display: 'flex',
                   alignItems: 'center',
                   backgroundColor: 'transparent',
-                  border: '2px solid #E8E2D5',
+                  border: '2px solid #E4E4E7',
                   borderRadius: '16px',
                   padding: '0.4rem 0.6rem 0.4rem 1.1rem',
                   boxShadow: '0 4px 18px rgba(35, 30, 25, 0.05)',
@@ -839,14 +839,14 @@ export default function MorePage({ onNavigate }) {
                     style={{
                       padding: '0.45rem 1rem',
                       borderRadius: '9999px',
-                      border: isActive ? '1.5px solid #781416' : '1.5px solid #E8E2D5',
-                      backgroundColor: isActive ? '#781416' : '#FFFFFF',
+                      border: isActive ? '1.5px solid #111111' : '1.5px solid #E4E4E7',
+                      backgroundColor: isActive ? '#111111' : '#FFFFFF',
                       color: isActive ? '#FFFFFF' : '#44403C',
                       fontWeight: isActive ? 800 : 600,
                       fontSize: '0.82rem',
                       cursor: 'pointer',
                       transition: 'all 0.18s ease',
-                      boxShadow: isActive ? '0 4px 12px rgba(120, 20, 22, 0.22)' : '0 1px 3px rgba(0,0,0,0.03)'
+                      boxShadow: isActive ? '0 4px 12px rgba(17, 17, 17, 0.22)' : '0 1px 3px rgba(0,0,0,0.03)'
                     }}
                     className="pv-cat-chip"
                   >
@@ -893,12 +893,12 @@ export default function MorePage({ onNavigate }) {
                   }}
                   style={{
                     background: 'none',
-                    border: '1.5px solid #E8E2D5',
+                    border: '1.5px solid #E4E4E7',
                     borderRadius: '8px',
                     padding: '0.35rem 0.8rem',
                     fontSize: '0.8rem',
                     fontWeight: 700,
-                    color: '#781416',
+                    color: '#111111',
                     cursor: 'pointer',
                     backgroundColor: '#FFFFFF'
                   }}
@@ -913,7 +913,7 @@ export default function MorePage({ onNavigate }) {
                 style={{
                   backgroundColor: '#FFFFFF',
                   borderRadius: '20px',
-                  border: '1.5px solid #EBE4D5',
+                  border: '1.5px solid #E4E4E7',
                   padding: '3.5rem 1.5rem',
                   textAlign: 'center'
                 }}
@@ -923,8 +923,8 @@ export default function MorePage({ onNavigate }) {
                     width: '56px',
                     height: '56px',
                     borderRadius: '50%',
-                    backgroundColor: '#FEF2F2',
-                    color: '#781416',
+                    backgroundColor: '#F4F4F5',
+                    color: '#111111',
                     display: 'flex',
                     alignItems: 'center',
                     justifyContent: 'center',
@@ -949,10 +949,10 @@ export default function MorePage({ onNavigate }) {
                         padding: '0.35rem 0.75rem',
                         borderRadius: '9999px',
                         backgroundColor: 'transparent',
-                        border: '1px solid #E8E2D5',
+                        border: '1px solid #E4E4E7',
                         fontSize: '0.78rem',
                         fontWeight: 700,
-                        color: '#781416',
+                        color: '#111111',
                         cursor: 'pointer'
                       }}
                     >
@@ -988,7 +988,7 @@ export default function MorePage({ onNavigate }) {
             <div className="container pv-main-container" style={{ maxWidth: '1280px', margin: '0 auto', padding: '0 1rem' }}>
               <SectionHeader
                 tag="Most Used"
-                tagBg="#FEF9EE"
+                tagBg="#FAFAFA"
                 tagColor="#8A5D00"
                 title="Popular Tools"
                 subtitle="High-impact academic and career engines used daily by engineering students."
@@ -1014,8 +1014,8 @@ export default function MorePage({ onNavigate }) {
             <div className="container pv-main-container" style={{ maxWidth: '1280px', margin: '0 auto', padding: '0 1rem' }}>
               <SectionHeader
                 tag="Curriculum"
-                tagBg="#FEF2F2"
-                tagColor="#781416"
+                tagBg="#F4F4F5"
+                tagColor="#111111"
                 title="Core Academics"
                 subtitle="Everything you need for your engineering studies and semester exams."
               />
@@ -1116,7 +1116,7 @@ export default function MorePage({ onNavigate }) {
                 style={{
                   backgroundColor: '#FFFFFF',
                   borderRadius: '24px',
-                  border: '1.5px solid #EBE4D5',
+                  border: '1.5px solid #E4E4E7',
                   padding: 'clamp(1.5rem, 3.5vw, 2.5rem)',
                   boxShadow: '0 10px 30px rgba(35, 30, 25, 0.04)'
                 }}
@@ -1181,8 +1181,8 @@ export default function MorePage({ onNavigate }) {
                           style={{
                             padding: '0.35rem 0.75rem',
                             borderRadius: '9999px',
-                            border: isStreamActive ? '1.5px solid #7C3AED' : '1px solid #E8E2D5',
-                            backgroundColor: isStreamActive ? '#F5F3FF' : '#FAF7F2',
+                            border: isStreamActive ? '1.5px solid #7C3AED' : '1px solid #E4E4E7',
+                            backgroundColor: isStreamActive ? '#F5F3FF' : '#FFFFFF',
                             color: isStreamActive ? '#6D28D9' : '#57534E',
                             fontSize: '0.76rem',
                             fontWeight: isStreamActive ? 800 : 600,
@@ -1216,7 +1216,7 @@ export default function MorePage({ onNavigate }) {
                         justifyContent: 'space-between',
                         padding: '1.15rem 1.1rem',
                         borderRadius: '16px',
-                        border: '1.5px solid #EBE4D5',
+                        border: '1.5px solid #E4E4E7',
                         backgroundColor: 'transparent',
                         textAlign: 'left',
                         cursor: 'pointer',
@@ -1278,7 +1278,7 @@ export default function MorePage({ onNavigate }) {
                           marginTop: '1rem',
                           fontSize: '0.76rem',
                           fontWeight: 800,
-                          color: '#781416'
+                          color: '#111111'
                         }}
                       >
                         <span>Open Notes & PYQs</span>
@@ -1301,7 +1301,7 @@ export default function MorePage({ onNavigate }) {
           background-color: #FFFFFF !important;
         }
         .pv-cat-chip:hover {
-          border-color: #781416 !important;
+          border-color: #111111 !important;
           transform: translateY(-1px);
         }
         .pv-tool-card {
@@ -1311,11 +1311,11 @@ export default function MorePage({ onNavigate }) {
           transform: translateY(-3px);
           box-shadow: 0 12px 32px rgba(35, 30, 25, 0.08) !important;
           border-color: #C88D2D !important;
-          background-color: #FCFAF6 !important;
+          background-color: #FFFFFF !important;
         }
         .pv-tool-card:hover .pv-card-arrow {
           transform: translateX(4px);
-          color: #781416 !important;
+          color: #111111 !important;
         }
         .pv-horizontal-tool-card {
           box-shadow: 0 2px 10px rgba(35, 30, 25, 0.03);
@@ -1324,12 +1324,12 @@ export default function MorePage({ onNavigate }) {
           transform: translateY(-3px);
           box-shadow: 0 12px 32px rgba(35, 30, 25, 0.08) !important;
           border-color: #C88D2D !important;
-          background-color: #FCFAF6 !important;
+          background-color: #FFFFFF !important;
         }
         .pv-horizontal-tool-card:hover .pv-hcard-btn {
-          background-color: #781416 !important;
+          background-color: #111111 !important;
           color: #FFFFFF !important;
-          border-color: #781416 !important;
+          border-color: #111111 !important;
         }
         .pv-horizontal-tool-card:hover .pv-hcard-btn svg {
           transform: translateX(3px);
@@ -1349,7 +1349,7 @@ export default function MorePage({ onNavigate }) {
         }
         .pv-course-card:hover {
           transform: translateY(-3px);
-          border-color: #781416 !important;
+          border-color: #111111 !important;
           background-color: #FFFFFF !important;
           box-shadow: 0 10px 24px rgba(35, 30, 25, 0.06);
         }
@@ -1416,7 +1416,7 @@ function HorizontalToolCard({ tool, onClick }) {
         padding: '1.25rem 1.35rem',
         borderRadius: '20px',
         backgroundColor: '#FFFFFF',
-        border: '1.5px solid #EBE4D5',
+        border: '1.5px solid #E4E4E7',
         textAlign: 'left',
         cursor: 'pointer',
         transition: 'all 0.22s cubic-bezier(0.16, 1, 0.3, 1)',
@@ -1439,7 +1439,7 @@ function HorizontalToolCard({ tool, onClick }) {
             alignItems: 'center',
             justifyContent: 'center',
             color: tool.iconColor,
-            border: `1px solid ${tool.borderColor || '#E8E2D5'}`,
+            border: `1px solid ${tool.borderColor || '#E4E4E7'}`,
             boxShadow: '0 2px 8px rgba(0,0,0,0.03)',
             flexShrink: 0
           }}
@@ -1512,9 +1512,9 @@ function HorizontalToolCard({ tool, onClick }) {
           gap: '0.35rem',
           fontSize: '0.8rem',
           fontWeight: 800,
-          color: '#781416',
+          color: '#111111',
           backgroundColor: 'transparent',
-          border: '1.5px solid #E8E2D5',
+          border: '1.5px solid #E4E4E7',
           padding: '0.45rem 0.9rem',
           borderRadius: '9999px',
           flexShrink: 0,
@@ -1543,7 +1543,7 @@ function ToolCard({ tool, onClick, featured }) {
         padding: '1.25rem 1.2rem',
         borderRadius: '20px',
         backgroundColor: '#FFFFFF',
-        border: '1.5px solid #EBE4D5',
+        border: '1.5px solid #E4E4E7',
         textAlign: 'left',
         cursor: 'pointer',
         transition: 'all 0.22s cubic-bezier(0.16, 1, 0.3, 1)',
@@ -1567,7 +1567,7 @@ function ToolCard({ tool, onClick, featured }) {
               alignItems: 'center',
               justifyContent: 'center',
               color: tool.iconColor,
-              border: `1px solid ${tool.borderColor || '#E8E2D5'}`,
+              border: `1px solid ${tool.borderColor || '#E4E4E7'}`,
               boxShadow: '0 2px 6px rgba(0,0,0,0.03)',
               flexShrink: 0
             }}
@@ -1651,7 +1651,7 @@ function ToolCard({ tool, onClick, featured }) {
             gap: '0.3rem',
             fontSize: '0.78rem',
             fontWeight: 800,
-            color: '#781416',
+            color: '#111111',
             transition: 'transform 0.18s ease'
           }}
           className="pv-card-arrow"

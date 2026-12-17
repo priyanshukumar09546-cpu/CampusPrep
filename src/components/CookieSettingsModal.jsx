@@ -91,8 +91,8 @@ export default function CookieSettingsModal({ isOpen, onClose, onSave, initialCo
           maxHeight: '90vh',
           display: 'flex',
           flexDirection: 'column',
-          boxShadow: '0 25px 60px rgba(90, 15, 25, 0.25)',
-          border: '1px solid #F0E6E8',
+          boxShadow: '0 25px 60px rgba(17, 17, 17, 0.25)',
+          border: '1px solid #E4E4E7',
           overflow: 'hidden'
         }}
       >
@@ -103,19 +103,19 @@ export default function CookieSettingsModal({ isOpen, onClose, onSave, initialCo
           display: 'flex',
           alignItems: 'center',
           justifyContent: 'space-between',
-          backgroundColor: '#FAF7F8'
+          backgroundColor: '#FAFAFA'
         }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: '0.65rem' }}>
             <div style={{
               width: '36px',
               height: '36px',
               borderRadius: '10px',
-              backgroundColor: '#FDF2F4',
-              border: '1px solid #F6D6DC',
+              backgroundColor: '#F4F4F5',
+              border: '1px solid #E4E4E7',
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'center',
-              color: '#7A1C28'
+              color: '#111111'
             }}>
               <Shield size={20} />
             </div>
@@ -156,7 +156,7 @@ export default function CookieSettingsModal({ isOpen, onClose, onSave, initialCo
               cursor: 'pointer',
               transition: 'background-color 0.2s'
             }}
-            onMouseEnter={(e) => e.currentTarget.style.backgroundColor = '#F0E6E8'}
+            onMouseEnter={(e) => e.currentTarget.style.backgroundColor = '#E4E4E7'}
             onMouseLeave={(e) => e.currentTarget.style.backgroundColor = 'transparent'}
           >
             <X size={18} />
@@ -190,8 +190,8 @@ export default function CookieSettingsModal({ isOpen, onClose, onSave, initialCo
                 <span style={{
                   fontSize: '0.7rem',
                   fontWeight: 700,
-                  color: '#7A1C28',
-                  backgroundColor: '#FDF2F4',
+                  color: '#111111',
+                  backgroundColor: '#F4F4F5',
                   padding: '0.15rem 0.5rem',
                   borderRadius: '999px',
                   display: 'inline-flex',
@@ -208,7 +208,7 @@ export default function CookieSettingsModal({ isOpen, onClose, onSave, initialCo
             <div style={{
               width: '42px',
               height: '24px',
-              backgroundColor: '#7A1C28',
+              backgroundColor: '#111111',
               borderRadius: '999px',
               display: 'flex',
               alignItems: 'center',
@@ -262,7 +262,7 @@ export default function CookieSettingsModal({ isOpen, onClose, onSave, initialCo
               style={{
                 width: '44px',
                 height: '24px',
-                backgroundColor: preferences.analytics ? '#7A1C28' : '#CBD5E1',
+                backgroundColor: preferences.analytics ? '#111111' : '#CBD5E1',
                 borderRadius: '999px',
                 border: 'none',
                 display: 'flex',
@@ -325,7 +325,7 @@ export default function CookieSettingsModal({ isOpen, onClose, onSave, initialCo
               style={{
                 width: '44px',
                 height: '24px',
-                backgroundColor: preferences.functional ? '#7A1C28' : '#CBD5E1',
+                backgroundColor: preferences.functional ? '#111111' : '#CBD5E1',
                 borderRadius: '999px',
                 border: 'none',
                 display: 'flex',
@@ -351,7 +351,7 @@ export default function CookieSettingsModal({ isOpen, onClose, onSave, initialCo
         <div style={{
           padding: '1.15rem 1.5rem',
           borderTop: '1px solid #F2EAEC',
-          backgroundColor: '#FAF7F8',
+          backgroundColor: '#FAFAFA',
           display: 'flex',
           flexWrap: 'wrap',
           alignItems: 'center',
@@ -385,15 +385,15 @@ export default function CookieSettingsModal({ isOpen, onClose, onSave, initialCo
               style={{
                 padding: '0.55rem 1.1rem',
                 borderRadius: '12px',
-                border: '1.5px solid #7A1C28',
+                border: '1.5px solid #111111',
                 backgroundColor: '#FFFFFF',
-                color: '#7A1C28',
+                color: '#111111',
                 fontSize: '0.82rem',
                 fontWeight: 700,
                 cursor: 'pointer',
                 transition: 'all 0.2s ease'
               }}
-              onMouseEnter={(e) => e.currentTarget.style.backgroundColor = '#FDF2F4'}
+              onMouseEnter={(e) => e.currentTarget.style.backgroundColor = '#F4F4F5'}
               onMouseLeave={(e) => e.currentTarget.style.backgroundColor = '#FFFFFF'}
             >
               Save Preferences
@@ -406,13 +406,13 @@ export default function CookieSettingsModal({ isOpen, onClose, onSave, initialCo
                 padding: '0.55rem 1.25rem',
                 borderRadius: '12px',
                 border: 'none',
-                backgroundColor: '#7A1C28',
-                backgroundImage: 'linear-gradient(135deg, #85182A 0%, #63121F 100%)',
+                backgroundColor: '#111111',
+                backgroundImage: 'linear-gradient(135deg, #111111 0%, #27272A 100%)',
                 color: '#FFFFFF',
                 fontSize: '0.82rem',
                 fontWeight: 800,
                 cursor: 'pointer',
-                boxShadow: '0 4px 14px rgba(122, 28, 40, 0.35)',
+                boxShadow: '0 4px 14px rgba(17, 17, 17, 0.35)',
                 transition: 'all 0.2s ease'
               }}
               onMouseEnter={(e) => e.currentTarget.style.transform = 'translateY(-1px)'}

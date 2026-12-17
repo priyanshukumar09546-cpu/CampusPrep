@@ -109,13 +109,13 @@ export default function ProjectDetailPage({ slug, onNavigate }) {
 
   if (loading) {
     return (
-      <div style={{ backgroundColor: '#FAF7F2', minHeight: '100vh', padding: '5rem 1rem', textAlign: 'center', fontFamily: "'Plus Jakarta Sans', sans-serif" }}>
+      <div style={{ backgroundColor: '#FFFFFF', minHeight: '100vh', padding: '5rem 1rem', textAlign: 'center', fontFamily: "'Plus Jakarta Sans', sans-serif" }}>
         <div style={{
           width: '42px',
           height: '42px',
           borderRadius: '50%',
-          border: '3px solid #E8E2D5',
-          borderTopColor: '#781416',
+          border: '3px solid #E4E4E7',
+          borderTopColor: '#111111',
           animation: 'spin 0.8s linear infinite',
           margin: '0 auto 1.5rem'
         }} />
@@ -128,14 +128,14 @@ export default function ProjectDetailPage({ slug, onNavigate }) {
 
   if (error || !project) {
     return (
-      <div style={{ backgroundColor: '#FAF7F2', minHeight: '100vh', padding: '4rem 1rem', fontFamily: "'Plus Jakarta Sans', sans-serif" }}>
-        <div className="container" style={{ maxWidth: '640px', margin: '0 auto', textAlign: 'center', backgroundColor: '#FFFFFF', padding: '2.5rem', borderRadius: '16px', border: '1px solid #E8E2D5' }}>
-          <h2 style={{ color: '#781416', marginBottom: '0.75rem', fontWeight: 800 }}>Project Not Found</h2>
+      <div style={{ backgroundColor: '#FFFFFF', minHeight: '100vh', padding: '4rem 1rem', fontFamily: "'Plus Jakarta Sans', sans-serif" }}>
+        <div className="container" style={{ maxWidth: '640px', margin: '0 auto', textAlign: 'center', backgroundColor: '#FFFFFF', padding: '2.5rem', borderRadius: '16px', border: '1px solid #E4E4E7' }}>
+          <h2 style={{ color: '#111111', marginBottom: '0.75rem', fontWeight: 800 }}>Project Not Found</h2>
           <p style={{ color: '#57534E', marginBottom: '1.5rem' }}>{error || 'This project idea does not exist or has not been published.'}</p>
           <button
             onClick={() => onNavigate ? onNavigate('project-ideas') : (window.location.href = '/project-ideas')}
             style={{
-              backgroundColor: '#781416',
+              backgroundColor: '#111111',
               color: '#FFFFFF',
               border: 'none',
               padding: '0.65rem 1.5rem',
@@ -152,10 +152,10 @@ export default function ProjectDetailPage({ slug, onNavigate }) {
   }
 
   return (
-    <div style={{ backgroundColor: '#FAF7F2', minHeight: '100vh', color: '#1F2421', fontFamily: "'Plus Jakarta Sans', sans-serif" }}>
+    <div style={{ backgroundColor: '#FFFFFF', minHeight: '100vh', color: '#1F2421', fontFamily: "'Plus Jakarta Sans', sans-serif" }}>
       
       {/* 1. BREADCRUMB */}
-      <div style={{ borderBottom: '1px solid #E8E2D5', backgroundColor: '#FFFFFF' }}>
+      <div style={{ borderBottom: '1px solid #E4E4E7', backgroundColor: '#FFFFFF' }}>
         <div className="container" style={{ padding: '0.65rem 1rem' }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', fontSize: '0.82rem', color: '#78716C', overflowX: 'auto', whiteSpace: 'nowrap' }}>
             <span 
@@ -182,7 +182,7 @@ export default function ProjectDetailPage({ slug, onNavigate }) {
               Project Ideas
             </span>
             <span>/</span>
-            <span style={{ color: '#781416', fontWeight: 700 }}>
+            <span style={{ color: '#111111', fontWeight: 700 }}>
               {project.title}
             </span>
           </div>
@@ -192,7 +192,7 @@ export default function ProjectDetailPage({ slug, onNavigate }) {
       {/* 2. PROJECT HERO HEADER */}
       <header style={{
         backgroundColor: '#FFFFFF',
-        borderBottom: '1px solid #E8E2D5',
+        borderBottom: '1px solid #E4E4E7',
         padding: '2.5rem 1rem 2rem'
       }}>
         <div className="container">
@@ -219,7 +219,7 @@ export default function ProjectDetailPage({ slug, onNavigate }) {
           {/* Badges Row */}
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem', alignItems: 'center', marginBottom: '0.85rem' }}>
             <span style={{
-              backgroundColor: '#FEF9EE',
+              backgroundColor: '#FAFAFA',
               border: '1px solid #E4CDA1',
               color: '#8A5D00',
               fontSize: '0.74rem',
@@ -318,7 +318,7 @@ export default function ProjectDetailPage({ slug, onNavigate }) {
                 target="_blank"
                 rel="noopener noreferrer"
                 style={{
-                  backgroundColor: '#781416',
+                  backgroundColor: '#111111',
                   color: '#FFFFFF',
                   borderRadius: '10px',
                   padding: '0.65rem 1.25rem',
@@ -361,9 +361,9 @@ export default function ProjectDetailPage({ slug, onNavigate }) {
             <button
               onClick={handleToggleBookmark}
               style={{
-                backgroundColor: isBookmarked ? '#FEF2F2' : '#F5F5F4',
+                backgroundColor: isBookmarked ? '#F4F4F5' : '#F5F5F4',
                 border: isBookmarked ? '1px solid #FCA5A5' : '1px solid #D6D3D1',
-                color: isBookmarked ? '#781416' : '#44403C',
+                color: isBookmarked ? '#111111' : '#44403C',
                 borderRadius: '10px',
                 padding: '0.65rem 1.15rem',
                 fontSize: '0.86rem',
@@ -375,7 +375,7 @@ export default function ProjectDetailPage({ slug, onNavigate }) {
                 marginLeft: 'auto'
               }}
             >
-              <Bookmark size={16} fill={isBookmarked ? '#781416' : 'none'} />
+              <Bookmark size={16} fill={isBookmarked ? '#111111' : 'none'} />
               <span>{isBookmarked ? 'Bookmarked' : 'Save Bookmark'}</span>
             </button>
 
@@ -453,7 +453,7 @@ export default function ProjectDetailPage({ slug, onNavigate }) {
               {/* SECTION 1: PROBLEM STATEMENT & OVERVIEW */}
               <section style={detailCardStyle}>
                 <h2 style={sectionHeadingStyle}>
-                  <BookOpen size={20} color="#781416" /> Problem Statement & Overview
+                  <BookOpen size={20} color="#111111" /> Problem Statement & Overview
                 </h2>
                 <p style={{ color: '#44403C', lineHeight: 1.7, fontSize: '0.94rem', margin: '0 0 1rem' }}>
                   {project.problemStatement || project.description}
@@ -475,8 +475,8 @@ export default function ProjectDetailPage({ slug, onNavigate }) {
                         display: 'flex',
                         alignItems: 'flex-start',
                         gap: '0.65rem',
-                        backgroundColor: '#FAF7F2',
-                        border: '1px solid #E8E2D5',
+                        backgroundColor: '#FFFFFF',
+                        border: '1px solid #E4E4E7',
                         borderRadius: '10px',
                         padding: '0.75rem 0.85rem',
                         fontSize: '0.86rem',
@@ -516,7 +516,7 @@ export default function ProjectDetailPage({ slug, onNavigate }) {
               {project.setupGuide && (
                 <section style={detailCardStyle}>
                   <h2 style={sectionHeadingStyle}>
-                    <Terminal size={20} color="#781416" /> Step-by-Step Setup & Installation Guide
+                    <Terminal size={20} color="#111111" /> Step-by-Step Setup & Installation Guide
                   </h2>
                   
                   {project.setupGuide.prerequisitesText && (
@@ -528,8 +528,8 @@ export default function ProjectDetailPage({ slug, onNavigate }) {
                   <div style={{ display: 'flex', flexDirection: 'column', gap: '1.25rem' }}>
                     {(project.setupGuide.steps || []).map((step, sIdx) => (
                       <div key={sIdx} style={{
-                        backgroundColor: '#FAF7F2',
-                        border: '1.5px solid #E8E2D5',
+                        backgroundColor: '#FFFFFF',
+                        border: '1.5px solid #E4E4E7',
                         borderRadius: '12px',
                         padding: '1.15rem'
                       }}>
@@ -599,12 +599,12 @@ export default function ProjectDetailPage({ slug, onNavigate }) {
                   <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
                     {project.vivaQuestions.map((viva, qIdx) => (
                       <div key={qIdx} style={{
-                        border: '1px solid #E8E2D5',
+                        border: '1px solid #E4E4E7',
                         borderRadius: '12px',
                         padding: '1rem',
                         backgroundColor: '#FFFFFF'
                       }}>
-                        <div style={{ fontWeight: 800, color: '#781416', fontSize: '0.88rem', marginBottom: '0.45rem' }}>
+                        <div style={{ fontWeight: 800, color: '#111111', fontSize: '0.88rem', marginBottom: '0.45rem' }}>
                           Q{qIdx + 1}: {viva.question}
                         </div>
                         <div style={{ color: '#44403C', fontSize: '0.85rem', lineHeight: 1.6 }}>
@@ -623,7 +623,7 @@ export default function ProjectDetailPage({ slug, onNavigate }) {
               
               {/* SPECS CARD */}
               <div style={detailCardStyle}>
-                <h3 style={{ fontSize: '1rem', fontWeight: 800, color: '#1F2421', margin: '0 0 1rem', paddingBottom: '0.5rem', borderBottom: '1px solid #E8E2D5' }}>
+                <h3 style={{ fontSize: '1rem', fontWeight: 800, color: '#1F2421', margin: '0 0 1rem', paddingBottom: '0.5rem', borderBottom: '1px solid #E4E4E7' }}>
                   Project Specifications
                 </h3>
 
@@ -668,8 +668,8 @@ export default function ProjectDetailPage({ slug, onNavigate }) {
                 <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.45rem' }}>
                   {(project.technologies || []).map((t, idx) => (
                     <span key={idx} style={{
-                      backgroundColor: '#FAF7F2',
-                      border: '1.5px solid #E8E2D5',
+                      backgroundColor: '#FFFFFF',
+                      border: '1.5px solid #E4E4E7',
                       padding: '0.3rem 0.65rem',
                       borderRadius: '8px',
                       fontSize: '0.78rem',
@@ -718,25 +718,25 @@ export default function ProjectDetailPage({ slug, onNavigate }) {
                         }}
                         style={{
                           padding: '0.65rem 0.75rem',
-                          backgroundColor: '#FAF7F2',
+                          backgroundColor: '#FFFFFF',
                           borderRadius: '10px',
-                          border: '1px solid #E8E2D5',
+                          border: '1px solid #E4E4E7',
                           cursor: 'pointer',
                           transition: 'all 0.15s ease'
                         }}
                         onMouseEnter={e => {
                           e.currentTarget.style.borderColor = '#C88D2D';
-                          e.currentTarget.style.backgroundColor = '#FEF9EE';
+                          e.currentTarget.style.backgroundColor = '#FAFAFA';
                         }}
                         onMouseLeave={e => {
-                          e.currentTarget.style.borderColor = '#E8E2D5';
-                          e.currentTarget.style.backgroundColor = '#FAF7F2';
+                          e.currentTarget.style.borderColor = '#E4E4E7';
+                          e.currentTarget.style.backgroundColor = '#FFFFFF';
                         }}
                       >
                         <div style={{ fontSize: '0.82rem', fontWeight: 800, color: '#1F2421', marginBottom: '0.2rem' }}>
                           {rel.title}
                         </div>
-                        <div style={{ fontSize: '0.72rem', color: '#781416', fontWeight: 700 }}>
+                        <div style={{ fontSize: '0.72rem', color: '#111111', fontWeight: 700 }}>
                           View Details →
                         </div>
                       </div>
@@ -766,7 +766,7 @@ export default function ProjectDetailPage({ slug, onNavigate }) {
 const detailCardStyle = {
   backgroundColor: '#FFFFFF',
   borderRadius: '16px',
-  border: '1.5px solid #E8E2D5',
+  border: '1.5px solid #E4E4E7',
   padding: '1.5rem',
   boxShadow: '0 4px 16px rgba(0,0,0,0.02)'
 };

@@ -105,7 +105,7 @@ export default function PopularSubjectsSection({ onOpenSubject, onNavigate }) {
       style={{
         backgroundColor: 'transparent',
         padding: '3rem 0 3.5rem 0',
-        borderBottom: isDark ? '1px solid rgba(255, 255, 255, 0.08)' : '1px solid #E8E2D5'
+        borderBottom: isDark ? '1px solid rgba(255, 255, 255, 0.08)' : '1px solid #E4E4E7'
       }}
     >
       <div className="container pv-main-container" style={{ maxWidth: 'min(1560px, 94vw)', margin: '0 auto', paddingInline: 'clamp(1rem, 2.5vw, 2.5rem)' }}>
@@ -131,7 +131,7 @@ export default function PopularSubjectsSection({ onOpenSubject, onNavigate }) {
               margin: '0 0 0.4rem 0'
             }}>
               <span>📖</span>
-              <h2>Popular <span style={{ color: isDark ? '#FFB800' : '#861820' }}>Subjects</span></h2>
+              <h2>Popular <span style={{ color: isDark ? '#FFB800' : '#111111' }}>Subjects</span></h2>
             </div>
             <p style={{
               fontSize: '0.92rem',
@@ -153,7 +153,7 @@ export default function PopularSubjectsSection({ onOpenSubject, onNavigate }) {
               padding: '0.55rem 1.35rem',
               borderRadius: '9999px',
               backgroundColor: isDark ? '#0B0B0B' : '#FFFFFF',
-              border: isDark ? '1px solid rgba(255, 255, 255, 0.12)' : '1px solid #E8E2D5',
+              border: isDark ? '1px solid rgba(255, 255, 255, 0.12)' : '1px solid #E4E4E7',
               color: isDark ? '#E4E4E7' : '#1F2421',
               fontSize: '0.88rem',
               fontWeight: 700,
@@ -162,12 +162,12 @@ export default function PopularSubjectsSection({ onOpenSubject, onNavigate }) {
               boxShadow: isDark ? '0 4px 12px rgba(0, 0, 0, 0.4)' : '0 2px 8px rgba(0, 0, 0, 0.04)'
             }}
             onMouseEnter={(e) => {
-              e.currentTarget.style.borderColor = isDark ? '#FFB800' : '#861820';
-              e.currentTarget.style.color = isDark ? '#FFB800' : '#861820';
-              e.currentTarget.style.boxShadow = isDark ? '0 0 15px rgba(255, 184, 0, 0.25)' : '0 4px 14px rgba(134, 24, 32, 0.15)';
+              e.currentTarget.style.borderColor = isDark ? '#FFB800' : '#111111';
+              e.currentTarget.style.color = isDark ? '#FFB800' : '#111111';
+              e.currentTarget.style.boxShadow = isDark ? '0 0 15px rgba(255, 184, 0, 0.25)' : '0 4px 14px rgba(17, 17, 17, 0.15)';
             }}
             onMouseLeave={(e) => {
-              e.currentTarget.style.borderColor = isDark ? 'rgba(255, 255, 255, 0.12)' : '#E8E2D5';
+              e.currentTarget.style.borderColor = isDark ? 'rgba(255, 255, 255, 0.12)' : '#E4E4E7';
               e.currentTarget.style.color = isDark ? '#E4E4E7' : '#1F2421';
               e.currentTarget.style.boxShadow = isDark ? '0 4px 12px rgba(0, 0, 0, 0.4)' : '0 2px 8px rgba(0, 0, 0, 0.04)';
             }}
@@ -192,7 +192,7 @@ export default function PopularSubjectsSection({ onOpenSubject, onNavigate }) {
                 aria-label={s.name}
                 style={{
                   backgroundColor: isDark ? '#0B0B0B' : '#FFFFFF',
-                  border: isDark ? '1px solid rgba(255, 255, 255, 0.08)' : '1px solid #E8E2D5',
+                  border: isDark ? '1px solid rgba(255, 255, 255, 0.08)' : '1px solid #E4E4E7',
                   borderRadius: '20px',
                   padding: '1.5rem 1.25rem',
                   display: 'flex',
@@ -210,13 +210,13 @@ export default function PopularSubjectsSection({ onOpenSubject, onNavigate }) {
                   e.currentTarget.style.transform = 'translateY(-5px)';
                   e.currentTarget.style.boxShadow = isDark 
                     ? '0 12px 30px rgba(0, 0, 0, 0.8), 0 0 20px rgba(255, 184, 0, 0.15)' 
-                    : '0 12px 30px rgba(134, 24, 32, 0.1), 0 0 20px rgba(134, 24, 32, 0.06)';
+                    : '0 12px 30px rgba(17, 17, 17, 0.1), 0 0 20px rgba(17, 17, 17, 0.06)';
                   e.currentTarget.style.borderColor = s.iconColor;
                 }}
                 onMouseLeave={(e) => {
                   e.currentTarget.style.transform = 'none';
                   e.currentTarget.style.boxShadow = isDark ? '0 8px 24px rgba(0, 0, 0, 0.5)' : '0 8px 24px rgba(0, 0, 0, 0.04)';
-                  e.currentTarget.style.borderColor = isDark ? 'rgba(255, 255, 255, 0.08)' : '#E8E2D5';
+                  e.currentTarget.style.borderColor = isDark ? 'rgba(255, 255, 255, 0.08)' : '#E4E4E7';
                 }}
               >
                 {/* Icon */}

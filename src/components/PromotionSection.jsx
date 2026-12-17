@@ -152,7 +152,7 @@ export default function PromotionSection({ onNavigate }) {
       title: 'Dedicated Support',
       desc: 'Fast campaign activation and custom solutions',
       color: '#E11D48',
-      bg: '#FFF1F2'
+      bg: '#F4F4F5'
     }
   ];
 
@@ -161,7 +161,7 @@ export default function PromotionSection({ onNavigate }) {
       style={{
         backgroundColor: 'transparent',
         padding: '3.5rem 0 3.5rem 0',
-        borderBottom: isDark ? '1px solid rgba(255, 255, 255, 0.08)' : '1px solid #E8E2D5'
+        borderBottom: isDark ? '1px solid rgba(255, 255, 255, 0.08)' : '1px solid #E4E4E7'
       }}
     >
       <div className="container pv-main-container" style={{ maxWidth: 'min(1560px, 94vw)', margin: '0 auto', paddingInline: 'clamp(1rem, 2.5vw, 2.5rem)' }}>
@@ -256,7 +256,7 @@ export default function PromotionSection({ onNavigate }) {
                     display: 'flex',
                     alignItems: 'center',
                     gap: '0.45rem',
-                    color: '#FAF7F2',
+                    color: '#FFFFFF',
                     fontSize: '0.84rem',
                     fontWeight: 600
                   }}>
@@ -321,7 +321,7 @@ export default function PromotionSection({ onNavigate }) {
                   onClick={openWhatsApp}
                   style={{
                     backgroundColor: 'rgba(255, 255, 255, 0.08)',
-                    color: '#FAF7F2',
+                    color: '#FFFFFF',
                     border: '1.5px solid rgba(255, 255, 255, 0.2)',
                     borderRadius: '9999px',
                     padding: '0.8rem 1.5rem',
@@ -341,7 +341,7 @@ export default function PromotionSection({ onNavigate }) {
                   onMouseLeave={(e) => {
                     e.currentTarget.style.backgroundColor = 'rgba(255, 255, 255, 0.08)';
                     e.currentTarget.style.borderColor = 'rgba(255, 255, 255, 0.2)';
-                    e.currentTarget.style.color = '#FAF7F2';
+                    e.currentTarget.style.color = '#FFFFFF';
                   }}
                 >
                   <MessageCircle size={17} />
@@ -508,20 +508,20 @@ export default function PromotionSection({ onNavigate }) {
                   gap: '0.45rem',
                   padding: '0.65rem 1.25rem',
                   borderRadius: '9999px',
-                  backgroundColor: isDark ? '#FFB800' : '#861820',
+                  backgroundColor: isDark ? '#FFB800' : '#111111',
                   color: isDark ? '#000000' : '#FFFFFF',
                   border: 'none',
                   fontSize: '0.88rem',
                   fontWeight: 700,
                   cursor: 'pointer',
-                  boxShadow: isDark ? '0 0 12px rgba(255,184,0,0.3)' : '0 4px 12px rgba(134, 24, 32, 0.25)',
+                  boxShadow: isDark ? '0 0 12px rgba(255,184,0,0.3)' : '0 4px 12px rgba(17, 17, 17, 0.25)',
                   transition: 'all 0.2s ease'
                 }}
                 onMouseEnter={(e) => {
-                  e.currentTarget.style.backgroundColor = isDark ? '#FFA000' : '#6E131A';
+                  e.currentTarget.style.backgroundColor = isDark ? '#FFA000' : '#27272A';
                 }}
                 onMouseLeave={(e) => {
-                  e.currentTarget.style.backgroundColor = isDark ? '#FFB800' : '#861820';
+                  e.currentTarget.style.backgroundColor = isDark ? '#FFB800' : '#111111';
                 }}
               >
                 <span>View All Plans</span>
@@ -571,28 +571,28 @@ export default function PromotionSection({ onNavigate }) {
                 style={{
                   backgroundColor: isDark ? '#0B0B0B' : '#FFFFFF',
                   border: p.popular 
-                    ? (isDark ? '2px solid #FFB800' : '2px solid #861820') 
-                    : (isDark ? '1.5px solid rgba(255, 255, 255, 0.1)' : '1.5px solid #E8E2D5'),
+                    ? (isDark ? '2px solid #FFB800' : '2px solid #111111') 
+                    : (isDark ? '1.5px solid rgba(255, 255, 255, 0.1)' : '1.5px solid #E4E4E7'),
                   borderRadius: '24px',
                   padding: '2rem 1.45rem 1.75rem 1.45rem',
                   display: 'flex',
                   flexDirection: 'column',
                   position: 'relative',
                   boxShadow: p.popular 
-                    ? (isDark ? '0 12px 32px rgba(255, 184, 0, 0.2)' : '0 12px 32px rgba(134, 24, 32, 0.12)') 
+                    ? (isDark ? '0 12px 32px rgba(255, 184, 0, 0.2)' : '0 12px 32px rgba(17, 17, 17, 0.12)') 
                     : (isDark ? '0 4px 16px rgba(0,0,0,0.4)' : '0 4px 16px rgba(0,0,0,0.04)'),
                   transition: 'all 0.25s ease'
                 }}
                 onMouseEnter={(e) => {
                   e.currentTarget.style.transform = 'translateY(-5px)';
                   e.currentTarget.style.boxShadow = p.popular 
-                    ? (isDark ? '0 16px 36px rgba(255, 184, 0, 0.3)' : '0 16px 36px rgba(134, 24, 32, 0.18)') 
+                    ? (isDark ? '0 16px 36px rgba(255, 184, 0, 0.3)' : '0 16px 36px rgba(17, 17, 17, 0.18)') 
                     : (isDark ? '0 12px 28px rgba(0,0,0,0.6)' : '0 12px 28px rgba(0,0,0,0.08)');
                 }}
                 onMouseLeave={(e) => {
                   e.currentTarget.style.transform = 'none';
                   e.currentTarget.style.boxShadow = p.popular 
-                    ? (isDark ? '0 12px 32px rgba(255, 184, 0, 0.2)' : '0 12px 32px rgba(134, 24, 32, 0.12)') 
+                    ? (isDark ? '0 12px 32px rgba(255, 184, 0, 0.2)' : '0 12px 32px rgba(17, 17, 17, 0.12)') 
                     : (isDark ? '0 4px 16px rgba(0,0,0,0.4)' : '0 4px 16px rgba(0,0,0,0.04)');
                 }}
               >
@@ -603,13 +603,13 @@ export default function PromotionSection({ onNavigate }) {
                     top: '-12px',
                     left: '50%',
                     transform: 'translateX(-50%)',
-                    backgroundColor: isDark ? '#FFB800' : '#861820',
+                    backgroundColor: isDark ? '#FFB800' : '#111111',
                     color: isDark ? '#000000' : '#FFFFFF',
                     fontSize: '0.72rem',
                     fontWeight: 800,
                     padding: '0.25rem 0.85rem',
                     borderRadius: '9999px',
-                    boxShadow: isDark ? '0 4px 10px rgba(255, 184, 0, 0.4)' : '0 4px 10px rgba(134, 24, 32, 0.3)',
+                    boxShadow: isDark ? '0 4px 10px rgba(255, 184, 0, 0.4)' : '0 4px 10px rgba(17, 17, 17, 0.3)',
                     letterSpacing: '0.04em',
                     textTransform: 'uppercase'
                   }}>
@@ -638,7 +638,7 @@ export default function PromotionSection({ onNavigate }) {
                     fontSize: '2rem',
                     fontWeight: 900,
                     color: p.popular 
-                      ? (isDark ? '#FFB800' : '#861820') 
+                      ? (isDark ? '#FFB800' : '#111111') 
                       : (isDark ? '#FFFFFF' : '#1F2421'),
                     fontFamily: "'Outfit', sans-serif"
                   }}>
@@ -700,14 +700,14 @@ export default function PromotionSection({ onNavigate }) {
                     padding: '0.75rem 1rem',
                     borderRadius: '12px',
                     backgroundColor: p.popular 
-                      ? (isDark ? '#FFB800' : '#861820') 
-                      : (isDark ? 'rgba(255, 255, 255, 0.05)' : '#FAF7F2'),
+                      ? (isDark ? '#FFB800' : '#111111') 
+                      : (isDark ? 'rgba(255, 255, 255, 0.05)' : '#FFFFFF'),
                     color: p.popular 
                       ? (isDark ? '#000000' : '#FFFFFF') 
                       : (isDark ? '#FFFFFF' : '#1F2421'),
                     border: p.popular 
                       ? 'none' 
-                      : (isDark ? '1.5px solid rgba(255, 255, 255, 0.15)' : '1.5px solid #E2D9C8'),
+                      : (isDark ? '1.5px solid rgba(255, 255, 255, 0.15)' : '1.5px solid #E4E4E7'),
                     fontSize: '0.88rem',
                     fontWeight: 700,
                     cursor: 'pointer',
@@ -716,23 +716,23 @@ export default function PromotionSection({ onNavigate }) {
                     justifyContent: 'center',
                     gap: '0.45rem',
                     transition: 'all 0.2s ease',
-                    boxShadow: p.popular ? (isDark ? '0 4px 14px rgba(255, 184, 0, 0.3)' : '0 4px 14px rgba(134, 24, 32, 0.25)') : 'none'
+                    boxShadow: p.popular ? (isDark ? '0 4px 14px rgba(255, 184, 0, 0.3)' : '0 4px 14px rgba(17, 17, 17, 0.25)') : 'none'
                   }}
                   onMouseEnter={(e) => {
                     if (p.popular) {
-                      e.currentTarget.style.backgroundColor = isDark ? '#FFA000' : '#6E131A';
+                      e.currentTarget.style.backgroundColor = isDark ? '#FFA000' : '#27272A';
                     } else {
-                      e.currentTarget.style.backgroundColor = isDark ? 'rgba(255, 255, 255, 0.1)' : '#861820';
-                      e.currentTarget.style.borderColor = isDark ? '#FFB800' : '#861820';
+                      e.currentTarget.style.backgroundColor = isDark ? 'rgba(255, 255, 255, 0.1)' : '#111111';
+                      e.currentTarget.style.borderColor = isDark ? '#FFB800' : '#111111';
                       e.currentTarget.style.color = '#FFFFFF';
                     }
                   }}
                   onMouseLeave={(e) => {
                     if (p.popular) {
-                      e.currentTarget.style.backgroundColor = isDark ? '#FFB800' : '#861820';
+                      e.currentTarget.style.backgroundColor = isDark ? '#FFB800' : '#111111';
                     } else {
-                      e.currentTarget.style.backgroundColor = isDark ? 'rgba(255, 255, 255, 0.05)' : '#FAF7F2';
-                      e.currentTarget.style.borderColor = isDark ? 'rgba(255, 255, 255, 0.15)' : '#E2D9C8';
+                      e.currentTarget.style.backgroundColor = isDark ? 'rgba(255, 255, 255, 0.05)' : '#FFFFFF';
+                      e.currentTarget.style.borderColor = isDark ? 'rgba(255, 255, 255, 0.15)' : '#E4E4E7';
                       e.currentTarget.style.color = isDark ? '#FFFFFF' : '#1F2421';
                     }
                   }}
@@ -748,7 +748,7 @@ export default function PromotionSection({ onNavigate }) {
         {/* 3. WHY ADVERTISE WITH PROFESSORVIRUS */}
         <div style={{
           backgroundColor: isDark ? '#0B0B0B' : '#FFFFFF',
-          border: isDark ? '1px solid rgba(255, 255, 255, 0.08)' : '1px solid #E8E2D5',
+          border: isDark ? '1px solid rgba(255, 255, 255, 0.08)' : '1px solid #E4E4E7',
           borderRadius: '24px',
           padding: '2.5rem clamp(1.5rem, 3vw, 2.5rem)',
           boxShadow: isDark ? '0 4px 18px rgba(0,0,0,0.5)' : '0 4px 18px rgba(35,30,25,0.04)'
@@ -784,7 +784,7 @@ export default function PromotionSection({ onNavigate }) {
                 gap: '0.35rem',
                 backgroundColor: 'transparent',
                 border: 'none',
-                color: isDark ? '#FFB800' : '#861820',
+                color: isDark ? '#FFB800' : '#111111',
                 fontWeight: 700,
                 fontSize: '0.88rem',
                 cursor: 'pointer'
@@ -807,7 +807,7 @@ export default function PromotionSection({ onNavigate }) {
                   key={widx}
                   style={{
                     backgroundColor: 'transparent',
-                    border: isDark ? '1px solid rgba(255, 255, 255, 0.08)' : '1px solid #E8E2D5',
+                    border: isDark ? '1px solid rgba(255, 255, 255, 0.08)' : '1px solid #E4E4E7',
                     borderRadius: '16px',
                     padding: '1.25rem 1.15rem',
                     display: 'flex',

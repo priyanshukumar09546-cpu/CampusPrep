@@ -68,7 +68,7 @@ export default function PdfEditorPage({ onNavigate }) {
     fontSize: 44,
     opacity: 0.2,
     angle: 45,
-    color: '#861820',
+    color: '#111111',
   });
 
   // Undo/Redo history stacks
@@ -657,7 +657,7 @@ export default function PdfEditorPage({ onNavigate }) {
       className="pv-pdf-editor-root"
       style={{
         minHeight: 'calc(100vh - 76px)',
-        backgroundColor: '#FAF7F2',
+        backgroundColor: '#FFFFFF',
         color: '#1F2421',
         fontFamily: "'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif",
       }}
@@ -738,7 +738,7 @@ export default function PdfEditorPage({ onNavigate }) {
             style={{
               backgroundColor: '#FFFFFF',
               borderRadius: '18px',
-              border: '1.5px solid #E8E2D5',
+              border: '1.5px solid #E4E4E7',
               padding: '22px',
               maxWidth: '400px',
               width: '100%',
@@ -746,7 +746,7 @@ export default function PdfEditorPage({ onNavigate }) {
             }}
           >
             <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginBottom: '8px' }}>
-              <Lock size={18} color="#861820" />
+              <Lock size={18} color="#111111" />
               <h3 style={{ margin: 0, fontSize: '1rem', fontWeight: 800 }}>Password Required</h3>
             </div>
             <p style={{ fontSize: '0.8rem', color: '#5A5248', margin: '0 0 12px' }}>
@@ -770,7 +770,7 @@ export default function PdfEditorPage({ onNavigate }) {
                 width: '100%',
                 padding: '9px 12px',
                 borderRadius: '10px',
-                border: '1.5px solid #D5CEBF',
+                border: '1.5px solid #D4D4D8',
                 marginBottom: '12px',
                 boxSizing: 'border-box',
               }}
@@ -785,8 +785,8 @@ export default function PdfEditorPage({ onNavigate }) {
                 style={{
                   padding: '8px 14px',
                   borderRadius: '9px',
-                  border: '1px solid #D5CEBF',
-                  backgroundColor: '#FAF7F2',
+                  border: '1px solid #D4D4D8',
+                  backgroundColor: '#FFFFFF',
                   fontWeight: 700,
                   cursor: 'pointer',
                 }}
@@ -800,7 +800,7 @@ export default function PdfEditorPage({ onNavigate }) {
                   padding: '8px 16px',
                   borderRadius: '9px',
                   border: 'none',
-                  backgroundColor: '#861820',
+                  backgroundColor: '#111111',
                   color: '#FFFFFF',
                   fontWeight: 800,
                   cursor: 'pointer',
@@ -835,7 +835,7 @@ export default function PdfEditorPage({ onNavigate }) {
                 gap: '6px',
                 padding: '7px 12px',
                 borderRadius: '10px',
-                border: '1px solid #E8E2D5',
+                border: '1px solid #E4E4E7',
                 backgroundColor: '#FFFFFF',
                 color: '#44403C',
                 fontSize: '0.8rem',
@@ -879,7 +879,7 @@ export default function PdfEditorPage({ onNavigate }) {
             style={{
               backgroundColor: '#FFFFFF',
               borderRadius: '24px',
-              border: isDragOver ? '2.5px dashed #861820' : '2px dashed #D6A13D',
+              border: isDragOver ? '2.5px dashed #111111' : '2px dashed #D6A13D',
               padding: 'clamp(28px, 5vw, 52px) 20px',
               textAlign: 'center',
               boxShadow: '0 14px 40px rgba(31, 36, 33, 0.06)',
@@ -895,7 +895,7 @@ export default function PdfEditorPage({ onNavigate }) {
                 gap: '6px',
                 padding: '5px 12px',
                 borderRadius: '999px',
-                backgroundColor: '#FEF9EE',
+                backgroundColor: '#FAFAFA',
                 border: '1px solid #F5E6CC',
                 color: '#8A5D00',
                 fontSize: '0.75rem',
@@ -917,7 +917,7 @@ export default function PdfEditorPage({ onNavigate }) {
                 lineHeight: 1.15,
               }}
             >
-              Free Online <span style={{ color: '#861820' }}>PDF Editor</span> & Document Suite
+              Free Online <span style={{ color: '#111111' }}>PDF Editor</span> & Document Suite
             </h1>
 
             <p
@@ -933,7 +933,7 @@ export default function PdfEditorPage({ onNavigate }) {
             </p>
 
             {isLoadingDoc ? (
-              <div style={{ display: 'inline-flex', alignItems: 'center', gap: '10px', padding: '14px 24px', borderRadius: '14px', backgroundColor: '#FDF2F2', color: '#861820', fontWeight: 800 }}>
+              <div style={{ display: 'inline-flex', alignItems: 'center', gap: '10px', padding: '14px 24px', borderRadius: '14px', backgroundColor: '#F4F4F5', color: '#111111', fontWeight: 800 }}>
                 <Loader2 size={20} className="animate-spin" /> Opening PDF Workspace...
               </div>
             ) : (
@@ -948,12 +948,12 @@ export default function PdfEditorPage({ onNavigate }) {
                     padding: '13px 26px',
                     borderRadius: '14px',
                     border: 'none',
-                    background: 'linear-gradient(135deg, #861820 0%, #631016 100%)',
+                    background: 'linear-gradient(135deg, #111111 0%, #27272A 100%)',
                     color: '#FFFFFF',
                     fontSize: '0.95rem',
                     fontWeight: 800,
                     cursor: 'pointer',
-                    boxShadow: '0 8px 20px rgba(134, 24, 32, 0.25)',
+                    boxShadow: '0 8px 20px rgba(17, 17, 17, 0.25)',
                   }}
                 >
                   <UploadCloud size={19} /> Upload PDF to Edit
@@ -968,7 +968,7 @@ export default function PdfEditorPage({ onNavigate }) {
                     gap: '8px',
                     padding: '13px 20px',
                     borderRadius: '14px',
-                    border: '1.5px solid #D5CEBF',
+                    border: '1.5px solid #D4D4D8',
                     backgroundColor: '#FFFFFF',
                     color: '#1F2421',
                     fontSize: '0.9rem',
@@ -976,7 +976,7 @@ export default function PdfEditorPage({ onNavigate }) {
                     cursor: 'pointer',
                   }}
                 >
-                  <FilePlus2 size={18} color="#861820" /> Start Blank PDF
+                  <FilePlus2 size={18} color="#111111" /> Start Blank PDF
                 </button>
               </div>
             )}
@@ -1038,7 +1038,7 @@ export default function PdfEditorPage({ onNavigate }) {
                   style={{
                     backgroundColor: '#FFFFFF',
                     borderRadius: '16px',
-                    border: '1.5px solid #E8E2D5',
+                    border: '1.5px solid #E4E4E7',
                     padding: '16px',
                     textAlign: 'left',
                     cursor: 'pointer',
@@ -1053,8 +1053,8 @@ export default function PdfEditorPage({ onNavigate }) {
                       width: '36px',
                       height: '36px',
                       borderRadius: '10px',
-                      backgroundColor: '#FDF2F2',
-                      color: '#861820',
+                      backgroundColor: '#F4F4F5',
+                      color: '#111111',
                       display: 'flex',
                       alignItems: 'center',
                       justifyContent: 'center',
@@ -1230,7 +1230,7 @@ export default function PdfEditorPage({ onNavigate }) {
               justifyContent: 'space-between',
               padding: '6px 14px',
               backgroundColor: '#FFFFFF',
-              borderTop: '1px solid #E8E2D5',
+              borderTop: '1px solid #E4E4E7',
               fontSize: '0.76rem',
               fontWeight: 700,
               color: '#44403C',
@@ -1264,7 +1264,7 @@ export default function PdfEditorPage({ onNavigate }) {
                   style={{
                     width: '40px',
                     textAlign: 'center',
-                    border: '1px solid #D5CEBF',
+                    border: '1px solid #D4D4D8',
                     borderRadius: '6px',
                     padding: '2px',
                     fontWeight: 800,
@@ -1414,8 +1414,8 @@ const bottomBtn = {
   width: '26px',
   height: '26px',
   borderRadius: '7px',
-  border: '1px solid #E8E2D5',
-  backgroundColor: '#FAF7F2',
+  border: '1px solid #E4E4E7',
+  backgroundColor: '#FFFFFF',
   color: '#1F2421',
   display: 'inline-flex',
   alignItems: 'center',
@@ -1429,8 +1429,8 @@ const fitBtn = {
   gap: '4px',
   padding: '4px 8px',
   borderRadius: '7px',
-  border: '1px solid #E8E2D5',
-  backgroundColor: '#FAF7F2',
+  border: '1px solid #E4E4E7',
+  backgroundColor: '#FFFFFF',
   color: '#44403C',
   fontSize: '0.72rem',
   fontWeight: 700,

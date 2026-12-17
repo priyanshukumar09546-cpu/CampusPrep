@@ -393,14 +393,14 @@ export default function InternshipsJobsPage({ onNavigate, onOpenAuth }) {
           More
         </button>
         <ChevronRight size={13} />
-        <span style={{ color: '#781416', fontWeight: 700 }}>Internships & Jobs</span>
+        <span style={{ color: '#111111', fontWeight: 700 }}>Internships & Jobs</span>
       </div>
 
       <div className="container">
         {/* 2. HERO BANNER WITH DOCTOR VIRUS MASCOT */}
         <div style={{
-          backgroundColor: '#FFFDF9',
-          backgroundImage: 'radial-gradient(ellipse at top right, #FDF3DB 0%, #FFFDF9 60%)',
+          backgroundColor: '#FFFFFF',
+          backgroundImage: 'radial-gradient(ellipse at top right, #FDF3DB 0%, #FFFFFF 60%)',
           borderRadius: '24px',
           border: '1.5px solid #F3E6C8',
           boxShadow: '0 10px 30px rgba(200, 141, 45, 0.08)',
@@ -467,7 +467,7 @@ export default function InternshipsJobsPage({ onNavigate, onOpenAuth }) {
                   display: 'block',
                   fontSize: '0.86rem',
                   fontWeight: 800,
-                  color: '#781416',
+                  color: '#111111',
                   lineHeight: 1.25
                 }}>
                   Your Dream<br />Career Starts<br />Here! ✨
@@ -497,7 +497,7 @@ export default function InternshipsJobsPage({ onNavigate, onOpenAuth }) {
               backgroundColor: '#FFFFFF',
               borderRadius: '16px',
               padding: '0.9rem 1.1rem',
-              border: '1px solid #E8E2D5',
+              border: '1px solid #E4E4E7',
               display: 'flex',
               alignItems: 'center',
               gap: '0.85rem',
@@ -526,7 +526,7 @@ export default function InternshipsJobsPage({ onNavigate, onOpenAuth }) {
               backgroundColor: '#FFFFFF',
               borderRadius: '16px',
               padding: '0.9rem 1.1rem',
-              border: '1px solid #E8E2D5',
+              border: '1px solid #E4E4E7',
               display: 'flex',
               alignItems: 'center',
               gap: '0.85rem',
@@ -555,7 +555,7 @@ export default function InternshipsJobsPage({ onNavigate, onOpenAuth }) {
               backgroundColor: '#FFFFFF',
               borderRadius: '16px',
               padding: '0.9rem 1.1rem',
-              border: '1px solid #E8E2D5',
+              border: '1px solid #E4E4E7',
               display: 'flex',
               alignItems: 'center',
               gap: '0.85rem',
@@ -584,7 +584,7 @@ export default function InternshipsJobsPage({ onNavigate, onOpenAuth }) {
               backgroundColor: '#FFFFFF',
               borderRadius: '16px',
               padding: '0.9rem 1.1rem',
-              border: '1px solid #E8E2D5',
+              border: '1px solid #E4E4E7',
               display: 'flex',
               alignItems: 'center',
               gap: '0.85rem',
@@ -615,7 +615,7 @@ export default function InternshipsJobsPage({ onNavigate, onOpenAuth }) {
         <div style={{
           backgroundColor: '#FFFFFF',
           borderRadius: '18px',
-          border: '1.5px solid #E8E2D5',
+          border: '1.5px solid #E4E4E7',
           padding: '0.9rem 1.25rem',
           boxShadow: '0 4px 16px rgba(35, 30, 25, 0.04)',
           marginBottom: '1.5rem',
@@ -638,7 +638,7 @@ export default function InternshipsJobsPage({ onNavigate, onOpenAuth }) {
               backgroundColor: '#F7F5F0',
               borderRadius: '12px',
               padding: '0.65rem 1rem',
-              border: '1px solid #E8E2D5'
+              border: '1px solid #E4E4E7'
             }}>
               <Search size={18} color="#65676B" style={{ marginRight: '0.65rem', flexShrink: 0 }} />
               <input
@@ -673,7 +673,7 @@ export default function InternshipsJobsPage({ onNavigate, onOpenAuth }) {
               style={{
                 padding: '0.65rem 0.95rem',
                 borderRadius: '12px',
-                border: '1.5px solid #E8E2D5',
+                border: '1.5px solid #E4E4E7',
                 backgroundColor: '#FFFFFF',
                 fontSize: '0.86rem',
                 fontWeight: 600,
@@ -694,7 +694,7 @@ export default function InternshipsJobsPage({ onNavigate, onOpenAuth }) {
               style={{
                 padding: '0.65rem 0.95rem',
                 borderRadius: '12px',
-                border: '1.5px solid #E8E2D5',
+                border: '1.5px solid #E4E4E7',
                 backgroundColor: '#FFFFFF',
                 fontSize: '0.86rem',
                 fontWeight: 600,
@@ -717,7 +717,7 @@ export default function InternshipsJobsPage({ onNavigate, onOpenAuth }) {
               style={{
                 padding: '0.65rem 0.95rem',
                 borderRadius: '12px',
-                border: '1.5px solid #E8E2D5',
+                border: '1.5px solid #E4E4E7',
                 backgroundColor: '#FFFFFF',
                 fontSize: '0.86rem',
                 fontWeight: 600,
@@ -741,7 +741,7 @@ export default function InternshipsJobsPage({ onNavigate, onOpenAuth }) {
               style={{
                 padding: '0.65rem 0.95rem',
                 borderRadius: '12px',
-                border: '1.5px solid #E8E2D5',
+                border: '1.5px solid #E4E4E7',
                 backgroundColor: '#FFFFFF',
                 fontSize: '0.86rem',
                 fontWeight: 600,
@@ -762,7 +762,7 @@ export default function InternshipsJobsPage({ onNavigate, onOpenAuth }) {
               style={{
                 padding: '0.65rem 0.95rem',
                 borderRadius: '12px',
-                border: '1.5px solid #E8E2D5',
+                border: '1.5px solid #E4E4E7',
                 backgroundColor: '#FFFFFF',
                 fontSize: '0.86rem',
                 fontWeight: 600,
@@ -798,8 +798,8 @@ export default function InternshipsJobsPage({ onNavigate, onOpenAuth }) {
                   style={{
                     padding: '0.28rem 0.8rem',
                     borderRadius: '9999px',
-                    border: isActive ? '1.5px solid #781416' : '1px solid #E5E7EB',
-                    backgroundColor: isActive ? '#781416' : '#FFFFFF',
+                    border: isActive ? '1.5px solid #111111' : '1px solid #E5E7EB',
+                    backgroundColor: isActive ? '#111111' : '#FFFFFF',
                     color: isActive ? '#FFFFFF' : '#4B5563',
                     fontSize: '0.78rem',
                     fontWeight: isActive ? 700 : 500,
@@ -826,7 +826,7 @@ export default function InternshipsJobsPage({ onNavigate, onOpenAuth }) {
                       padding: '0.25rem 0.65rem',
                       borderRadius: '8px',
                       border: 'none',
-                      backgroundColor: isActive ? '#FDF6E8' : 'transparent',
+                      backgroundColor: isActive ? '#F4F4F5' : 'transparent',
                       color: isActive ? '#C88D2D' : '#65676B',
                       fontSize: '0.76rem',
                       fontWeight: isActive ? 800 : 500,
@@ -855,7 +855,7 @@ export default function InternshipsJobsPage({ onNavigate, onOpenAuth }) {
           <div style={{
             backgroundColor: '#FFFFFF',
             borderRadius: '20px',
-            border: '1.5px solid #E8E2D5',
+            border: '1.5px solid #E4E4E7',
             padding: '1.25rem 0.85rem',
             boxShadow: '0 4px 16px rgba(35, 30, 25, 0.04)',
             position: 'sticky',
@@ -882,7 +882,7 @@ export default function InternshipsJobsPage({ onNavigate, onOpenAuth }) {
                   padding: '0.65rem 0.85rem',
                   borderRadius: '12px',
                   border: 'none',
-                  backgroundColor: selectedDomain === 'all' ? '#781416' : 'transparent',
+                  backgroundColor: selectedDomain === 'all' ? '#111111' : 'transparent',
                   color: selectedDomain === 'all' ? '#FFFFFF' : '#374151',
                   fontWeight: selectedDomain === 'all' ? 800 : 600,
                   fontSize: '0.84rem',
@@ -897,7 +897,7 @@ export default function InternshipsJobsPage({ onNavigate, onOpenAuth }) {
                 </div>
                 <span style={{
                   backgroundColor: selectedDomain === 'all' ? 'rgba(255,255,255,0.22)' : '#F3EFE6',
-                  color: selectedDomain === 'all' ? '#FFFFFF' : '#781416',
+                  color: selectedDomain === 'all' ? '#FFFFFF' : '#111111',
                   padding: '0.12rem 0.55rem',
                   borderRadius: '9999px',
                   fontSize: '0.72rem',
@@ -923,7 +923,7 @@ export default function InternshipsJobsPage({ onNavigate, onOpenAuth }) {
                       padding: '0.55rem 0.85rem',
                       borderRadius: '12px',
                       border: 'none',
-                      backgroundColor: isSelected ? '#781416' : 'transparent',
+                      backgroundColor: isSelected ? '#111111' : 'transparent',
                       color: isSelected ? '#FFFFFF' : '#4B5563',
                       fontWeight: isSelected ? 800 : 500,
                       fontSize: '0.82rem',
@@ -989,7 +989,7 @@ export default function InternshipsJobsPage({ onNavigate, onOpenAuth }) {
                         style={{
                           backgroundColor: '#FFFFFF',
                           borderRadius: '20px',
-                          border: '1.5px solid #E8E2D5',
+                          border: '1.5px solid #E4E4E7',
                           padding: '1.25rem',
                           boxShadow: '0 6px 18px rgba(35, 30, 25, 0.05)',
                           cursor: 'pointer',
@@ -1058,7 +1058,7 @@ export default function InternshipsJobsPage({ onNavigate, onOpenAuth }) {
                           </h3>
                           <div style={{ display: 'flex', alignItems: 'center', gap: '0.8rem', fontSize: '0.8rem', color: '#65676B', marginBottom: '0.75rem' }}>
                             <span style={{ display: 'flex', alignItems: 'center', gap: '0.25rem', fontWeight: 600 }}>
-                              <Building2 size={13} color="#781416" /> {opp.companyName}
+                              <Building2 size={13} color="#111111" /> {opp.companyName}
                             </span>
                             <span style={{ display: 'flex', alignItems: 'center', gap: '0.25rem' }}>
                               <MapPin size={13} /> {opp.location}
@@ -1103,12 +1103,12 @@ export default function InternshipsJobsPage({ onNavigate, onOpenAuth }) {
                             width: '34px',
                             height: '34px',
                             borderRadius: '50%',
-                            backgroundColor: '#781416',
+                            backgroundColor: '#111111',
                             color: '#FFFFFF',
                             display: 'flex',
                             alignItems: 'center',
                             justifyContent: 'center',
-                            boxShadow: '0 4px 10px rgba(120, 20, 22, 0.3)'
+                            boxShadow: '0 4px 10px rgba(17, 17, 17, 0.3)'
                           }}>
                             <ArrowRight size={15} />
                           </div>
@@ -1140,14 +1140,14 @@ export default function InternshipsJobsPage({ onNavigate, onOpenAuth }) {
                   textAlign: 'center',
                   backgroundColor: '#FFFFFF',
                   borderRadius: '18px',
-                  border: '1.5px solid #E8E2D5',
+                  border: '1.5px solid #E4E4E7',
                   color: '#65676B'
                 }}>
                   <div style={{
                     width: '36px',
                     height: '36px',
-                    border: '3px solid #E8E2D5',
-                    borderTopColor: '#781416',
+                    border: '3px solid #E4E4E7',
+                    borderTopColor: '#111111',
                     borderRadius: '50%',
                     animation: 'spin 0.8s linear infinite',
                     margin: '0 auto 1rem'
@@ -1161,13 +1161,13 @@ export default function InternshipsJobsPage({ onNavigate, onOpenAuth }) {
                   textAlign: 'center',
                   backgroundColor: '#FFFFFF',
                   borderRadius: '20px',
-                  border: '1.5px solid #E8E2D5'
+                  border: '1.5px solid #E4E4E7'
                 }}>
                   <div style={{
                     width: '54px',
                     height: '54px',
                     borderRadius: '50%',
-                    backgroundColor: '#FEF9EE',
+                    backgroundColor: '#FAFAFA',
                     color: '#C88D2D',
                     display: 'flex',
                     alignItems: 'center',
@@ -1196,7 +1196,7 @@ export default function InternshipsJobsPage({ onNavigate, onOpenAuth }) {
                       padding: '0.6rem 1.4rem',
                       borderRadius: '12px',
                       border: 'none',
-                      backgroundColor: '#781416',
+                      backgroundColor: '#111111',
                       color: '#FFFFFF',
                       fontSize: '0.86rem',
                       fontWeight: 700,
@@ -1220,7 +1220,7 @@ export default function InternshipsJobsPage({ onNavigate, onOpenAuth }) {
                         style={{
                           backgroundColor: '#FFFFFF',
                           borderRadius: '18px',
-                          border: '1.5px solid #E8E2D5',
+                          border: '1.5px solid #E4E4E7',
                           padding: '1rem 1.25rem',
                           boxShadow: '0 2px 8px rgba(35, 30, 25, 0.03)',
                           cursor: 'pointer',
@@ -1235,7 +1235,7 @@ export default function InternshipsJobsPage({ onNavigate, onOpenAuth }) {
                           e.currentTarget.style.boxShadow = '0 6px 16px rgba(35, 30, 25, 0.06)';
                         }}
                         onMouseLeave={e => {
-                          e.currentTarget.style.borderColor = '#E8E2D5';
+                          e.currentTarget.style.borderColor = '#E4E4E7';
                           e.currentTarget.style.boxShadow = '0 2px 8px rgba(35, 30, 25, 0.03)';
                         }}
                       >
@@ -1347,12 +1347,12 @@ export default function InternshipsJobsPage({ onNavigate, onOpenAuth }) {
                             width: '32px',
                             height: '32px',
                             borderRadius: '50%',
-                            backgroundColor: '#781416',
+                            backgroundColor: '#111111',
                             color: '#FFFFFF',
                             display: 'flex',
                             alignItems: 'center',
                             justifyContent: 'center',
-                            boxShadow: '0 3px 8px rgba(120, 20, 22, 0.25)'
+                            boxShadow: '0 3px 8px rgba(17, 17, 17, 0.25)'
                           }}>
                             <ArrowRight size={14} />
                           </div>
@@ -1421,7 +1421,7 @@ export default function InternshipsJobsPage({ onNavigate, onOpenAuth }) {
             <div style={{
               backgroundColor: '#FFFFFF',
               borderRadius: '20px',
-              border: '1.5px solid #E8E2D5',
+              border: '1.5px solid #E4E4E7',
               padding: '1.35rem',
               boxShadow: '0 4px 16px rgba(35, 30, 25, 0.04)'
             }}>
@@ -1430,8 +1430,8 @@ export default function InternshipsJobsPage({ onNavigate, onOpenAuth }) {
                   width: '32px',
                   height: '32px',
                   borderRadius: '8px',
-                  backgroundColor: '#FEF2F2',
-                  color: '#781416',
+                  backgroundColor: '#F4F4F5',
+                  color: '#111111',
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'center'
@@ -1456,8 +1456,8 @@ export default function InternshipsJobsPage({ onNavigate, onOpenAuth }) {
                       width: '18px',
                       height: '18px',
                       borderRadius: '50%',
-                      backgroundColor: '#FEF2F2',
-                      color: '#781416',
+                      backgroundColor: '#F4F4F5',
+                      color: '#111111',
                       display: 'flex',
                       alignItems: 'center',
                       justifyContent: 'center',
@@ -1475,7 +1475,7 @@ export default function InternshipsJobsPage({ onNavigate, onOpenAuth }) {
             <div style={{
               backgroundColor: '#FFFFFF',
               borderRadius: '20px',
-              border: '1.5px solid #E8E2D5',
+              border: '1.5px solid #E4E4E7',
               padding: '1.35rem',
               boxShadow: '0 4px 16px rgba(35, 30, 25, 0.04)'
             }}>
@@ -1484,7 +1484,7 @@ export default function InternshipsJobsPage({ onNavigate, onOpenAuth }) {
                   width: '32px',
                   height: '32px',
                   borderRadius: '8px',
-                  backgroundColor: '#FEF9EE',
+                  backgroundColor: '#FAFAFA',
                   color: '#C88D2D',
                   display: 'flex',
                   alignItems: 'center',
@@ -1518,7 +1518,7 @@ export default function InternshipsJobsPage({ onNavigate, onOpenAuth }) {
                       textAlign: 'left',
                       transition: 'background-color 0.12s ease'
                     }}
-                    onMouseEnter={e => { e.currentTarget.style.backgroundColor = '#FDFBF7'; e.currentTarget.style.color = '#781416'; }}
+                    onMouseEnter={e => { e.currentTarget.style.backgroundColor = '#FFFFFF'; e.currentTarget.style.color = '#111111'; }}
                     onMouseLeave={e => { e.currentTarget.style.backgroundColor = 'transparent'; e.currentTarget.style.color = '#374151'; }}
                   >
                     <span>{res.title}</span>
@@ -1530,7 +1530,7 @@ export default function InternshipsJobsPage({ onNavigate, onOpenAuth }) {
 
             {/* Card 3: Post a Job / Internship CTA (Matching Screenshot Warm Card) */}
             <div style={{
-              backgroundColor: '#FEF9EE',
+              backgroundColor: '#FAFAFA',
               borderRadius: '20px',
               border: '1.5px solid #F6E2B3',
               padding: '1.5rem 1.35rem',
@@ -1565,7 +1565,7 @@ export default function InternshipsJobsPage({ onNavigate, onOpenAuth }) {
                 onClick={() => setEmployerModalOpen(true)}
                 style={{
                   width: '100%',
-                  backgroundColor: '#781416',
+                  backgroundColor: '#111111',
                   color: '#FFFFFF',
                   border: 'none',
                   padding: '0.7rem 1.25rem',
@@ -1577,7 +1577,7 @@ export default function InternshipsJobsPage({ onNavigate, onOpenAuth }) {
                   alignItems: 'center',
                   justifyContent: 'center',
                   gap: '0.45rem',
-                  boxShadow: '0 4px 14px rgba(120, 20, 22, 0.28)',
+                  boxShadow: '0 4px 14px rgba(17, 17, 17, 0.28)',
                   transition: 'opacity 0.15s ease'
                 }}
                 onMouseEnter={e => e.currentTarget.style.opacity = '0.92'}
@@ -1633,13 +1633,13 @@ export default function InternshipsJobsPage({ onNavigate, onOpenAuth }) {
             width: '46px',
             height: '46px',
             borderRadius: '12px',
-            backgroundColor: '#781416',
+            backgroundColor: '#111111',
             display: 'flex',
             alignItems: 'center',
             justifyContent: 'center',
             color: '#FFFFFF',
             flexShrink: 0,
-            boxShadow: '0 4px 12px rgba(120, 20, 22, 0.22)'
+            boxShadow: '0 4px 12px rgba(17, 17, 17, 0.22)'
           }}>
             <Briefcase size={22} strokeWidth={2.4} />
           </div>
@@ -1707,13 +1707,13 @@ export default function InternshipsJobsPage({ onNavigate, onOpenAuth }) {
                     gap: '0.4rem',
                     padding: '0.42rem 0.85rem',
                     borderRadius: '10px',
-                    backgroundColor: isActive ? '#781416' : '#FFFFFF',
+                    backgroundColor: isActive ? '#111111' : '#FFFFFF',
                     color: isActive ? '#FFFFFF' : '#334155',
                     border: isActive ? 'none' : '1.5px solid #E2E8F0',
                     fontSize: '0.78rem',
                     fontWeight: isActive ? 800 : 600,
                     cursor: 'pointer',
-                    boxShadow: isActive ? '0 2px 8px rgba(120, 20, 22, 0.22)' : '0 1px 3px rgba(0,0,0,0.02)',
+                    boxShadow: isActive ? '0 2px 8px rgba(17, 17, 17, 0.22)' : '0 1px 3px rgba(0,0,0,0.02)',
                     transition: 'all 0.15s ease',
                     whiteSpace: 'nowrap',
                     flexShrink: 0
@@ -1749,13 +1749,13 @@ export default function InternshipsJobsPage({ onNavigate, onOpenAuth }) {
                     gap: '0.4rem',
                     padding: '0.42rem 0.85rem',
                     borderRadius: '10px',
-                    backgroundColor: isActive ? '#781416' : '#FFFFFF',
+                    backgroundColor: isActive ? '#111111' : '#FFFFFF',
                     color: isActive ? '#FFFFFF' : '#334155',
                     border: isActive ? 'none' : '1.5px solid #E2E8F0',
                     fontSize: '0.78rem',
                     fontWeight: isActive ? 800 : 600,
                     cursor: 'pointer',
-                    boxShadow: isActive ? '0 2px 8px rgba(120, 20, 22, 0.22)' : '0 1px 3px rgba(0,0,0,0.02)',
+                    boxShadow: isActive ? '0 2px 8px rgba(17, 17, 17, 0.22)' : '0 1px 3px rgba(0,0,0,0.02)',
                     transition: 'all 0.15s ease',
                     whiteSpace: 'nowrap',
                     flexShrink: 0
@@ -1900,7 +1900,7 @@ export default function InternshipsJobsPage({ onNavigate, onOpenAuth }) {
                     }}
                   >
                     <div style={{
-                      color: isSelected ? '#781416' : '#334155',
+                      color: isSelected ? '#111111' : '#334155',
                       display: 'flex',
                       alignItems: 'center',
                       justifyContent: 'center',
@@ -1912,7 +1912,7 @@ export default function InternshipsJobsPage({ onNavigate, onOpenAuth }) {
                       <div style={{
                         fontSize: '0.74rem',
                         fontWeight: 800,
-                        color: isSelected ? '#781416' : '#0F172A',
+                        color: isSelected ? '#111111' : '#0F172A',
                         whiteSpace: 'nowrap',
                         overflow: 'hidden',
                         textOverflow: 'ellipsis',
@@ -1923,7 +1923,7 @@ export default function InternshipsJobsPage({ onNavigate, onOpenAuth }) {
                       <div style={{
                         fontSize: '0.70rem',
                         fontWeight: 700,
-                        color: isSelected ? '#781416' : '#64748B',
+                        color: isSelected ? '#111111' : '#64748B',
                         lineHeight: 1.2,
                         marginTop: '1px'
                       }}>
@@ -1970,7 +1970,7 @@ export default function InternshipsJobsPage({ onNavigate, onOpenAuth }) {
                         }}
                       >
                         <div style={{
-                          color: isSelected ? '#781416' : '#334155',
+                          color: isSelected ? '#111111' : '#334155',
                           display: 'flex',
                           alignItems: 'center',
                           justifyContent: 'center',
@@ -1982,7 +1982,7 @@ export default function InternshipsJobsPage({ onNavigate, onOpenAuth }) {
                           <div style={{
                             fontSize: '0.74rem',
                             fontWeight: 800,
-                            color: isSelected ? '#781416' : '#0F172A',
+                            color: isSelected ? '#111111' : '#0F172A',
                             whiteSpace: 'nowrap',
                             overflow: 'hidden',
                             textOverflow: 'ellipsis',
@@ -1993,7 +1993,7 @@ export default function InternshipsJobsPage({ onNavigate, onOpenAuth }) {
                           <div style={{
                             fontSize: '0.70rem',
                             fontWeight: 700,
-                            color: isSelected ? '#781416' : '#64748B',
+                            color: isSelected ? '#111111' : '#64748B',
                             lineHeight: 1.2,
                             marginTop: '1px'
                           }}>
@@ -2032,7 +2032,7 @@ export default function InternshipsJobsPage({ onNavigate, onOpenAuth }) {
                         }}
                       >
                         <div style={{
-                          color: isSelected ? '#781416' : '#334155',
+                          color: isSelected ? '#111111' : '#334155',
                           display: 'flex',
                           alignItems: 'center',
                           justifyContent: 'center',
@@ -2044,7 +2044,7 @@ export default function InternshipsJobsPage({ onNavigate, onOpenAuth }) {
                           <div style={{
                             fontSize: '0.74rem',
                             fontWeight: 800,
-                            color: isSelected ? '#781416' : '#0F172A',
+                            color: isSelected ? '#111111' : '#0F172A',
                             whiteSpace: 'nowrap',
                             overflow: 'hidden',
                             textOverflow: 'ellipsis',
@@ -2055,7 +2055,7 @@ export default function InternshipsJobsPage({ onNavigate, onOpenAuth }) {
                           <div style={{
                             fontSize: '0.70rem',
                             fontWeight: 700,
-                            color: isSelected ? '#781416' : '#64748B',
+                            color: isSelected ? '#111111' : '#64748B',
                             lineHeight: 1.2,
                             marginTop: '1px'
                           }}>
@@ -2088,7 +2088,7 @@ export default function InternshipsJobsPage({ onNavigate, onOpenAuth }) {
                 style={{
                   background: 'none',
                   border: 'none',
-                  color: '#781416',
+                  color: '#111111',
                   fontSize: '0.78rem',
                   fontWeight: 800,
                   cursor: 'pointer',
@@ -2121,7 +2121,7 @@ export default function InternshipsJobsPage({ onNavigate, onOpenAuth }) {
                 width: '32px',
                 height: '32px',
                 border: '3px solid #E2E8F0',
-                borderTopColor: '#781416',
+                borderTopColor: '#111111',
                 borderRadius: '50%',
                 animation: 'spin 0.8s linear infinite',
                 margin: '0 auto 0.75rem'
@@ -2155,7 +2155,7 @@ export default function InternshipsJobsPage({ onNavigate, onOpenAuth }) {
                   padding: '0.45rem 1rem',
                   borderRadius: '10px',
                   border: 'none',
-                  backgroundColor: '#781416',
+                  backgroundColor: '#111111',
                   color: '#FFFFFF',
                   fontSize: '0.78rem',
                   fontWeight: 700,
@@ -2252,11 +2252,11 @@ export default function InternshipsJobsPage({ onNavigate, onOpenAuth }) {
                             background: 'none',
                             border: 'none',
                             cursor: 'pointer',
-                            color: isBookmarked ? '#781416' : '#94A3B8',
+                            color: isBookmarked ? '#111111' : '#94A3B8',
                             padding: '2px'
                           }}
                         >
-                          <Bookmark size={18} fill={isBookmarked ? '#781416' : 'none'} strokeWidth={2} />
+                          <Bookmark size={18} fill={isBookmarked ? '#111111' : 'none'} strokeWidth={2} />
                         </button>
 
                         <button
@@ -2265,7 +2265,7 @@ export default function InternshipsJobsPage({ onNavigate, onOpenAuth }) {
                           style={{
                             padding: '0.38rem 0.75rem',
                             borderRadius: '8px',
-                            backgroundColor: '#781416',
+                            backgroundColor: '#111111',
                             color: '#FFFFFF',
                             border: 'none',
                             fontSize: '0.74rem',
@@ -2274,7 +2274,7 @@ export default function InternshipsJobsPage({ onNavigate, onOpenAuth }) {
                             display: 'flex',
                             alignItems: 'center',
                             gap: '0.25rem',
-                            boxShadow: '0 2px 6px rgba(120, 20, 22, 0.25)',
+                            boxShadow: '0 2px 6px rgba(17, 17, 17, 0.25)',
                             whiteSpace: 'nowrap'
                           }}
                         >
@@ -2378,7 +2378,7 @@ export default function InternshipsJobsPage({ onNavigate, onOpenAuth }) {
               type="button"
               onClick={() => setEmployerModalOpen(true)}
               style={{
-                backgroundColor: '#781416',
+                backgroundColor: '#111111',
                 color: '#FFFFFF',
                 border: 'none',
                 padding: '0.45rem 0.85rem',
@@ -2386,7 +2386,7 @@ export default function InternshipsJobsPage({ onNavigate, onOpenAuth }) {
                 fontWeight: 800,
                 fontSize: '0.76rem',
                 cursor: 'pointer',
-                boxShadow: '0 2px 6px rgba(120, 20, 22, 0.25)',
+                boxShadow: '0 2px 6px rgba(17, 17, 17, 0.25)',
                 whiteSpace: 'nowrap'
               }}
             >

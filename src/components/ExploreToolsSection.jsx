@@ -20,7 +20,7 @@ export default function ExploreToolsSection({ onNavigate }) {
       desc: 'Complete, well-organized notes',
       icon: Target,
       color: '#E11D48',
-      bgLight: '#FFF1F2'
+      bgLight: '#F4F4F5'
     },
     {
       id: 'pyqs',
@@ -138,14 +138,14 @@ export default function ExploreToolsSection({ onNavigate }) {
                 display: 'inline-flex',
                 alignItems: 'center',
                 gap: '0.45rem',
-                backgroundColor: '#881337',
+                backgroundColor: '#111111',
                 color: '#FFFFFF',
                 borderRadius: '999px',
                 padding: '0.35rem 0.95rem',
                 fontSize: '0.78rem',
                 fontWeight: 800,
                 marginBottom: '1rem',
-                boxShadow: '0 2px 8px rgba(136, 19, 55, 0.25)'
+                boxShadow: '0 2px 8px rgba(17, 17, 17, 0.25)'
               }}
             >
               <span>⭐</span>
@@ -165,7 +165,7 @@ export default function ExploreToolsSection({ onNavigate }) {
               }}
             >
               Everything You Need for <br />
-              <span style={{ color: '#881337' }}>Academic Success</span>
+              <span style={{ color: '#111111' }}>Academic Success</span>
             </h2>
 
             {/* Subtitle */}
@@ -189,7 +189,7 @@ export default function ExploreToolsSection({ onNavigate }) {
                 display: 'inline-flex',
                 alignItems: 'center',
                 gap: '0.5rem',
-                backgroundColor: '#881337',
+                backgroundColor: '#111111',
                 color: '#FFFFFF',
                 borderRadius: '999px',
                 padding: '0.75rem 1.6rem',
@@ -198,14 +198,14 @@ export default function ExploreToolsSection({ onNavigate }) {
                 border: 'none',
                 cursor: 'pointer',
                 transition: 'all 0.15s ease',
-                boxShadow: '0 4px 14px rgba(136, 19, 55, 0.3)'
+                boxShadow: '0 4px 14px rgba(17, 17, 17, 0.3)'
               }}
               onMouseEnter={(e) => {
-                e.currentTarget.style.backgroundColor = '#70102B';
+                e.currentTarget.style.backgroundColor = '#27272A';
                 e.currentTarget.style.transform = 'translateY(-2px)';
               }}
               onMouseLeave={(e) => {
-                e.currentTarget.style.backgroundColor = '#881337';
+                e.currentTarget.style.backgroundColor = '#111111';
                 e.currentTarget.style.transform = 'translateY(0)';
               }}
             >
@@ -248,8 +248,8 @@ export default function ExploreToolsSection({ onNavigate }) {
                   }}
                   onMouseEnter={(e) => {
                     e.currentTarget.style.transform = 'translateY(-3px)';
-                    e.currentTarget.style.borderColor = '#881337';
-                    e.currentTarget.style.boxShadow = '0 8px 20px rgba(136, 19, 55, 0.08)';
+                    e.currentTarget.style.borderColor = '#111111';
+                    e.currentTarget.style.boxShadow = '0 8px 20px rgba(17, 17, 17, 0.08)';
                   }}
                   onMouseLeave={(e) => {
                     e.currentTarget.style.transform = 'translateY(0)';

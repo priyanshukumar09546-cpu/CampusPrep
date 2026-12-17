@@ -137,42 +137,42 @@ export default function InterviewInstructionsPage({ onNavigate, onOpenAuth }) {
       title: 'Be in a Quiet Environment',
       desc: 'Sit in a quiet place without any distractions. Avoid background noise.',
       icon: Volume2,
-      iconColor: '#781416'
+      iconColor: '#111111'
     },
     {
       num: 4,
       title: 'Do Not Refresh or Close',
       desc: 'Do not refresh the page or close the browser during the test. This may end your test.',
       icon: AlertTriangle,
-      iconColor: '#781416'
+      iconColor: '#111111'
     },
     {
       num: 5,
       title: 'No External Help',
       desc: 'Do not use external help, unauthorized tools, or search engines during the test.',
       icon: Ban,
-      iconColor: '#781416'
+      iconColor: '#111111'
     },
     {
       num: 6,
       title: 'Time Management',
       desc: 'Each section has a fixed time limit. Manage your time wisely. The timer will not pause.',
       icon: Hourglass,
-      iconColor: '#781416'
+      iconColor: '#111111'
     },
     {
       num: 7,
       title: 'Automatic Submission',
       desc: 'Your answers will be saved automatically. Each section will be submitted automatically after the time ends.',
       icon: CheckCircle2,
-      iconColor: '#781416'
+      iconColor: '#111111'
     },
     {
       num: 8,
       title: 'Get Detailed Report',
       desc: 'After completing the test, you will get a detailed performance report with strengths, weak areas and improvement suggestions.',
       icon: BarChart3,
-      iconColor: '#781416'
+      iconColor: '#111111'
     }
   ];
 
@@ -180,21 +180,21 @@ export default function InterviewInstructionsPage({ onNavigate, onOpenAuth }) {
   const rules = [
     { icon: Camera, color: '#B45309', text: 'Keep your camera on (required)' },
     { icon: Mic, color: '#B45309', text: 'Keep your microphone on (required)' },
-    { icon: Smartphone, color: '#781416', text: 'No mobile phones or external devices' },
-    { icon: Share2, color: '#781416', text: 'No screen sharing or remote assistance' },
+    { icon: Smartphone, color: '#111111', text: 'No mobile phones or external devices' },
+    { icon: Share2, color: '#111111', text: 'No screen sharing or remote assistance' },
     { icon: GraduationCap, color: '#B45309', text: 'Do not copy or use AI tools' },
     { icon: ShieldCheck, color: '#15803D', text: 'Maintain honesty and integrity' },
     { icon: XCircle, color: '#DC2626', text: 'Violating rules may lead to disqualification' }
   ];
 
   return (
-    <div style={{ backgroundColor: '#FAF7F2', minHeight: '100vh', color: '#1F1A14', fontFamily: "'Plus Jakarta Sans', sans-serif" }}>
+    <div style={{ backgroundColor: '#FFFFFF', minHeight: '100vh', color: '#1F1A14', fontFamily: "'Plus Jakarta Sans', sans-serif" }}>
 
       {/* =========================================================================
           1. INTERVIEW PRO HERO BANNER (Matches Reference Image)
           ========================================================================= */}
       <section style={{
-        backgroundColor: '#FAF5ED',
+        backgroundColor: '#FAFAFA',
         backgroundImage: `
           radial-gradient(rgba(180, 140, 80, 0.08) 1.5px, transparent 1.5px),
           linear-gradient(180deg, #FBF8F2 0%, #F5EFE3 100%)
@@ -217,10 +217,10 @@ export default function InterviewInstructionsPage({ onNavigate, onOpenAuth }) {
                   display: 'flex',
                   alignItems: 'center',
                   gap: '0.35rem',
-                  backgroundColor: '#781416',
+                  backgroundColor: '#111111',
                   borderRadius: '10px',
                   padding: '0.45rem 0.55rem',
-                  boxShadow: '0 2px 6px rgba(120, 20, 22, 0.2)'
+                  boxShadow: '0 2px 6px rgba(17, 17, 17, 0.2)'
                 }}>
                   <Briefcase size={22} color="#FFFFFF" />
                 </div>
@@ -283,7 +283,7 @@ export default function InterviewInstructionsPage({ onNavigate, onOpenAuth }) {
           ========================================================================= */}
       <section style={{
         backgroundColor: '#FFFFFF',
-        borderBottom: '1.5px solid #EDE5D6',
+        borderBottom: '1.5px solid #E4E4E7',
         padding: '0.75rem 0',
         boxShadow: '0 2px 8px rgba(35, 30, 25, 0.02)'
       }}>
@@ -309,7 +309,7 @@ export default function InterviewInstructionsPage({ onNavigate, onOpenAuth }) {
                   width: '24px',
                   height: '24px',
                   borderRadius: '50%',
-                  backgroundColor: '#781416',
+                  backgroundColor: '#111111',
                   color: '#FFFFFF',
                   display: 'flex',
                   alignItems: 'center',
@@ -325,7 +325,7 @@ export default function InterviewInstructionsPage({ onNavigate, onOpenAuth }) {
               </div>
 
               {/* Completed Connector Line */}
-              <div style={{ width: '48px', height: '2px', backgroundColor: '#781416' }} className="stepper-line" />
+              <div style={{ width: '48px', height: '2px', backgroundColor: '#111111' }} className="stepper-line" />
 
               {/* Step 2: Completed */}
               <div style={{ display: 'flex', alignItems: 'center', gap: '0.45rem' }}>
@@ -333,7 +333,7 @@ export default function InterviewInstructionsPage({ onNavigate, onOpenAuth }) {
                   width: '24px',
                   height: '24px',
                   borderRadius: '50%',
-                  backgroundColor: '#781416',
+                  backgroundColor: '#111111',
                   color: '#FFFFFF',
                   display: 'flex',
                   alignItems: 'center',
@@ -349,7 +349,7 @@ export default function InterviewInstructionsPage({ onNavigate, onOpenAuth }) {
               </div>
 
               {/* Active Connector Line */}
-              <div style={{ width: '48px', height: '2px', backgroundColor: '#781416' }} className="stepper-line" />
+              <div style={{ width: '48px', height: '2px', backgroundColor: '#111111' }} className="stepper-line" />
 
               {/* Step 3: Current / Test Instructions (ACTIVE) */}
               <div style={{ display: 'flex', alignItems: 'center', gap: '0.45rem' }}>
@@ -429,8 +429,8 @@ export default function InterviewInstructionsPage({ onNavigate, onOpenAuth }) {
               LEFT / MAIN CARD: TEST INSTRUCTIONS
               ===================================================================== */}
           <div style={{
-            backgroundColor: '#FCFAF6',
-            border: '1.5px solid #EBE4D5',
+            backgroundColor: '#FFFFFF',
+            border: '1.5px solid #E4E4E7',
             borderRadius: '16px',
             padding: '1.45rem',
             boxShadow: '0 4px 16px rgba(35, 30, 25, 0.03)'
@@ -442,7 +442,7 @@ export default function InterviewInstructionsPage({ onNavigate, onOpenAuth }) {
                 width: '32px',
                 height: '32px',
                 borderRadius: '8px',
-                backgroundColor: '#781416',
+                backgroundColor: '#111111',
                 color: '#FFFFFF',
                 display: 'flex',
                 alignItems: 'center',
@@ -457,7 +457,7 @@ export default function InterviewInstructionsPage({ onNavigate, onOpenAuth }) {
                   fontFamily: "'Outfit', sans-serif",
                   fontSize: '1.35rem',
                   fontWeight: 900,
-                  color: '#781416',
+                  color: '#111111',
                   margin: 0,
                   lineHeight: 1.15
                 }}>
@@ -488,7 +488,7 @@ export default function InterviewInstructionsPage({ onNavigate, onOpenAuth }) {
                     width: '32px',
                     height: '32px',
                     borderRadius: '8px',
-                    backgroundColor: '#781416',
+                    backgroundColor: '#111111',
                     color: '#FFFFFF',
                     display: 'flex',
                     alignItems: 'center',
@@ -502,7 +502,7 @@ export default function InterviewInstructionsPage({ onNavigate, onOpenAuth }) {
                       {activeTest.course} · {activeTest.branch ? activeTest.branch.split(' ')[0] : ''} · {activeTest.year}
                     </div>
                     <div style={{ fontSize: '0.76rem', color: '#70675D', fontWeight: 600 }}>
-                      Target Role: <strong style={{ color: '#781416' }}>{activeTest.targetRole}</strong> · Resume: <strong>{activeTest.resume?.name || 'Attached'}</strong>
+                      Target Role: <strong style={{ color: '#111111' }}>{activeTest.targetRole}</strong> · Resume: <strong>{activeTest.resume?.name || 'Attached'}</strong>
                     </div>
                   </div>
                 </div>
@@ -523,8 +523,8 @@ export default function InterviewInstructionsPage({ onNavigate, onOpenAuth }) {
                     onClick={() => onNavigate && onNavigate('interview-confirm')}
                     style={{
                       backgroundColor: '#FFFFFF',
-                      border: '1px solid #781416',
-                      color: '#781416',
+                      border: '1px solid #111111',
+                      color: '#111111',
                       borderRadius: '6px',
                       padding: '0.25rem 0.6rem',
                       fontSize: '0.72rem',
@@ -658,8 +658,8 @@ export default function InterviewInstructionsPage({ onNavigate, onOpenAuth }) {
                     Setup Instructions:
                   </div>
                   <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem', fontSize: '0.76rem', fontWeight: 700 }}>
-                    <span style={{ color: '#781416' }}>📷 Webcam: REQUIRED</span>
-                    <span style={{ color: '#781416' }}>🎙 Microphone: REQUIRED</span>
+                    <span style={{ color: '#111111' }}>📷 Webcam: REQUIRED</span>
+                    <span style={{ color: '#111111' }}>🎙 Microphone: REQUIRED</span>
                   </div>
                 </div>
 
@@ -724,12 +724,12 @@ export default function InterviewInstructionsPage({ onNavigate, onOpenAuth }) {
                       justifyContent: 'space-between',
                       padding: '0.5rem 0.65rem',
                       borderRadius: '8px',
-                      backgroundColor: '#FAF7F2',
+                      backgroundColor: '#FFFFFF',
                       marginBottom: '0.5rem',
                       border: '1px solid #EFEAE3'
                     }}>
                       <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
-                        <Camera size={16} color="#781416" />
+                        <Camera size={16} color="#111111" />
                         <span style={{ fontSize: '0.8rem', fontWeight: 700, color: '#1C1814' }}>Webcam</span>
                       </div>
                       <span
@@ -756,12 +756,12 @@ export default function InterviewInstructionsPage({ onNavigate, onOpenAuth }) {
                       justifyContent: 'space-between',
                       padding: '0.5rem 0.65rem',
                       borderRadius: '8px',
-                      backgroundColor: '#FAF7F2',
+                      backgroundColor: '#FFFFFF',
                       marginBottom: '0.5rem',
                       border: '1px solid #EFEAE3'
                     }}>
                       <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
-                        <Mic size={16} color="#781416" />
+                        <Mic size={16} color="#111111" />
                         <span style={{ fontSize: '0.8rem', fontWeight: 700, color: '#1C1814' }}>Microphone</span>
                       </div>
                       <span
@@ -810,7 +810,7 @@ export default function InterviewInstructionsPage({ onNavigate, onOpenAuth }) {
                       disabled={deviceCheckState.isChecking}
                       style={{
                         width: '100%',
-                        backgroundColor: deviceCheckState.isVerified ? '#0E7A4A' : '#781416',
+                        backgroundColor: deviceCheckState.isVerified ? '#0E7A4A' : '#111111',
                         color: '#FFFFFF',
                         border: 'none',
                         borderRadius: '8px',
@@ -928,7 +928,7 @@ export default function InterviewInstructionsPage({ onNavigate, onOpenAuth }) {
 
             {/* Introductory Highlighted Card: Complete Test Flow */}
             <div style={{
-              backgroundColor: '#FEF9EE',
+              backgroundColor: '#FAFAFA',
               border: '1.5px solid #F5E6C8',
               borderRadius: '12px',
               padding: '1rem 1.25rem',
@@ -975,7 +975,7 @@ export default function InterviewInstructionsPage({ onNavigate, onOpenAuth }) {
                     key={item.num}
                     style={{
                       backgroundColor: '#FFFFFF',
-                      border: '1.5px solid #EDE5D6',
+                      border: '1.5px solid #E4E4E7',
                       borderRadius: '10px',
                       padding: '0.9rem',
                       display: 'flex',
@@ -985,10 +985,10 @@ export default function InterviewInstructionsPage({ onNavigate, onOpenAuth }) {
                     }}
                     onMouseEnter={(e) => {
                       e.currentTarget.style.borderColor = '#C88D2D';
-                      e.currentTarget.style.backgroundColor = '#FFFDF9';
+                      e.currentTarget.style.backgroundColor = '#FFFFFF';
                     }}
                     onMouseLeave={(e) => {
-                      e.currentTarget.style.borderColor = '#EDE5D6';
+                      e.currentTarget.style.borderColor = '#E4E4E7';
                       e.currentTarget.style.backgroundColor = '#FFFFFF';
                     }}
                   >
@@ -1060,7 +1060,7 @@ export default function InterviewInstructionsPage({ onNavigate, onOpenAuth }) {
                 style={{
                   backgroundColor: '#FFFFFF',
                   color: '#2C2620',
-                  border: '1.5px solid #EDE5D6',
+                  border: '1.5px solid #E4E4E7',
                   borderRadius: '10px',
                   padding: '0.75rem 1.45rem',
                   fontSize: '0.9rem',
@@ -1074,10 +1074,10 @@ export default function InterviewInstructionsPage({ onNavigate, onOpenAuth }) {
                 }}
                 onMouseEnter={(e) => {
                   e.currentTarget.style.borderColor = '#C88D2D';
-                  e.currentTarget.style.backgroundColor = '#FAF7F2';
+                  e.currentTarget.style.backgroundColor = '#FFFFFF';
                 }}
                 onMouseLeave={(e) => {
-                  e.currentTarget.style.borderColor = '#EDE5D6';
+                  e.currentTarget.style.borderColor = '#E4E4E7';
                   e.currentTarget.style.backgroundColor = '#FFFFFF';
                 }}
               >
@@ -1104,7 +1104,7 @@ export default function InterviewInstructionsPage({ onNavigate, onOpenAuth }) {
                   }
                 }}
                 style={{
-                  backgroundColor: deviceCheckState.isVerified ? '#781416' : '#9CA3AF',
+                  backgroundColor: deviceCheckState.isVerified ? '#111111' : '#9CA3AF',
                   color: '#FFFFFF',
                   border: 'none',
                   borderRadius: '10px',
@@ -1115,19 +1115,19 @@ export default function InterviewInstructionsPage({ onNavigate, onOpenAuth }) {
                   display: 'inline-flex',
                   alignItems: 'center',
                   gap: '0.55rem',
-                  boxShadow: deviceCheckState.isVerified ? '0 6px 18px rgba(120, 20, 22, 0.32)' : 'none',
+                  boxShadow: deviceCheckState.isVerified ? '0 6px 18px rgba(17, 17, 17, 0.32)' : 'none',
                   opacity: deviceCheckState.isVerified ? 1 : 0.65,
                   transition: 'all 0.2s ease'
                 }}
                 onMouseEnter={(e) => {
                   if (deviceCheckState.isVerified) {
-                    e.currentTarget.style.backgroundColor = '#631012';
+                    e.currentTarget.style.backgroundColor = '#27272A';
                     e.currentTarget.style.transform = 'translateY(-1px)';
                   }
                 }}
                 onMouseLeave={(e) => {
                   if (deviceCheckState.isVerified) {
-                    e.currentTarget.style.backgroundColor = '#781416';
+                    e.currentTarget.style.backgroundColor = '#111111';
                     e.currentTarget.style.transform = 'translateY(0)';
                   }
                 }}
@@ -1156,8 +1156,8 @@ export default function InterviewInstructionsPage({ onNavigate, onOpenAuth }) {
 
             {/* Important Rules Card */}
             <div style={{
-              backgroundColor: '#FCFAF6',
-              border: '1.5px solid #EBE4D5',
+              backgroundColor: '#FFFFFF',
+              border: '1.5px solid #E4E4E7',
               borderRadius: '16px',
               padding: '1.25rem',
               boxShadow: '0 4px 16px rgba(35, 30, 25, 0.03)'
@@ -1167,7 +1167,7 @@ export default function InterviewInstructionsPage({ onNavigate, onOpenAuth }) {
                   width: '28px',
                   height: '28px',
                   borderRadius: '6px',
-                  backgroundColor: '#781416',
+                  backgroundColor: '#111111',
                   color: '#FFFFFF',
                   display: 'flex',
                   alignItems: 'center',
@@ -1180,7 +1180,7 @@ export default function InterviewInstructionsPage({ onNavigate, onOpenAuth }) {
                   fontFamily: "'Outfit', sans-serif",
                   fontSize: '1.12rem',
                   fontWeight: 900,
-                  color: '#781416',
+                  color: '#111111',
                   margin: 0
                 }}>
                   Important Rules
@@ -1197,8 +1197,8 @@ export default function InterviewInstructionsPage({ onNavigate, onOpenAuth }) {
                         width: '24px',
                         height: '24px',
                         borderRadius: '6px',
-                        backgroundColor: '#FAF5ED',
-                        border: '1px solid #E8DFCF',
+                        backgroundColor: '#FAFAFA',
+                        border: '1px solid #E4E4E7',
                         display: 'flex',
                         alignItems: 'center',
                         justifyContent: 'center',
@@ -1239,9 +1239,9 @@ export default function InterviewInstructionsPage({ onNavigate, onOpenAuth }) {
 
             {/* Bottom Quote Card (Matches Reference Image) */}
             <div style={{
-              backgroundColor: '#FAF5ED',
+              backgroundColor: '#FAFAFA',
               borderRadius: '12px',
-              border: '1.5px solid #E8DFCF',
+              border: '1.5px solid #E4E4E7',
               padding: '0.9rem 1.15rem',
               boxShadow: '0 2px 6px rgba(35, 30, 25, 0.03)'
             }}>
@@ -1268,7 +1268,7 @@ export default function InterviewInstructionsPage({ onNavigate, onOpenAuth }) {
                 textAlign: 'right',
                 fontSize: '0.74rem',
                 fontWeight: 800,
-                color: '#781416',
+                color: '#111111',
                 marginTop: '0.4rem'
               }}>
                 — ProfessorVirus

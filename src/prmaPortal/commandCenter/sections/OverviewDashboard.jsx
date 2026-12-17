@@ -39,7 +39,7 @@ export default function OverviewDashboard({
   return (
     <div className="space-y-6">
       {/* Top Welcome & Quick Banner */}
-      <div className="relative rounded-3xl bg-gradient-to-r from-[#57091E] via-[#780D29] to-[#3B0513] text-white p-6 lg:p-8 shadow-xl border border-[#D4A63F]/25 overflow-hidden">
+      <div className="relative rounded-3xl bg-gradient-to-r from-[#09090B] via-[#111111] to-[#09090B] text-white p-6 lg:p-8 shadow-xl border border-[#D4A63F]/25 overflow-hidden">
         {/* Background decorative watermark */}
         <div className="absolute right-0 top-0 bottom-0 w-96 opacity-10 pointer-events-none flex items-center justify-center">
           <Sparkles className="w-80 h-80 text-[#D4A63F]" />
@@ -203,7 +203,7 @@ export default function OverviewDashboard({
           <div className="bg-white rounded-2xl p-6 border border-slate-200 shadow-xs">
             <div className="flex items-center justify-between mb-4">
               <div className="flex items-center gap-2">
-                <AlertCircle className="w-4 h-4 text-[#780D29]" />
+                <AlertCircle className="w-4 h-4 text-[#111111]" />
                 <h3 className="text-sm font-extrabold text-slate-800 uppercase tracking-wider">
                   Actionable Operational Items
                 </h3>
@@ -219,15 +219,15 @@ export default function OverviewDashboard({
                   <div
                     key={idx}
                     onClick={() => onNavigateTab(act.linkTab)}
-                    className="p-3.5 rounded-xl bg-slate-50 hover:bg-[#780D29]/5 border border-slate-200 hover:border-[#780D29]/30 transition-all flex items-center justify-between cursor-pointer group"
+                    className="p-3.5 rounded-xl bg-slate-50 hover:bg-[#111111]/5 border border-slate-200 hover:border-[#111111]/30 transition-all flex items-center justify-between cursor-pointer group"
                   >
                     <div className="flex items-center gap-3">
                       <span className={`w-2.5 h-2.5 rounded-full ${act.urgency === 'high' ? 'bg-red-500 animate-ping' : 'bg-amber-500'}`} />
-                      <span className="text-xs font-bold text-slate-800 group-hover:text-[#780D29] transition-colors">
+                      <span className="text-xs font-bold text-slate-800 group-hover:text-[#111111] transition-colors">
                         {act.title}
                       </span>
                     </div>
-                    <div className="flex items-center gap-1 text-xs font-bold text-[#780D29]">
+                    <div className="flex items-center gap-1 text-xs font-bold text-[#111111]">
                       <span>Open</span>
                       <ChevronRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
                     </div>
@@ -251,7 +251,7 @@ export default function OverviewDashboard({
               <button
                 type="button"
                 onClick={() => onNavigateTab('applications')}
-                className="text-xs font-bold text-[#780D29] hover:underline flex items-center gap-1"
+                className="text-xs font-bold text-[#111111] hover:underline flex items-center gap-1"
               >
                 <span>View All ({applications.length})</span>
                 <ArrowRight className="w-3.5 h-3.5" />
@@ -290,7 +290,7 @@ export default function OverviewDashboard({
                           <button
                             type="button"
                             onClick={() => onNavigateTab('applications')}
-                            className="text-xs font-bold text-[#780D29] hover:underline"
+                            className="text-xs font-bold text-[#111111] hover:underline"
                           >
                             Dossier →
                           </button>
@@ -315,7 +315,7 @@ export default function OverviewDashboard({
           {/* Domain Distribution */}
           <div className="bg-white rounded-2xl p-6 border border-slate-200 shadow-xs">
             <h3 className="text-sm font-extrabold text-slate-800 uppercase tracking-wider mb-4 flex items-center gap-2">
-              <Layers className="w-4 h-4 text-[#780D29]" />
+              <Layers className="w-4 h-4 text-[#111111]" />
               Domain Distribution
             </h3>
 
@@ -333,7 +333,7 @@ export default function OverviewDashboard({
                       </div>
                       <div className="w-full h-2 rounded-full bg-slate-100 overflow-hidden">
                         <div
-                          className="h-full rounded-full bg-gradient-to-r from-[#780D29] to-[#D4A63F]"
+                          className="h-full rounded-full bg-gradient-to-r from-[#111111] to-[#D4A63F]"
                           style={{ width: `${Math.max(pct, 5)}%` }}
                         />
                       </div>
@@ -349,8 +349,8 @@ export default function OverviewDashboard({
           </div>
 
           {/* Quick Company Actions Hub */}
-          <div className="bg-gradient-to-br from-[#FAF8F5] to-white rounded-2xl p-6 border border-[#D4A63F]/30 shadow-xs">
-            <h3 className="text-sm font-extrabold text-[#780D29] uppercase tracking-wider mb-3 flex items-center gap-2">
+          <div className="bg-gradient-to-br from-[#FFFFFF] to-white rounded-2xl p-6 border border-[#D4A63F]/30 shadow-xs">
+            <h3 className="text-sm font-extrabold text-[#111111] uppercase tracking-wider mb-3 flex items-center gap-2">
               <Sparkles className="w-4 h-4 text-[#D4A63F]" />
               Quick Command Actions
             </h3>
@@ -359,7 +359,7 @@ export default function OverviewDashboard({
               <button
                 type="button"
                 onClick={() => onOpenModal('add-employee')}
-                className="w-full text-left p-2.5 rounded-xl bg-white hover:bg-[#780D29]/5 border border-slate-200 text-xs font-bold text-slate-700 hover:text-[#780D29] flex items-center justify-between transition-colors"
+                className="w-full text-left p-2.5 rounded-xl bg-white hover:bg-[#111111]/5 border border-slate-200 text-xs font-bold text-slate-700 hover:text-[#111111] flex items-center justify-between transition-colors"
               >
                 <span>+ Add New Employee</span>
                 <ChevronRight className="w-3.5 h-3.5 text-slate-400" />
@@ -368,7 +368,7 @@ export default function OverviewDashboard({
               <button
                 type="button"
                 onClick={() => onOpenModal('add-project')}
-                className="w-full text-left p-2.5 rounded-xl bg-white hover:bg-[#780D29]/5 border border-slate-200 text-xs font-bold text-slate-700 hover:text-[#780D29] flex items-center justify-between transition-colors"
+                className="w-full text-left p-2.5 rounded-xl bg-white hover:bg-[#111111]/5 border border-slate-200 text-xs font-bold text-slate-700 hover:text-[#111111] flex items-center justify-between transition-colors"
               >
                 <span>+ Create Company Project</span>
                 <ChevronRight className="w-3.5 h-3.5 text-slate-400" />
@@ -377,7 +377,7 @@ export default function OverviewDashboard({
               <button
                 type="button"
                 onClick={() => onOpenModal('record-transaction')}
-                className="w-full text-left p-2.5 rounded-xl bg-white hover:bg-[#780D29]/5 border border-slate-200 text-xs font-bold text-slate-700 hover:text-[#780D29] flex items-center justify-between transition-colors"
+                className="w-full text-left p-2.5 rounded-xl bg-white hover:bg-[#111111]/5 border border-slate-200 text-xs font-bold text-slate-700 hover:text-[#111111] flex items-center justify-between transition-colors"
               >
                 <span>+ Record Income / Expense</span>
                 <ChevronRight className="w-3.5 h-3.5 text-slate-400" />
@@ -386,7 +386,7 @@ export default function OverviewDashboard({
               <button
                 type="button"
                 onClick={() => onNavigateTab('system-health')}
-                className="w-full text-left p-2.5 rounded-xl bg-white hover:bg-[#780D29]/5 border border-slate-200 text-xs font-bold text-slate-700 hover:text-[#780D29] flex items-center justify-between transition-colors"
+                className="w-full text-left p-2.5 rounded-xl bg-white hover:bg-[#111111]/5 border border-slate-200 text-xs font-bold text-slate-700 hover:text-[#111111] flex items-center justify-between transition-colors"
               >
                 <span>Check System &amp; DB Health</span>
                 <ChevronRight className="w-3.5 h-3.5 text-slate-400" />

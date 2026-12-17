@@ -184,9 +184,9 @@ export default function GiftBox3D({ onClick, isHovered = false }) {
           position: 'relative',
           width: '100%',
           height: '100%',
-          backgroundColor: '#781416',
+          backgroundColor: '#111111',
           borderRadius: '6px',
-          boxShadow: '0 6px 14px rgba(120, 20, 22, 0.45), 0 0 0 1px #F59E0B',
+          boxShadow: '0 6px 14px rgba(17, 17, 17, 0.45), 0 0 0 1px #F59E0B',
           transform: 'rotate(-18deg) scale(0.95)'
         }}>
           {/* Vertical gold ribbon */}
@@ -240,9 +240,9 @@ export default function GiftBox3D({ onClick, isHovered = false }) {
           position: 'relative',
           width: '100%',
           height: '100%',
-          backgroundColor: '#881337',
+          backgroundColor: '#111111',
           borderRadius: '5px',
-          boxShadow: '0 5px 12px rgba(136, 19, 55, 0.4), 0 0 0 1px #FBBF24',
+          boxShadow: '0 5px 12px rgba(17, 17, 17, 0.4), 0 0 0 1px #FBBF24',
           transform: 'rotate(15deg) scale(0.9)'
         }}>
           {/* Vertical ribbon */}
@@ -317,7 +317,7 @@ export default function GiftBox3D({ onClick, isHovered = false }) {
             width: '134px',
             height: '28px',
             borderRadius: '9px 9px 5px 5px',
-            background: 'linear-gradient(180deg, #991B1B 0%, #781416 60%, #5B0F11 100%)',
+            background: 'linear-gradient(180deg, #991B1B 0%, #111111 60%, #09090B 100%)',
             border: '2px solid #D97706',
             borderBottom: '3px solid #78350F',
             boxShadow: '0 6px 14px rgba(0, 0, 0, 0.35), inset 0 2px 3px rgba(254, 240, 138, 0.5), inset 0 -2px 4px rgba(0, 0, 0, 0.4)',
@@ -381,7 +381,7 @@ export default function GiftBox3D({ onClick, isHovered = false }) {
             height: '88px',
             marginTop: '-2px',
             borderRadius: '0 0 12px 12px',
-            background: 'linear-gradient(180deg, #781416 0%, #631012 40%, #4C0B0D 100%)',
+            background: 'linear-gradient(180deg, #111111 0%, #27272A 40%, #09090B 100%)',
             border: '2px solid #B45309',
             borderTop: 'none',
             boxShadow: '0 12px 28px rgba(90, 10, 14, 0.45), inset 0 0 16px rgba(0, 0, 0, 0.5), inset 0 2px 4px rgba(254, 240, 138, 0.2)',

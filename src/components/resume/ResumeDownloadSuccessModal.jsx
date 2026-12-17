@@ -65,7 +65,7 @@ export default function ResumeDownloadSuccessModal({
         {/* Top Decorative Header Accent */}
         <div
           style={{
-            background: 'linear-gradient(135deg, #781416 0%, #8C1C24 60%, #B82834 100%)',
+            background: 'linear-gradient(135deg, #111111 0%, #111111 60%, #B82834 100%)',
             padding: '1.65rem 1.65rem 1.45rem',
             color: '#FFFFFF',
             position: 'relative',
@@ -180,7 +180,7 @@ export default function ResumeDownloadSuccessModal({
           ) : (
             <div
               style={{
-                backgroundColor: '#FEF9EE',
+                backgroundColor: '#FAFAFA',
                 border: '1.5px solid #FCD34D',
                 borderRadius: '12px',
                 padding: '0.8rem 1rem',
@@ -214,8 +214,8 @@ export default function ResumeDownloadSuccessModal({
           {/* Motivational ATS Hook */}
           <div
             style={{
-              backgroundColor: '#FAF5ED',
-              border: '1px solid #E8DFCF',
+              backgroundColor: '#FAFAFA',
+              border: '1px solid #E4E4E7',
               borderRadius: '14px',
               padding: '0.95rem 1.15rem',
               marginBottom: '1.35rem',
@@ -254,7 +254,7 @@ export default function ResumeDownloadSuccessModal({
                 width: '100%',
                 padding: '0.85rem 1.25rem',
                 borderRadius: '12px',
-                background: 'linear-gradient(135deg, #781416 0%, #9B1B26 100%)',
+                background: 'linear-gradient(135deg, #111111 0%, #27272A 100%)',
                 color: '#FFFFFF',
                 border: 'none',
                 fontFamily: "'Outfit', 'Plus Jakarta Sans', sans-serif",
@@ -265,16 +265,16 @@ export default function ResumeDownloadSuccessModal({
                 alignItems: 'center',
                 justifyContent: 'center',
                 gap: '0.55rem',
-                boxShadow: '0 6px 20px rgba(120, 20, 22, 0.32)',
+                boxShadow: '0 6px 20px rgba(17, 17, 17, 0.32)',
                 transition: 'all 0.18s ease'
               }}
               onMouseEnter={(e) => {
                 e.currentTarget.style.transform = 'translateY(-1px)';
-                e.currentTarget.style.boxShadow = '0 8px 24px rgba(120, 20, 22, 0.42)';
+                e.currentTarget.style.boxShadow = '0 8px 24px rgba(17, 17, 17, 0.42)';
               }}
               onMouseLeave={(e) => {
                 e.currentTarget.style.transform = 'translateY(0)';
-                e.currentTarget.style.boxShadow = '0 6px 20px rgba(120, 20, 22, 0.32)';
+                e.currentTarget.style.boxShadow = '0 6px 20px rgba(17, 17, 17, 0.32)';
               }}
             >
               <Award size={18} color="#FFD166" />
@@ -307,15 +307,15 @@ export default function ResumeDownloadSuccessModal({
                   transition: 'all 0.15s ease'
                 }}
                 onMouseEnter={(e) => {
-                  e.currentTarget.style.borderColor = '#781416';
-                  e.currentTarget.style.backgroundColor = '#FAF5ED';
+                  e.currentTarget.style.borderColor = '#111111';
+                  e.currentTarget.style.backgroundColor = '#FAFAFA';
                 }}
                 onMouseLeave={(e) => {
                   e.currentTarget.style.borderColor = '#E2E8F0';
                   e.currentTarget.style.backgroundColor = '#FFFFFF';
                 }}
               >
-                <Eye size={16} color="#781416" />
+                <Eye size={16} color="#111111" />
                 <span>Preview Resume</span>
               </button>
 
@@ -342,8 +342,8 @@ export default function ResumeDownloadSuccessModal({
                   transition: 'all 0.15s ease'
                 }}
                 onMouseEnter={(e) => {
-                  e.currentTarget.style.borderColor = '#781416';
-                  e.currentTarget.style.backgroundColor = '#FAF5ED';
+                  e.currentTarget.style.borderColor = '#111111';
+                  e.currentTarget.style.backgroundColor = '#FAFAFA';
                 }}
                 onMouseLeave={(e) => {
                   e.currentTarget.style.borderColor = '#E2E8F0';
@@ -378,7 +378,7 @@ export default function ResumeDownloadSuccessModal({
                 }}
                 onMouseEnter={(e) => {
                   e.currentTarget.style.borderColor = '#C88D2D';
-                  e.currentTarget.style.backgroundColor = '#FEF9EE';
+                  e.currentTarget.style.backgroundColor = '#FAFAFA';
                 }}
                 onMouseLeave={(e) => {
                   e.currentTarget.style.borderColor = '#E2E8F0';

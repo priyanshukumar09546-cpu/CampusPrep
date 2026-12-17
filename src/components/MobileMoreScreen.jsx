@@ -212,7 +212,7 @@ export default function MobileMoreScreen({ onNavigate, onOpenAuth }) {
 
           <button 
             onClick={() => alert(`Profile for ${displayName}`)}
-            className="text-xs font-bold text-[#7A2327] hover:underline flex items-center gap-1 cursor-pointer"
+            className="text-xs font-bold text-[#111111] hover:underline flex items-center gap-1 cursor-pointer"
           >
             <span>View Profile</span>
             <ArrowRight size={13} strokeWidth={2.5} />
@@ -224,7 +224,7 @@ export default function MobileMoreScreen({ onNavigate, onOpenAuth }) {
       <div className="px-5 mb-3 z-10">
         <div className="grid grid-cols-3 gap-2">
           <div className="bg-[#0B0B0B] rounded-2xl py-3 px-2 border border-orange-100/70 shadow-xs flex flex-col items-center text-center">
-            <span className="font-['Outfit',sans-serif] font-black text-xl text-[#7A2327]">
+            <span className="font-['Outfit',sans-serif] font-black text-xl text-[#111111]">
               12
             </span>
             <span className="text-[10px] text-stone-500 font-semibold mt-0.5">
@@ -233,7 +233,7 @@ export default function MobileMoreScreen({ onNavigate, onOpenAuth }) {
           </div>
 
           <div className="bg-[#0B0B0B] rounded-2xl py-3 px-2 border border-orange-100/70 shadow-xs flex flex-col items-center text-center">
-            <span className="font-['Outfit',sans-serif] font-black text-xl text-[#7A2327]">
+            <span className="font-['Outfit',sans-serif] font-black text-xl text-[#111111]">
               8
             </span>
             <span className="text-[10px] text-stone-500 font-semibold mt-0.5">
@@ -242,7 +242,7 @@ export default function MobileMoreScreen({ onNavigate, onOpenAuth }) {
           </div>
 
           <div className="bg-[#0B0B0B] rounded-2xl py-3 px-2 border border-orange-100/70 shadow-xs flex flex-col items-center text-center">
-            <span className="font-['Outfit',sans-serif] font-black text-xl text-[#7A2327]">
+            <span className="font-['Outfit',sans-serif] font-black text-xl text-[#111111]">
               4
             </span>
             <span className="text-[10px] text-stone-500 font-semibold mt-0.5">
@@ -294,7 +294,7 @@ export default function MobileMoreScreen({ onNavigate, onOpenAuth }) {
                   <Icon size={16} strokeWidth={2.2} />
                 </div>
                 <div className="min-w-0">
-                  <div className="font-['Outfit',sans-serif] font-bold text-xs text-stone-900 truncate group-hover:text-[#7A2327]">
+                  <div className="font-['Outfit',sans-serif] font-bold text-xs text-stone-900 truncate group-hover:text-[#111111]">
                     {tool.name}
                   </div>
                   <div className="text-[10px] text-stone-400 truncate">

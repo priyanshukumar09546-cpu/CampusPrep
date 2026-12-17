@@ -206,7 +206,7 @@ export default function AIStudyModal({ isOpen, onClose }) {
                 alignItems: 'center',
                 justifyContent: 'center',
                 marginBottom: '0.75rem',
-                boxShadow: '0 8px 24px rgba(122, 28, 40, 0.4)'
+                boxShadow: '0 8px 24px rgba(17, 17, 17, 0.4)'
               }}>
                 <img 
                   src="/assets/hero_virus.png" 
@@ -254,8 +254,8 @@ export default function AIStudyModal({ isOpen, onClose }) {
               style={{
                 alignSelf: m.sender === 'user' ? 'flex-end' : 'flex-start',
                 maxWidth: '86%',
-                backgroundColor: m.sender === 'user' ? '#7A1C28' : 'rgba(255, 255, 255, 0.08)',
-                backgroundImage: m.sender === 'user' ? 'linear-gradient(135deg, #85182A 0%, #63121F 100%)' : 'none',
+                backgroundColor: m.sender === 'user' ? '#111111' : 'rgba(255, 255, 255, 0.08)',
+                backgroundImage: m.sender === 'user' ? 'linear-gradient(135deg, #111111 0%, #27272A 100%)' : 'none',
                 border: m.sender === 'user' ? 'none' : '1px solid rgba(255, 255, 255, 0.12)',
                 color: '#FFFFFF',
                 padding: '0.85rem 1rem',
@@ -365,8 +365,8 @@ export default function AIStudyModal({ isOpen, onClose }) {
                 width: '36px',
                 height: '36px',
                 borderRadius: '50%',
-                backgroundColor: '#7A1C28',
-                backgroundImage: 'linear-gradient(135deg, #85182A 0%, #63121F 100%)',
+                backgroundColor: '#111111',
+                backgroundImage: 'linear-gradient(135deg, #111111 0%, #27272A 100%)',
                 border: 'none',
                 display: 'flex',
                 alignItems: 'center',

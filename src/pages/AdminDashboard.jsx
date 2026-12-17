@@ -1515,7 +1515,7 @@ export default function AdminDashboard({ onNavigate, onLogout }) {
     });
 
     return (
-      <div style={{ backgroundColor: '#ffffff', borderRadius: '16px', border: '1.5px solid #E8E2D5', padding: '1.15rem', marginBottom: '1.5rem', boxShadow: '0 4px 14px rgba(0,0,0,0.02)' }}>
+      <div style={{ backgroundColor: '#ffffff', borderRadius: '16px', border: '1.5px solid #E4E4E7', padding: '1.15rem', marginBottom: '1.5rem', boxShadow: '0 4px 14px rgba(0,0,0,0.02)' }}>
         <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '0.85rem', flexWrap: 'wrap', gap: '0.5rem' }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
             <div style={{ backgroundColor: '#1F2421', color: '#ffffff', borderRadius: '8px', padding: '0.35rem', display: 'flex' }}>
@@ -1531,7 +1531,7 @@ export default function AdminDashboard({ onNavigate, onLogout }) {
             </div>
           </div>
           <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', flexWrap: 'wrap' }}>
-            <span style={{ fontSize: '0.76rem', backgroundColor: '#FDF6E8', color: '#1F2421', border: '1px solid #E8D3B0', padding: '0.2rem 0.6rem', borderRadius: '8px', fontWeight: 800 }}>
+            <span style={{ fontSize: '0.76rem', backgroundColor: '#F4F4F5', color: '#1F2421', border: '1px solid #E4E4E7', padding: '0.2rem 0.6rem', borderRadius: '8px', fontWeight: 800 }}>
               Total Notes: <strong style={{ color: '#C88D2D' }}>{totalN}</strong>
             </span>
             <span style={{ fontSize: '0.76rem', backgroundColor: '#eff6ff', color: '#1e40af', border: '1px solid #bfdbfe', padding: '0.2rem 0.6rem', borderRadius: '8px', fontWeight: 800 }}>
@@ -1582,18 +1582,18 @@ export default function AdminDashboard({ onNavigate, onLogout }) {
 
   return (
     <div style={{
-      minHeight: '100vh', backgroundColor: '#FAF7F2', color: '#1F2421', display: 'flex', fontFamily: "'Inter', sans-serif"
+      minHeight: '100vh', backgroundColor: '#FFFFFF', color: '#1F2421', display: 'flex', fontFamily: "'Inter', sans-serif"
     }}>
       
       {/* 1. LEFT SIDEBAR */}
       <aside className="admin-sidebar" style={{
         width: sidebarOpen ? '260px' : '0px', minWidth: sidebarOpen ? '260px' : '0px',
-        backgroundColor: '#ffffff', borderRight: '1.5px solid #E8E2D5', display: 'flex', flexDirection: 'column',
+        backgroundColor: '#ffffff', borderRight: '1.5px solid #E4E4E7', display: 'flex', flexDirection: 'column',
         justifyContent: 'space-between', transition: 'all 0.25s ease', overflow: 'hidden', zIndex: 50
       }}>
         <div>
           {/* LOGO HEADER */}
-          <div style={{ padding: '1.25rem 1.25rem 1rem 1.25rem', display: 'flex', alignItems: 'center', gap: '0.65rem', borderBottom: '1px solid #F6F2E9' }}>
+          <div style={{ padding: '1.25rem 1.25rem 1rem 1.25rem', display: 'flex', alignItems: 'center', gap: '0.65rem', borderBottom: '1px solid #F4F4F5' }}>
             <div style={{
               width: '40px', height: '40px', borderRadius: '50%', backgroundColor: '#ffffff', overflow: 'hidden',
               display: 'flex', alignItems: 'center', justifyContent: 'center', border: '2px solid #C88D2D', flexShrink: 0
@@ -1630,7 +1630,7 @@ export default function AdminDashboard({ onNavigate, onLogout }) {
                   style={{
                     display: 'flex', alignItems: 'center', justifyContent: 'space-between', width: '100%',
                     padding: '0.6rem 0.85rem', borderRadius: '12px', border: 'none',
-                    backgroundColor: isActive ? '#FDF6E8' : 'transparent',
+                    backgroundColor: isActive ? '#F4F4F5' : 'transparent',
                     color: isActive ? '#1F2421' : '#475569', fontWeight: isActive ? 800 : 600,
                     fontSize: '0.86rem', cursor: 'pointer', transition: 'all 0.15s ease'
                   }}
@@ -1653,7 +1653,7 @@ export default function AdminDashboard({ onNavigate, onLogout }) {
         {/* BOTTOM ADMIN FOOTER CARD */}
         <div style={{ padding: '1rem 0.85rem' }}>
           <div style={{
-            backgroundColor: '#FAF7F2', borderRadius: '18px', border: '1.5px solid #E8E2D5', padding: '0.85rem',
+            backgroundColor: '#FFFFFF', borderRadius: '18px', border: '1.5px solid #E4E4E7', padding: '0.85rem',
             boxShadow: '0 4px 12px rgba(31,36,33,0.04)'
           }}>
             <div style={{ fontSize: '0.74rem', fontWeight: 700, color: '#1F2421', lineHeight: 1.3, marginBottom: '0.5rem' }}>
@@ -1696,7 +1696,7 @@ export default function AdminDashboard({ onNavigate, onLogout }) {
         
         {/* TOP HEADER */}
         <header style={{
-          backgroundColor: '#ffffff', borderBottom: '1.5px solid #E8E2D5', height: '65px', padding: '0 1.5rem',
+          backgroundColor: '#ffffff', borderBottom: '1.5px solid #E4E4E7', height: '65px', padding: '0 1.5rem',
           display: 'flex', alignItems: 'center', justifyContent: 'space-between', position: 'sticky', top: 0, zIndex: 40
         }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: '1rem', flex: 1, maxWidth: '500px' }}>
@@ -1715,7 +1715,7 @@ export default function AdminDashboard({ onNavigate, onLogout }) {
                   if (activeTab !== 'pyqs') setActiveTab('pyqs');
                 }}
                 style={{
-                  width: '100%', backgroundColor: '#F6F2E9', border: '1px solid #E8E2D5', borderRadius: '9999px',
+                  width: '100%', backgroundColor: '#F4F4F5', border: '1px solid #E4E4E7', borderRadius: '9999px',
                   padding: '0.45rem 0.85rem 0.45rem 2.2rem', fontSize: '0.84rem', color: '#1F2421', outline: 'none'
                 }}
               />
@@ -1723,7 +1723,7 @@ export default function AdminDashboard({ onNavigate, onLogout }) {
           </div>
 
           <div style={{ display: 'flex', alignItems: 'center', gap: '1rem' }}>
-            <button onClick={fetchDashboardData} title="Refresh Live DB" style={{ background: 'none', border: '1px solid #E8E2D5', borderRadius: '8px', padding: '0.35rem 0.6rem', color: '#1F2421', cursor: 'pointer', display: 'flex', alignItems: 'center', gap: '0.3rem', fontSize: '0.78rem', fontWeight: 700 }}>
+            <button onClick={fetchDashboardData} title="Refresh Live DB" style={{ background: 'none', border: '1px solid #E4E4E7', borderRadius: '8px', padding: '0.35rem 0.6rem', color: '#1F2421', cursor: 'pointer', display: 'flex', alignItems: 'center', gap: '0.3rem', fontSize: '0.78rem', fontWeight: 700 }}>
               <RefreshCw size={14} className={loading ? 'spin' : ''} /> Sync DB
             </button>
 
@@ -1731,7 +1731,7 @@ export default function AdminDashboard({ onNavigate, onLogout }) {
             <div style={{ position: 'relative' }}>
               <div 
                 onClick={() => setShowProfileMenu(!showProfileMenu)}
-                style={{ display: 'flex', alignItems: 'center', gap: '0.6rem', borderLeft: '1px solid #E8E2D5', paddingLeft: '1rem', cursor: 'pointer', userSelect: 'none' }}
+                style={{ display: 'flex', alignItems: 'center', gap: '0.6rem', borderLeft: '1px solid #E4E4E7', paddingLeft: '1rem', cursor: 'pointer', userSelect: 'none' }}
               >
                 <div style={{ width: '36px', height: '36px', borderRadius: '50%', backgroundColor: '#1F2421', color: '#ffffff', fontWeight: 800, fontSize: '0.9rem', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
                   {adminUser.name ? adminUser.name.charAt(0).toUpperCase() : 'A'}
@@ -2257,7 +2257,7 @@ export default function AdminDashboard({ onNavigate, onLogout }) {
                       href="/AKTU_PYQ_MISSING_PAPERS_REPORT.csv"
                       download="AKTU_PYQ_MISSING_PAPERS_REPORT.csv"
                       style={{
-                        backgroundColor: '#ffffff', border: '1.5px solid #E8E2D5', borderRadius: '10px',
+                        backgroundColor: '#ffffff', border: '1.5px solid #E4E4E7', borderRadius: '10px',
                         padding: '0.55rem 0.95rem', fontSize: '0.82rem', fontWeight: 800, color: '#DC2626',
                         cursor: 'pointer', display: 'flex', alignItems: 'center', gap: '0.4rem', textDecoration: 'none',
                         boxShadow: '0 2px 5px rgba(0,0,0,0.03)', transition: 'all 0.15s ease'
@@ -2270,7 +2270,7 @@ export default function AdminDashboard({ onNavigate, onLogout }) {
                     <button
                       onClick={() => window.open('/pyqs', '_blank', 'noopener,noreferrer')}
                       style={{
-                        backgroundColor: '#ffffff', border: '1.5px solid #E8E2D5', borderRadius: '10px',
+                        backgroundColor: '#ffffff', border: '1.5px solid #E4E4E7', borderRadius: '10px',
                         padding: '0.55rem 0.95rem', fontSize: '0.82rem', fontWeight: 800, color: '#1F2421',
                         cursor: 'pointer', display: 'flex', alignItems: 'center', gap: '0.4rem',
                         boxShadow: '0 2px 5px rgba(0,0,0,0.03)', transition: 'all 0.15s ease'
@@ -2285,7 +2285,7 @@ export default function AdminDashboard({ onNavigate, onLogout }) {
                 {renderCourseKpiCards(c => { setPyqCourseFilter(c); setPyqPage(1); })}
 
                 {/* TOP FILTER BAR & KPI STATISTICS CARDS ROW */}
-                <div style={{ backgroundColor: '#ffffff', borderRadius: '16px', border: '1.5px solid #E8E2D5', padding: '1.1rem', marginBottom: '1.5rem', boxShadow: '0 4px 14px rgba(0,0,0,0.02)' }}>
+                <div style={{ backgroundColor: '#ffffff', borderRadius: '16px', border: '1.5px solid #E4E4E7', padding: '1.1rem', marginBottom: '1.5rem', boxShadow: '0 4px 14px rgba(0,0,0,0.02)' }}>
                   <div style={{ display: 'grid', gridTemplateColumns: 'minmax(280px, 1.5fr) auto', gap: '1rem', alignItems: 'center' }}>
                     
                     <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem', flexWrap: 'wrap' }}>
@@ -2305,8 +2305,8 @@ export default function AdminDashboard({ onNavigate, onLogout }) {
                             }
                           }}
                           style={{
-                            width: '100%', border: '1.5px solid #E8E2D5', borderRadius: '10px', padding: '0.55rem 0.85rem',
-                            fontSize: '0.84rem', fontWeight: 800, color: '#1F2421', backgroundColor: '#FAF7F2', outline: 'none', cursor: 'pointer'
+                            width: '100%', border: '1.5px solid #E4E4E7', borderRadius: '10px', padding: '0.55rem 0.85rem',
+                            fontSize: '0.84rem', fontWeight: 800, color: '#1F2421', backgroundColor: '#FFFFFF', outline: 'none', cursor: 'pointer'
                           }}
                         >
                           <option value="All">All Courses (24 Programmes)</option>
@@ -2327,8 +2327,8 @@ export default function AdminDashboard({ onNavigate, onLogout }) {
                               value={pyqBranchFilter}
                               onChange={(e) => { setPyqBranchFilter(e.target.value); setPyqPage(1); }}
                               style={{
-                                width: '100%', border: '1.5px solid #E8E2D5', borderRadius: '10px', padding: '0.55rem 0.85rem',
-                                fontSize: '0.84rem', fontWeight: 800, color: '#1F2421', backgroundColor: '#FAF7F2', outline: 'none', cursor: 'pointer'
+                                width: '100%', border: '1.5px solid #E4E4E7', borderRadius: '10px', padding: '0.55rem 0.85rem',
+                                fontSize: '0.84rem', fontWeight: 800, color: '#1F2421', backgroundColor: '#FFFFFF', outline: 'none', cursor: 'pointer'
                               }}
                             >
                               <option value="All">All Branches</option>
@@ -2351,8 +2351,8 @@ export default function AdminDashboard({ onNavigate, onLogout }) {
                               value={pyqYearFilter}
                               onChange={(e) => { setPyqYearFilter(e.target.value); setPyqPage(1); }}
                               style={{
-                                width: '100%', border: '1.5px solid #E8E2D5', borderRadius: '10px', padding: '0.55rem 0.85rem',
-                                fontSize: '0.84rem', fontWeight: 800, color: '#1F2421', backgroundColor: '#FAF7F2', outline: 'none', cursor: 'pointer'
+                                width: '100%', border: '1.5px solid #E4E4E7', borderRadius: '10px', padding: '0.55rem 0.85rem',
+                                fontSize: '0.84rem', fontWeight: 800, color: '#1F2421', backgroundColor: '#FFFFFF', outline: 'none', cursor: 'pointer'
                               }}
                             >
                               <option value="All">All Years</option>
@@ -2373,8 +2373,8 @@ export default function AdminDashboard({ onNavigate, onLogout }) {
                               value={pyqSemesterFilter}
                               onChange={(e) => { setPyqSemesterFilter(e.target.value); setPyqPage(1); }}
                               style={{
-                                width: '100%', border: '1.5px solid #E8E2D5', borderRadius: '10px', padding: '0.55rem 0.85rem',
-                                fontSize: '0.84rem', fontWeight: 800, color: '#1F2421', backgroundColor: '#FAF7F2', outline: 'none', cursor: 'pointer'
+                                width: '100%', border: '1.5px solid #E4E4E7', borderRadius: '10px', padding: '0.55rem 0.85rem',
+                                fontSize: '0.84rem', fontWeight: 800, color: '#1F2421', backgroundColor: '#FFFFFF', outline: 'none', cursor: 'pointer'
                               }}
                             >
                               {getCourseSemesters(pyqCourseFilter).map(s => (
@@ -2392,8 +2392,8 @@ export default function AdminDashboard({ onNavigate, onLogout }) {
                                 value={pyqSpecFilter}
                                 onChange={(e) => { setPyqSpecFilter(e.target.value); setPyqPage(1); }}
                                 style={{
-                                  width: '100%', border: '1.5px solid #E8E2D5', borderRadius: '10px', padding: '0.55rem 0.85rem',
-                                  fontSize: '0.84rem', fontWeight: 800, color: '#1F2421', backgroundColor: '#FAF7F2', outline: 'none', cursor: 'pointer'
+                                  width: '100%', border: '1.5px solid #E4E4E7', borderRadius: '10px', padding: '0.55rem 0.85rem',
+                                  fontSize: '0.84rem', fontWeight: 800, color: '#1F2421', backgroundColor: '#FFFFFF', outline: 'none', cursor: 'pointer'
                                 }}
                               >
                                 <option value="All">All Specializations</option>
@@ -2415,7 +2415,7 @@ export default function AdminDashboard({ onNavigate, onLogout }) {
                         <label style={{ fontSize: '0.74rem', fontWeight: 800, color: '#475569', display: 'block', marginBottom: '0.3rem' }}>
                           View Mode
                         </label>
-                        <div style={{ display: 'flex', alignItems: 'center', backgroundColor: '#FAF7F2', border: '1.5px solid #E8E2D5', borderRadius: '10px', padding: '2px' }}>
+                        <div style={{ display: 'flex', alignItems: 'center', backgroundColor: '#FFFFFF', border: '1.5px solid #E4E4E7', borderRadius: '10px', padding: '2px' }}>
                           <button
                             type="button"
                             onClick={() => setPyqViewMode('matrix')}
@@ -2468,7 +2468,7 @@ export default function AdminDashboard({ onNavigate, onLogout }) {
                         </div>
                       </div>
 
-                      <div style={{ backgroundColor: '#FDF6E8', border: '1px solid #E8D3B0', borderRadius: '12px', padding: '0.6rem 0.85rem', minWidth: '115px', display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
+                      <div style={{ backgroundColor: '#F4F4F5', border: '1px solid #E4E4E7', borderRadius: '12px', padding: '0.6rem 0.85rem', minWidth: '115px', display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
                         <div style={{ backgroundColor: '#C88D2D', width: '10px', height: '10px', borderRadius: '50%', border: '2px solid #ffffff', boxShadow: '0 0 0 2px #C88D2D' }}></div>
                         <div>
                           <div style={{ fontSize: '0.65rem', fontWeight: 800, color: '#7A5835', textTransform: 'uppercase' }}>Published</div>
@@ -2489,7 +2489,7 @@ export default function AdminDashboard({ onNavigate, onLogout }) {
                 </div>
 
                 {/* SECTION HEADER & SEARCH / SYNC TOOLBAR */}
-                <div style={{ backgroundColor: '#ffffff', borderRadius: '20px', border: '1.5px solid #E8E2D5', padding: '1.25rem', boxShadow: '0 4px 14px rgba(0,0,0,0.02)' }}>
+                <div style={{ backgroundColor: '#ffffff', borderRadius: '20px', border: '1.5px solid #E4E4E7', padding: '1.25rem', boxShadow: '0 4px 14px rgba(0,0,0,0.02)' }}>
                   
                   <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '1rem', marginBottom: '1.15rem' }}>
                     <div>
@@ -2511,7 +2511,7 @@ export default function AdminDashboard({ onNavigate, onLogout }) {
                           onChange={(e) => { setPyqSearchText(e.target.value); setPyqPage(1); }}
                           style={{
                             width: '100%', paddingLeft: '2rem', paddingRight: '0.75rem', paddingTop: '0.45rem', paddingBottom: '0.45rem',
-                            fontSize: '0.82rem', borderRadius: '8px', border: '1px solid #E8E2D5', outline: 'none', fontWeight: 600, color: '#1F2421'
+                            fontSize: '0.82rem', borderRadius: '8px', border: '1px solid #E4E4E7', outline: 'none', fontWeight: 600, color: '#1F2421'
                           }}
                         />
                       </div>
@@ -2522,7 +2522,7 @@ export default function AdminDashboard({ onNavigate, onLogout }) {
                           fetchDashboardData();
                         }}
                         style={{
-                          backgroundColor: '#FAF7F2', color: '#1F2421', border: '1.5px solid #E8E2D5', borderRadius: '8px',
+                          backgroundColor: '#FFFFFF', color: '#1F2421', border: '1.5px solid #E4E4E7', borderRadius: '8px',
                           padding: '0.5rem 0.85rem', fontSize: '0.82rem', fontWeight: 800, cursor: 'pointer',
                           display: 'flex', alignItems: 'center', gap: '0.4rem'
                         }}
@@ -2642,7 +2642,7 @@ export default function AdminDashboard({ onNavigate, onLogout }) {
                                             <Eye size={13} />
                                           </button>
                                         )}
-                                        <button onClick={() => { setEditingPyq(p); setActiveModal('editPyq'); }} style={actionIconBtnStyle('#1F2421', '#FDF6E8')} title="Edit PYQ">
+                                        <button onClick={() => { setEditingPyq(p); setActiveModal('editPyq'); }} style={actionIconBtnStyle('#1F2421', '#F4F4F5')} title="Edit PYQ">
                                           <Edit size={13} />
                                         </button>
                                         <button onClick={() => handleDeletePyq(p)} style={{ background: 'none', border: 'none', color: '#ef4444', cursor: 'pointer', padding: '0.2rem' }} title="Delete PYQ">
@@ -2727,7 +2727,7 @@ export default function AdminDashboard({ onNavigate, onLogout }) {
                       <div>
                         {/* 1. AUDIT KPI CARDS GRID */}
                         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(180px, 1fr))', gap: '0.85rem', marginBottom: '1.25rem' }}>
-                          <div style={{ backgroundColor: '#FAF7F2', border: '1.5px solid #E8E2D5', borderRadius: '12px', padding: '0.9rem' }}>
+                          <div style={{ backgroundColor: '#FFFFFF', border: '1.5px solid #E4E4E7', borderRadius: '12px', padding: '0.9rem' }}>
                             <div style={{ fontSize: '0.7rem', fontWeight: 800, color: '#64748B', textTransform: 'uppercase' }}>Source Scraped</div>
                             <div style={{ fontSize: '1.35rem', fontWeight: 900, color: '#1F2421', marginTop: '2px' }}>1,204 Links</div>
                             <div style={{ fontSize: '0.72rem', color: '#64748B', marginTop: '3px' }}>NotesGallery B.Tech crawled</div>
@@ -2767,7 +2767,7 @@ export default function AdminDashboard({ onNavigate, onLogout }) {
                         )}
 
                         {/* 2. FILTER & SEARCH CONTROLS */}
-                        <div style={{ backgroundColor: '#FAF7F2', border: '1.5px solid #E8E2D5', borderRadius: '12px', padding: '0.85rem', marginBottom: '1rem', display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '0.75rem' }}>
+                        <div style={{ backgroundColor: '#FFFFFF', border: '1.5px solid #E4E4E7', borderRadius: '12px', padding: '0.85rem', marginBottom: '1rem', display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '0.75rem' }}>
                           <div style={{ display: 'flex', alignItems: 'center', gap: '0.65rem', flex: 1, minWidth: '240px' }}>
                             <div style={{ position: 'relative', flex: 1 }}>
                               <Search size={15} style={{ position: 'absolute', left: '10px', top: '50%', transform: 'translateY(-50%)', color: '#94A3B8' }} />
@@ -3143,7 +3143,7 @@ export default function AdminDashboard({ onNavigate, onLogout }) {
                     ProfessorVirus Real Previous Year Exam Admin Management Control Panel.
                   </p>
                 </div>
-                <div style={{ backgroundColor: '#FDF6E8', borderRadius: '16px', border: '1.5px solid #E8D3B0', padding: '0.85rem 1rem', display: 'flex', alignItems: 'center', gap: '0.75rem' }}>
+                <div style={{ backgroundColor: '#F4F4F5', borderRadius: '16px', border: '1.5px solid #E4E4E7', padding: '0.85rem 1rem', display: 'flex', alignItems: 'center', gap: '0.75rem' }}>
                   <ShieldCheck size={24} style={{ color: '#C88D2D' }} />
                   <div>
                     <div style={{ fontSize: '0.86rem', fontWeight: 800, color: '#1F2421' }}>Database Active</div>
@@ -3337,11 +3337,11 @@ export default function AdminDashboard({ onNavigate, onLogout }) {
             // Note Sources array definition (supports Academic Resource, Quantum, Gateway, etc.)
             const ADMIN_NOTE_SOURCES = [
               { id: 'academic', name: 'Academic Resource', color: '#059669', bg: '#ecfdf5', border: '#a7f3d0' },
-              { id: 'quantum', name: 'Quantum Notes', color: '#1F2421', bg: '#FDF6E8', border: '#E8D3B0' },
+              { id: 'quantum', name: 'Quantum Notes', color: '#1F2421', bg: '#F4F4F5', border: '#E4E4E7' },
               { id: 'gateway_classes', name: 'Gateway Classes', color: '#0284c7', bg: '#e0f2fe', border: '#bae6fd' },
               { id: 'faculty_notes', name: 'Faculty Lecture Notes', color: '#1e40af', bg: '#eff6ff', border: '#bfdbfe' },
               { id: 'aktu_solved_papers', name: 'AKTU Solved Papers', color: '#7e22ce', bg: '#faf5ff', border: '#e9d5ff' },
-              { id: 'handwritten', name: 'Handwritten Notes', color: '#C88D2D', bg: '#FDF6E8', border: '#E8D3B0' }
+              { id: 'handwritten', name: 'Handwritten Notes', color: '#C88D2D', bg: '#F4F4F5', border: '#E4E4E7' }
             ];
 
             const normSubAdmin = (str) => {
@@ -3589,7 +3589,7 @@ export default function AdminDashboard({ onNavigate, onLogout }) {
                 <div style={{ backgroundColor: '#ffffff', borderRadius: '20px', border: '2px solid #C88D2D', padding: '1.35rem', boxShadow: '0 4px 16px rgba(200,141,45,0.08)' }}>
                   <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '1rem', flexWrap: 'wrap', gap: '0.5rem' }}>
                     <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
-                      <span style={{ backgroundColor: '#FDF6E8', color: '#1F2421', border: '1px solid #E8D3B0', fontWeight: 900, padding: '0.2rem 0.6rem', borderRadius: '6px', fontSize: '0.78rem' }}>
+                      <span style={{ backgroundColor: '#F4F4F5', color: '#1F2421', border: '1px solid #E4E4E7', fontWeight: 900, padding: '0.2rem 0.6rem', borderRadius: '6px', fontSize: '0.78rem' }}>
                         ADMIN QUICK EDITOR
                       </span>
                       <h3 style={{ fontSize: '1.15rem', fontWeight: 900, color: '#0f172a', margin: 0 }}>
@@ -3821,9 +3821,9 @@ export default function AdminDashboard({ onNavigate, onLogout }) {
                                   fontWeight: 800,
                                   padding: '0.15rem 0.45rem',
                                   borderRadius: '9999px',
-                                  backgroundColor: isAvail ? '#FDF6E8' : '#f1f5f9',
+                                  backgroundColor: isAvail ? '#F4F4F5' : '#f1f5f9',
                                   color: isAvail ? '#C88D2D' : '#64748b',
-                                  border: isAvail ? '1px solid #E8D3B0' : '1px solid #e2e8f0'
+                                  border: isAvail ? '1px solid #E4E4E7' : '1px solid #e2e8f0'
                                 }}
                               >
                                 {isAvail ? 'Available' : 'Not Available'}
@@ -4124,7 +4124,7 @@ export default function AdminDashboard({ onNavigate, onLogout }) {
                                 </td>
                                 <td style={{ padding: '0.65rem' }}>
                                   {isCompleteUnit ? (
-                                    <span style={{ backgroundColor: '#FDF6E8', color: '#1F2421', border: '1px solid #E8D3B0', padding: '0.15rem 0.5rem', borderRadius: '4px', fontSize: '0.72rem', fontWeight: 800 }}>
+                                    <span style={{ backgroundColor: '#F4F4F5', color: '#1F2421', border: '1px solid #E4E4E7', padding: '0.15rem 0.5rem', borderRadius: '4px', fontSize: '0.72rem', fontWeight: 800 }}>
                                       Complete Subject
                                     </span>
                                   ) : (
@@ -4155,9 +4155,9 @@ export default function AdminDashboard({ onNavigate, onLogout }) {
                                 <td style={{ padding: '0.65rem' }}>
                                   <span
                                     style={{
-                                      backgroundColor: isAvail ? '#FDF6E8' : '#fee2e2',
+                                      backgroundColor: isAvail ? '#F4F4F5' : '#fee2e2',
                                       color: isAvail ? '#C88D2D' : '#dc2626',
-                                      border: isAvail ? '1px solid #E8D3B0' : '1px solid #fecaca',
+                                      border: isAvail ? '1px solid #E4E4E7' : '1px solid #fecaca',
                                       padding: '0.15rem 0.5rem',
                                       borderRadius: '4px',
                                       fontSize: '0.72rem',
@@ -4180,14 +4180,14 @@ export default function AdminDashboard({ onNavigate, onLogout }) {
                                     )}
                                     <button
                                       onClick={() => setEditingNote(n)}
-                                      style={actionIconBtnStyle('#1F2421', '#FDF6E8')}
+                                      style={actionIconBtnStyle('#1F2421', '#F4F4F5')}
                                       title="Edit Note Resource"
                                     >
                                       <Edit size={13} /> Edit
                                     </button>
                                     <button
                                       onClick={() => handleToggleNoteAvailability(n)}
-                                      style={actionIconBtnStyle(isAvail ? '#d97706' : '#C88D2D', isAvail ? '#fffbeb' : '#FDF6E8')}
+                                      style={actionIconBtnStyle(isAvail ? '#d97706' : '#C88D2D', isAvail ? '#fffbeb' : '#F4F4F5')}
                                       title={isAvail ? 'Disable Note' : 'Enable Note'}
                                     >
                                       {isAvail ? 'Disable' : 'Enable'}
@@ -4379,9 +4379,9 @@ export default function AdminDashboard({ onNavigate, onLogout }) {
                             </td>
                             <td style={{ padding: '0.65rem' }}>
                               <span style={{
-                                backgroundColor: rep.status === 'pending' ? '#fef3c7' : (rep.status === 'resolved' ? '#FDF6E8' : '#f1f5f9'),
+                                backgroundColor: rep.status === 'pending' ? '#fef3c7' : (rep.status === 'resolved' ? '#F4F4F5' : '#f1f5f9'),
                                 color: rep.status === 'pending' ? '#b45309' : (rep.status === 'resolved' ? '#C88D2D' : '#64748b'),
-                                border: rep.status === 'resolved' ? '1px solid #E8D3B0' : 'none',
+                                border: rep.status === 'resolved' ? '1px solid #E4E4E7' : 'none',
                                 padding: '0.2rem 0.55rem', borderRadius: '9999px', fontSize: '0.72rem', fontWeight: 800
                               }}>
                                 {rep.status.toUpperCase()}
@@ -4405,7 +4405,7 @@ export default function AdminDashboard({ onNavigate, onLogout }) {
                                     <button
                                       onClick={() => handleUpdateReportStatus(rep.id, 'resolved')}
                                       style={{
-                                        backgroundColor: '#FDF6E8', color: '#C88D2D', border: '1px solid #E8D3B0', borderRadius: '6px',
+                                        backgroundColor: '#F4F4F5', color: '#C88D2D', border: '1px solid #E4E4E7', borderRadius: '6px',
                                         padding: '0.35rem 0.65rem', fontSize: '0.75rem', fontWeight: 800, cursor: 'pointer'
                                       }}
                                     >
@@ -4446,8 +4446,8 @@ export default function AdminDashboard({ onNavigate, onLogout }) {
                 <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '1rem' }}>
                   <div style={{ display: 'flex', alignItems: 'center', gap: '1rem' }}>
                     <div style={{
-                      width: '54px', height: '54px', borderRadius: '14px', backgroundColor: '#FDF2F2',
-                      display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#781416', flexShrink: 0
+                      width: '54px', height: '54px', borderRadius: '14px', backgroundColor: '#F4F4F5',
+                      display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#111111', flexShrink: 0
                     }}>
                       <FileCheck size={28} />
                     </div>
@@ -4474,7 +4474,7 @@ export default function AdminDashboard({ onNavigate, onLogout }) {
                       onClick={fetchResumeAdminData}
                       disabled={loadingResumeAdmin}
                       style={{
-                        backgroundColor: '#FAF7F2', border: '1px solid #E8E2D5', borderRadius: '8px',
+                        backgroundColor: '#FFFFFF', border: '1px solid #E4E4E7', borderRadius: '8px',
                         padding: '0.55rem 0.85rem', fontSize: '0.82rem', fontWeight: 700, color: '#1F2421',
                         cursor: 'pointer', display: 'flex', alignItems: 'center', gap: '0.35rem'
                       }}
@@ -4486,7 +4486,7 @@ export default function AdminDashboard({ onNavigate, onLogout }) {
                     <button
                       onClick={() => onNavigate ? onNavigate('resume-maker') : window.open('/resume-maker', '_blank')}
                       style={{
-                        backgroundColor: '#781416', color: '#ffffff', border: 'none', borderRadius: '8px',
+                        backgroundColor: '#111111', color: '#ffffff', border: 'none', borderRadius: '8px',
                         padding: '0.55rem 0.95rem', fontSize: '0.82rem', fontWeight: 800, cursor: 'pointer',
                         display: 'flex', alignItems: 'center', gap: '0.35rem'
                       }}
@@ -4498,7 +4498,7 @@ export default function AdminDashboard({ onNavigate, onLogout }) {
 
                 {/* 4 STATS CARDS */}
                 <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: '1rem', marginTop: '1.5rem' }}>
-                  <div style={{ backgroundColor: '#FAF7F2', border: '1px solid #E8E2D5', borderRadius: '12px', padding: '1rem' }}>
+                  <div style={{ backgroundColor: '#FFFFFF', border: '1px solid #E4E4E7', borderRadius: '12px', padding: '1rem' }}>
                     <div style={{ fontSize: '0.74rem', fontWeight: 800, color: '#64748b', textTransform: 'uppercase' }}>Total Resumes</div>
                     <div style={{ fontSize: '1.75rem', fontWeight: 900, color: '#1F2421', margin: '0.25rem 0 0 0' }}>
                       {resumeAdminOverview.totalResumes || 0}
@@ -4508,9 +4508,9 @@ export default function AdminDashboard({ onNavigate, onLogout }) {
                     </div>
                   </div>
 
-                  <div style={{ backgroundColor: '#FAF7F2', border: '1px solid #E8E2D5', borderRadius: '12px', padding: '1rem' }}>
+                  <div style={{ backgroundColor: '#FFFFFF', border: '1px solid #E4E4E7', borderRadius: '12px', padding: '1rem' }}>
                     <div style={{ fontSize: '0.74rem', fontWeight: 800, color: '#64748b', textTransform: 'uppercase' }}>PDF Exports</div>
-                    <div style={{ fontSize: '1.75rem', fontWeight: 900, color: '#781416', margin: '0.25rem 0 0 0' }}>
+                    <div style={{ fontSize: '1.75rem', fontWeight: 900, color: '#111111', margin: '0.25rem 0 0 0' }}>
                       {resumeAdminOverview.totalDownloads || 0}
                     </div>
                     <div style={{ fontSize: '0.7rem', color: '#64748b', fontWeight: 600, marginTop: '2px' }}>
@@ -4518,7 +4518,7 @@ export default function AdminDashboard({ onNavigate, onLogout }) {
                     </div>
                   </div>
 
-                  <div style={{ backgroundColor: '#FAF7F2', border: '1px solid #E8E2D5', borderRadius: '12px', padding: '1rem' }}>
+                  <div style={{ backgroundColor: '#FFFFFF', border: '1px solid #E4E4E7', borderRadius: '12px', padding: '1rem' }}>
                     <div style={{ fontSize: '0.74rem', fontWeight: 800, color: '#64748b', textTransform: 'uppercase' }}>AI Optimizations</div>
                     <div style={{ fontSize: '1.75rem', fontWeight: 900, color: '#C88D2D', margin: '0.25rem 0 0 0' }}>
                       {resumeAdminOverview.totalAiActions || 0}
@@ -4528,7 +4528,7 @@ export default function AdminDashboard({ onNavigate, onLogout }) {
                     </div>
                   </div>
 
-                  <div style={{ backgroundColor: '#FAF7F2', border: '1px solid #E8E2D5', borderRadius: '12px', padding: '1rem' }}>
+                  <div style={{ backgroundColor: '#FFFFFF', border: '1px solid #E4E4E7', borderRadius: '12px', padding: '1rem' }}>
                     <div style={{ fontSize: '0.74rem', fontWeight: 800, color: '#64748b', textTransform: 'uppercase' }}>1-Page Compliance</div>
                     <div style={{ fontSize: '1.75rem', fontWeight: 900, color: '#0E7A4A', margin: '0.25rem 0 0 0' }}>
                       {resumeAdminOverview.onePageComplianceRate || '100%'}
@@ -4540,7 +4540,7 @@ export default function AdminDashboard({ onNavigate, onLogout }) {
                 </div>
 
                 {/* SUB-TABS SWITCHER */}
-                <div style={{ display: 'flex', gap: '0.5rem', marginTop: '1.5rem', borderBottom: '1px solid #E8E2D5', paddingBottom: '0.5rem' }}>
+                <div style={{ display: 'flex', gap: '0.5rem', marginTop: '1.5rem', borderBottom: '1px solid #E4E4E7', paddingBottom: '0.5rem' }}>
                   {[
                     { id: 'overview', label: 'Recent Resumes' },
                     { id: 'templates', label: 'LaTeX Templates' },
@@ -4554,7 +4554,7 @@ export default function AdminDashboard({ onNavigate, onLogout }) {
                         padding: '0.45rem 0.85rem',
                         borderRadius: '8px',
                         border: 'none',
-                        backgroundColor: resumeAdminSubTab === tab.id ? '#781416' : '#FAF7F2',
+                        backgroundColor: resumeAdminSubTab === tab.id ? '#111111' : '#FFFFFF',
                         color: resumeAdminSubTab === tab.id ? '#ffffff' : '#475569',
                         fontWeight: resumeAdminSubTab === tab.id ? 800 : 600,
                         fontSize: '0.8rem',
@@ -4582,7 +4582,7 @@ export default function AdminDashboard({ onNavigate, onLogout }) {
                     <div style={{ overflowX: 'auto' }}>
                       <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.82rem' }}>
                         <thead>
-                          <tr style={{ backgroundColor: '#FAF7F2', borderBottom: '1.5px solid #E8E2D5', textAlign: 'left' }}>
+                          <tr style={{ backgroundColor: '#FFFFFF', borderBottom: '1.5px solid #E4E4E7', textAlign: 'left' }}>
                             <th style={{ padding: '0.65rem 0.85rem', fontWeight: 800, color: '#475569' }}>Resume Title</th>
                             <th style={{ padding: '0.65rem 0.85rem', fontWeight: 800, color: '#475569' }}>User</th>
                             <th style={{ padding: '0.65rem 0.85rem', fontWeight: 800, color: '#475569' }}>Template</th>
@@ -4622,7 +4622,7 @@ export default function AdminDashboard({ onNavigate, onLogout }) {
                                       target="_blank"
                                       rel="noreferrer"
                                       style={{
-                                        backgroundColor: '#781416', color: '#ffffff', padding: '0.25rem 0.55rem',
+                                        backgroundColor: '#111111', color: '#ffffff', padding: '0.25rem 0.55rem',
                                         borderRadius: '4px', fontSize: '0.7rem', fontWeight: 700, textDecoration: 'none'
                                       }}
                                     >
@@ -4632,7 +4632,7 @@ export default function AdminDashboard({ onNavigate, onLogout }) {
                                   <a
                                     href={`/api/resumes/${r.id || r._id}/download-latex`}
                                     style={{
-                                      backgroundColor: '#FAF7F2', border: '1px solid #E8E2D5', color: '#1F2421',
+                                      backgroundColor: '#FFFFFF', border: '1px solid #E4E4E7', color: '#1F2421',
                                       padding: '0.25rem 0.55rem', borderRadius: '4px', fontSize: '0.7rem', fontWeight: 700, textDecoration: 'none'
                                     }}
                                   >
@@ -4688,7 +4688,7 @@ export default function AdminDashboard({ onNavigate, onLogout }) {
                       }
                     ].map(tpl => (
                       <div key={tpl.id} style={{
-                        backgroundColor: '#FAF7F2', border: '1.5px solid #E8E2D5', borderRadius: '12px', padding: '1.15rem'
+                        backgroundColor: '#FFFFFF', border: '1.5px solid #E4E4E7', borderRadius: '12px', padding: '1.15rem'
                       }}>
                         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.5rem' }}>
                           <span style={{ fontSize: '0.92rem', fontWeight: 800, color: '#1F2421' }}>{tpl.name}</span>
@@ -4720,7 +4720,7 @@ export default function AdminDashboard({ onNavigate, onLogout }) {
                   </h3>
 
                   <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem', maxWidth: '600px' }}>
-                    <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', padding: '0.75rem 1rem', backgroundColor: '#FAF7F2', borderRadius: '8px' }}>
+                    <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', padding: '0.75rem 1rem', backgroundColor: '#FFFFFF', borderRadius: '8px' }}>
                       <div>
                         <div style={{ fontSize: '0.85rem', fontWeight: 800, color: '#1F2421' }}>Strict 1-Page Layout Guard</div>
                         <div style={{ fontSize: '0.74rem', color: '#64748b' }}>Automatically progressive-compress layouts that exceed 1 printable page.</div>
@@ -4728,15 +4728,15 @@ export default function AdminDashboard({ onNavigate, onLogout }) {
                       <span style={{ color: '#0E7A4A', fontWeight: 800, fontSize: '0.8rem' }}>Enabled</span>
                     </div>
 
-                    <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', padding: '0.75rem 1rem', backgroundColor: '#FAF7F2', borderRadius: '8px' }}>
+                    <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', padding: '0.75rem 1rem', backgroundColor: '#FFFFFF', borderRadius: '8px' }}>
                       <div>
                         <div style={{ fontSize: '0.85rem', fontWeight: 800, color: '#1F2421' }}>PDF Render Engine</div>
                         <div style={{ fontSize: '0.74rem', color: '#64748b' }}>Vector PDF generator with clickable links and high-DPI text.</div>
                       </div>
-                      <span style={{ fontWeight: 800, fontSize: '0.8rem', color: '#781416' }}>PDF-Lib Vector</span>
+                      <span style={{ fontWeight: 800, fontSize: '0.8rem', color: '#111111' }}>PDF-Lib Vector</span>
                     </div>
 
-                    <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', padding: '0.75rem 1rem', backgroundColor: '#FAF7F2', borderRadius: '8px' }}>
+                    <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', padding: '0.75rem 1rem', backgroundColor: '#FFFFFF', borderRadius: '8px' }}>
                       <div>
                         <div style={{ fontSize: '0.85rem', fontWeight: 800, color: '#1F2421' }}>AI Content Policy</div>
                         <div style={{ fontSize: '0.74rem', color: '#64748b' }}>Strict truthfulness: AI assists in phrasing; never fabricates company names or roles.</div>
@@ -4758,7 +4758,7 @@ export default function AdminDashboard({ onNavigate, onLogout }) {
                   </h3>
 
                   <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '1rem' }}>
-                    <div style={{ backgroundColor: '#FAF7F2', border: '1px solid #E8E2D5', borderRadius: '12px', padding: '1rem' }}>
+                    <div style={{ backgroundColor: '#FFFFFF', border: '1px solid #E4E4E7', borderRadius: '12px', padding: '1rem' }}>
                       <div style={{ fontSize: '0.82rem', fontWeight: 800, color: '#1F2421', marginBottom: '0.5rem' }}>
                         Top Roles Targeted
                       </div>
@@ -4770,7 +4770,7 @@ export default function AdminDashboard({ onNavigate, onLogout }) {
                       </div>
                     </div>
 
-                    <div style={{ backgroundColor: '#FAF7F2', border: '1px solid #E8E2D5', borderRadius: '12px', padding: '1rem' }}>
+                    <div style={{ backgroundColor: '#FFFFFF', border: '1px solid #E4E4E7', borderRadius: '12px', padding: '1rem' }}>
                       <div style={{ fontSize: '0.82rem', fontWeight: 800, color: '#1F2421', marginBottom: '0.5rem' }}>
                         AI Assistant Invocations
                       </div>
@@ -4801,7 +4801,7 @@ export default function AdminDashboard({ onNavigate, onLogout }) {
                 <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '1rem' }}>
                   <div style={{ display: 'flex', alignItems: 'center', gap: '1rem' }}>
                     <div style={{
-                      width: '54px', height: '54px', borderRadius: '14px', backgroundColor: '#FEF9EE',
+                      width: '54px', height: '54px', borderRadius: '14px', backgroundColor: '#FAFAFA',
                       border: '1px solid #E4CDA1', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#C88D2D', flexShrink: 0
                     }}>
                       <Code2 size={28} />
@@ -4812,7 +4812,7 @@ export default function AdminDashboard({ onNavigate, onLogout }) {
                           Project Ideas & Verification CMS
                         </h2>
                         <span style={{
-                          backgroundColor: '#FEF9EE', color: '#8A5D00', border: '1px solid #E4CDA1',
+                          backgroundColor: '#FAFAFA', color: '#8A5D00', border: '1px solid #E4CDA1',
                           fontSize: '0.72rem', fontWeight: 800, padding: '0.2rem 0.6rem', borderRadius: '9999px'
                         }}>
                           100% Real Code
@@ -4844,10 +4844,10 @@ export default function AdminDashboard({ onNavigate, onLogout }) {
                         setProjectEditModalOpen(true);
                       }}
                       style={{
-                        backgroundColor: '#781416', color: '#ffffff', border: 'none',
+                        backgroundColor: '#111111', color: '#ffffff', border: 'none',
                         borderRadius: '10px', padding: '0.65rem 1.25rem', fontWeight: 700,
                         fontSize: '0.85rem', cursor: 'pointer', display: 'flex', alignItems: 'center', gap: '0.5rem',
-                        boxShadow: '0 4px 12px rgba(120, 20, 22, 0.25)'
+                        boxShadow: '0 4px 12px rgba(17, 17, 17, 0.25)'
                       }}
                     >
                       <Plus size={16} /> Add New Project
@@ -4868,7 +4868,7 @@ export default function AdminDashboard({ onNavigate, onLogout }) {
                     <button
                       onClick={() => onNavigate ? onNavigate('project-ideas') : window.open('/project-ideas', '_blank')}
                       style={{
-                        backgroundColor: '#FEF9EE', color: '#8A5D00', border: '1px solid #E4CDA1',
+                        backgroundColor: '#FAFAFA', color: '#8A5D00', border: '1px solid #E4CDA1',
                         borderRadius: '10px', padding: '0.65rem 1rem', fontWeight: 700,
                         fontSize: '0.85rem', cursor: 'pointer', display: 'flex', alignItems: 'center', gap: '0.45rem'
                       }}
@@ -5371,7 +5371,7 @@ export default function AdminDashboard({ onNavigate, onLogout }) {
                           disabled={savingProject}
                           style={{
                             padding: '0.6rem 1.5rem', borderRadius: '8px', border: 'none',
-                            backgroundColor: '#781416', color: '#ffffff', fontWeight: 700, fontSize: '0.85rem',
+                            backgroundColor: '#111111', color: '#ffffff', fontWeight: 700, fontSize: '0.85rem',
                             cursor: savingProject ? 'not-allowed' : 'pointer', display: 'flex', alignItems: 'center', gap: '0.4rem'
                           }}
                         >
@@ -5399,8 +5399,8 @@ export default function AdminDashboard({ onNavigate, onLogout }) {
                 <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '1rem' }}>
                   <div style={{ display: 'flex', alignItems: 'center', gap: '1rem' }}>
                     <div style={{
-                      width: '54px', height: '54px', borderRadius: '14px', backgroundColor: '#FEF2F2',
-                      color: '#781416', display: 'flex', alignItems: 'center', justifyContent: 'center'
+                      width: '54px', height: '54px', borderRadius: '14px', backgroundColor: '#F4F4F5',
+                      color: '#111111', display: 'flex', alignItems: 'center', justifyContent: 'center'
                     }}>
                       <Briefcase size={28} />
                     </div>
@@ -5439,10 +5439,10 @@ export default function AdminDashboard({ onNavigate, onLogout }) {
                         setOpportunityEditModalOpen(true);
                       }}
                       style={{
-                        backgroundColor: '#781416', color: '#ffffff', border: 'none',
+                        backgroundColor: '#111111', color: '#ffffff', border: 'none',
                         borderRadius: '10px', padding: '0.65rem 1.25rem', fontWeight: 700,
                         fontSize: '0.85rem', cursor: 'pointer', display: 'flex', alignItems: 'center', gap: '0.5rem',
-                        boxShadow: '0 4px 12px rgba(120, 20, 22, 0.25)'
+                        boxShadow: '0 4px 12px rgba(17, 17, 17, 0.25)'
                       }}
                     >
                       <Plus size={16} /> Add Opportunity
@@ -5463,7 +5463,7 @@ export default function AdminDashboard({ onNavigate, onLogout }) {
                     <button
                       onClick={() => onNavigate ? onNavigate('internships-jobs') : window.open('/internships-jobs', '_blank')}
                       style={{
-                        backgroundColor: '#FEF9EE', color: '#8A5D00', border: '1px solid #E4CDA1',
+                        backgroundColor: '#FAFAFA', color: '#8A5D00', border: '1px solid #E4CDA1',
                         borderRadius: '10px', padding: '0.65rem 1rem', fontWeight: 700,
                         fontSize: '0.85rem', cursor: 'pointer', display: 'flex', alignItems: 'center', gap: '0.45rem'
                       }}
@@ -5674,7 +5674,7 @@ export default function AdminDashboard({ onNavigate, onLogout }) {
                                     {opp.eligibilityCourses && opp.eligibilityCourses.length > 0 && (
                                       <div style={{ display: 'flex', gap: '0.25rem', marginTop: '0.25rem' }}>
                                         {opp.eligibilityCourses.map((c, idx) => (
-                                          <span key={idx} style={{ fontSize: '0.65rem', backgroundColor: '#FEF9EE', color: '#8A5D00', padding: '0.05rem 0.35rem', borderRadius: '3px', fontWeight: 600 }}>
+                                          <span key={idx} style={{ fontSize: '0.65rem', backgroundColor: '#FAFAFA', color: '#8A5D00', padding: '0.05rem 0.35rem', borderRadius: '3px', fontWeight: 600 }}>
                                             {c}
                                           </span>
                                         ))}
@@ -5754,7 +5754,7 @@ export default function AdminDashboard({ onNavigate, onLogout }) {
                                     {opp.isGenericHomepage && (
                                       <span style={{
                                         fontSize: '0.65rem', padding: '0.1rem 0.35rem', borderRadius: '3px',
-                                        backgroundColor: '#FEF9EE', color: '#B45309', border: '1px solid #FDE68A', fontWeight: 700
+                                        backgroundColor: '#FAFAFA', color: '#B45309', border: '1px solid #FDE68A', fontWeight: 700
                                       }}>
                                         Generic Portal
                                       </span>
@@ -5853,7 +5853,7 @@ export default function AdminDashboard({ onNavigate, onLogout }) {
                                     title="Delete Opportunity"
                                     style={{
                                       padding: '0.35rem', borderRadius: '6px', border: '1px solid #fee2e2',
-                                      backgroundColor: '#fff1f2', color: '#dc2626', cursor: 'pointer'
+                                      backgroundColor: '#F4F4F5', color: '#dc2626', cursor: 'pointer'
                                     }}
                                   >
                                     <Trash2 size={14} />
@@ -6185,7 +6185,7 @@ export default function AdminDashboard({ onNavigate, onLogout }) {
                             id="adminFeaturedOpp"
                             checked={!!editingOpportunity.featured}
                             onChange={e => setEditingOpportunity({ ...editingOpportunity, featured: e.target.checked })}
-                            style={{ width: '18px', height: '18px', accentColor: '#781416' }}
+                            style={{ width: '18px', height: '18px', accentColor: '#111111' }}
                           />
                           <label htmlFor="adminFeaturedOpp" style={{ fontSize: '0.84rem', fontWeight: 700, color: '#1e293b', cursor: 'pointer' }}>
                             Feature this opportunity on the top shelf
@@ -6256,7 +6256,7 @@ export default function AdminDashboard({ onNavigate, onLogout }) {
                           disabled={savingOpportunity}
                           style={{
                             padding: '0.6rem 1.5rem', borderRadius: '8px', border: 'none',
-                            backgroundColor: '#781416', color: '#ffffff', fontWeight: 700, fontSize: '0.85rem',
+                            backgroundColor: '#111111', color: '#ffffff', fontWeight: 700, fontSize: '0.85rem',
                             cursor: savingOpportunity ? 'not-allowed' : 'pointer', display: 'flex', alignItems: 'center', gap: '0.4rem'
                           }}
                         >
@@ -6284,9 +6284,9 @@ export default function AdminDashboard({ onNavigate, onLogout }) {
                 <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '1rem' }}>
                   <div style={{ display: 'flex', alignItems: 'center', gap: '1rem' }}>
                     <div style={{
-                      width: '54px', height: '54px', borderRadius: '14px', backgroundColor: '#FEF9EE',
+                      width: '54px', height: '54px', borderRadius: '14px', backgroundColor: '#FAFAFA',
                       color: '#8A5D00', display: 'flex', alignItems: 'center', justifyContent: 'center',
-                      border: '1.5px solid #F1E7D0'
+                      border: '1.5px solid #F4F4F5'
                     }}>
                       <GraduationCap size={30} />
                     </div>
@@ -6327,10 +6327,10 @@ export default function AdminDashboard({ onNavigate, onLogout }) {
                         setScholarshipEditModalOpen(true);
                       }}
                       style={{
-                        backgroundColor: '#781416', color: '#ffffff', border: 'none',
+                        backgroundColor: '#111111', color: '#ffffff', border: 'none',
                         borderRadius: '10px', padding: '0.65rem 1.2rem', fontWeight: 700,
                         fontSize: '0.85rem', cursor: 'pointer', display: 'flex', alignItems: 'center', gap: '0.45rem',
-                        boxShadow: '0 4px 12px rgba(120, 20, 22, 0.25)'
+                        boxShadow: '0 4px 12px rgba(17, 17, 17, 0.25)'
                       }}
                     >
                       <Plus size={16} /> Add Scholarship
@@ -6351,7 +6351,7 @@ export default function AdminDashboard({ onNavigate, onLogout }) {
                     <button
                       onClick={() => onNavigate ? onNavigate('scholarships') : window.open('/scholarships', '_blank')}
                       style={{
-                        backgroundColor: '#FEF9EE', color: '#8A5D00', border: '1px solid #E4CDA1',
+                        backgroundColor: '#FAFAFA', color: '#8A5D00', border: '1px solid #E4CDA1',
                         borderRadius: '10px', padding: '0.65rem 1rem', fontWeight: 700,
                         fontSize: '0.85rem', cursor: 'pointer', display: 'flex', alignItems: 'center', gap: '0.45rem'
                       }}
@@ -6558,7 +6558,7 @@ export default function AdminDashboard({ onNavigate, onLogout }) {
                                 <div style={{ display: 'flex', flexDirection: 'column', gap: '0.25rem', alignItems: 'flex-start' }}>
                                   <span style={{
                                     fontSize: '0.72rem', fontWeight: 700, padding: '0.15rem 0.5rem', borderRadius: '6px',
-                                    backgroundColor: s.type === 'Government' ? '#EFF6FF' : s.type === 'International' ? '#FAF5FF' : '#FEF9EE',
+                                    backgroundColor: s.type === 'Government' ? '#EFF6FF' : s.type === 'International' ? '#FAF5FF' : '#FAFAFA',
                                     color: s.type === 'Government' ? '#1D4ED8' : s.type === 'International' ? '#7E22CE' : '#8A5D00'
                                   }}>
                                     {s.type}
@@ -6946,7 +6946,7 @@ export default function AdminDashboard({ onNavigate, onLogout }) {
                           disabled={savingScholarship}
                           style={{
                             padding: '0.6rem 1.5rem', borderRadius: '8px', border: 'none',
-                            backgroundColor: '#781416', color: '#ffffff', fontWeight: 700, fontSize: '0.85rem',
+                            backgroundColor: '#111111', color: '#ffffff', fontWeight: 700, fontSize: '0.85rem',
                             cursor: savingScholarship ? 'not-allowed' : 'pointer', display: 'flex', alignItems: 'center', gap: '0.4rem'
                           }}
                         >
@@ -7885,7 +7885,7 @@ function AdminAddPyqModal({ subjects, initialData, onClose, onCreated, onNavigat
           )}
 
           {/* PUBLISHED TOGGLE */}
-          <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', backgroundColor: '#FDF6E8', border: '1px solid #E8D3B0', borderRadius: '10px', padding: '0.65rem 0.85rem' }}>
+          <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', backgroundColor: '#F4F4F5', border: '1px solid #E4E4E7', borderRadius: '10px', padding: '0.65rem 0.85rem' }}>
             <span style={{ fontSize: '0.84rem', fontWeight: 800, color: '#1F2421' }}>Publish Status</span>
             <label style={{ display: 'flex', alignItems: 'center', gap: '0.4rem', cursor: 'pointer', fontWeight: 700, fontSize: '0.82rem', color: published ? '#C88D2D' : '#ef4444' }}>
               <input
@@ -8163,7 +8163,7 @@ function AdminEditPyqModal({ pyq, subjects, onClose, onSaved }) {
                 <button
                   type="button"
                   onClick={() => window.open(pdfUrl, '_blank', 'noopener,noreferrer')}
-                  style={{ backgroundColor: '#FDF6E8', color: '#C88D2D', border: '1px solid #E8D3B0', borderRadius: '6px', padding: '0.3rem 0.6rem', fontSize: '0.75rem', fontWeight: 800, cursor: 'pointer', marginBottom: '0.65rem', display: 'inline-flex', alignItems: 'center', gap: '0.25rem' }}
+                  style={{ backgroundColor: '#F4F4F5', color: '#C88D2D', border: '1px solid #E4E4E7', borderRadius: '6px', padding: '0.3rem 0.6rem', fontSize: '0.75rem', fontWeight: 800, cursor: 'pointer', marginBottom: '0.65rem', display: 'inline-flex', alignItems: 'center', gap: '0.25rem' }}
                 >
                   <Eye size={13} /> Preview Stored File
                 </button>
@@ -8196,7 +8196,7 @@ function AdminEditPyqModal({ pyq, subjects, onClose, onSaved }) {
           )}
 
           {/* PUBLISHED SWITCH */}
-          <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', backgroundColor: '#FDF6E8', border: '1px solid #E8D3B0', borderRadius: '10px', padding: '0.65rem 0.85rem' }}>
+          <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', backgroundColor: '#F4F4F5', border: '1px solid #E4E4E7', borderRadius: '10px', padding: '0.65rem 0.85rem' }}>
             <span style={{ fontSize: '0.84rem', fontWeight: 800, color: '#1F2421' }}>Publish Status</span>
             <label style={{ display: 'flex', alignItems: 'center', gap: '0.4rem', cursor: 'pointer', fontWeight: 700, fontSize: '0.82rem', color: published ? '#C88D2D' : '#ef4444' }}>
               <input

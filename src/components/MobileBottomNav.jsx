@@ -80,10 +80,10 @@ export default function MobileBottomNav({ activeTab, onNavigate, onOpenAuth }) {
         right: 0,
         width: '100%',
         maxWidth: '100vw',
-        backgroundColor: isDark ? 'rgba(5, 5, 5, 0.94)' : 'rgba(250, 247, 242, 0.96)',
+        backgroundColor: isDark ? 'rgba(5, 5, 5, 0.94)' : 'rgba(255, 255, 255, 0.96)',
         backdropFilter: 'blur(16px)',
         WebkitBackdropFilter: 'blur(16px)',
-        borderTop: isDark ? '1px solid rgba(255, 255, 255, 0.08)' : '1px solid #E8E2D5',
+        borderTop: isDark ? '1px solid rgba(255, 255, 255, 0.08)' : '1px solid #E4E4E7',
         zIndex: 99999,
         boxShadow: isDark ? '0 -4px 20px rgba(0, 0, 0, 0.7)' : '0 -2px 12px rgba(0, 0, 0, 0.06)',
         display: 'flex',
@@ -104,8 +104,8 @@ export default function MobileBottomNav({ activeTab, onNavigate, onOpenAuth }) {
       {tabs.map((tab) => {
         const isActive = currentNav === tab.id;
         const IconComponent = tab.icon;
-        const activeColor = isDark ? '#FFB800' : '#861820';
-        const inactiveColor = isDark ? '#A1A1AA' : '#64748B';
+        const activeColor = isDark ? '#FFFFFF' : '#111111';
+        const inactiveColor = isDark ? '#A1A1AA' : '#71717A';
 
         const isToolsActive = isActive && tab.id === 'tools';
 
@@ -142,10 +142,10 @@ export default function MobileBottomNav({ activeTab, onNavigate, onOpenAuth }) {
                 padding: isToolsActive ? '3px 14px' : (isActive ? '3px 10px' : '3px 6px'),
                 borderRadius: '10px',
                 backgroundColor: isToolsActive 
-                  ? (isDark ? 'rgba(255, 184, 0, 0.15)' : '#FFF1F2') 
-                  : (isActive ? (isDark ? 'rgba(255, 184, 0, 0.08)' : 'rgba(134, 24, 32, 0.08)') : 'transparent'),
+                  ? (isDark ? 'rgba(255, 255, 255, 0.12)' : '#F4F4F5') 
+                  : (isActive ? (isDark ? 'rgba(255, 255, 255, 0.08)' : '#F4F4F5') : 'transparent'),
                 border: isToolsActive 
-                  ? (isDark ? '1px solid rgba(255, 184, 0, 0.35)' : '1px solid rgba(134, 24, 32, 0.25)') 
+                  ? (isDark ? '1px solid rgba(255, 255, 255, 0.25)' : '1px solid #D4D4D8') 
                   : '1px solid transparent',
                 transition: 'all 0.15s ease'
               }}
@@ -190,8 +190,8 @@ export default function MobileBottomNav({ activeTab, onNavigate, onOpenAuth }) {
                   width: '20px',
                   height: '2.5px',
                   borderRadius: '9999px',
-                  backgroundColor: isDark ? '#FFB800' : '#861820',
-                  boxShadow: isDark ? '0 0 8px rgba(255, 184, 0, 0.6)' : '0 2px 6px rgba(134, 24, 32, 0.4)'
+                  backgroundColor: isDark ? '#FFFFFF' : '#111111',
+                  boxShadow: isDark ? '0 0 8px rgba(255, 255, 255, 0.4)' : '0 2px 6px rgba(0, 0, 0, 0.25)'
                 }} 
               />
             )}

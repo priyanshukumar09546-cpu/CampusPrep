@@ -57,7 +57,7 @@ export default function HumanResourcesSection({
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 bg-white p-4 rounded-2xl border border-slate-200 shadow-xs">
         <div>
           <h2 className="text-lg font-extrabold text-slate-800 tracking-tight flex items-center gap-2">
-            <Briefcase className="w-5 h-5 text-[#780D29]" />
+            <Briefcase className="w-5 h-5 text-[#111111]" />
             {subTab === 'employees' && 'Human Resources & Employee Directory'}
             {subTab === 'departments' && 'Department Management'}
             {subTab === 'attendance' && 'Daily Attendance & Timesheet Records'}
@@ -78,7 +78,7 @@ export default function HumanResourcesSection({
             <button
               type="button"
               onClick={onAddEmployeeModal}
-              className="inline-flex items-center gap-1.5 px-3.5 py-2 bg-gradient-to-r from-[#780D29] to-[#57091E] text-white text-xs font-bold rounded-xl shadow-xs hover:shadow-md border border-[#D4A63F]/30"
+              className="inline-flex items-center gap-1.5 px-3.5 py-2 bg-gradient-to-r from-[#111111] to-[#09090B] text-white text-xs font-bold rounded-xl shadow-xs hover:shadow-md border border-[#D4A63F]/30"
             >
               <Plus className="w-4 h-4 text-[#D4A63F]" />
               <span>Add Employee</span>
@@ -89,7 +89,7 @@ export default function HumanResourcesSection({
             <button
               type="button"
               onClick={onAddDepartmentModal}
-              className="inline-flex items-center gap-1.5 px-3.5 py-2 bg-gradient-to-r from-[#780D29] to-[#57091E] text-white text-xs font-bold rounded-xl shadow-xs hover:shadow-md border border-[#D4A63F]/30"
+              className="inline-flex items-center gap-1.5 px-3.5 py-2 bg-gradient-to-r from-[#111111] to-[#09090B] text-white text-xs font-bold rounded-xl shadow-xs hover:shadow-md border border-[#D4A63F]/30"
             >
               <Plus className="w-4 h-4 text-[#D4A63F]" />
               <span>Add Department</span>
@@ -100,7 +100,7 @@ export default function HumanResourcesSection({
             <button
               type="button"
               onClick={onMarkAttendanceModal}
-              className="inline-flex items-center gap-1.5 px-3.5 py-2 bg-gradient-to-r from-[#780D29] to-[#57091E] text-white text-xs font-bold rounded-xl shadow-xs hover:shadow-md border border-[#D4A63F]/30"
+              className="inline-flex items-center gap-1.5 px-3.5 py-2 bg-gradient-to-r from-[#111111] to-[#09090B] text-white text-xs font-bold rounded-xl shadow-xs hover:shadow-md border border-[#D4A63F]/30"
             >
               <UserCheck className="w-4 h-4 text-emerald-400" />
               <span>Mark Attendance</span>
@@ -113,7 +113,7 @@ export default function HumanResourcesSection({
             className="p-2 rounded-xl text-slate-600 hover:text-slate-900 bg-slate-50 hover:bg-slate-100 border border-slate-200 transition-colors"
             title="Refresh HR Data"
           >
-            <RefreshCw className={`w-4 h-4 ${loading ? 'animate-spin text-[#780D29]' : ''}`} />
+            <RefreshCw className={`w-4 h-4 ${loading ? 'animate-spin text-[#111111]' : ''}`} />
           </button>
         </div>
       </div>
@@ -130,7 +130,7 @@ export default function HumanResourcesSection({
                 value={search}
                 onChange={(e) => setSearch(e.target.value)}
                 placeholder="Search employees by name, email, designation, ID..."
-                className="w-full pl-9 pr-3 py-1.5 bg-slate-50 text-xs text-slate-800 rounded-xl border border-slate-200 focus:outline-none focus:border-[#780D29]"
+                className="w-full pl-9 pr-3 py-1.5 bg-slate-50 text-xs text-slate-800 rounded-xl border border-slate-200 focus:outline-none focus:border-[#111111]"
               />
             </div>
 
@@ -245,7 +245,7 @@ export default function HumanResourcesSection({
                 className="bg-white rounded-2xl p-5 border border-slate-200 shadow-xs space-y-3"
               >
                 <div className="flex items-center justify-between">
-                  <div className="w-10 h-10 rounded-xl bg-[#780D29]/10 text-[#780D29] flex items-center justify-center font-bold">
+                  <div className="w-10 h-10 rounded-xl bg-[#111111]/10 text-[#111111] flex items-center justify-center font-bold">
                     <Building2 className="w-5 h-5" />
                   </div>
                   <span className="text-xs font-mono font-bold text-slate-400">{dept.departmentId}</span>
@@ -348,7 +348,7 @@ export default function HumanResourcesSection({
               </thead>
               <tbody className="divide-y divide-slate-100 font-medium text-slate-700">
                 <tr>
-                  <td className="py-3 px-4 font-bold text-[#780D29]">SUPER ADMIN / FOUNDER</td>
+                  <td className="py-3 px-4 font-bold text-[#111111]">SUPER ADMIN / FOUNDER</td>
                   <td className="py-3 px-4 text-emerald-600 font-bold">Full Access</td>
                   <td className="py-3 px-4 text-emerald-600 font-bold">Full Access</td>
                   <td className="py-3 px-4 text-emerald-600 font-bold">Full Access</td>

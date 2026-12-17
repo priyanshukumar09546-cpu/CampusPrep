@@ -28,8 +28,8 @@ export default function ProviderLogo({
   // Harmonious theme color for fallback
   const getThemeColor = (name) => {
     const colors = [
-      { bg: '#FEF2F2', text: '#781416', border: '#FECACA' }, // Maroon
-      { bg: '#FEF9EE', text: '#8A5D00', border: '#FDE68A' }, // Gold
+      { bg: '#F4F4F5', text: '#111111', border: '#E4E4E7' }, // Maroon
+      { bg: '#FAFAFA', text: '#8A5D00', border: '#FDE68A' }, // Gold
       { bg: '#EFF6FF', text: '#1D4ED8', border: '#BFDBFE' }, // Blue
       { bg: '#ECFDF5', text: '#065F46', border: '#A7F3D0' }, // Green
       { bg: '#FAF5FF', text: '#7E22CE', border: '#E9D5FF' }  // Purple
@@ -57,7 +57,7 @@ export default function ProviderLogo({
         minHeight: `${size}px`,
         borderRadius: `${borderRadius}px`,
         backgroundColor: '#FFFFFF',
-        border: '1.5px solid #E8E2D5',
+        border: '1.5px solid #E4E4E7',
         display: 'flex',
         alignItems: 'center',
         justifyContent: 'center',

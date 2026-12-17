@@ -56,7 +56,7 @@ export default function InventorySection({
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 bg-white p-4 rounded-2xl border border-slate-200 shadow-xs">
         <div>
           <h2 className="text-lg font-extrabold text-slate-800 tracking-tight flex items-center gap-2">
-            <Package className="w-5 h-5 text-[#780D29]" />
+            <Package className="w-5 h-5 text-[#111111]" />
             {subTab === 'welcome-kits' && 'Physical Welcome Kits & Hamper Allocation'}
             {subTab === 'merchandise' && 'Company Merchandise & Goodies Stock'}
             {subTab === 'dispatch-records' && 'Courier Dispatches & Shipment Tracking'}
@@ -73,7 +73,7 @@ export default function InventorySection({
             <button
               type="button"
               onClick={onAddInventoryModal}
-              className="inline-flex items-center gap-1.5 px-3.5 py-2 bg-gradient-to-r from-[#780D29] to-[#57091E] text-white text-xs font-bold rounded-xl shadow-xs hover:shadow-md border border-[#D4A63F]/30"
+              className="inline-flex items-center gap-1.5 px-3.5 py-2 bg-gradient-to-r from-[#111111] to-[#09090B] text-white text-xs font-bold rounded-xl shadow-xs hover:shadow-md border border-[#D4A63F]/30"
             >
               <Plus className="w-4 h-4 text-[#D4A63F]" />
               <span>Add Product</span>
@@ -84,7 +84,7 @@ export default function InventorySection({
             <button
               type="button"
               onClick={onDispatchModal}
-              className="inline-flex items-center gap-1.5 px-3.5 py-2 bg-gradient-to-r from-[#780D29] to-[#57091E] text-white text-xs font-bold rounded-xl shadow-xs hover:shadow-md border border-[#D4A63F]/30"
+              className="inline-flex items-center gap-1.5 px-3.5 py-2 bg-gradient-to-r from-[#111111] to-[#09090B] text-white text-xs font-bold rounded-xl shadow-xs hover:shadow-md border border-[#D4A63F]/30"
             >
               <Truck className="w-4 h-4 text-[#D4A63F]" />
               <span>Dispatch Parcel</span>
@@ -97,7 +97,7 @@ export default function InventorySection({
             className="p-2 rounded-xl text-slate-600 hover:text-slate-900 bg-slate-50 hover:bg-slate-100 border border-slate-200 transition-colors"
             title="Refresh Inventory"
           >
-            <RefreshCw className={`w-4 h-4 ${loading ? 'animate-spin text-[#780D29]' : ''}`} />
+            <RefreshCw className={`w-4 h-4 ${loading ? 'animate-spin text-[#111111]' : ''}`} />
           </button>
         </div>
       </div>
@@ -119,7 +119,7 @@ export default function InventorySection({
             <button
               type="button"
               onClick={onDispatchModal}
-              className="px-4 py-2 bg-[#780D29] text-white text-xs font-bold rounded-xl shadow-xs hover:bg-[#8E1032] transition-colors"
+              className="px-4 py-2 bg-[#111111] text-white text-xs font-bold rounded-xl shadow-xs hover:bg-[#111111] transition-colors"
             >
               Assign &amp; Dispatch Hamper Box →
             </button>

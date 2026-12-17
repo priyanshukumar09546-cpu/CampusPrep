@@ -27,7 +27,7 @@ function applyThemeToDOM() {
     body.classList.add('light-mode');
     body.classList.remove('dark-mode');
     body.style.backgroundColor = '#FFFFFF';
-    body.style.color = '#0F172A';
+    body.style.color = '#09090B';
   }
 
   const metas = document.querySelectorAll('meta[name="theme-color"]');

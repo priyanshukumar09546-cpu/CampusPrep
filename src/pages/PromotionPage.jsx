@@ -110,7 +110,7 @@ export default function PromotionPage({ onNavigate }) {
 
   return (
     <div style={{
-      backgroundColor: '#FAF7F2',
+      backgroundColor: '#FFFFFF',
       minHeight: '100vh',
       fontFamily: "'Plus Jakarta Sans', sans-serif",
       padding: '2.5rem 0 5rem 0'
@@ -126,7 +126,7 @@ export default function PromotionPage({ onNavigate }) {
             alignItems: 'center',
             gap: '0.45rem',
             backgroundColor: '#FFFFFF',
-            border: '1.5px solid #E2D9C8',
+            border: '1.5px solid #E4E4E7',
             borderRadius: '9999px',
             padding: '0.5rem 1.15rem',
             color: '#1C1E21',
@@ -138,14 +138,14 @@ export default function PromotionPage({ onNavigate }) {
             transition: 'all 0.2s ease'
           }}
           onMouseEnter={(e) => {
-            e.currentTarget.style.backgroundColor = '#781416';
+            e.currentTarget.style.backgroundColor = '#111111';
             e.currentTarget.style.color = '#FFFFFF';
-            e.currentTarget.style.borderColor = '#781416';
+            e.currentTarget.style.borderColor = '#111111';
           }}
           onMouseLeave={(e) => {
             e.currentTarget.style.backgroundColor = '#FFFFFF';
             e.currentTarget.style.color = '#1C1E21';
-            e.currentTarget.style.borderColor = '#E2D9C8';
+            e.currentTarget.style.borderColor = '#E4E4E7';
           }}
         >
           <ArrowLeft size={16} />
@@ -155,7 +155,7 @@ export default function PromotionPage({ onNavigate }) {
         {/* HERO HEADER */}
         <div style={{
           backgroundColor: '#FFFFFF',
-          border: '1.5px solid #E8E2D5',
+          border: '1.5px solid #E4E4E7',
           borderRadius: '28px',
           padding: 'clamp(2rem, 4vw, 3.5rem)',
           boxShadow: '0 12px 36px rgba(35,30,25,0.05)',
@@ -194,7 +194,7 @@ export default function PromotionPage({ onNavigate }) {
             maxWidth: '820px'
           }}>
             Promote Your Brand, App & Courses to <br />
-            <span style={{ color: '#781416' }}>Engineering & College Students</span>
+            <span style={{ color: '#111111' }}>Engineering & College Students</span>
           </h1>
 
           <p style={{
@@ -262,7 +262,7 @@ export default function PromotionPage({ onNavigate }) {
                 key={p.id}
                 style={{
                   backgroundColor: '#FFFFFF',
-                  border: p.popular ? '2px solid #C88D2D' : '1.5px solid #E8E2D5',
+                  border: p.popular ? '2px solid #C88D2D' : '1.5px solid #E4E4E7',
                   borderRadius: '24px',
                   padding: '2.25rem 1.6rem 2rem 1.6rem',
                   display: 'flex',
@@ -278,9 +278,9 @@ export default function PromotionPage({ onNavigate }) {
                   top: '-12px',
                   left: '50%',
                   transform: 'translateX(-50%)',
-                  backgroundColor: p.popular ? '#C88D2D' : '#FAF7F2',
+                  backgroundColor: p.popular ? '#C88D2D' : '#FFFFFF',
                   color: p.popular ? '#FFFFFF' : '#64748B',
-                  border: p.popular ? 'none' : '1px solid #E2D9C8',
+                  border: p.popular ? 'none' : '1px solid #E4E4E7',
                   fontSize: '0.72rem',
                   fontWeight: 800,
                   padding: '0.25rem 0.85rem',
@@ -348,7 +348,7 @@ export default function PromotionPage({ onNavigate }) {
                     width: '100%',
                     padding: '0.85rem 1rem',
                     borderRadius: '12px',
-                    backgroundColor: p.popular ? '#C88D2D' : '#781416',
+                    backgroundColor: p.popular ? '#C88D2D' : '#111111',
                     color: '#FFFFFF',
                     border: 'none',
                     fontSize: '0.9rem',
@@ -358,7 +358,7 @@ export default function PromotionPage({ onNavigate }) {
                     alignItems: 'center',
                     justifyContent: 'center',
                     gap: '0.45rem',
-                    boxShadow: p.popular ? '0 4px 14px rgba(200, 141, 45, 0.25)' : '0 4px 14px rgba(120, 20, 22, 0.2)',
+                    boxShadow: p.popular ? '0 4px 14px rgba(200, 141, 45, 0.25)' : '0 4px 14px rgba(17, 17, 17, 0.2)',
                     transition: 'all 0.2s ease'
                   }}
                   onMouseEnter={(e) => {
@@ -381,7 +381,7 @@ export default function PromotionPage({ onNavigate }) {
         {/* BANNER SPECIFICATIONS TABLE */}
         <div style={{
           backgroundColor: '#FFFFFF',
-          border: '1.5px solid #E8E2D5',
+          border: '1.5px solid #E4E4E7',
           borderRadius: '24px',
           padding: '2.5rem',
           boxShadow: '0 4px 20px rgba(35,30,25,0.04)',
@@ -400,7 +400,7 @@ export default function PromotionPage({ onNavigate }) {
           <div style={{ overflowX: 'auto' }}>
             <table style={{ width: '100%', borderCollapse: 'collapse', textAlign: 'left', fontSize: '0.88rem' }}>
               <thead>
-                <tr style={{ borderBottom: '2px solid #E8E2D5', color: '#1C1E21', fontWeight: 800 }}>
+                <tr style={{ borderBottom: '2px solid #E4E4E7', color: '#1C1E21', fontWeight: 800 }}>
                   <th style={{ padding: '0.85rem 1rem' }}>Ad Format</th>
                   <th style={{ padding: '0.85rem 1rem' }}>Dimensions</th>
                   <th style={{ padding: '0.85rem 1rem' }}>Placement Area</th>
@@ -409,9 +409,9 @@ export default function PromotionPage({ onNavigate }) {
               </thead>
               <tbody>
                 {adSpecs.map((spec, sidx) => (
-                  <tr key={sidx} style={{ borderBottom: '1px solid #F1ECE1', color: '#475569' }}>
+                  <tr key={sidx} style={{ borderBottom: '1px solid #E4E4E7', color: '#475569' }}>
                     <td style={{ padding: '1rem', fontWeight: 700, color: '#1C1E21' }}>{spec.format}</td>
-                    <td style={{ padding: '1rem', fontFamily: 'monospace', fontWeight: 700, color: '#781416' }}>{spec.size}</td>
+                    <td style={{ padding: '1rem', fontFamily: 'monospace', fontWeight: 700, color: '#111111' }}>{spec.size}</td>
                     <td style={{ padding: '1rem' }}>{spec.placement}</td>
                     <td style={{ padding: '1rem', color: '#64748B' }}>{spec.formats}</td>
                   </tr>

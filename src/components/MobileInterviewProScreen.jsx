@@ -1,4 +1,4 @@
-﻿import React from 'react';
+import React from 'react';
 import { 
   ArrowLeft, 
   Search, 
@@ -84,10 +84,10 @@ export default function MobileInterviewProScreen({ onNavigate, onStartInterview 
 
       {/* HERO BANNER CARD (SCREEN 9) */}
       <div className="px-5 mb-5 z-10">
-        <div className="w-full bg-gradient-to-r from-[#21090C] via-[#3E1117] to-[#5C1922] rounded-3xl p-4 text-white shadow-xl relative overflow-hidden">
+        <div className="w-full bg-gradient-to-r from-[#111111] via-[#09090B] to-[#09090B] rounded-3xl p-4 text-white shadow-xl relative overflow-hidden">
           {/* Subtle star particle accents */}
-          <div className="absolute top-2 right-12 w-1 h-1 bg-amber-300 rounded-full opacity-60"></div>
-          <div className="absolute bottom-12 left-28 w-1 h-1 bg-rose-200 rounded-full opacity-40"></div>
+          <div className="absolute top-2 right-12 w-1 h-1 bg-zinc-400 rounded-full opacity-60"></div>
+          <div className="absolute bottom-12 left-28 w-1 h-1 bg-zinc-300 rounded-full opacity-40"></div>
 
           <div className="flex items-center justify-between mb-3 relative z-10">
             <div className="flex-1 pr-2">
@@ -118,7 +118,7 @@ export default function MobileInterviewProScreen({ onNavigate, onStartInterview 
               if (onStartInterview) onStartInterview('technical');
               else onNavigate('interview-confirm');
             }}
-            className="w-full bg-[#7A2327] hover:bg-[#661b1f] text-white text-xs font-bold py-2.5 px-4 rounded-full shadow-md flex items-center justify-center gap-1.5 transition-all cursor-pointer border border-rose-400/20"
+            className="w-full bg-[#111111] hover:bg-[#27272A] text-white text-xs font-bold py-2.5 px-4 rounded-full shadow-md flex items-center justify-center gap-1.5 transition-all cursor-pointer border border-rose-400/20"
           >
             <span>Start Interview</span>
             <ArrowRight size={14} strokeWidth={2.5} />
@@ -145,7 +145,7 @@ export default function MobileInterviewProScreen({ onNavigate, onStartInterview 
                 <div className={`w-9 h-9 rounded-xl flex items-center justify-center mb-2.5 ${type.color}`}>
                   <Icon size={19} />
                 </div>
-                <div className="font-['Outfit',sans-serif] font-bold text-xs text-stone-900 group-hover:text-[#7A2327] transition-colors leading-tight">
+                <div className="font-['Outfit',sans-serif] font-bold text-xs text-stone-900 group-hover:text-[#111111] transition-colors leading-tight">
                   {type.title}
                 </div>
                 <div className="text-[10px] text-stone-400 font-medium mt-0.5">

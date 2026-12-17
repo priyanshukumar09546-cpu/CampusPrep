@@ -162,7 +162,7 @@ export default function TimetablePage({ onNavigate }) {
           code: e.subjectCode || '',
           name: e.subjectName || 'Subject Class',
           faculty: e.faculty || '',
-          color: e.color || '#FFE4E6'
+          color: e.color || '#F4F4F5'
         });
       }
     });
@@ -489,7 +489,7 @@ export default function TimetablePage({ onNavigate }) {
       {/* ============================================================ */}
       {/* 1. TOP HEADER BANNER (Title + Mascot / Quote) */}
       {/* ============================================================ */}
-      <div style={{ backgroundColor: '#FFFFFF', borderBottom: '1.5px solid #E8E2D5', padding: '1.5rem 0 1.25rem' }}>
+      <div style={{ backgroundColor: '#FFFFFF', borderBottom: '1.5px solid #E4E4E7', padding: '1.5rem 0 1.25rem' }}>
         <div className="container" style={{ margin: '0 auto', maxWidth: '1360px', padding: '0 1rem' }}>
           
           {/* Toast Notification */}
@@ -543,12 +543,12 @@ export default function TimetablePage({ onNavigate }) {
                 width: '54px',
                 height: '54px',
                 borderRadius: '16px',
-                backgroundColor: '#781416',
+                backgroundColor: '#111111',
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',
                 color: '#FFFFFF',
-                boxShadow: '0 6px 16px rgba(120, 20, 22, 0.25)',
+                boxShadow: '0 6px 16px rgba(17, 17, 17, 0.25)',
                 flexShrink: 0
               }}>
                 <Calendar size={28} />
@@ -574,8 +574,8 @@ export default function TimetablePage({ onNavigate }) {
               gap: '0.75rem',
               maxWidth: '460px'
             }}>
-              <div style={{ fontSize: '1.75rem', lineHeight: 1, color: '#781416', fontWeight: 900 }}>“</div>
-              <div style={{ fontSize: '0.82rem', color: '#781416', fontWeight: 600, fontStyle: 'italic', lineHeight: 1.4 }}>
+              <div style={{ fontSize: '1.75rem', lineHeight: 1, color: '#111111', fontWeight: 900 }}>“</div>
+              <div style={{ fontSize: '0.82rem', color: '#111111', fontWeight: 600, fontStyle: 'italic', lineHeight: 1.4 }}>
                 A well-planned day brings a more successful tomorrow. <strong style={{ fontStyle: 'normal', color: '#991B1B' }}>— Keep going!</strong>
               </div>
             </div>
@@ -591,7 +591,7 @@ export default function TimetablePage({ onNavigate }) {
         {/* ============================================================ */}
         <div style={{
           backgroundColor: '#FFFFFF',
-          border: '1.5px solid #E8E2D5',
+          border: '1.5px solid #E4E4E7',
           borderRadius: '20px',
           padding: '1.25rem',
           boxShadow: '0 4px 16px rgba(0,0,0,0.03)',
@@ -623,7 +623,7 @@ export default function TimetablePage({ onNavigate }) {
                 transition: 'all 0.2s ease'
               }}
               onClick={() => fileInputRef.current && fileInputRef.current.click()}
-              onMouseEnter={e => e.currentTarget.style.borderColor = '#781416'}
+              onMouseEnter={e => e.currentTarget.style.borderColor = '#111111'}
               onMouseLeave={e => e.currentTarget.style.borderColor = '#E2E8F0'}
             >
               <input
@@ -641,8 +641,8 @@ export default function TimetablePage({ onNavigate }) {
                 width: '44px',
                 height: '44px',
                 borderRadius: '12px',
-                backgroundColor: '#FEF2F2',
-                color: '#781416',
+                backgroundColor: '#F4F4F5',
+                color: '#111111',
                 display: 'inline-flex',
                 alignItems: 'center',
                 justifyContent: 'center',
@@ -668,7 +668,7 @@ export default function TimetablePage({ onNavigate }) {
                 fontWeight: 700,
                 color: '#334155'
               }}>
-                <FileText size={14} color="#781416" />
+                <FileText size={14} color="#111111" />
                 <span>Drag & drop PDF here or click</span>
               </div>
               <div style={{ fontSize: '0.68rem', color: '#94A3B8', marginTop: '0.35rem' }}>
@@ -679,14 +679,14 @@ export default function TimetablePage({ onNavigate }) {
             {/* Step 2: AI Processing Stages */}
             <div style={{
               backgroundColor: '#FBF9F5',
-              border: '1.5px solid #F1E7D0',
+              border: '1.5px solid #F4F4F5',
               borderRadius: '16px',
               padding: '1.25rem',
               display: 'flex',
               flexDirection: 'column',
               gap: '0.6rem'
             }}>
-              <div style={{ display: 'flex', alignItems: 'center', gap: '0.45rem', fontSize: '0.92rem', fontWeight: 800, color: '#781416' }}>
+              <div style={{ display: 'flex', alignItems: 'center', gap: '0.45rem', fontSize: '0.92rem', fontWeight: 800, color: '#111111' }}>
                 <Sparkles size={16} color="#C88D2D" />
                 <span>Automated Extraction Engine</span>
               </div>
@@ -783,7 +783,7 @@ export default function TimetablePage({ onNavigate }) {
                     padding: '0.5rem 0.75rem',
                     borderRadius: '8px',
                     border: 'none',
-                    backgroundColor: extractedDraft ? '#781416' : '#CBD5E1',
+                    backgroundColor: extractedDraft ? '#111111' : '#CBD5E1',
                     color: '#FFFFFF',
                     fontSize: '0.82rem',
                     fontWeight: 800,
@@ -835,7 +835,7 @@ export default function TimetablePage({ onNavigate }) {
             {/* Navigation Card */}
             <div style={{
               backgroundColor: '#FFFFFF',
-              border: '1.5px solid #E8E2D5',
+              border: '1.5px solid #E4E4E7',
               borderRadius: '18px',
               padding: '1rem',
               boxShadow: '0 4px 14px rgba(0,0,0,0.02)'
@@ -873,8 +873,8 @@ export default function TimetablePage({ onNavigate }) {
                         padding: '0.6rem 0.75rem',
                         borderRadius: '10px',
                         border: 'none',
-                        backgroundColor: isActive ? '#FEF2F2' : 'transparent',
-                        color: isActive ? '#781416' : '#475569',
+                        backgroundColor: isActive ? '#F4F4F5' : 'transparent',
+                        color: isActive ? '#111111' : '#475569',
                         fontWeight: isActive ? 800 : 600,
                         fontSize: '0.84rem',
                         cursor: 'pointer',
@@ -882,7 +882,7 @@ export default function TimetablePage({ onNavigate }) {
                         transition: 'all 0.15s ease'
                       }}
                     >
-                      <Icon size={16} color={isActive ? '#781416' : '#94A3B8'} />
+                      <Icon size={16} color={isActive ? '#111111' : '#94A3B8'} />
                       <span>{item.label}</span>
                     </button>
                   );
@@ -893,7 +893,7 @@ export default function TimetablePage({ onNavigate }) {
             {/* Display Options Card */}
             <div style={{
               backgroundColor: '#FFFFFF',
-              border: '1.5px solid #E8E2D5',
+              border: '1.5px solid #E4E4E7',
               borderRadius: '18px',
               padding: '1rem',
               boxShadow: '0 4px 14px rgba(0,0,0,0.02)'
@@ -973,7 +973,7 @@ export default function TimetablePage({ onNavigate }) {
                         width: '34px',
                         height: '18px',
                         borderRadius: '9999px',
-                        backgroundColor: val ? '#781416' : '#CBD5E1',
+                        backgroundColor: val ? '#111111' : '#CBD5E1',
                         position: 'relative',
                         transition: 'background-color 0.2s ease'
                       }}>
@@ -1004,7 +1004,7 @@ export default function TimetablePage({ onNavigate }) {
             {/* Today's Schedule Live Banner */}
             <div style={{
               backgroundColor: '#FFFFFF',
-              border: '1.5px solid #F1E7D0',
+              border: '1.5px solid #F4F4F5',
               borderRadius: '18px',
               padding: '1rem 1.25rem',
               boxShadow: '0 4px 14px rgba(200, 141, 45, 0.05)',
@@ -1031,14 +1031,14 @@ export default function TimetablePage({ onNavigate }) {
                         ({todaySchedule.currentClass.startTime} – {todaySchedule.currentClass.endTime})
                       </span>
                       {todaySchedule.currentClass.room && (
-                        <span style={{ fontSize: '0.75rem', color: '#781416', fontWeight: 700, marginLeft: '0.45rem' }}>
+                        <span style={{ fontSize: '0.75rem', color: '#111111', fontWeight: 700, marginLeft: '0.45rem' }}>
                           📍 {todaySchedule.currentClass.room}
                         </span>
                       )}
                     </div>
                   ) : todaySchedule.nextClass ? (
                     <div>
-                      <span style={{ fontSize: '0.75rem', backgroundColor: '#FEF9EE', color: '#8A5D00', fontWeight: 800, padding: '0.15rem 0.5rem', borderRadius: '6px', marginRight: '0.45rem' }}>
+                      <span style={{ fontSize: '0.75rem', backgroundColor: '#FAFAFA', color: '#8A5D00', fontWeight: 800, padding: '0.15rem 0.5rem', borderRadius: '6px', marginRight: '0.45rem' }}>
                         NEXT CLASS
                       </span>
                       <strong style={{ fontSize: '0.95rem', color: '#1E293B' }}>
@@ -1067,8 +1067,8 @@ export default function TimetablePage({ onNavigate }) {
                   style={{
                     padding: '0.45rem 0.95rem',
                     borderRadius: '8px',
-                    border: '1.5px solid #F1E7D0',
-                    backgroundColor: '#FEF9EE',
+                    border: '1.5px solid #F4F4F5',
+                    backgroundColor: '#FAFAFA',
                     color: '#8A5D00',
                     fontSize: '0.78rem',
                     fontWeight: 800,
@@ -1087,7 +1087,7 @@ export default function TimetablePage({ onNavigate }) {
             {/* Weekly Timetable Card */}
             <div style={{
               backgroundColor: '#FFFFFF',
-              border: '1.5px solid #E8E2D5',
+              border: '1.5px solid #E4E4E7',
               borderRadius: '20px',
               padding: '1.25rem',
               boxShadow: '0 4px 16px rgba(0,0,0,0.03)'
@@ -1101,7 +1101,7 @@ export default function TimetablePage({ onNavigate }) {
                 justifyContent: 'space-between',
                 gap: '1rem',
                 paddingBottom: '1rem',
-                borderBottom: '1.5px solid #F1E7D0',
+                borderBottom: '1.5px solid #F4F4F5',
                 marginBottom: '1rem'
               }}>
                 <div>
@@ -1159,7 +1159,7 @@ export default function TimetablePage({ onNavigate }) {
                       style={{
                         padding: '0.35rem 0.75rem',
                         border: 'none',
-                        backgroundColor: viewMode === 'week' ? '#781416' : '#FFFFFF',
+                        backgroundColor: viewMode === 'week' ? '#111111' : '#FFFFFF',
                         color: viewMode === 'week' ? '#FFFFFF' : '#64748B',
                         fontSize: '0.78rem',
                         fontWeight: 700,
@@ -1173,7 +1173,7 @@ export default function TimetablePage({ onNavigate }) {
                       style={{
                         padding: '0.35rem 0.75rem',
                         border: 'none',
-                        backgroundColor: viewMode === 'list' ? '#781416' : '#FFFFFF',
+                        backgroundColor: viewMode === 'list' ? '#111111' : '#FFFFFF',
                         color: viewMode === 'list' ? '#FFFFFF' : '#64748B',
                         fontSize: '0.78rem',
                         fontWeight: 700,
@@ -1197,7 +1197,7 @@ export default function TimetablePage({ onNavigate }) {
                         padding: '0.45rem 0.85rem',
                         borderRadius: '8px',
                         border: 'none',
-                        backgroundColor: selectedMobileDay === day ? '#781416' : '#F1F5F9',
+                        backgroundColor: selectedMobileDay === day ? '#111111' : '#F1F5F9',
                         color: selectedMobileDay === day ? '#FFFFFF' : '#475569',
                         fontWeight: 700,
                         fontSize: '0.78rem',
@@ -1227,11 +1227,11 @@ export default function TimetablePage({ onNavigate }) {
                               padding: '0.65rem 0.5rem',
                               fontSize: '0.82rem',
                               fontWeight: 800,
-                              color: isToday ? '#781416' : '#1E293B',
-                              backgroundColor: isToday ? '#FEF2F2' : '#F8FAFC',
+                              color: isToday ? '#111111' : '#1E293B',
+                              backgroundColor: isToday ? '#F4F4F5' : '#F8FAFC',
                               borderRadius: '8px',
                               textAlign: 'center',
-                              borderBottom: isToday ? '2px solid #781416' : 'none'
+                              borderBottom: isToday ? '2px solid #111111' : 'none'
                             }}>
                               {day}
                             </th>
@@ -1295,7 +1295,7 @@ export default function TimetablePage({ onNavigate }) {
                                   verticalAlign: 'top',
                                   height: '84px',
                                   backgroundColor: '#FFFFFF',
-                                  border: '1px solid #F1E7D0',
+                                  border: '1px solid #F4F4F5',
                                   borderRadius: '10px',
                                   position: 'relative'
                                 }}
@@ -1457,7 +1457,7 @@ export default function TimetablePage({ onNavigate }) {
                                   <div style={{ fontSize: '0.75rem', color: '#64748B', display: 'flex', gap: '0.5rem' }}>
                                     {e.faculty && <span>Faculty: {e.faculty}</span>}
                                     {e.room && <span>Room: {e.room}</span>}
-                                    <span style={{ color: '#781416', fontWeight: 700 }}>Type: {e.type}</span>
+                                    <span style={{ color: '#111111', fontWeight: 700 }}>Type: {e.type}</span>
                                   </div>
                                 </div>
                               </div>
@@ -1499,7 +1499,7 @@ export default function TimetablePage({ onNavigate }) {
                         padding: '0.45rem 0.95rem',
                         borderRadius: '8px',
                         border: 'none',
-                        backgroundColor: '#781416',
+                        backgroundColor: '#111111',
                         color: '#FFFFFF',
                         fontSize: '0.8rem',
                         fontWeight: 700,
@@ -1566,7 +1566,7 @@ export default function TimetablePage({ onNavigate }) {
                         padding: '0.45rem 0.95rem',
                         borderRadius: '8px',
                         border: 'none',
-                        backgroundColor: '#781416',
+                        backgroundColor: '#111111',
                         color: '#FFFFFF',
                         fontSize: '0.8rem',
                         fontWeight: 700,
@@ -1584,7 +1584,7 @@ export default function TimetablePage({ onNavigate }) {
                     {(timetable.exams || []).map(ex => (
                       <div key={ex.id} style={{
                         backgroundColor: '#FFFFFF',
-                        border: '1.5px solid #F1E7D0',
+                        border: '1.5px solid #F4F4F5',
                         borderRadius: '12px',
                         padding: '0.85rem 1rem',
                         display: 'flex',
@@ -1598,7 +1598,7 @@ export default function TimetablePage({ onNavigate }) {
                             {ex.time && <span>⏰ Time: {ex.time}</span>}
                             {ex.room && <span>📍 Room: {ex.room}</span>}
                           </div>
-                          {ex.notes && <div style={{ fontSize: '0.75rem', color: '#781416', marginTop: '0.2rem' }}>📝 {ex.notes}</div>}
+                          {ex.notes && <div style={{ fontSize: '0.75rem', color: '#111111', marginTop: '0.2rem' }}>📝 {ex.notes}</div>}
                         </div>
                         <button onClick={() => handleDeleteExam(ex.id)} style={{ border: 'none', background: 'none', color: '#DC2626', cursor: 'pointer' }}>
                           <Trash2 size={15} />
@@ -1628,7 +1628,7 @@ export default function TimetablePage({ onNavigate }) {
                         padding: '0.45rem 0.95rem',
                         borderRadius: '8px',
                         border: 'none',
-                        backgroundColor: '#781416',
+                        backgroundColor: '#111111',
                         color: '#FFFFFF',
                         fontSize: '0.8rem',
                         fontWeight: 700,
@@ -1750,7 +1750,7 @@ export default function TimetablePage({ onNavigate }) {
                     </div>
 
                     <div style={{ border: '1.5px solid #E2E8F0', borderRadius: '14px', padding: '1.25rem', textAlign: 'center' }}>
-                      <Printer size={28} color="#781416" style={{ margin: '0 auto 0.5rem' }} />
+                      <Printer size={28} color="#111111" style={{ margin: '0 auto 0.5rem' }} />
                       <div style={{ fontWeight: 800, fontSize: '0.95rem', color: '#1E293B' }}>Print / PDF Document</div>
                       <div style={{ fontSize: '0.75rem', color: '#64748B', margin: '0.35rem 0 1rem' }}>
                         Print directly or save clean formatted PDF with ProfessorVirus branding.
@@ -1759,7 +1759,7 @@ export default function TimetablePage({ onNavigate }) {
                         onClick={handlePrint}
                         style={{
                           padding: '0.5rem 1rem',
-                          backgroundColor: '#781416',
+                          backgroundColor: '#111111',
                           border: 'none',
                           borderRadius: '8px',
                           color: '#FFFFFF',
@@ -1786,7 +1786,7 @@ export default function TimetablePage({ onNavigate }) {
             {/* Subjects List Card */}
             <div style={{
               backgroundColor: '#FFFFFF',
-              border: '1.5px solid #E8E2D5',
+              border: '1.5px solid #E4E4E7',
               borderRadius: '18px',
               padding: '1rem',
               boxShadow: '0 4px 14px rgba(0,0,0,0.02)'
@@ -1797,7 +1797,7 @@ export default function TimetablePage({ onNavigate }) {
                 </span>
                 <button
                   onClick={() => setSubjectManageModalOpen(true)}
-                  style={{ background: 'none', border: 'none', color: '#781416', fontSize: '0.75rem', fontWeight: 700, cursor: 'pointer' }}
+                  style={{ background: 'none', border: 'none', color: '#111111', fontSize: '0.75rem', fontWeight: 700, cursor: 'pointer' }}
                 >
                   Manage
                 </button>
@@ -1850,7 +1850,7 @@ export default function TimetablePage({ onNavigate }) {
             {/* Quick Actions Card */}
             <div style={{
               backgroundColor: '#FFFFFF',
-              border: '1.5px solid #E8E2D5',
+              border: '1.5px solid #E4E4E7',
               borderRadius: '18px',
               padding: '1rem',
               boxShadow: '0 4px 14px rgba(0,0,0,0.02)'
@@ -1887,7 +1887,7 @@ export default function TimetablePage({ onNavigate }) {
                     textAlign: 'left'
                   }}
                 >
-                  <Plus size={15} color="#781416" />
+                  <Plus size={15} color="#111111" />
                   <span>Add Class Manually</span>
                 </button>
 
@@ -1959,7 +1959,7 @@ export default function TimetablePage({ onNavigate }) {
             {/* Export Card */}
             <div style={{
               backgroundColor: '#FFFFFF',
-              border: '1.5px solid #E8E2D5',
+              border: '1.5px solid #E4E4E7',
               borderRadius: '18px',
               padding: '1rem',
               boxShadow: '0 4px 14px rgba(0,0,0,0.02)'
@@ -1984,8 +1984,8 @@ export default function TimetablePage({ onNavigate }) {
                     gap: '0.55rem',
                     padding: '0.55rem 0.75rem',
                     borderRadius: '8px',
-                    border: '1px solid #F1E7D0',
-                    backgroundColor: '#FEF9EE',
+                    border: '1px solid #F4F4F5',
+                    backgroundColor: '#FAFAFA',
                     color: '#8A5D00',
                     fontSize: '0.8rem',
                     fontWeight: 700,
@@ -2181,7 +2181,7 @@ export default function TimetablePage({ onNavigate }) {
                   </button>
                   <button
                     type="submit"
-                    style={{ padding: '0.55rem 1.25rem', borderRadius: '8px', border: 'none', backgroundColor: '#781416', color: '#FFFFFF', fontWeight: 800, fontSize: '0.82rem', cursor: 'pointer' }}
+                    style={{ padding: '0.55rem 1.25rem', borderRadius: '8px', border: 'none', backgroundColor: '#111111', color: '#FFFFFF', fontWeight: 800, fontSize: '0.82rem', cursor: 'pointer' }}
                   >
                     Save Class
                   </button>
@@ -2217,7 +2217,7 @@ export default function TimetablePage({ onNavigate }) {
             boxShadow: '0 20px 40px rgba(0,0,0,0.2)'
           }}>
             {/* Modal Header */}
-            <div style={{ padding: '1.25rem 1.5rem', borderBottom: '1.5px solid #E8E2D5', display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
+            <div style={{ padding: '1.25rem 1.5rem', borderBottom: '1.5px solid #E4E4E7', display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
               <div>
                 <strong style={{ fontSize: '1.2rem', color: '#1E293B' }}>Review Your Extracted Timetable</strong>
                 <p style={{ margin: 0, fontSize: '0.82rem', color: '#64748B' }}>
@@ -2430,7 +2430,7 @@ export default function TimetablePage({ onNavigate }) {
             </div>
 
             {/* Modal Footer */}
-            <div style={{ padding: '1rem 1.5rem', borderTop: '1.5px solid #E8E2D5', display: 'flex', justifyContent: 'flex-end', gap: '0.65rem' }}>
+            <div style={{ padding: '1rem 1.5rem', borderTop: '1.5px solid #E4E4E7', display: 'flex', justifyContent: 'flex-end', gap: '0.65rem' }}>
               <button
                 type="button"
                 onClick={() => setReviewModalOpen(false)}
@@ -2441,7 +2441,7 @@ export default function TimetablePage({ onNavigate }) {
               <button
                 type="button"
                 onClick={() => handleConfirmDraft(extractedDraft)}
-                style={{ padding: '0.6rem 1.5rem', borderRadius: '8px', border: 'none', backgroundColor: '#781416', color: '#FFFFFF', fontWeight: 800, fontSize: '0.85rem', cursor: 'pointer' }}
+                style={{ padding: '0.6rem 1.5rem', borderRadius: '8px', border: 'none', backgroundColor: '#111111', color: '#FFFFFF', fontWeight: 800, fontSize: '0.85rem', cursor: 'pointer' }}
               >
                 Confirm &amp; Create Timetable
               </button>
@@ -2518,7 +2518,7 @@ export default function TimetablePage({ onNavigate }) {
               </div>
               <div style={{ display: 'flex', justifyContent: 'flex-end', gap: '0.5rem' }}>
                 <button type="button" onClick={() => setStudyBlockModalOpen(false)} style={{ padding: '0.5rem 1rem', borderRadius: '8px', border: '1px solid #CBD5E1', background: '#FFFFFF' }}>Cancel</button>
-                <button type="submit" style={{ padding: '0.5rem 1.25rem', borderRadius: '8px', border: 'none', backgroundColor: '#781416', color: '#FFFFFF', fontWeight: 700 }}>Save Block</button>
+                <button type="submit" style={{ padding: '0.5rem 1.25rem', borderRadius: '8px', border: 'none', backgroundColor: '#111111', color: '#FFFFFF', fontWeight: 700 }}>Save Block</button>
               </div>
             </form>
           </div>
@@ -2576,7 +2576,7 @@ export default function TimetablePage({ onNavigate }) {
               </div>
               <div style={{ display: 'flex', justifyContent: 'flex-end', gap: '0.5rem' }}>
                 <button type="button" onClick={() => setExamModalOpen(false)} style={{ padding: '0.5rem 1rem', borderRadius: '8px', border: '1px solid #CBD5E1', background: '#FFFFFF' }}>Cancel</button>
-                <button type="submit" style={{ padding: '0.5rem 1.25rem', borderRadius: '8px', border: 'none', backgroundColor: '#781416', color: '#FFFFFF', fontWeight: 700 }}>Save Exam</button>
+                <button type="submit" style={{ padding: '0.5rem 1.25rem', borderRadius: '8px', border: 'none', backgroundColor: '#111111', color: '#FFFFFF', fontWeight: 700 }}>Save Exam</button>
               </div>
             </form>
           </div>
@@ -2642,7 +2642,7 @@ export default function TimetablePage({ onNavigate }) {
               </div>
               <div style={{ display: 'flex', justifyContent: 'flex-end', gap: '0.5rem' }}>
                 <button type="button" onClick={() => setReminderModalOpen(false)} style={{ padding: '0.5rem 1rem', borderRadius: '8px', border: '1px solid #CBD5E1', background: '#FFFFFF' }}>Cancel</button>
-                <button type="submit" style={{ padding: '0.5rem 1.25rem', borderRadius: '8px', border: 'none', backgroundColor: '#781416', color: '#FFFFFF', fontWeight: 700 }}>Save Reminder</button>
+                <button type="submit" style={{ padding: '0.5rem 1.25rem', borderRadius: '8px', border: 'none', backgroundColor: '#111111', color: '#FFFFFF', fontWeight: 700 }}>Save Reminder</button>
               </div>
             </form>
           </div>
@@ -2715,7 +2715,7 @@ export default function TimetablePage({ onNavigate }) {
             <div style={{ display: 'flex', justifyContent: 'flex-end', marginTop: '1.25rem' }}>
               <button
                 onClick={() => setSubjectManageModalOpen(false)}
-                style={{ padding: '0.5rem 1.25rem', borderRadius: '8px', border: 'none', backgroundColor: '#781416', color: '#FFFFFF', fontWeight: 800, fontSize: '0.82rem', cursor: 'pointer' }}
+                style={{ padding: '0.5rem 1.25rem', borderRadius: '8px', border: 'none', backgroundColor: '#111111', color: '#FFFFFF', fontWeight: 800, fontSize: '0.82rem', cursor: 'pointer' }}
               >
                 Done
               </button>

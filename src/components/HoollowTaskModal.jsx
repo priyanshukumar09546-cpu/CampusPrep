@@ -48,7 +48,7 @@ export default function HoollowTaskModal({
           maxHeight: '90vh',
           display: 'flex',
           flexDirection: 'column',
-          boxShadow: '0 25px 60px rgba(104, 19, 27, 0.25)',
+          boxShadow: '0 25px 60px rgba(17, 17, 17, 0.25)',
           border: '1px solid #F1E5D8',
           overflow: 'hidden'
         }}
@@ -110,7 +110,7 @@ export default function HoollowTaskModal({
           <button
             onClick={onClose}
             style={{
-              background: '#F6F2E9',
+              background: '#F4F4F5',
               border: 'none',
               borderRadius: '50%',
               width: '34px',
@@ -169,7 +169,7 @@ export default function HoollowTaskModal({
 
           {/* Curated Resources Section */}
           <div style={{ marginBottom: '1.25rem' }}>
-            <h3 style={{ margin: '0 0 0.75rem', fontSize: '0.95rem', fontWeight: 800, color: '#68131B' }}>
+            <h3 style={{ margin: '0 0 0.75rem', fontSize: '0.95rem', fontWeight: 800, color: '#27272A' }}>
               Curated Study & Practice Resources
             </h3>
 
@@ -356,7 +356,7 @@ export default function HoollowTaskModal({
               }}
               style={{
                 backgroundColor: '#111111',
-                border: '1.5px solid #8B101D',
+                border: '1.5px solid #111111',
                 color: '#FFB800',
                 borderRadius: '8px',
                 padding: '0.45rem 0.9rem',
@@ -382,7 +382,7 @@ export default function HoollowTaskModal({
             justifyContent: 'space-between'
           }}
         >
-          <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', color: '#68131B', fontSize: '0.82rem', fontWeight: 600 }}>
+          <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', color: '#27272A', fontSize: '0.82rem', fontWeight: 600 }}>
             <Zap size={15} color="#D97706" />
             <span>Completing this task earns <strong>+50 XP</strong> and builds your streak</span>
           </div>
@@ -391,7 +391,7 @@ export default function HoollowTaskModal({
             <button
               onClick={onClose}
               style={{
-                background: '#F6F2E9',
+                background: '#F4F4F5',
                 border: 'none',
                 borderRadius: '8px',
                 padding: '0.55rem 1rem',
@@ -410,7 +410,7 @@ export default function HoollowTaskModal({
                 onClose();
               }}
               style={{
-                backgroundColor: isCompleted ? '#276749' : '#8B101D',
+                backgroundColor: isCompleted ? '#276749' : '#111111',
                 color: '#FFFFFF',
                 border: 'none',
                 borderRadius: '8px',
@@ -421,7 +421,7 @@ export default function HoollowTaskModal({
                 display: 'inline-flex',
                 alignItems: 'center',
                 gap: '0.4rem',
-                boxShadow: isCompleted ? '0 4px 12px rgba(39, 103, 73, 0.25)' : '0 4px 12px rgba(139, 16, 29, 0.25)'
+                boxShadow: isCompleted ? '0 4px 12px rgba(39, 103, 73, 0.25)' : '0 4px 12px rgba(17, 17, 17, 0.25)'
               }}
             >
               <CheckCircle2 size={16} />

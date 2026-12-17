@@ -177,7 +177,7 @@ export default function TwoBrandsJourneySection({ onNavigate }) {
                 key={idx}
                 style={{
                   backgroundColor: isDark ? '#0B0B0B' : '#FFFFFF',
-                  border: isDark ? '1px solid rgba(255, 255, 255, 0.08)' : '1.5px solid #E8E2D5',
+                  border: isDark ? '1px solid rgba(255, 255, 255, 0.08)' : '1.5px solid #E4E4E7',
                   borderRadius: '22px',
                   padding: '1.45rem 1.25rem',
                   display: 'flex',
@@ -194,7 +194,7 @@ export default function TwoBrandsJourneySection({ onNavigate }) {
                 }}
                 onMouseLeave={(e) => {
                   e.currentTarget.style.transform = 'translateY(0)';
-                  e.currentTarget.style.borderColor = isDark ? 'rgba(255, 255, 255, 0.08)' : '#E8E2D5';
+                  e.currentTarget.style.borderColor = isDark ? 'rgba(255, 255, 255, 0.08)' : '#E4E4E7';
                   e.currentTarget.style.boxShadow = isDark ? '0 8px 24px rgba(0, 0, 0, 0.5)' : '0 4px 16px rgba(0, 0, 0, 0.03)';
                 }}
               >
@@ -322,7 +322,7 @@ export default function TwoBrandsJourneySection({ onNavigate }) {
                     width: '42px',
                     height: '42px',
                     borderRadius: '50%',
-                    backgroundColor: '#861820',
+                    backgroundColor: '#111111',
                     border: '2px solid #FFB800',
                     display: 'flex',
                     alignItems: 'center',
@@ -426,7 +426,7 @@ export default function TwoBrandsJourneySection({ onNavigate }) {
                 width: '100%',
                 padding: '0.85rem 1.5rem',
                 borderRadius: '12px',
-                backgroundColor: isDark ? '#FFB800' : '#861820',
+                backgroundColor: isDark ? '#FFB800' : '#111111',
                 color: isDark ? '#0B0B0B' : '#FFFFFF',
                 border: 'none',
                 fontFamily: "'Plus Jakarta Sans', sans-serif",

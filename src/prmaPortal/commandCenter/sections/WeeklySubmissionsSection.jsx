@@ -71,7 +71,7 @@ export default function WeeklySubmissionsSection({
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 bg-white p-4 rounded-2xl border border-slate-200 shadow-xs">
         <div>
           <h2 className="text-lg font-extrabold text-slate-800 tracking-tight flex items-center gap-2">
-            <CheckSquare className="w-5 h-5 text-[#780D29]" />
+            <CheckSquare className="w-5 h-5 text-[#111111]" />
             Weekly Milestone Submissions &amp; Evaluation
           </h2>
           <p className="text-xs text-slate-500 font-medium mt-0.5">
@@ -95,7 +95,7 @@ export default function WeeklySubmissionsSection({
             className="p-2 rounded-xl text-slate-600 hover:text-slate-900 bg-slate-50 hover:bg-slate-100 border border-slate-200 transition-colors"
             title="Refresh submissions"
           >
-            <RefreshCw className={`w-4 h-4 ${loading ? 'animate-spin text-[#780D29]' : ''}`} />
+            <RefreshCw className={`w-4 h-4 ${loading ? 'animate-spin text-[#111111]' : ''}`} />
           </button>
         </div>
       </div>
@@ -109,7 +109,7 @@ export default function WeeklySubmissionsSection({
             value={search}
             onChange={(e) => setSearch(e.target.value)}
             placeholder="Search by student name, Offer ID, domain, email..."
-            className="w-full pl-9 pr-3 py-1.5 bg-slate-50 text-xs text-slate-800 rounded-xl border border-slate-200 focus:outline-none focus:border-[#780D29]"
+            className="w-full pl-9 pr-3 py-1.5 bg-slate-50 text-xs text-slate-800 rounded-xl border border-slate-200 focus:outline-none focus:border-[#111111]"
           />
         </div>
 
@@ -136,7 +136,7 @@ export default function WeeklySubmissionsSection({
             return (
               <div
                 key={sub.submissionId || sIdx}
-                className="bg-white rounded-2xl p-5 border border-slate-200 shadow-xs hover:border-[#780D29]/40 transition-all space-y-4"
+                className="bg-white rounded-2xl p-5 border border-slate-200 shadow-xs hover:border-[#111111]/40 transition-all space-y-4"
               >
                 {/* Header row */}
                 <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-3 pb-3 border-b border-slate-100">
@@ -145,7 +145,7 @@ export default function WeeklySubmissionsSection({
                       <h3 className="text-sm font-extrabold text-slate-900">
                         {sub.student?.fullName || 'Candidate'}
                       </h3>
-                      <span className="text-xs font-mono font-bold text-[#780D29] bg-[#780D29]/10 px-2 py-0.5 rounded-full">
+                      <span className="text-xs font-mono font-bold text-[#111111] bg-[#111111]/10 px-2 py-0.5 rounded-full">
                         {sub.offerId || 'OFFER-PENDING'}
                       </span>
                     </div>
@@ -287,7 +287,7 @@ export default function WeeklySubmissionsSection({
                             <button
                               type="button"
                               onClick={() => onOpenReviewModal(sub, task)}
-                              className="w-full py-1 text-center text-xs font-bold text-white bg-gradient-to-r from-[#780D29] to-[#57091E] rounded-lg shadow-xs hover:shadow transition-all"
+                              className="w-full py-1 text-center text-xs font-bold text-white bg-gradient-to-r from-[#111111] to-[#09090B] rounded-lg shadow-xs hover:shadow transition-all"
                             >
                               Evaluate Week {wNum} →
                             </button>

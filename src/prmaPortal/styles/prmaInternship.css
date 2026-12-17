@@ -1,12 +1,12 @@
 /* ==========================================================================
    PRMA TECH™ OFFICIAL INTERNSHIP PLATFORM STYLESHEET
-   Clean Light Corporate Aesthetic: Burgundy (#881337), Golden (#D97706), Slate (#0F172A)
+   Clean Monochrome Editorial Aesthetic: Obsidian (#111111), Pure White (#FFFFFF), Slate (#09090B)
    ========================================================================== */
 
 .prma-portal-wrap {
   min-height: 100vh;
-  background-color: #FAF7F2;
-  color: #0F172A;
+  background-color: #FFFFFF;
+  color: #09090B;
   font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   overflow-x: hidden;
   display: flex;
@@ -17,10 +17,10 @@
    Top Hero / Banner Section
    -------------------------------------------------------------------------- */
 .prma-hero-banner {
-  background: linear-gradient(135deg, #0F172A 0%, #1E293B 40%, #2A0818 100%);
+  background: linear-gradient(135deg, #09090B 0%, #18181B 60%, #27272A 100%);
   color: #FFFFFF;
   padding: 2.25rem 1rem 2.75rem;
-  border-bottom: 2px solid #881337;
+  border-bottom: 2px solid #111111;
   position: relative;
   overflow: hidden;
 }
@@ -50,9 +50,9 @@
   gap: 0.5rem;
   padding: 0.35rem 0.95rem;
   border-radius: 9999px;
-  background: rgba(136, 19, 55, 0.35);
-  border: 1px solid rgba(245, 158, 11, 0.45);
-  color: #FBBF24;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  color: #FFFFFF;
   font-size: 0.75rem;
   font-weight: 800;
   letter-spacing: 0.05em;
@@ -163,8 +163,8 @@
 /* Active Domain Showcase Card */
 .prma-domain-active-card {
   background: #FFFFFF;
-  border: 1.5px solid #F1E5E7;
-  border-left: 5px solid #881337;
+  border: 1.5px solid #E4E4E7;
+  border-left: 5px solid #111111;
   border-radius: 18px;
   padding: 1.15rem 1.25rem;
   margin-bottom: 1.5rem;
@@ -193,8 +193,8 @@
   width: 48px;
   height: 48px;
   border-radius: 14px;
-  background: #FFF1F2;
-  border: 1px solid #FECDD3;
+  background: #F4F4F5;
+  border: 1px solid #E4E4E7;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -237,15 +237,15 @@
 }
 
 .prma-btn-change-domain:hover {
-  background: #FFF1F2;
-  border-color: #881337;
-  color: #881337;
+  background: #F4F4F5;
+  border-color: #111111;
+  color: #111111;
 }
 
 /* Form Section Card */
 .prma-form-section {
   background: #FFFFFF;
-  border: 1.5px solid #EAE4D9;
+  border: 1.5px solid #E4E4E7;
   border-radius: 20px;
   padding: 1.35rem 1.25rem;
   margin-bottom: 1.35rem;
@@ -265,14 +265,14 @@
   gap: 0.65rem;
   margin-bottom: 1.25rem;
   padding-bottom: 0.75rem;
-  border-bottom: 1.5px solid #F1EFE9;
+  border-bottom: 1.5px solid #E4E4E7;
 }
 
 .prma-section-number {
   width: 26px;
   height: 26px;
   border-radius: 8px;
-  background: #881337;
+  background: #111111;
   color: #FFFFFF;
   font-size: 0.78rem;
   font-weight: 800;
@@ -346,12 +346,12 @@
 .prma-textarea {
   width: 100%;
   box-sizing: border-box;
-  background: #FDFDFD;
-  border: 1.5px solid #D8D2C4;
+  background: #FFFFFF;
+  border: 1.5px solid #D4D4D8;
   border-radius: 11px;
   padding: 0.65rem 0.85rem;
   font-size: 0.88rem;
-  color: #0F172A;
+  color: #09090B;
   font-family: inherit;
   transition: all 0.15s ease;
   outline: none;
@@ -360,9 +360,9 @@
 .prma-input:focus,
 .prma-select:focus,
 .prma-textarea:focus {
-  border-color: #881337;
+  border-color: #111111;
   background: #FFFFFF;
-  box-shadow: 0 0 0 3px rgba(136, 19, 55, 0.12);
+  box-shadow: 0 0 0 3px rgba(17, 17, 17, 0.1);
 }
 
 .prma-input::placeholder,
@@ -397,8 +397,8 @@
 }
 
 .prma-autocomplete-item:hover {
-  background: #FFF1F2;
-  color: #881337;
+  background: #F4F4F5;
+  color: #09090B;
   font-weight: 600;
 }
 
@@ -419,8 +419,8 @@
 }
 
 .prma-upload-zone:hover {
-  border-color: #881337;
-  background: #FFF1F2;
+  border-color: #111111;
+  background: #F4F4F5;
 }
 
 .prma-upload-zone.has-file {
@@ -494,14 +494,14 @@
 }
 
 .prma-checkbox-row:hover {
-  background: #FFF1F2;
-  border-color: #FECDD3;
+  background: #F4F4F5;
+  border-color: #D4D4D8;
 }
 
 .prma-checkbox {
   width: 18px;
   height: 18px;
-  accent-color: #881337;
+  accent-color: #111111;
   cursor: pointer;
   margin-top: 2px;
   flex-shrink: 0;
@@ -509,9 +509,9 @@
 
 /* Error Banner */
 .prma-error-banner {
-  background: #FFF1F2;
+  background: #F4F4F5;
   border: 1.5px solid #F43F5E;
-  color: #9F1239;
+  color: #27272A;
   border-radius: 14px;
   padding: 0.95rem 1.15rem;
   margin-bottom: 1.25rem;
@@ -543,14 +543,14 @@
   width: 100%;
   padding: 0.95rem 1.5rem;
   border-radius: 14px;
-  background: linear-gradient(135deg, #881337 0%, #6E1218 100%);
+  background: #111111;
   color: #FFFFFF;
   border: none;
   font-family: 'Outfit', sans-serif;
   font-size: 1.05rem;
   font-weight: 800;
   cursor: pointer;
-  box-shadow: 0 6px 20px rgba(136, 19, 55, 0.35);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -559,8 +559,9 @@
 }
 
 .prma-btn-submit:hover:not(:disabled) {
+  background: #27272A;
   transform: translateY(-2px);
-  box-shadow: 0 8px 24px rgba(136, 19, 55, 0.45);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.28);
 }
 
 .prma-btn-submit:disabled {
@@ -693,14 +694,14 @@
 }
 
 .prma-domain-option-card:hover {
-  border-color: #881337;
-  background: #FFF1F2;
+  border-color: #111111;
+  background: #F4F4F5;
 }
 
 .prma-domain-option-card.active {
-  border-color: #881337;
-  background: #FFF1F2;
-  box-shadow: 0 0 0 2px #881337;
+  border-color: #111111;
+  background: #F4F4F5;
+  box-shadow: 0 0 0 2px #111111;
 }
 
 /* --------------------------------------------------------------------------
@@ -754,10 +755,10 @@
 }
 
 .prma-category-pill.active {
-  background: #881337;
+  background: #111111;
   color: #FFFFFF;
-  border-color: #881337;
-  box-shadow: 0 4px 12px rgba(136, 19, 55, 0.25);
+  border-color: #111111;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.16);
 }
 
 .prma-catalog-grid {
@@ -780,7 +781,7 @@
 
 .prma-catalog-card {
   background: #FFFFFF;
-  border: 1.5px solid #E8E2D5;
+  border: 1.5px solid #E4E4E7;
   border-radius: 20px;
   padding: 1.35rem;
   display: flex;
@@ -793,8 +794,8 @@
 
 .prma-catalog-card:hover {
   transform: translateY(-4px);
-  border-color: #881337;
-  box-shadow: 0 12px 28px rgba(136, 19, 55, 0.12);
+  border-color: #111111;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.1);
 }
 
 .prma-card-badge-free {
@@ -869,7 +870,7 @@
   flex: 1;
   padding: 0.58rem 1rem;
   border-radius: 10px;
-  background: #881337;
+  background: #111111;
   color: #FFFFFF;
   border: none;
   font-size: 0.82rem;
@@ -880,10 +881,10 @@
   justify-content: center;
   gap: 0.4rem;
   transition: all 0.15s ease;
-  box-shadow: 0 2px 8px rgba(136, 19, 55, 0.25);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.16);
 }
 
 .prma-btn-apply-card:hover {
-  background: #70102B;
+  background: #27272A;
   transform: translateY(-1px);
 }

@@ -1442,7 +1442,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
   // Render Hub landing page if viewMode === 'hub'
   if (viewMode === 'hub') {
     return (
-      <div className="pv-resume-maker-page" style={{ backgroundColor: '#FAF7F2', minHeight: '100vh', fontFamily: "'Plus Jakarta Sans', sans-serif" }}>
+      <div className="pv-resume-maker-page" style={{ backgroundColor: '#FFFFFF', minHeight: '100vh', fontFamily: "'Plus Jakarta Sans', sans-serif" }}>
         <ResumeLandingHub
           onStartNewResume={() => {
             setActiveResumeId(null);
@@ -1597,7 +1597,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
             }}>
               <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '1rem' }}>
                 <div style={{ display: 'flex', alignItems: 'center', gap: '0.45rem' }}>
-                  <UploadCloud size={20} color="#781416" />
+                  <UploadCloud size={20} color="#111111" />
                   <h3 style={{ fontSize: '1.12rem', fontWeight: 900, color: '#1C1814', margin: 0 }}>
                     Import Existing Resume
                   </h3>
@@ -1626,7 +1626,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                 backgroundColor: '#FEFAF3',
                 cursor: isImporting ? 'not-allowed' : 'pointer'
               }}>
-                <UploadCloud size={32} color="#781416" style={{ marginBottom: '0.5rem' }} />
+                <UploadCloud size={32} color="#111111" style={{ marginBottom: '0.5rem' }} />
                 <div style={{ fontSize: '0.86rem', fontWeight: 800, color: '#1C1814' }}>
                   {isImporting ? 'Parsing resume fields with OCR...' : 'Click to choose resume file'}
                 </div>
@@ -1661,7 +1661,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
           ========================================================================= */}
       <header style={{
         backgroundColor: '#FFFFFF',
-        borderBottom: '1.5px solid #EDE5D6',
+        borderBottom: '1.5px solid #E4E4E7',
         padding: '0.65rem 1.25rem',
         position: 'sticky',
         top: 0,
@@ -1680,9 +1680,9 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                   display: 'inline-flex',
                   alignItems: 'center',
                   gap: '0.35rem',
-                  backgroundColor: '#FAF5ED',
-                  border: '1.5px solid #781416',
-                  color: '#781416',
+                  backgroundColor: '#FAFAFA',
+                  border: '1.5px solid #111111',
+                  color: '#111111',
                   padding: '0.35rem 0.75rem',
                   borderRadius: '8px',
                   fontSize: '0.78rem',
@@ -1701,9 +1701,9 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                   display: 'inline-flex',
                   alignItems: 'center',
                   gap: '0.35rem',
-                  backgroundColor: '#FAF5ED',
-                  border: '1.5px solid #781416',
-                  color: '#781416',
+                  backgroundColor: '#FAFAFA',
+                  border: '1.5px solid #111111',
+                  color: '#111111',
                   padding: '0.35rem 0.75rem',
                   borderRadius: '8px',
                   fontSize: '0.78rem',
@@ -1722,7 +1722,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                 width: '32px',
                 height: '32px',
                 borderRadius: '8px',
-                backgroundColor: '#781416',
+                backgroundColor: '#111111',
                 color: '#FFFFFF',
                 display: 'flex',
                 alignItems: 'center',
@@ -1892,9 +1892,9 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
             )}
             {autosaveStatus === 'failed' && (
               <div style={{
-                backgroundColor: '#FFF1F2',
-                border: '1px solid #FECDD3',
-                color: '#BE123C',
+                backgroundColor: '#F4F4F5',
+                border: '1px solid #E4E4E7',
+                color: '#27272A',
                 padding: '0.28rem 0.6rem',
                 borderRadius: '9999px',
                 fontSize: '0.72rem',
@@ -1940,7 +1940,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
               type="button"
               onClick={() => setShowAtsScoreModal(true)}
               style={{
-                backgroundColor: '#FEF9EE',
+                backgroundColor: '#FAFAFA',
                 border: '1.5px solid #C88D2D',
                 borderRadius: '6px',
                 padding: '0.38rem 0.65rem',
@@ -1963,8 +1963,8 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
               type="button"
               onClick={() => setShowJobOptimizerModal(true)}
               style={{
-                backgroundColor: '#FAF5ED',
-                border: '1px solid #D5C7B2',
+                backgroundColor: '#FAFAFA',
+                border: '1px solid #D4D4D8',
                 borderRadius: '6px',
                 padding: '0.38rem 0.65rem',
                 fontSize: '0.75rem',
@@ -1977,7 +1977,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
               }}
               title="Tailor resume to a target job description"
             >
-              <Sliders size={14} color="#781416" />
+              <Sliders size={14} color="#111111" />
               <span>Job Optimizer</span>
             </button>
 
@@ -1986,8 +1986,8 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
               type="button"
               onClick={() => setShowCollegeFormatModal(true)}
               style={{
-                backgroundColor: '#FAF5ED',
-                border: '1px solid #D5C7B2',
+                backgroundColor: '#FAFAFA',
+                border: '1px solid #D4D4D8',
                 borderRadius: '6px',
                 padding: '0.38rem 0.65rem',
                 fontSize: '0.75rem',
@@ -2000,7 +2000,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
               }}
               title="Replicate college placement resume format"
             >
-              <GraduationCap size={14} color="#781416" />
+              <GraduationCap size={14} color="#111111" />
               <span>College Format</span>
             </button>
 
@@ -2009,8 +2009,8 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
               type="button"
               onClick={handleDownloadDocx}
               style={{
-                backgroundColor: '#FAF5ED',
-                border: '1px solid #D5C7B2',
+                backgroundColor: '#FAFAFA',
+                border: '1px solid #D4D4D8',
                 borderRadius: '6px',
                 padding: '0.38rem 0.65rem',
                 fontSize: '0.75rem',
@@ -2033,8 +2033,8 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                 type="button"
                 onClick={() => handleOpenVersions()}
                 style={{
-                  backgroundColor: '#FAF5ED',
-                  border: '1px solid #D5C7B2',
+                  backgroundColor: '#FAFAFA',
+                  border: '1px solid #D4D4D8',
                   borderRadius: '6px',
                   padding: '0.38rem 0.65rem',
                   fontSize: '0.75rem',
@@ -2047,7 +2047,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                 }}
                 title="View resume snapshot version history"
               >
-                <History size={14} color="#781416" />
+                <History size={14} color="#111111" />
                 <span>Versions</span>
               </button>
             )}
@@ -2057,8 +2057,8 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
               type="button"
               onClick={() => setShowUploadModal(true)}
               style={{
-                backgroundColor: '#FAF5ED',
-                border: '1px solid #D5C7B2',
+                backgroundColor: '#FAFAFA',
+                border: '1px solid #D4D4D8',
                 borderRadius: '6px',
                 padding: '0.38rem 0.65rem',
                 fontSize: '0.75rem',
@@ -2070,7 +2070,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                 gap: '0.3rem'
               }}
             >
-              <UploadCloud size={14} color="#781416" />
+              <UploadCloud size={14} color="#111111" />
               <span>Import</span>
             </button>
 
@@ -2079,8 +2079,8 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
               type="button"
               onClick={() => setShowMyResumesDrawer(true)}
               style={{
-                backgroundColor: '#FAF5ED',
-                border: '1px solid #D5C7B2',
+                backgroundColor: '#FAFAFA',
+                border: '1px solid #D4D4D8',
                 borderRadius: '6px',
                 padding: '0.38rem 0.65rem',
                 fontSize: '0.75rem',
@@ -2092,7 +2092,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                 gap: '0.3rem'
               }}
             >
-              <FolderOpen size={14} color="#781416" />
+              <FolderOpen size={14} color="#111111" />
               <span>My Resumes ({myResumesList.length})</span>
             </button>
 
@@ -2102,13 +2102,13 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
               onClick={handleSaveResume}
               disabled={isSaving}
               style={{
-                backgroundColor: '#FAF5ED',
-                border: '1.5px solid #781416',
+                backgroundColor: '#FAFAFA',
+                border: '1.5px solid #111111',
                 borderRadius: '6px',
                 padding: '0.38rem 0.75rem',
                 fontSize: '0.75rem',
                 fontWeight: 800,
-                color: '#781416',
+                color: '#111111',
                 cursor: 'pointer',
                 display: 'flex',
                 alignItems: 'center',
@@ -2124,7 +2124,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
               type="button"
               onClick={handleDownloadPdf}
               style={{
-                backgroundColor: '#781416',
+                backgroundColor: '#111111',
                 color: '#FFFFFF',
                 border: 'none',
                 borderRadius: '6px',
@@ -2135,7 +2135,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                 display: 'flex',
                 alignItems: 'center',
                 gap: '0.35rem',
-                boxShadow: '0 2px 8px rgba(120, 20, 22, 0.25)'
+                boxShadow: '0 2px 8px rgba(17, 17, 17, 0.25)'
               }}
             >
               <Download size={14} />
@@ -2173,7 +2173,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
           textAlign: 'center',
           fontSize: '0.78rem',
           fontWeight: 700,
-          color: '#781416',
+          color: '#111111',
           display: 'flex',
           alignItems: 'center',
           justifyContent: 'center',
@@ -2184,7 +2184,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
             type="button"
             onClick={handleReturnToInterviewPro}
             style={{
-              backgroundColor: '#781416',
+              backgroundColor: '#111111',
               color: '#FFFFFF',
               border: 'none',
               borderRadius: '5px',
@@ -2210,7 +2210,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
               =================================================================== */}
           <div style={{
             backgroundColor: '#FFFFFF',
-            border: '1.5px solid #EDE5D6',
+            border: '1.5px solid #E4E4E7',
             borderRadius: '16px',
             padding: '1.25rem',
             boxShadow: '0 4px 16px rgba(35, 30, 25, 0.03)'
@@ -2240,9 +2240,9 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                       gap: '0.35rem',
                       padding: '0.45rem 0.65rem',
                       borderRadius: '8px',
-                      border: isActive ? '1.5px solid #781416' : '1px solid transparent',
-                      backgroundColor: isActive ? '#FAF0F0' : '#FAF7F2',
-                      color: isActive ? '#781416' : '#5A5044',
+                      border: isActive ? '1.5px solid #111111' : '1px solid transparent',
+                      backgroundColor: isActive ? '#FAF0F0' : '#FFFFFF',
+                      color: isActive ? '#111111' : '#5A5044',
                       fontSize: '0.74rem',
                       fontWeight: isActive ? 800 : 600,
                       cursor: 'pointer',
@@ -2250,7 +2250,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                       transition: 'all 0.15s ease'
                     }}
                   >
-                    <StepIcon size={13} color={isActive ? '#781416' : '#70675D'} />
+                    <StepIcon size={13} color={isActive ? '#111111' : '#70675D'} />
                     <span>{step.title}</span>
                   </button>
                 );
@@ -2271,13 +2271,13 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                       display: 'flex',
                       alignItems: 'center',
                       gap: '0.3rem',
-                      backgroundColor: '#FAF5ED',
+                      backgroundColor: '#FAFAFA',
                       border: '1px solid #D48816',
                       borderRadius: '6px',
                       padding: '0.3rem 0.55rem',
                       fontSize: '0.72rem',
                       fontWeight: 800,
-                      color: '#781416',
+                      color: '#111111',
                       cursor: 'pointer'
                     }}
                   >
@@ -2296,7 +2296,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                       placeholder="e.g. Priyanshu Sharma"
                       value={resumeData.personal.fullName}
                       onChange={(e) => setResumeData(prev => ({ ...prev, personal: { ...prev.personal, fullName: e.target.value } }))}
-                      style={{ width: '100%', padding: '0.5rem 0.65rem', borderRadius: '6px', border: '1px solid #DDD3C3', fontSize: '0.8rem', outline: 'none' }}
+                      style={{ width: '100%', padding: '0.5rem 0.65rem', borderRadius: '6px', border: '1px solid #E4E4E7', fontSize: '0.8rem', outline: 'none' }}
                     />
                   </div>
 
@@ -2309,7 +2309,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                       placeholder="e.g. Software Development Engineer"
                       value={resumeData.personal.professionalHeadline || resumeData.personal.targetRole || ''}
                       onChange={(e) => setResumeData(prev => ({ ...prev, personal: { ...prev.personal, professionalHeadline: e.target.value, targetRole: e.target.value } }))}
-                      style={{ width: '100%', padding: '0.5rem 0.65rem', borderRadius: '6px', border: '1px solid #DDD3C3', fontSize: '0.8rem', outline: 'none' }}
+                      style={{ width: '100%', padding: '0.5rem 0.65rem', borderRadius: '6px', border: '1px solid #E4E4E7', fontSize: '0.8rem', outline: 'none' }}
                     />
                   </div>
                 </div>
@@ -2324,7 +2324,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                       placeholder="e.g. priyanshu@gmail.com"
                       value={resumeData.personal.email}
                       onChange={(e) => setResumeData(prev => ({ ...prev, personal: { ...prev.personal, email: e.target.value } }))}
-                      style={{ width: '100%', padding: '0.5rem 0.65rem', borderRadius: '6px', border: '1px solid #DDD3C3', fontSize: '0.8rem', outline: 'none' }}
+                      style={{ width: '100%', padding: '0.5rem 0.65rem', borderRadius: '6px', border: '1px solid #E4E4E7', fontSize: '0.8rem', outline: 'none' }}
                     />
                   </div>
 
@@ -2337,7 +2337,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                       placeholder="e.g. +91 98765 43210"
                       value={resumeData.personal.phone}
                       onChange={(e) => setResumeData(prev => ({ ...prev, personal: { ...prev.personal, phone: e.target.value } }))}
-                      style={{ width: '100%', padding: '0.5rem 0.65rem', borderRadius: '6px', border: '1px solid #DDD3C3', fontSize: '0.8rem', outline: 'none' }}
+                      style={{ width: '100%', padding: '0.5rem 0.65rem', borderRadius: '6px', border: '1px solid #E4E4E7', fontSize: '0.8rem', outline: 'none' }}
                     />
                   </div>
 
@@ -2350,7 +2350,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                       placeholder="e.g. Noida, UP"
                       value={resumeData.personal.location}
                       onChange={(e) => setResumeData(prev => ({ ...prev, personal: { ...prev.personal, location: e.target.value } }))}
-                      style={{ width: '100%', padding: '0.5rem 0.65rem', borderRadius: '6px', border: '1px solid #DDD3C3', fontSize: '0.8rem', outline: 'none' }}
+                      style={{ width: '100%', padding: '0.5rem 0.65rem', borderRadius: '6px', border: '1px solid #E4E4E7', fontSize: '0.8rem', outline: 'none' }}
                     />
                   </div>
                 </div>
@@ -2365,7 +2365,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                       placeholder="linkedin.com/in/username"
                       value={resumeData.personal.linkedinUrl}
                       onChange={(e) => setResumeData(prev => ({ ...prev, personal: { ...prev.personal, linkedinUrl: e.target.value } }))}
-                      style={{ width: '100%', padding: '0.5rem 0.65rem', borderRadius: '6px', border: '1px solid #DDD3C3', fontSize: '0.8rem', outline: 'none' }}
+                      style={{ width: '100%', padding: '0.5rem 0.65rem', borderRadius: '6px', border: '1px solid #E4E4E7', fontSize: '0.8rem', outline: 'none' }}
                     />
                   </div>
 
@@ -2378,7 +2378,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                       placeholder="github.com/username"
                       value={resumeData.personal.githubUrl}
                       onChange={(e) => setResumeData(prev => ({ ...prev, personal: { ...prev.personal, githubUrl: e.target.value } }))}
-                      style={{ width: '100%', padding: '0.5rem 0.65rem', borderRadius: '6px', border: '1px solid #DDD3C3', fontSize: '0.8rem', outline: 'none' }}
+                      style={{ width: '100%', padding: '0.5rem 0.65rem', borderRadius: '6px', border: '1px solid #E4E4E7', fontSize: '0.8rem', outline: 'none' }}
                     />
                   </div>
 
@@ -2391,7 +2391,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                       placeholder="portfolio.dev"
                       value={resumeData.personal.portfolioUrl}
                       onChange={(e) => setResumeData(prev => ({ ...prev, personal: { ...prev.personal, portfolioUrl: e.target.value } }))}
-                      style={{ width: '100%', padding: '0.5rem 0.65rem', borderRadius: '6px', border: '1px solid #DDD3C3', fontSize: '0.8rem', outline: 'none' }}
+                      style={{ width: '100%', padding: '0.5rem 0.65rem', borderRadius: '6px', border: '1px solid #E4E4E7', fontSize: '0.8rem', outline: 'none' }}
                     />
                   </div>
                 </div>
@@ -2405,7 +2405,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                     placeholder="e.g. Computer Science student passionate about scalable web architectures, algorithms, and distributed systems..."
                     value={resumeData.personal.summary}
                     onChange={(e) => setResumeData(prev => ({ ...prev, personal: { ...prev.personal, summary: e.target.value } }))}
-                    style={{ width: '100%', padding: '0.5rem 0.65rem', borderRadius: '6px', border: '1px solid #DDD3C3', fontSize: '0.8rem', outline: 'none', resize: 'vertical' }}
+                    style={{ width: '100%', padding: '0.5rem 0.65rem', borderRadius: '6px', border: '1px solid #E4E4E7', fontSize: '0.8rem', outline: 'none', resize: 'vertical' }}
                   />
                 </div>
               </div>
@@ -2433,13 +2433,13 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                       display: 'flex',
                       alignItems: 'center',
                       gap: '0.3rem',
-                      backgroundColor: '#FAF5ED',
-                      border: '1px solid #781416',
+                      backgroundColor: '#FAFAFA',
+                      border: '1px solid #111111',
                       borderRadius: '6px',
                       padding: '0.25rem 0.55rem',
                       fontSize: '0.72rem',
                       fontWeight: 800,
-                      color: '#781416',
+                      color: '#111111',
                       cursor: 'pointer'
                     }}
                   >
@@ -2451,7 +2451,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                 {resumeData.education.map((edu, idx) => (
                   <div key={idx} style={{ backgroundColor: 'transparent', border: '1px solid #E5DCCF', borderRadius: '8px', padding: '0.75rem', marginBottom: '0.75rem' }}>
                     <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.5rem' }}>
-                      <span style={{ fontSize: '0.78rem', fontWeight: 800, color: '#781416' }}>Education #{idx + 1}</span>
+                      <span style={{ fontSize: '0.78rem', fontWeight: 800, color: '#111111' }}>Education #{idx + 1}</span>
                       {resumeData.education.length > 1 && (
                         <button
                           type="button"
@@ -2481,7 +2481,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                             return { ...prev, education: ed };
                           });
                         }}
-                        style={{ padding: '0.45rem 0.6rem', borderRadius: '6px', border: '1px solid #DDD3C3', fontSize: '0.78rem', outline: 'none' }}
+                        style={{ padding: '0.45rem 0.6rem', borderRadius: '6px', border: '1px solid #E4E4E7', fontSize: '0.78rem', outline: 'none' }}
                       />
                       <input
                         type="text"
@@ -2495,7 +2495,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                             return { ...prev, education: ed };
                           });
                         }}
-                        style={{ padding: '0.45rem 0.6rem', borderRadius: '6px', border: '1px solid #DDD3C3', fontSize: '0.78rem', outline: 'none' }}
+                        style={{ padding: '0.45rem 0.6rem', borderRadius: '6px', border: '1px solid #E4E4E7', fontSize: '0.78rem', outline: 'none' }}
                       />
                       <input
                         type="text"
@@ -2509,7 +2509,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                             return { ...prev, education: ed };
                           });
                         }}
-                        style={{ padding: '0.45rem 0.6rem', borderRadius: '6px', border: '1px solid #DDD3C3', fontSize: '0.78rem', outline: 'none' }}
+                        style={{ padding: '0.45rem 0.6rem', borderRadius: '6px', border: '1px solid #E4E4E7', fontSize: '0.78rem', outline: 'none' }}
                       />
                     </div>
 
@@ -2526,7 +2526,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                             return { ...prev, education: ed };
                           });
                         }}
-                        style={{ padding: '0.45rem 0.6rem', borderRadius: '6px', border: '1px solid #DDD3C3', fontSize: '0.78rem', outline: 'none' }}
+                        style={{ padding: '0.45rem 0.6rem', borderRadius: '6px', border: '1px solid #E4E4E7', fontSize: '0.78rem', outline: 'none' }}
                       />
                       <input
                         type="text"
@@ -2540,7 +2540,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                             return { ...prev, education: ed };
                           });
                         }}
-                        style={{ padding: '0.45rem 0.6rem', borderRadius: '6px', border: '1px solid #DDD3C3', fontSize: '0.78rem', outline: 'none' }}
+                        style={{ padding: '0.45rem 0.6rem', borderRadius: '6px', border: '1px solid #E4E4E7', fontSize: '0.78rem', outline: 'none' }}
                       />
                       <input
                         type="text"
@@ -2555,7 +2555,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                             return { ...prev, education: ed };
                           });
                         }}
-                        style={{ padding: '0.45rem 0.6rem', borderRadius: '6px', border: '1px solid #DDD3C3', fontSize: '0.78rem', outline: 'none' }}
+                        style={{ padding: '0.45rem 0.6rem', borderRadius: '6px', border: '1px solid #E4E4E7', fontSize: '0.78rem', outline: 'none' }}
                       />
                     </div>
                   </div>
@@ -2604,13 +2604,13 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                       display: 'flex',
                       alignItems: 'center',
                       gap: '0.3rem',
-                      backgroundColor: '#FAF5ED',
-                      border: '1px solid #781416',
+                      backgroundColor: '#FAFAFA',
+                      border: '1px solid #111111',
                       borderRadius: '6px',
                       padding: '0.25rem 0.55rem',
                       fontSize: '0.72rem',
                       fontWeight: 800,
-                      color: '#781416',
+                      color: '#111111',
                       cursor: 'pointer'
                     }}
                   >
@@ -2622,7 +2622,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                 {resumeData.experience.map((exp, expIdx) => (
                   <div key={expIdx} style={{ backgroundColor: 'transparent', border: '1px solid #E5DCCF', borderRadius: '8px', padding: '0.75rem', marginBottom: '0.85rem' }}>
                     <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.55rem' }}>
-                      <span style={{ fontSize: '0.78rem', fontWeight: 800, color: '#781416' }}>Experience #{expIdx + 1}</span>
+                      <span style={{ fontSize: '0.78rem', fontWeight: 800, color: '#111111' }}>Experience #{expIdx + 1}</span>
                       {resumeData.experience.length > 1 && (
                         <button
                           type="button"
@@ -2652,7 +2652,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                             return { ...prev, experience: ex };
                           });
                         }}
-                        style={{ padding: '0.45rem 0.6rem', borderRadius: '6px', border: '1px solid #DDD3C3', fontSize: '0.78rem', outline: 'none' }}
+                        style={{ padding: '0.45rem 0.6rem', borderRadius: '6px', border: '1px solid #E4E4E7', fontSize: '0.78rem', outline: 'none' }}
                       />
                       <input
                         type="text"
@@ -2666,7 +2666,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                             return { ...prev, experience: ex };
                           });
                         }}
-                        style={{ padding: '0.45rem 0.6rem', borderRadius: '6px', border: '1px solid #DDD3C3', fontSize: '0.78rem', outline: 'none' }}
+                        style={{ padding: '0.45rem 0.6rem', borderRadius: '6px', border: '1px solid #E4E4E7', fontSize: '0.78rem', outline: 'none' }}
                       />
                     </div>
 
@@ -2683,7 +2683,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                             return { ...prev, experience: ex };
                           });
                         }}
-                        style={{ padding: '0.45rem 0.6rem', borderRadius: '6px', border: '1px solid #DDD3C3', fontSize: '0.78rem', outline: 'none' }}
+                        style={{ padding: '0.45rem 0.6rem', borderRadius: '6px', border: '1px solid #E4E4E7', fontSize: '0.78rem', outline: 'none' }}
                       />
                       <input
                         type="text"
@@ -2697,7 +2697,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                             return { ...prev, experience: ex };
                           });
                         }}
-                        style={{ padding: '0.45rem 0.6rem', borderRadius: '6px', border: '1px solid #DDD3C3', fontSize: '0.78rem', outline: 'none' }}
+                        style={{ padding: '0.45rem 0.6rem', borderRadius: '6px', border: '1px solid #E4E4E7', fontSize: '0.78rem', outline: 'none' }}
                       />
                     </div>
 
@@ -2720,7 +2720,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                                 return { ...prev, experience: ex };
                               });
                             }}
-                            style={{ flex: 1, padding: '0.4rem 0.55rem', borderRadius: '6px', border: '1px solid #DDD3C3', fontSize: '0.76rem', outline: 'none' }}
+                            style={{ flex: 1, padding: '0.4rem 0.55rem', borderRadius: '6px', border: '1px solid #E4E4E7', fontSize: '0.76rem', outline: 'none' }}
                           />
                           <button
                             type="button"
@@ -2732,9 +2732,9 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                               context: `${exp.title} at ${exp.company}`
                             })}
                             style={{
-                              backgroundColor: '#FEF9EE',
+                              backgroundColor: '#FAFAFA',
                               border: '1px solid #D48816',
-                              color: '#781416',
+                              color: '#111111',
                               borderRadius: '6px',
                               padding: '0.2rem 0.45rem',
                               fontSize: '0.68rem',
@@ -2778,7 +2778,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                         style={{
                           background: 'none',
                           border: 'none',
-                          color: '#781416',
+                          color: '#111111',
                           fontSize: '0.72rem',
                           fontWeight: 700,
                           cursor: 'pointer',
@@ -2818,13 +2818,13 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                       display: 'flex',
                       alignItems: 'center',
                       gap: '0.3rem',
-                      backgroundColor: '#FAF5ED',
-                      border: '1px solid #781416',
+                      backgroundColor: '#FAFAFA',
+                      border: '1px solid #111111',
                       borderRadius: '6px',
                       padding: '0.25rem 0.55rem',
                       fontSize: '0.72rem',
                       fontWeight: 800,
-                      color: '#781416',
+                      color: '#111111',
                       cursor: 'pointer'
                     }}
                   >
@@ -2836,7 +2836,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                 {resumeData.projects.map((proj, pIdx) => (
                   <div key={pIdx} style={{ backgroundColor: 'transparent', border: '1px solid #E5DCCF', borderRadius: '8px', padding: '0.75rem', marginBottom: '0.85rem' }}>
                     <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.55rem' }}>
-                      <span style={{ fontSize: '0.78rem', fontWeight: 800, color: '#781416' }}>Project #{pIdx + 1}</span>
+                      <span style={{ fontSize: '0.78rem', fontWeight: 800, color: '#111111' }}>Project #{pIdx + 1}</span>
                       {resumeData.projects.length > 1 && (
                         <button
                           type="button"
@@ -2866,7 +2866,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                             return { ...prev, projects: pr };
                           });
                         }}
-                        style={{ padding: '0.45rem 0.6rem', borderRadius: '6px', border: '1px solid #DDD3C3', fontSize: '0.78rem', outline: 'none' }}
+                        style={{ padding: '0.45rem 0.6rem', borderRadius: '6px', border: '1px solid #E4E4E7', fontSize: '0.78rem', outline: 'none' }}
                       />
                       <input
                         type="text"
@@ -2880,7 +2880,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                             return { ...prev, projects: pr };
                           });
                         }}
-                        style={{ padding: '0.45rem 0.6rem', borderRadius: '6px', border: '1px solid #DDD3C3', fontSize: '0.78rem', outline: 'none' }}
+                        style={{ padding: '0.45rem 0.6rem', borderRadius: '6px', border: '1px solid #E4E4E7', fontSize: '0.78rem', outline: 'none' }}
                       />
                     </div>
 
@@ -2897,7 +2897,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                             return { ...prev, projects: pr };
                           });
                         }}
-                        style={{ padding: '0.45rem 0.6rem', borderRadius: '6px', border: '1px solid #DDD3C3', fontSize: '0.78rem', outline: 'none' }}
+                        style={{ padding: '0.45rem 0.6rem', borderRadius: '6px', border: '1px solid #E4E4E7', fontSize: '0.78rem', outline: 'none' }}
                       />
                       <input
                         type="text"
@@ -2911,7 +2911,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                             return { ...prev, projects: pr };
                           });
                         }}
-                        style={{ padding: '0.45rem 0.6rem', borderRadius: '6px', border: '1px solid #DDD3C3', fontSize: '0.78rem', outline: 'none' }}
+                        style={{ padding: '0.45rem 0.6rem', borderRadius: '6px', border: '1px solid #E4E4E7', fontSize: '0.78rem', outline: 'none' }}
                       />
                     </div>
 
@@ -2934,7 +2934,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                                 return { ...prev, projects: pr };
                               });
                             }}
-                            style={{ flex: 1, padding: '0.4rem 0.55rem', borderRadius: '6px', border: '1px solid #DDD3C3', fontSize: '0.76rem', outline: 'none' }}
+                            style={{ flex: 1, padding: '0.4rem 0.55rem', borderRadius: '6px', border: '1px solid #E4E4E7', fontSize: '0.76rem', outline: 'none' }}
                           />
                           <button
                             type="button"
@@ -2946,9 +2946,9 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                               context: `${proj.title} using ${proj.techStack}`
                             })}
                             style={{
-                              backgroundColor: '#FEF9EE',
+                              backgroundColor: '#FAFAFA',
                               border: '1px solid #D48816',
-                              color: '#781416',
+                              color: '#111111',
                               borderRadius: '6px',
                               padding: '0.2rem 0.45rem',
                               fontSize: '0.68rem',
@@ -2992,7 +2992,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                         style={{
                           background: 'none',
                           border: 'none',
-                          color: '#781416',
+                          color: '#111111',
                           fontSize: '0.72rem',
                           fontWeight: 700,
                           cursor: 'pointer',
@@ -3032,13 +3032,13 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                       display: 'flex',
                       alignItems: 'center',
                       gap: '0.3rem',
-                      backgroundColor: '#FAF5ED',
-                      border: '1px solid #781416',
+                      backgroundColor: '#FAFAFA',
+                      border: '1px solid #111111',
                       borderRadius: '6px',
                       padding: '0.25rem 0.55rem',
                       fontSize: '0.72rem',
                       fontWeight: 800,
-                      color: '#781416',
+                      color: '#111111',
                       cursor: 'pointer'
                     }}
                   >
@@ -3050,7 +3050,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                 {resumeData.achievements.map((ach, aIdx) => (
                   <div key={aIdx} style={{ backgroundColor: 'transparent', border: '1px solid #E5DCCF', borderRadius: '8px', padding: '0.75rem', marginBottom: '0.75rem' }}>
                     <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.55rem' }}>
-                      <span style={{ fontSize: '0.78rem', fontWeight: 800, color: '#781416' }}>Achievement #{aIdx + 1}</span>
+                      <span style={{ fontSize: '0.78rem', fontWeight: 800, color: '#111111' }}>Achievement #{aIdx + 1}</span>
                       {resumeData.achievements.length > 1 && (
                         <button
                           type="button"
@@ -3080,7 +3080,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                             return { ...prev, achievements: ac };
                           });
                         }}
-                        style={{ padding: '0.45rem 0.6rem', borderRadius: '6px', border: '1px solid #DDD3C3', fontSize: '0.78rem', outline: 'none' }}
+                        style={{ padding: '0.45rem 0.6rem', borderRadius: '6px', border: '1px solid #E4E4E7', fontSize: '0.78rem', outline: 'none' }}
                       />
                       <input
                         type="text"
@@ -3094,7 +3094,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                             return { ...prev, achievements: ac };
                           });
                         }}
-                        style={{ padding: '0.45rem 0.6rem', borderRadius: '6px', border: '1px solid #DDD3C3', fontSize: '0.78rem', outline: 'none' }}
+                        style={{ padding: '0.45rem 0.6rem', borderRadius: '6px', border: '1px solid #E4E4E7', fontSize: '0.78rem', outline: 'none' }}
                       />
                       <input
                         type="text"
@@ -3108,7 +3108,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                             return { ...prev, achievements: ac };
                           });
                         }}
-                        style={{ padding: '0.45rem 0.6rem', borderRadius: '6px', border: '1px solid #DDD3C3', fontSize: '0.78rem', outline: 'none' }}
+                        style={{ padding: '0.45rem 0.6rem', borderRadius: '6px', border: '1px solid #E4E4E7', fontSize: '0.78rem', outline: 'none' }}
                       />
                     </div>
 
@@ -3124,7 +3124,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                           return { ...prev, achievements: ac };
                         });
                       }}
-                      style={{ width: '100%', padding: '0.45rem 0.6rem', borderRadius: '6px', border: '1px solid #DDD3C3', fontSize: '0.78rem', outline: 'none' }}
+                      style={{ width: '100%', padding: '0.45rem 0.6rem', borderRadius: '6px', border: '1px solid #E4E4E7', fontSize: '0.78rem', outline: 'none' }}
                     />
                   </div>
                 ))}
@@ -3153,13 +3153,13 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                       display: 'flex',
                       alignItems: 'center',
                       gap: '0.3rem',
-                      backgroundColor: '#FAF5ED',
-                      border: '1px solid #781416',
+                      backgroundColor: '#FAFAFA',
+                      border: '1px solid #111111',
                       borderRadius: '6px',
                       padding: '0.25rem 0.55rem',
                       fontSize: '0.72rem',
                       fontWeight: 800,
-                      color: '#781416',
+                      color: '#111111',
                       cursor: 'pointer'
                     }}
                   >
@@ -3171,7 +3171,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                 {resumeData.certifications.map((cert, cIdx) => (
                   <div key={cIdx} style={{ backgroundColor: 'transparent', border: '1px solid #E5DCCF', borderRadius: '8px', padding: '0.75rem', marginBottom: '0.75rem' }}>
                     <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.55rem' }}>
-                      <span style={{ fontSize: '0.78rem', fontWeight: 800, color: '#781416' }}>Certification #{cIdx + 1}</span>
+                      <span style={{ fontSize: '0.78rem', fontWeight: 800, color: '#111111' }}>Certification #{cIdx + 1}</span>
                       {resumeData.certifications.length > 1 && (
                         <button
                           type="button"
@@ -3201,7 +3201,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                             return { ...prev, certifications: cr };
                           });
                         }}
-                        style={{ padding: '0.45rem 0.6rem', borderRadius: '6px', border: '1px solid #DDD3C3', fontSize: '0.78rem', outline: 'none' }}
+                        style={{ padding: '0.45rem 0.6rem', borderRadius: '6px', border: '1px solid #E4E4E7', fontSize: '0.78rem', outline: 'none' }}
                       />
                       <input
                         type="text"
@@ -3215,7 +3215,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                             return { ...prev, certifications: cr };
                           });
                         }}
-                        style={{ padding: '0.45rem 0.6rem', borderRadius: '6px', border: '1px solid #DDD3C3', fontSize: '0.78rem', outline: 'none' }}
+                        style={{ padding: '0.45rem 0.6rem', borderRadius: '6px', border: '1px solid #E4E4E7', fontSize: '0.78rem', outline: 'none' }}
                       />
                     </div>
 
@@ -3232,7 +3232,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                             return { ...prev, certifications: cr };
                           });
                         }}
-                        style={{ padding: '0.45rem 0.6rem', borderRadius: '6px', border: '1px solid #DDD3C3', fontSize: '0.78rem', outline: 'none' }}
+                        style={{ padding: '0.45rem 0.6rem', borderRadius: '6px', border: '1px solid #E4E4E7', fontSize: '0.78rem', outline: 'none' }}
                       />
                       <input
                         type="text"
@@ -3246,7 +3246,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                             return { ...prev, certifications: cr };
                           });
                         }}
-                        style={{ padding: '0.45rem 0.6rem', borderRadius: '6px', border: '1px solid #DDD3C3', fontSize: '0.78rem', outline: 'none' }}
+                        style={{ padding: '0.45rem 0.6rem', borderRadius: '6px', border: '1px solid #E4E4E7', fontSize: '0.78rem', outline: 'none' }}
                       />
                     </div>
                   </div>
@@ -3276,13 +3276,13 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                       display: 'flex',
                       alignItems: 'center',
                       gap: '0.3rem',
-                      backgroundColor: '#FAF5ED',
-                      border: '1px solid #781416',
+                      backgroundColor: '#FAFAFA',
+                      border: '1px solid #111111',
                       borderRadius: '6px',
                       padding: '0.25rem 0.55rem',
                       fontSize: '0.72rem',
                       fontWeight: 800,
-                      color: '#781416',
+                      color: '#111111',
                       cursor: 'pointer'
                     }}
                   >
@@ -3294,7 +3294,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                 {resumeData.extracurricular.map((extra, eIdx) => (
                   <div key={eIdx} style={{ backgroundColor: 'transparent', border: '1px solid #E5DCCF', borderRadius: '8px', padding: '0.75rem', marginBottom: '0.75rem' }}>
                     <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.55rem' }}>
-                      <span style={{ fontSize: '0.78rem', fontWeight: 800, color: '#781416' }}>Activity #{eIdx + 1}</span>
+                      <span style={{ fontSize: '0.78rem', fontWeight: 800, color: '#111111' }}>Activity #{eIdx + 1}</span>
                       {resumeData.extracurricular.length > 1 && (
                         <button
                           type="button"
@@ -3324,7 +3324,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                             return { ...prev, extracurricular: ex };
                           });
                         }}
-                        style={{ padding: '0.45rem 0.6rem', borderRadius: '6px', border: '1px solid #DDD3C3', fontSize: '0.78rem', outline: 'none' }}
+                        style={{ padding: '0.45rem 0.6rem', borderRadius: '6px', border: '1px solid #E4E4E7', fontSize: '0.78rem', outline: 'none' }}
                       />
                       <input
                         type="text"
@@ -3338,7 +3338,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                             return { ...prev, extracurricular: ex };
                           });
                         }}
-                        style={{ padding: '0.45rem 0.6rem', borderRadius: '6px', border: '1px solid #DDD3C3', fontSize: '0.78rem', outline: 'none' }}
+                        style={{ padding: '0.45rem 0.6rem', borderRadius: '6px', border: '1px solid #E4E4E7', fontSize: '0.78rem', outline: 'none' }}
                       />
                       <input
                         type="text"
@@ -3352,7 +3352,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                             return { ...prev, extracurricular: ex };
                           });
                         }}
-                        style={{ padding: '0.45rem 0.6rem', borderRadius: '6px', border: '1px solid #DDD3C3', fontSize: '0.78rem', outline: 'none' }}
+                        style={{ padding: '0.45rem 0.6rem', borderRadius: '6px', border: '1px solid #E4E4E7', fontSize: '0.78rem', outline: 'none' }}
                       />
                     </div>
 
@@ -3368,7 +3368,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                           return { ...prev, extracurricular: ex };
                         });
                       }}
-                      style={{ width: '100%', padding: '0.45rem 0.6rem', borderRadius: '6px', border: '1px solid #DDD3C3', fontSize: '0.78rem', outline: 'none' }}
+                      style={{ width: '100%', padding: '0.45rem 0.6rem', borderRadius: '6px', border: '1px solid #E4E4E7', fontSize: '0.78rem', outline: 'none' }}
                     />
                   </div>
                 ))}
@@ -3386,7 +3386,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                   alignItems: 'center',
                   gap: '0.35rem',
                   backgroundColor: 'transparent',
-                  border: '1px solid #DDD3C3',
+                  border: '1px solid #E4E4E7',
                   borderRadius: '6px',
                   padding: '0.45rem 0.85rem',
                   fontSize: '0.78rem',
@@ -3407,7 +3407,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                   display: 'flex',
                   alignItems: 'center',
                   gap: '0.35rem',
-                  backgroundColor: '#781416',
+                  backgroundColor: '#111111',
                   color: '#FFFFFF',
                   border: 'none',
                   borderRadius: '6px',
@@ -3429,7 +3429,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
               =================================================================== */}
           <div style={{
             backgroundColor: '#FFFFFF',
-            border: '1.5px solid #EDE5D6',
+            border: '1.5px solid #E4E4E7',
             borderRadius: '16px',
             overflow: 'hidden',
             boxShadow: '0 4px 16px rgba(35, 30, 25, 0.03)',
@@ -3442,7 +3442,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
 
             {/* Top View Toggle: PDF Preview vs LaTeX Source */}
             <div style={{
-              backgroundColor: '#FAF5ED',
+              backgroundColor: '#FAFAFA',
               borderBottom: '1px solid #E8E0D0',
               padding: '0.55rem 0.85rem',
               display: 'flex',
@@ -3450,7 +3450,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
               justifyContent: 'space-between',
               gap: '0.5rem'
             }}>
-              <div style={{ display: 'flex', backgroundColor: '#EDE5D6', borderRadius: '6px', padding: '2px' }}>
+              <div style={{ display: 'flex', backgroundColor: '#E4E4E7', borderRadius: '6px', padding: '2px' }}>
                 <button
                   type="button"
                   onClick={() => setRightPanelTab('preview')}
@@ -3458,7 +3458,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                     padding: '0.3rem 0.75rem',
                     borderRadius: '5px',
                     border: 'none',
-                    backgroundColor: rightPanelTab === 'preview' ? '#781416' : 'transparent',
+                    backgroundColor: rightPanelTab === 'preview' ? '#111111' : 'transparent',
                     color: rightPanelTab === 'preview' ? '#FFFFFF' : '#4A4036',
                     fontSize: '0.75rem',
                     fontWeight: 800,
@@ -3479,7 +3479,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                     padding: '0.3rem 0.75rem',
                     borderRadius: '5px',
                     border: 'none',
-                    backgroundColor: rightPanelTab === 'latex' ? '#781416' : 'transparent',
+                    backgroundColor: rightPanelTab === 'latex' ? '#111111' : 'transparent',
                     color: rightPanelTab === 'latex' ? '#FFFFFF' : '#4A4036',
                     fontSize: '0.75rem',
                     fontWeight: 800,
@@ -3587,7 +3587,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                         type="button"
                         onClick={() => setRightPanelTab('latex')}
                         style={{
-                          backgroundColor: '#781416',
+                          backgroundColor: '#111111',
                           color: '#FFFFFF',
                           border: 'none',
                           borderRadius: '6px',
@@ -3717,7 +3717,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                       type="button"
                       onClick={handleDownloadLatex}
                       style={{
-                        backgroundColor: '#781416',
+                        backgroundColor: '#111111',
                         color: '#FFFFFF',
                         border: 'none',
                         borderRadius: '4px',
@@ -3755,7 +3755,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
 
             {/* Bottom ATS Note Bar */}
             <div style={{
-              backgroundColor: '#FAF5ED',
+              backgroundColor: '#FAFAFA',
               borderTop: '1px solid #E8E0D0',
               padding: '0.55rem 0.85rem',
               display: 'flex',
@@ -3765,7 +3765,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
               color: '#5A5044'
             }}>
               <span>100% Vector PDF · Selectable Text · Clickable Hyperlinks</span>
-              <span style={{ fontWeight: 800, color: '#781416' }}>Overleaf Compatible</span>
+              <span style={{ fontWeight: 800, color: '#111111' }}>Overleaf Compatible</span>
             </div>
 
           </div>
@@ -3783,7 +3783,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
         {/* Mobile Sticky Header matching reference image */}
         <header style={{
           backgroundColor: '#FFFFFF',
-          borderBottom: '1.5px solid #EDE5D6',
+          borderBottom: '1.5px solid #E4E4E7',
           padding: '0.65rem 0.95rem',
           position: 'sticky',
           top: 0,
@@ -3808,9 +3808,9 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
               display: 'inline-flex',
               alignItems: 'center',
               gap: '0.35rem',
-              backgroundColor: '#FAF5ED',
-              border: '1.5px solid #781416',
-              color: '#781416',
+              backgroundColor: '#FAFAFA',
+              border: '1.5px solid #111111',
+              color: '#111111',
               padding: '0.4rem 0.65rem',
               borderRadius: '8px',
               fontSize: '0.76rem',
@@ -3829,7 +3829,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
               width: '32px',
               height: '32px',
               borderRadius: '8px',
-              backgroundColor: '#781416',
+              backgroundColor: '#111111',
               color: '#FFFFFF',
               display: 'flex',
               alignItems: 'center',
@@ -4016,7 +4016,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                 style={{
                   width: '100%',
                   backgroundColor: '#FFFFFF',
-                  border: '1px solid #D5C7B2',
+                  border: '1px solid #D4D4D8',
                   borderRadius: '8px',
                   padding: '0.5rem 2rem 0.5rem 0.75rem',
                   fontSize: '0.78rem',
@@ -4049,8 +4049,8 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
               type="button"
               onClick={() => setShowUploadModal(true)}
               style={{
-                backgroundColor: '#FAF5ED',
-                border: '1px solid #D5C7B2',
+                backgroundColor: '#FAFAFA',
+                border: '1px solid #D4D4D8',
                 borderRadius: '8px',
                 padding: '0.55rem 0.35rem',
                 fontSize: '0.76rem',
@@ -4064,15 +4064,15 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                 boxSizing: 'border-box'
               }}
             >
-              <UploadCloud size={14} color="#781416" />
+              <UploadCloud size={14} color="#111111" />
               <span>Import</span>
             </button>
             <button
               type="button"
               onClick={() => setShowMyResumesDrawer(true)}
               style={{
-                backgroundColor: '#FAF5ED',
-                border: '1px solid #D5C7B2',
+                backgroundColor: '#FAFAFA',
+                border: '1px solid #D4D4D8',
                 borderRadius: '8px',
                 padding: '0.55rem 0.35rem',
                 fontSize: '0.76rem',
@@ -4086,7 +4086,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                 boxSizing: 'border-box'
               }}
             >
-              <FolderOpen size={14} color="#781416" />
+              <FolderOpen size={14} color="#111111" />
               <span>My Resumes ({myResumesList.length})</span>
             </button>
             <button
@@ -4094,13 +4094,13 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
               onClick={handleSaveResume}
               disabled={isSaving}
               style={{
-                backgroundColor: '#FAF5ED',
-                border: '1.5px solid #781416',
+                backgroundColor: '#FAFAFA',
+                border: '1.5px solid #111111',
                 borderRadius: '8px',
                 padding: '0.55rem 0.35rem',
                 fontSize: '0.76rem',
                 fontWeight: 800,
-                color: '#781416',
+                color: '#111111',
                 cursor: 'pointer',
                 display: 'flex',
                 alignItems: 'center',
@@ -4109,7 +4109,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                 boxSizing: 'border-box'
               }}
             >
-              <Save size={14} color="#781416" />
+              <Save size={14} color="#111111" />
               <span>{isSaving ? 'Saving...' : 'Save'}</span>
             </button>
           </div>
@@ -4134,7 +4134,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                 display: 'inline-flex',
                 alignItems: 'center',
                 gap: '0.25rem',
-                backgroundColor: '#FEF9EE',
+                backgroundColor: '#FAFAFA',
                 border: '1px solid #C88D2D',
                 borderRadius: '9999px',
                 padding: '0.35rem 0.65rem',
@@ -4158,8 +4158,8 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                 display: 'inline-flex',
                 alignItems: 'center',
                 gap: '0.25rem',
-                backgroundColor: '#FAF5ED',
-                border: '1px solid #D5C7B2',
+                backgroundColor: '#FAFAFA',
+                border: '1px solid #D4D4D8',
                 borderRadius: '9999px',
                 padding: '0.35rem 0.65rem',
                 fontSize: '0.72rem',
@@ -4170,7 +4170,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                 flexShrink: 0
               }}
             >
-              <Sliders size={12} color="#781416" />
+              <Sliders size={12} color="#111111" />
               <span>Job Optimizer</span>
             </button>
 
@@ -4182,8 +4182,8 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                 display: 'inline-flex',
                 alignItems: 'center',
                 gap: '0.25rem',
-                backgroundColor: '#FAF5ED',
-                border: '1px solid #D5C7B2',
+                backgroundColor: '#FAFAFA',
+                border: '1px solid #D4D4D8',
                 borderRadius: '9999px',
                 padding: '0.35rem 0.65rem',
                 fontSize: '0.72rem',
@@ -4194,7 +4194,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                 flexShrink: 0
               }}
             >
-              <GraduationCap size={12} color="#781416" />
+              <GraduationCap size={12} color="#111111" />
               <span>College Format</span>
             </button>
 
@@ -4206,8 +4206,8 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                 display: 'inline-flex',
                 alignItems: 'center',
                 gap: '0.25rem',
-                backgroundColor: '#FAF5ED',
-                border: '1px solid #D5C7B2',
+                backgroundColor: '#FAFAFA',
+                border: '1px solid #D4D4D8',
                 borderRadius: '9999px',
                 padding: '0.35rem 0.65rem',
                 fontSize: '0.72rem',
@@ -4231,8 +4231,8 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                   display: 'inline-flex',
                   alignItems: 'center',
                   gap: '0.25rem',
-                  backgroundColor: '#FAF5ED',
-                  border: '1px solid #D5C7B2',
+                  backgroundColor: '#FAFAFA',
+                  border: '1px solid #D4D4D8',
                   borderRadius: '9999px',
                   padding: '0.35rem 0.65rem',
                   fontSize: '0.72rem',
@@ -4243,7 +4243,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                   flexShrink: 0
                 }}
               >
-                <History size={12} color="#781416" />
+                <History size={12} color="#111111" />
                 <span>Versions</span>
               </button>
             )}
@@ -4272,7 +4272,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
             onClick={handleDownloadPdf}
             style={{
               width: '100%',
-              backgroundColor: '#781416',
+              backgroundColor: '#111111',
               color: '#FFFFFF',
               border: 'none',
               borderRadius: '8px',
@@ -4284,7 +4284,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
               alignItems: 'center',
               justifyContent: 'center',
               gap: '0.45rem',
-              boxShadow: '0 2px 8px rgba(120, 20, 22, 0.25)',
+              boxShadow: '0 2px 8px rgba(17, 17, 17, 0.25)',
               marginBottom: '0.65rem',
               boxSizing: 'border-box'
             }}
@@ -4296,7 +4296,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
           {/* Two-mode Segmented Control */}
           <div style={{
             display: 'flex',
-            backgroundColor: '#EDE5D6',
+            backgroundColor: '#E4E4E7',
             borderRadius: '12px',
             padding: '3px',
             marginBottom: '0.95rem',
@@ -4311,7 +4311,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                 padding: '0.6rem 0.5rem',
                 borderRadius: '9px',
                 border: 'none',
-                backgroundColor: mobileViewTab === 'editor' ? '#781416' : 'transparent',
+                backgroundColor: mobileViewTab === 'editor' ? '#111111' : 'transparent',
                 color: mobileViewTab === 'editor' ? '#FFFFFF' : '#4A4036',
                 fontSize: '0.82rem',
                 fontWeight: 800,
@@ -4320,7 +4320,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                 alignItems: 'center',
                 justifyContent: 'center',
                 gap: '0.4rem',
-                boxShadow: mobileViewTab === 'editor' ? '0 2px 8px rgba(120, 20, 22, 0.25)' : 'none',
+                boxShadow: mobileViewTab === 'editor' ? '0 2px 8px rgba(17, 17, 17, 0.25)' : 'none',
                 transition: 'all 0.15s ease'
               }}
             >
@@ -4335,7 +4335,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                 padding: '0.6rem 0.5rem',
                 borderRadius: '9px',
                 border: 'none',
-                backgroundColor: mobileViewTab === 'preview' ? '#781416' : 'transparent',
+                backgroundColor: mobileViewTab === 'preview' ? '#111111' : 'transparent',
                 color: mobileViewTab === 'preview' ? '#FFFFFF' : '#4A4036',
                 fontSize: '0.82rem',
                 fontWeight: 800,
@@ -4344,7 +4344,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                 alignItems: 'center',
                 justifyContent: 'center',
                 gap: '0.4rem',
-                boxShadow: mobileViewTab === 'preview' ? '0 2px 8px rgba(120, 20, 22, 0.25)' : 'none',
+                boxShadow: mobileViewTab === 'preview' ? '0 2px 8px rgba(17, 17, 17, 0.25)' : 'none',
                 transition: 'all 0.15s ease'
               }}
             >
@@ -4357,7 +4357,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
           {mobileViewTab === 'preview' ? (
             <div style={{
               backgroundColor: '#FFFFFF',
-              border: '1.5px solid #EDE5D6',
+              border: '1.5px solid #E4E4E7',
               borderRadius: '16px',
               padding: '1.15rem 1rem',
               boxShadow: '0 4px 16px rgba(35, 30, 25, 0.03)',
@@ -4379,7 +4379,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                     alignItems: 'center',
                     gap: '0.3rem',
                     backgroundColor: 'transparent',
-                    border: '1px solid #D5C7B2',
+                    border: '1px solid #D4D4D8',
                     borderRadius: '8px',
                     padding: '0.45rem 0.75rem',
                     fontSize: '0.76rem',
@@ -4399,7 +4399,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                     display: 'flex',
                     alignItems: 'center',
                     gap: '0.35rem',
-                    backgroundColor: '#781416',
+                    backgroundColor: '#111111',
                     color: '#FFFFFF',
                     border: 'none',
                     borderRadius: '8px',
@@ -4407,7 +4407,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                     fontSize: '0.76rem',
                     fontWeight: 800,
                     cursor: 'pointer',
-                    boxShadow: '0 2px 6px rgba(120, 20, 22, 0.25)'
+                    boxShadow: '0 2px 6px rgba(17, 17, 17, 0.25)'
                   }}
                 >
                   <Download size={13} />
@@ -4417,7 +4417,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
 
               {isCompiling ? (
                 <div style={{ height: '440px', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', gap: '0.75rem' }}>
-                  <RefreshCw size={26} color="#781416" className="animate-spin" />
+                  <RefreshCw size={26} color="#111111" className="animate-spin" />
                   <span style={{ fontSize: '0.82rem', fontWeight: 700, color: '#70675D' }}>
                     Compiling Vector PDF with Overleaf LaTeX...
                   </span>
@@ -4449,7 +4449,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                   </button>
                 </div>
               ) : (pdfBlobUrl || serverPdfUrl || pdfUrl) && hasMinimumData ? (
-                <div style={{ width: '100%', height: '560px', borderRadius: '10px', overflow: 'hidden', border: '1px solid #DDD3C3', backgroundColor: '#525659' }}>
+                <div style={{ width: '100%', height: '560px', borderRadius: '10px', overflow: 'hidden', border: '1px solid #E4E4E7', backgroundColor: '#525659' }}>
                   <iframe
                     src={`${pdfBlobUrl || serverPdfUrl || pdfUrl}#toolbar=0&navpanes=0`}
                     title="ATS Resume Live Preview"
@@ -4465,7 +4465,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                     onClick={() => setMobileViewTab('editor')}
                     style={{
                       marginTop: '0.85rem',
-                      backgroundColor: '#781416',
+                      backgroundColor: '#111111',
                       color: '#FFFFFF',
                       border: 'none',
                       borderRadius: '8px',
@@ -4486,7 +4486,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
               {/* STEP EDITOR FORM CARD */}
               <div style={{
                 backgroundColor: '#FFFFFF',
-                border: '1.5px solid #EDE5D6',
+                border: '1.5px solid #E4E4E7',
                 borderRadius: '16px',
                 padding: '1.15rem 1rem',
                 boxShadow: '0 4px 16px rgba(35, 30, 25, 0.03)',
@@ -4524,9 +4524,9 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                             if (mobileViewTab === 'preview') setMobileViewTab('editor');
                           }}
                           style={{
-                            backgroundColor: isActive ? '#FFFFFF' : '#FAF7F2',
-                            border: isActive ? '1.5px solid #781416' : '1px solid transparent',
-                            color: isActive ? '#781416' : '#6A5E50',
+                            backgroundColor: isActive ? '#FFFFFF' : '#FFFFFF',
+                            border: isActive ? '1.5px solid #111111' : '1px solid transparent',
+                            color: isActive ? '#111111' : '#6A5E50',
                             borderRadius: '8px',
                             padding: '0.48rem 0.92rem',
                             fontSize: '0.78rem',
@@ -4550,7 +4550,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                       width: '34px',
                       height: '34px',
                       borderRadius: '8px',
-                      border: '1px solid #DDD3C3',
+                      border: '1px solid #E4E4E7',
                       backgroundColor: '#FFFFFF',
                       display: 'flex',
                       alignItems: 'center',
@@ -4584,12 +4584,12 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                             onClick={() => handleTemplateChange(tmpl.id)}
                             style={{
                               backgroundColor: '#FFFFFF',
-                              border: isSelected ? '2px solid #781416' : '1px solid #E8DFCF',
+                              border: isSelected ? '2px solid #111111' : '1px solid #E4E4E7',
                               borderRadius: '14px',
                               padding: '0.95rem 1rem',
                               cursor: 'pointer',
                               transition: 'all 0.15s ease',
-                              boxShadow: isSelected ? '0 2px 10px rgba(120, 20, 22, 0.08)' : '0 1px 3px rgba(35, 30, 25, 0.02)'
+                              boxShadow: isSelected ? '0 2px 10px rgba(17, 17, 17, 0.08)' : '0 1px 3px rgba(35, 30, 25, 0.02)'
                             }}
                           >
                             <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '0.45rem' }}>
@@ -4617,8 +4617,8 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                                   style={{
                                     fontSize: '0.7rem',
                                     fontWeight: 700,
-                                    color: '#781416',
-                                    backgroundColor: '#FAF5ED',
+                                    color: '#111111',
+                                    backgroundColor: '#FAFAFA',
                                     border: '1px solid #F5DCDA',
                                     padding: '0.22rem 0.55rem',
                                     borderRadius: '6px',
@@ -4637,13 +4637,13 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                     </div>
 
                     {/* Next Step Button for Templates */}
-                    <div style={{ marginTop: '1.25rem', paddingTop: '1rem', borderTop: '1px solid #EDE5D6' }}>
+                    <div style={{ marginTop: '1.25rem', paddingTop: '1rem', borderTop: '1px solid #E4E4E7' }}>
                       <button
                         type="button"
                         onClick={handleNextMobileStep}
                         style={{
                           width: '100%',
-                          backgroundColor: '#781416',
+                          backgroundColor: '#111111',
                           color: '#FFFFFF',
                           border: 'none',
                           borderRadius: '8px',
@@ -4655,7 +4655,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                           alignItems: 'center',
                           justifyContent: 'center',
                           gap: '0.45rem',
-                          boxShadow: '0 2px 8px rgba(120, 20, 22, 0.25)'
+                          boxShadow: '0 2px 8px rgba(17, 17, 17, 0.25)'
                         }}
                       >
                         <span>Next Step: Personal Details</span>
@@ -4679,13 +4679,13 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                         display: 'flex',
                         alignItems: 'center',
                         gap: '0.3rem',
-                        backgroundColor: '#FAF5ED',
+                        backgroundColor: '#FAFAFA',
                         border: '1px solid #D48816',
                         borderRadius: '6px',
                         padding: '0.3rem 0.55rem',
                         fontSize: '0.72rem',
                         fontWeight: 800,
-                        color: '#781416',
+                        color: '#111111',
                         cursor: 'pointer'
                       }}
                     >
@@ -4803,13 +4803,13 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                         display: 'flex',
                         alignItems: 'center',
                         gap: '0.3rem',
-                        backgroundColor: '#FAF5ED',
-                        border: '1px solid #781416',
+                        backgroundColor: '#FAFAFA',
+                        border: '1px solid #111111',
                         borderRadius: '6px',
                         padding: '0.3rem 0.55rem',
                         fontSize: '0.72rem',
                         fontWeight: 800,
-                        color: '#781416',
+                        color: '#111111',
                         cursor: 'pointer'
                       }}
                     >
@@ -4826,15 +4826,15 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                       <div
                         key={idx}
                         style={{
-                          backgroundColor: '#FAF8F5',
-                          border: '1px solid #E8DFCF',
+                          backgroundColor: '#FFFFFF',
+                          border: '1px solid #E4E4E7',
                           borderRadius: '12px',
                           padding: '0.85rem',
                           boxShadow: '0 2px 6px rgba(35, 30, 25, 0.02)'
                         }}
                       >
                         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.65rem' }}>
-                          <span style={{ fontSize: '0.8rem', fontWeight: 800, color: '#781416' }}>
+                          <span style={{ fontSize: '0.8rem', fontWeight: 800, color: '#111111' }}>
                             Education #{idx + 1}
                           </span>
                           {resumeData.education.length > 1 && (
@@ -5021,13 +5021,13 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                         display: 'flex',
                         alignItems: 'center',
                         gap: '0.3rem',
-                        backgroundColor: '#FAF5ED',
-                        border: '1px solid #781416',
+                        backgroundColor: '#FAFAFA',
+                        border: '1px solid #111111',
                         borderRadius: '6px',
                         padding: '0.3rem 0.55rem',
                         fontSize: '0.72rem',
                         fontWeight: 800,
-                        color: '#781416',
+                        color: '#111111',
                         cursor: 'pointer'
                       }}
                     >
@@ -5044,15 +5044,15 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                       <div
                         key={expIdx}
                         style={{
-                          backgroundColor: '#FAF8F5',
-                          border: '1px solid #E8DFCF',
+                          backgroundColor: '#FFFFFF',
+                          border: '1px solid #E4E4E7',
                           borderRadius: '12px',
                           padding: '0.85rem',
                           boxShadow: '0 2px 6px rgba(35, 30, 25, 0.02)'
                         }}
                       >
                         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.65rem' }}>
-                          <span style={{ fontSize: '0.8rem', fontWeight: 800, color: '#781416' }}>
+                          <span style={{ fontSize: '0.8rem', fontWeight: 800, color: '#111111' }}>
                             Experience #{expIdx + 1}
                           </span>
                           {resumeData.experience.length > 1 && (
@@ -5171,9 +5171,9 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                                     context: `${exp.title} at ${exp.company}`
                                   })}
                                   style={{
-                                    backgroundColor: '#FEF9EE',
+                                    backgroundColor: '#FAFAFA',
                                     border: '1px solid #D48816',
-                                    color: '#781416',
+                                    color: '#111111',
                                     borderRadius: '6px',
                                     padding: '0.35rem 0.5rem',
                                     fontSize: '0.7rem',
@@ -5221,7 +5221,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                             style={{
                               background: 'none',
                               border: 'none',
-                              color: '#781416',
+                              color: '#111111',
                               fontSize: '0.74rem',
                               fontWeight: 700,
                               cursor: 'pointer',
@@ -5263,13 +5263,13 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                         display: 'flex',
                         alignItems: 'center',
                         gap: '0.3rem',
-                        backgroundColor: '#FAF5ED',
-                        border: '1px solid #781416',
+                        backgroundColor: '#FAFAFA',
+                        border: '1px solid #111111',
                         borderRadius: '6px',
                         padding: '0.3rem 0.55rem',
                         fontSize: '0.72rem',
                         fontWeight: 800,
-                        color: '#781416',
+                        color: '#111111',
                         cursor: 'pointer'
                       }}
                     >
@@ -5286,15 +5286,15 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                       <div
                         key={pIdx}
                         style={{
-                          backgroundColor: '#FAF8F5',
-                          border: '1px solid #E8DFCF',
+                          backgroundColor: '#FFFFFF',
+                          border: '1px solid #E4E4E7',
                           borderRadius: '12px',
                           padding: '0.85rem',
                           boxShadow: '0 2px 6px rgba(35, 30, 25, 0.02)'
                         }}
                       >
                         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.65rem' }}>
-                          <span style={{ fontSize: '0.8rem', fontWeight: 800, color: '#781416' }}>
+                          <span style={{ fontSize: '0.8rem', fontWeight: 800, color: '#111111' }}>
                             Project #{pIdx + 1}
                           </span>
                           {resumeData.projects.length > 1 && (
@@ -5413,9 +5413,9 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                                     context: `${proj.title} using ${proj.techStack}`
                                   })}
                                   style={{
-                                    backgroundColor: '#FEF9EE',
+                                    backgroundColor: '#FAFAFA',
                                     border: '1px solid #D48816',
-                                    color: '#781416',
+                                    color: '#111111',
                                     borderRadius: '6px',
                                     padding: '0.35rem 0.5rem',
                                     fontSize: '0.7rem',
@@ -5463,7 +5463,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                             style={{
                               background: 'none',
                               border: 'none',
-                              color: '#781416',
+                              color: '#111111',
                               fontSize: '0.74rem',
                               fontWeight: 700,
                               cursor: 'pointer',
@@ -5505,13 +5505,13 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                         display: 'flex',
                         alignItems: 'center',
                         gap: '0.3rem',
-                        backgroundColor: '#FAF5ED',
-                        border: '1px solid #781416',
+                        backgroundColor: '#FAFAFA',
+                        border: '1px solid #111111',
                         borderRadius: '6px',
                         padding: '0.3rem 0.55rem',
                         fontSize: '0.72rem',
                         fontWeight: 800,
-                        color: '#781416',
+                        color: '#111111',
                         cursor: 'pointer'
                       }}
                     >
@@ -5528,15 +5528,15 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                       <div
                         key={aIdx}
                         style={{
-                          backgroundColor: '#FAF8F5',
-                          border: '1px solid #E8DFCF',
+                          backgroundColor: '#FFFFFF',
+                          border: '1px solid #E4E4E7',
                           borderRadius: '12px',
                           padding: '0.85rem',
                           boxShadow: '0 2px 6px rgba(35, 30, 25, 0.02)'
                         }}
                       >
                         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.65rem' }}>
-                          <span style={{ fontSize: '0.8rem', fontWeight: 800, color: '#781416' }}>
+                          <span style={{ fontSize: '0.8rem', fontWeight: 800, color: '#111111' }}>
                             Achievement #{aIdx + 1}
                           </span>
                           {resumeData.achievements.length > 1 && (
@@ -5654,13 +5654,13 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                         display: 'flex',
                         alignItems: 'center',
                         gap: '0.3rem',
-                        backgroundColor: '#FAF5ED',
-                        border: '1px solid #781416',
+                        backgroundColor: '#FAFAFA',
+                        border: '1px solid #111111',
                         borderRadius: '6px',
                         padding: '0.3rem 0.55rem',
                         fontSize: '0.72rem',
                         fontWeight: 800,
-                        color: '#781416',
+                        color: '#111111',
                         cursor: 'pointer'
                       }}
                     >
@@ -5677,15 +5677,15 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                       <div
                         key={cIdx}
                         style={{
-                          backgroundColor: '#FAF8F5',
-                          border: '1px solid #E8DFCF',
+                          backgroundColor: '#FFFFFF',
+                          border: '1px solid #E4E4E7',
                           borderRadius: '12px',
                           padding: '0.85rem',
                           boxShadow: '0 2px 6px rgba(35, 30, 25, 0.02)'
                         }}
                       >
                         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.65rem' }}>
-                          <span style={{ fontSize: '0.8rem', fontWeight: 800, color: '#781416' }}>
+                          <span style={{ fontSize: '0.8rem', fontWeight: 800, color: '#111111' }}>
                             Certification #{cIdx + 1}
                           </span>
                           {resumeData.certifications.length > 1 && (
@@ -5795,13 +5795,13 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                         display: 'flex',
                         alignItems: 'center',
                         gap: '0.3rem',
-                        backgroundColor: '#FAF5ED',
-                        border: '1px solid #781416',
+                        backgroundColor: '#FAFAFA',
+                        border: '1px solid #111111',
                         borderRadius: '6px',
                         padding: '0.3rem 0.55rem',
                         fontSize: '0.72rem',
                         fontWeight: 800,
-                        color: '#781416',
+                        color: '#111111',
                         cursor: 'pointer'
                       }}
                     >
@@ -5818,15 +5818,15 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                       <div
                         key={eIdx}
                         style={{
-                          backgroundColor: '#FAF8F5',
-                          border: '1px solid #E8DFCF',
+                          backgroundColor: '#FFFFFF',
+                          border: '1px solid #E4E4E7',
                           borderRadius: '12px',
                           padding: '0.85rem',
                           boxShadow: '0 2px 6px rgba(35, 30, 25, 0.02)'
                         }}
                       >
                         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.65rem' }}>
-                          <span style={{ fontSize: '0.8rem', fontWeight: 800, color: '#781416' }}>
+                          <span style={{ fontSize: '0.8rem', fontWeight: 800, color: '#111111' }}>
                             Activity #{eIdx + 1}
                           </span>
                           {resumeData.extracurricular.length > 1 && (
@@ -5941,7 +5941,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                     alignItems: 'center',
                     gap: '0.35rem',
                     backgroundColor: 'transparent',
-                    border: '1px solid #DDD3C3',
+                    border: '1px solid #E4E4E7',
                     borderRadius: '8px',
                     padding: '0.55rem 0.95rem',
                     fontSize: '0.78rem',
@@ -5961,7 +5961,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                     display: 'flex',
                     alignItems: 'center',
                     gap: '0.35rem',
-                    backgroundColor: currentMobileIndex === MOBILE_STEPS.length - 1 ? '#0E7A4A' : '#781416',
+                    backgroundColor: currentMobileIndex === MOBILE_STEPS.length - 1 ? '#0E7A4A' : '#111111',
                     color: '#FFFFFF',
                     border: 'none',
                     borderRadius: '8px',
@@ -5969,7 +5969,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                     fontSize: '0.78rem',
                     fontWeight: 800,
                     cursor: 'pointer',
-                    boxShadow: currentMobileIndex === MOBILE_STEPS.length - 1 ? '0 2px 8px rgba(14, 122, 74, 0.25)' : '0 2px 8px rgba(120, 20, 22, 0.25)'
+                    boxShadow: currentMobileIndex === MOBILE_STEPS.length - 1 ? '0 2px 8px rgba(14, 122, 74, 0.25)' : '0 2px 8px rgba(17, 17, 17, 0.25)'
                   }}
                 >
                   <span>{currentMobileIndex === MOBILE_STEPS.length - 1 ? 'Preview & Export PDF' : 'Next Step'}</span>
@@ -6126,7 +6126,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
           }}>
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '1rem' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '0.45rem' }}>
-                <UploadCloud size={20} color="#781416" />
+                <UploadCloud size={20} color="#111111" />
                 <h3 style={{ fontSize: '1.12rem', fontWeight: 900, color: '#1C1814', margin: 0 }}>
                   Import Existing Resume
                 </h3>
@@ -6155,7 +6155,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
               backgroundColor: '#FEFAF3',
               cursor: isImporting ? 'not-allowed' : 'pointer'
             }}>
-              <UploadCloud size={32} color="#781416" style={{ marginBottom: '0.5rem' }} />
+              <UploadCloud size={32} color="#111111" style={{ marginBottom: '0.5rem' }} />
               <div style={{ fontSize: '0.86rem', fontWeight: 800, color: '#1C1814' }}>
                 {isImporting ? 'Parsing resume fields with OCR...' : 'Click to choose resume file'}
               </div>
@@ -6200,7 +6200,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '1rem' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '0.45rem' }}>
                 <Sparkles size={18} color="#D48816" />
-                <h3 style={{ fontSize: '1.05rem', fontWeight: 900, color: '#781416', margin: 0 }}>
+                <h3 style={{ fontSize: '1.05rem', fontWeight: 900, color: '#111111', margin: 0 }}>
                   AI Content Assistant
                 </h3>
               </div>
@@ -6215,7 +6215,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
 
             {aiModal.loading ? (
               <div style={{ textAlign: 'center', padding: '2rem 1rem' }}>
-                <RefreshCw size={24} className="animate-spin" color="#781416" style={{ margin: '0 auto 0.5rem auto' }} />
+                <RefreshCw size={24} className="animate-spin" color="#111111" style={{ margin: '0 auto 0.5rem auto' }} />
                 <div style={{ fontSize: '0.85rem', fontWeight: 800, color: '#1C1814' }}>
                   Enhancing content with Action Verb + Metric + Impact format...
                 </div>
@@ -6248,7 +6248,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                     onClick={() => setAiModal({ isOpen: false, action: '', inputPayload: {}, result: null, loading: false })}
                     style={{
                       backgroundColor: 'transparent',
-                      border: '1px solid #DDD3C3',
+                      border: '1px solid #E4E4E7',
                       borderRadius: '6px',
                       padding: '0.4rem 0.85rem',
                       fontSize: '0.76rem',
@@ -6263,7 +6263,7 @@ export default function ResumeMakerPage({ onNavigate, onOpenAuth }) {
                     type="button"
                     onClick={handleApplyAiResult}
                     style={{
-                      backgroundColor: '#781416',
+                      backgroundColor: '#111111',
                       color: '#FFFFFF',
                       border: 'none',
                       borderRadius: '6px',

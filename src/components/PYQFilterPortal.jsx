@@ -555,7 +555,7 @@ export default function PYQFilterPortal({
         <div style={{
           backgroundColor: isDark ? '#0B0B0B' : '#FFFFFF',
           borderRadius: '24px',
-          border: isDark ? '1px solid rgba(255, 255, 255, 0.08)' : '1.5px solid #E8E2D5',
+          border: isDark ? '1px solid rgba(255, 255, 255, 0.08)' : '1.5px solid #E4E4E7',
           padding: '1.75rem 2rem',
           boxShadow: isDark ? '0 8px 30px rgba(0, 0, 0, 0.6)' : '0 4px 20px rgba(35, 30, 25, 0.03)',
           marginBottom: '1.5rem',
@@ -568,7 +568,7 @@ export default function PYQFilterPortal({
           <div>
             <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginBottom: '0.4rem', flexWrap: 'wrap' }}>
               <span style={{
-                backgroundColor: isDark ? '#FFB800' : '#861820',
+                backgroundColor: isDark ? '#FFB800' : '#111111',
                 color: isDark ? '#000000' : '#ffffff',
                 fontSize: '0.74rem',
                 fontWeight: 800,
@@ -615,7 +615,7 @@ export default function PYQFilterPortal({
           {/* Quick Stats Pill */}
           <div style={{
             backgroundColor: isDark ? 'rgba(255, 255, 255, 0.03)' : 'transparent',
-            border: isDark ? '1px solid rgba(255, 255, 255, 0.12)' : '1.5px solid #E8E2D5',
+            border: isDark ? '1px solid rgba(255, 255, 255, 0.12)' : '1.5px solid #E4E4E7',
             borderRadius: '16px',
             padding: '0.75rem 1.25rem',
             display: 'flex',
@@ -626,7 +626,7 @@ export default function PYQFilterPortal({
               width: '42px',
               height: '42px',
               borderRadius: '12px',
-              backgroundColor: isDark ? '#FFB800' : '#861820',
+              backgroundColor: isDark ? '#FFB800' : '#111111',
               color: isDark ? '#000000' : '#ffffff',
               display: 'flex',
               alignItems: 'center',
@@ -649,7 +649,7 @@ export default function PYQFilterPortal({
         <div style={{
           backgroundColor: isDark ? '#0B0B0B' : '#FFFFFF',
           borderRadius: '24px',
-          border: isDark ? '1px solid rgba(255, 255, 255, 0.08)' : '1.5px solid #E8E2D5',
+          border: isDark ? '1px solid rgba(255, 255, 255, 0.08)' : '1.5px solid #E4E4E7',
           padding: '1.5rem',
           boxShadow: isDark ? '0 8px 30px rgba(0, 0, 0, 0.6)' : '0 4px 18px rgba(35, 30, 25, 0.03)',
           marginBottom: '1.75rem'
@@ -671,11 +671,11 @@ export default function PYQFilterPortal({
                 height: '32px',
                 borderRadius: '8px',
                 backgroundColor: 'transparent',
-                border: isDark ? '1px solid rgba(255, 255, 255, 0.15)' : '1px solid #E8E2D5',
+                border: isDark ? '1px solid rgba(255, 255, 255, 0.15)' : '1px solid #E4E4E7',
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',
-                color: isDark ? '#FFB800' : '#861820'
+                color: isDark ? '#FFB800' : '#111111'
               }}>
                 <Filter size={16} />
               </div>
@@ -974,7 +974,7 @@ export default function PYQFilterPortal({
                 outline: 'none',
                 transition: 'border-color 0.2s ease'
               }}
-              onFocus={(e) => e.target.style.borderColor = isDark ? '#FFB800' : '#861820'}
+              onFocus={(e) => e.target.style.borderColor = isDark ? '#FFB800' : '#111111'}
               onBlur={(e) => e.target.style.borderColor = isDark ? 'rgba(255, 255, 255, 0.15)' : '#E2E8F0'}
             />
             {searchQuery && (
@@ -1018,7 +1018,7 @@ export default function PYQFilterPortal({
               <ComingSoonBadge variant="chip" />
             ) : (
               <span style={{
-                backgroundColor: isDark ? '#FFB800' : '#861820',
+                backgroundColor: isDark ? '#FFB800' : '#111111',
                 color: isDark ? '#000000' : '#ffffff',
                 fontSize: '0.78rem',
                 fontWeight: 800,
@@ -1033,27 +1033,27 @@ export default function PYQFilterPortal({
           {/* Active Filter Tags */}
           <div style={{ display: 'flex', alignItems: 'center', gap: '0.4rem', flexWrap: 'wrap' }}>
             {selectedCourse && (
-              <span style={{ fontSize: '0.72rem', fontWeight: 700, backgroundColor: isDark ? '#141414' : 'transparent', border: isDark ? '1px solid rgba(255, 255, 255, 0.12)' : '1px solid #E8E2D5', padding: '0.15rem 0.5rem', borderRadius: '6px', color: isDark ? '#D4D4D8' : '#475569' }}>
+              <span style={{ fontSize: '0.72rem', fontWeight: 700, backgroundColor: isDark ? '#141414' : 'transparent', border: isDark ? '1px solid rgba(255, 255, 255, 0.12)' : '1px solid #E4E4E7', padding: '0.15rem 0.5rem', borderRadius: '6px', color: isDark ? '#D4D4D8' : '#475569' }}>
                 Course: {selectedCourse}
               </span>
             )}
             {selectedBranch !== 'ALL' && (
-              <span style={{ fontSize: '0.72rem', fontWeight: 700, backgroundColor: isDark ? '#141414' : 'transparent', border: isDark ? '1px solid rgba(255, 255, 255, 0.12)' : '1px solid #E8E2D5', padding: '0.15rem 0.5rem', borderRadius: '6px', color: isDark ? '#D4D4D8' : '#475569' }}>
+              <span style={{ fontSize: '0.72rem', fontWeight: 700, backgroundColor: isDark ? '#141414' : 'transparent', border: isDark ? '1px solid rgba(255, 255, 255, 0.12)' : '1px solid #E4E4E7', padding: '0.15rem 0.5rem', borderRadius: '6px', color: isDark ? '#D4D4D8' : '#475569' }}>
                 Branch: {selectedBranch}
               </span>
             )}
             {selectedYear !== 'ALL' && (
-              <span style={{ fontSize: '0.72rem', fontWeight: 700, backgroundColor: isDark ? '#141414' : 'transparent', border: isDark ? '1px solid rgba(255, 255, 255, 0.12)' : '1px solid #E8E2D5', padding: '0.15rem 0.5rem', borderRadius: '6px', color: isDark ? '#D4D4D8' : '#475569' }}>
+              <span style={{ fontSize: '0.72rem', fontWeight: 700, backgroundColor: isDark ? '#141414' : 'transparent', border: isDark ? '1px solid rgba(255, 255, 255, 0.12)' : '1px solid #E4E4E7', padding: '0.15rem 0.5rem', borderRadius: '6px', color: isDark ? '#D4D4D8' : '#475569' }}>
                 Year: {selectedYear}
               </span>
             )}
             {selectedSemester !== 'ALL' && (
-              <span style={{ fontSize: '0.72rem', fontWeight: 700, backgroundColor: isDark ? '#141414' : 'transparent', border: isDark ? '1px solid rgba(255, 255, 255, 0.12)' : '1px solid #E8E2D5', padding: '0.15rem 0.5rem', borderRadius: '6px', color: isDark ? '#D4D4D8' : '#475569' }}>
+              <span style={{ fontSize: '0.72rem', fontWeight: 700, backgroundColor: isDark ? '#141414' : 'transparent', border: isDark ? '1px solid rgba(255, 255, 255, 0.12)' : '1px solid #E4E4E7', padding: '0.15rem 0.5rem', borderRadius: '6px', color: isDark ? '#D4D4D8' : '#475569' }}>
                 {selectedSemester}
               </span>
             )}
             {selectedSubject !== 'ALL' && (
-              <span style={{ fontSize: '0.72rem', fontWeight: 700, backgroundColor: isDark ? '#141414' : 'transparent', border: isDark ? '1px solid rgba(255, 255, 255, 0.12)' : '1px solid #E8E2D5', padding: '0.15rem 0.5rem', borderRadius: '6px', color: isDark ? '#D4D4D8' : '#475569' }}>
+              <span style={{ fontSize: '0.72rem', fontWeight: 700, backgroundColor: isDark ? '#141414' : 'transparent', border: isDark ? '1px solid rgba(255, 255, 255, 0.12)' : '1px solid #E4E4E7', padding: '0.15rem 0.5rem', borderRadius: '6px', color: isDark ? '#D4D4D8' : '#475569' }}>
                 Subject: {selectedSubject}
               </span>
             )}
@@ -1063,7 +1063,7 @@ export default function PYQFilterPortal({
               </span>
             )}
             {selectedExamType !== 'ALL' && (
-              <span style={{ fontSize: '0.72rem', fontWeight: 700, backgroundColor: 'transparent', border: '1px solid #E8E2D5', padding: '0.15rem 0.5rem', borderRadius: '6px', color: '#475569' }}>
+              <span style={{ fontSize: '0.72rem', fontWeight: 700, backgroundColor: 'transparent', border: '1px solid #E4E4E7', padding: '0.15rem 0.5rem', borderRadius: '6px', color: '#475569' }}>
                 Type: {selectedExamType}
               </span>
             )}
@@ -1076,7 +1076,7 @@ export default function PYQFilterPortal({
           <div style={{
             backgroundColor: isDark ? '#0B0B0B' : '#ffffff',
             borderRadius: '20px',
-            border: isDark ? '1px solid rgba(255, 255, 255, 0.08)' : '1.5px solid #E8E2D5',
+            border: isDark ? '1px solid rgba(255, 255, 255, 0.08)' : '1.5px solid #E4E4E7',
             padding: '3rem 2rem',
             textAlign: 'center',
             display: 'flex',
@@ -1089,7 +1089,7 @@ export default function PYQFilterPortal({
               height: '40px',
               borderRadius: '50%',
               border: isDark ? '3px solid rgba(255, 255, 255, 0.1)' : '3px solid #E2E8F0',
-              borderTopColor: isDark ? '#FFB800' : '#861820',
+              borderTopColor: isDark ? '#FFB800' : '#111111',
               animation: 'spin 0.8s linear infinite'
             }} />
             <div style={{ color: isDark ? '#A1A1AA' : '#64748B', fontSize: '0.9rem', fontWeight: 600 }}>
@@ -1108,7 +1108,7 @@ export default function PYQFilterPortal({
             flexDirection: 'column',
             alignItems: 'center',
             gap: '1.15rem',
-            boxShadow: isDark ? '0 8px 30px rgba(0, 0, 0, 0.6)' : '0 4px 16px rgba(122, 35, 39, 0.03)'
+            boxShadow: isDark ? '0 8px 30px rgba(0, 0, 0, 0.6)' : '0 4px 16px rgba(17, 17, 17, 0.03)'
           }}>
             <div style={{
               width: '64px',
@@ -1119,7 +1119,7 @@ export default function PYQFilterPortal({
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'center',
-              color: isDark ? '#FFB800' : '#861820'
+              color: isDark ? '#FFB800' : '#111111'
             }}>
               <Calendar size={30} />
             </div>
@@ -1197,7 +1197,7 @@ export default function PYQFilterPortal({
                   key={paper.id || paper._id || idx}
                   style={{
                     backgroundColor: isDark ? '#0B0B0B' : '#ffffff',
-                    border: isDark ? '1px solid rgba(255, 255, 255, 0.08)' : '1.5px solid #E8E2D5',
+                    border: isDark ? '1px solid rgba(255, 255, 255, 0.08)' : '1.5px solid #E4E4E7',
                     borderRadius: '18px',
                     padding: '1.25rem',
                     boxShadow: isDark ? '0 4px 16px rgba(0, 0, 0, 0.5)' : '0 3px 12px rgba(35, 30, 25, 0.03)',
@@ -1267,7 +1267,7 @@ export default function PYQFilterPortal({
                         fontSize: '0.74rem',
                         fontWeight: 800,
                         fontFamily: 'monospace',
-                        color: isDark ? '#FFB800' : '#861820',
+                        color: isDark ? '#FFB800' : '#111111',
                         textTransform: 'uppercase',
                         marginBottom: '0.2rem'
                       }}>
@@ -1305,7 +1305,7 @@ export default function PYQFilterPortal({
                         padding: '0.55rem 0.85rem',
                         borderRadius: '10px',
                         border: 'none',
-                        backgroundColor: isDark ? '#FFB800' : '#861820',
+                        backgroundColor: isDark ? '#FFB800' : '#111111',
                         color: isDark ? '#000000' : '#ffffff',
                         fontWeight: 700,
                         fontSize: '0.82rem',
@@ -1316,8 +1316,8 @@ export default function PYQFilterPortal({
                         cursor: 'pointer',
                         transition: 'all 0.15s ease'
                       }}
-                      onMouseOver={(e) => e.currentTarget.style.backgroundColor = isDark ? '#FFA000' : '#6E131A'}
-                      onMouseOut={(e) => e.currentTarget.style.backgroundColor = isDark ? '#FFB800' : '#861820'}
+                      onMouseOver={(e) => e.currentTarget.style.backgroundColor = isDark ? '#FFA000' : '#27272A'}
+                      onMouseOut={(e) => e.currentTarget.style.backgroundColor = isDark ? '#FFB800' : '#111111'}
                     >
                       <Eye size={15} />
                       <span>View Paper</span>
@@ -1344,8 +1344,8 @@ export default function PYQFilterPortal({
                           transition: 'all 0.15s ease'
                         }}
                         onMouseOver={(e) => {
-                          e.currentTarget.style.borderColor = isDark ? '#FFB800' : '#861820';
-                          e.currentTarget.style.color = isDark ? '#FFB800' : '#861820';
+                          e.currentTarget.style.borderColor = isDark ? '#FFB800' : '#111111';
+                          e.currentTarget.style.color = isDark ? '#FFB800' : '#111111';
                         }}
                         onMouseOut={(e) => {
                           e.currentTarget.style.borderColor = isDark ? 'rgba(255, 255, 255, 0.15)' : '#CBD5E1';

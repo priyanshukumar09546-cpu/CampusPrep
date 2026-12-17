@@ -78,7 +78,7 @@ export default function CompanyLogo({ name = 'Company', logoUrl, size = 48, clas
   }
 
   // High quality branded fallback avatar with consistent colors
-  const colors = ['#781416', '#0284C7', '#059669', '#7C3AED', '#D97706', '#DB2777', '#4F46E5'];
+  const colors = ['#111111', '#0284C7', '#059669', '#7C3AED', '#D97706', '#DB2777', '#4F46E5'];
   const colorIndex = (normalized.charCodeAt(0) + normalized.length) % colors.length;
   const bg = colors[colorIndex];
   const firstLetter = (name || 'C').charAt(0).toUpperCase();

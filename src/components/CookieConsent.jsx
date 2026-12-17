@@ -87,8 +87,8 @@ export default function CookieConsent() {
             zIndex: 9990,
             backgroundColor: '#FFFFFF',
             borderRadius: '20px',
-            border: '1.5px solid #F0E6E8',
-            boxShadow: '0 16px 40px rgba(90, 15, 25, 0.18), 0 4px 12px rgba(0, 0, 0, 0.05)',
+            border: '1.5px solid #E4E4E7',
+            boxShadow: '0 16px 40px rgba(17, 17, 17, 0.18), 0 4px 12px rgba(0, 0, 0, 0.05)',
             padding: '1.15rem 1.25rem',
             animation: 'pvSlideUp 0.35s cubic-bezier(0.16, 1, 0.3, 1)',
             backdropFilter: 'blur(10px)'
@@ -101,12 +101,12 @@ export default function CookieConsent() {
                 width: '34px',
                 height: '34px',
                 borderRadius: '10px',
-                backgroundColor: '#FDF2F4',
-                border: '1px solid #F6D6DC',
+                backgroundColor: '#F4F4F5',
+                border: '1px solid #E4E4E7',
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',
-                color: '#7A1C28',
+                color: '#111111',
                 flexShrink: 0
               }}>
                 <Shield size={18} />
@@ -168,7 +168,7 @@ export default function CookieConsent() {
                 padding: '0.5rem 0.85rem',
                 borderRadius: '10px',
                 border: '1px solid #E5DCDD',
-                backgroundColor: '#FAF7F8',
+                backgroundColor: '#FAFAFA',
                 color: '#4A3B3D',
                 fontSize: '0.78rem',
                 fontWeight: 700,
@@ -178,8 +178,8 @@ export default function CookieConsent() {
                 gap: '0.35rem',
                 transition: 'all 0.18s ease'
               }}
-              onMouseEnter={(e) => e.currentTarget.style.backgroundColor = '#F0E6E8'}
-              onMouseLeave={(e) => e.currentTarget.style.backgroundColor = '#FAF7F8'}
+              onMouseEnter={(e) => e.currentTarget.style.backgroundColor = '#E4E4E7'}
+              onMouseLeave={(e) => e.currentTarget.style.backgroundColor = '#FAFAFA'}
             >
               <Sliders size={13} />
               Cookie Settings
@@ -191,15 +191,15 @@ export default function CookieConsent() {
               style={{
                 padding: '0.5rem 0.85rem',
                 borderRadius: '10px',
-                border: '1px solid #D8CCCE',
+                border: '1px solid #D4D4D8',
                 backgroundColor: '#FFFFFF',
-                color: '#63121F',
+                color: '#27272A',
                 fontSize: '0.78rem',
                 fontWeight: 700,
                 cursor: 'pointer',
                 transition: 'all 0.18s ease'
               }}
-              onMouseEnter={(e) => e.currentTarget.style.backgroundColor = '#FDF2F4'}
+              onMouseEnter={(e) => e.currentTarget.style.backgroundColor = '#F4F4F5'}
               onMouseLeave={(e) => e.currentTarget.style.backgroundColor = '#FFFFFF'}
             >
               Reject Non-Essential
@@ -212,13 +212,13 @@ export default function CookieConsent() {
                 padding: '0.5rem 1.05rem',
                 borderRadius: '10px',
                 border: 'none',
-                backgroundColor: '#7A1C28',
-                backgroundImage: 'linear-gradient(135deg, #85182A 0%, #63121F 100%)',
+                backgroundColor: '#111111',
+                backgroundImage: 'linear-gradient(135deg, #111111 0%, #27272A 100%)',
                 color: '#FFFFFF',
                 fontSize: '0.78rem',
                 fontWeight: 800,
                 cursor: 'pointer',
-                boxShadow: '0 4px 12px rgba(122, 28, 40, 0.3)',
+                boxShadow: '0 4px 12px rgba(17, 17, 17, 0.3)',
                 transition: 'all 0.18s ease'
               }}
               onMouseEnter={(e) => e.currentTarget.style.transform = 'translateY(-1px)'}

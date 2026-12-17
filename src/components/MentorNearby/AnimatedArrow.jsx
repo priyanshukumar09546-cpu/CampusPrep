@@ -22,15 +22,15 @@ export default function AnimatedArrow({ className = '' }) {
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
         style={{
-          filter: 'drop-shadow(0 4px 10px rgba(120, 20, 22, 0.4))'
+          filter: 'drop-shadow(0 4px 10px rgba(17, 17, 17, 0.4))'
         }}
       >
         <defs>
           {/* Arrow Gradient: Burgundy to Deep Maroon with Golden Shimmer */}
           <linearGradient id="arrowBodyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
             <stop offset="0%" stopColor="#991B1B" />
-            <stop offset="50%" stopColor="#781416" />
-            <stop offset="100%" stopColor="#5B0F11" />
+            <stop offset="50%" stopColor="#111111" />
+            <stop offset="100%" stopColor="#09090B" />
           </linearGradient>
 
           {/* Golden Trim Gradient */}

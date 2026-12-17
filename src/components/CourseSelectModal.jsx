@@ -27,7 +27,7 @@ export default function CourseSelectModal({ isOpen, onClose, targetTab = 'notes'
       <div 
         style={{
           backgroundColor: 'transparent',
-          border: '1.5px solid #E8E2D5',
+          border: '1.5px solid #E4E4E7',
           borderRadius: '24px',
           boxShadow: '0 25px 60px rgba(31, 36, 33, 0.25)',
           maxWidth: '920px',
@@ -51,7 +51,7 @@ export default function CourseSelectModal({ isOpen, onClose, targetTab = 'notes'
             height: '38px',
             borderRadius: '50%',
             backgroundColor: '#0B0B0B',
-            border: '1.5px solid #E8E2D5',
+            border: '1.5px solid #E4E4E7',
             color: '#1F2421',
             display: 'flex',
             alignItems: 'center',
@@ -78,8 +78,8 @@ export default function CourseSelectModal({ isOpen, onClose, targetTab = 'notes'
             display: 'inline-flex',
             alignItems: 'center',
             gap: '0.4rem',
-            backgroundColor: '#FDF6E8',
-            border: '1px solid #E8D3B0',
+            backgroundColor: '#F4F4F5',
+            border: '1px solid #E4E4E7',
             color: '#A56015',
             padding: '0.25rem 0.85rem',
             borderRadius: '9999px',

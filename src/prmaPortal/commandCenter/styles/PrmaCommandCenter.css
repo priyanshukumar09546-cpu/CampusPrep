@@ -1,11 +1,11 @@
 /**
  * PRMA Tech Command Center — Enterprise Design System Stylesheet
- * Brand colors: Primary Burgundy (#780D29), Dark Burgundy (#57091E), Accent Gold (#D4A63F), Light Gold (#F2D78B)
+ * Brand colors: Primary Burgundy (#111111), Dark Burgundy (#09090B), Accent Gold (#D4A63F), Light Gold (#F2D78B)
  */
 
 :root {
-  --prma-primary: #780D29;
-  --prma-dark: #57091E;
+  --prma-primary: #111111;
+  --prma-dark: #09090B;
   --prma-gold: #D4A63F;
   --prma-gold-light: #F2D78B;
   --prma-bg: #F8F7F5;
@@ -114,14 +114,14 @@
 
 /* Buttons */
 .prma-btn-primary {
-  background: linear-gradient(135deg, #780D29 0%, #57091E 100%);
+  background: linear-gradient(135deg, #111111 0%, #09090B 100%);
   color: #FFFFFF;
   border: 1px solid rgba(212, 166, 63, 0.3);
   box-shadow: 0 2px 6px rgba(87, 9, 30, 0.25);
   transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
 }
 .prma-btn-primary:hover {
-  background: linear-gradient(135deg, #8E1032 0%, #680B24 100%);
+  background: linear-gradient(135deg, #111111 0%, #27272A 100%);
   border-color: var(--prma-gold);
   transform: translateY(-1px);
   box-shadow: 0 4px 12px rgba(87, 9, 30, 0.35);

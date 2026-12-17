@@ -291,7 +291,7 @@ export default function AuthScreen({ initialMode = 'signin', onNavigate }) {
       </div>
 
       {/* DESKTOP-ONLY VIEW (>= 1024px): 100% UNCHANGED AND INTACT */}
-      <div className="hidden lg:flex min-h-screen w-full bg-[#FAF7F2] text-[#1C1814] flex-col lg:flex-row overflow-x-hidden font-['Plus_Jakarta_Sans',sans-serif]">
+      <div className="hidden lg:flex min-h-screen w-full bg-[#FFFFFF] text-[#1C1814] flex-col lg:flex-row overflow-x-hidden font-['Plus_Jakarta_Sans',sans-serif]">
       
       {/* ======================================================== */}
       {/* LEFT COLUMN: BRANDING & EDUCATIONAL SHOWCASE (DESKTOP)   */}
@@ -299,7 +299,7 @@ export default function AuthScreen({ initialMode = 'signin', onNavigate }) {
       <div 
         className="w-full lg:w-[48%] xl:w-[46%] 2xl:w-[44%] relative flex flex-col justify-between p-6 sm:p-10 lg:p-12 xl:p-14 text-white overflow-hidden shadow-2xl z-10"
         style={{
-          background: 'linear-gradient(155deg, #1A0508 0%, #350B10 32%, #551219 70%, #7A2327 100%)'
+          background: 'linear-gradient(155deg, #1A0508 0%, #09090B 32%, #09090B 70%, #111111 100%)'
         }}
       >
         {/* Subtle Decorative Background Grids & Orbs */}
@@ -322,14 +322,14 @@ export default function AuthScreen({ initialMode = 'signin', onNavigate }) {
         {/* TOP BRAND HEADER */}
         <div className="relative z-10 flex items-center justify-between">
           <div className="flex items-center gap-3">
-            <div className="w-10 h-10 rounded-xl bg-white/10 backdrop-blur-md border border-white/20 flex items-center justify-center text-[#F59E0B] shadow-inner">
+            <div className="w-10 h-10 rounded-xl bg-white/10 backdrop-blur-md border border-white/20 flex items-center justify-center text-white shadow-inner">
               <GraduationCap size={24} strokeWidth={2.4} />
             </div>
             <div>
               <div className="font-['Outfit',sans-serif] font-black text-2xl tracking-tight text-white leading-none">
-                Professor<span className="text-[#F59E0B]">Virus</span>
+                Professor<span className="text-zinc-400">Virus</span>
               </div>
-              <div className="text-[11px] font-semibold tracking-wider text-rose-200/80 uppercase mt-0.5">
+              <div className="text-[11px] font-semibold tracking-wider text-zinc-400 uppercase mt-0.5">
                 CampusPrep Engineering Hub
               </div>
             </div>
@@ -338,7 +338,7 @@ export default function AuthScreen({ initialMode = 'signin', onNavigate }) {
           <button
             type="button"
             onClick={() => onNavigate ? onNavigate('home') : window.location.href = '/'}
-            className="flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white/10 hover:bg-white/20 backdrop-blur-md border border-white/15 text-xs font-semibold text-rose-100 hover:text-white transition-all cursor-pointer"
+            className="flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white/10 hover:bg-white/20 backdrop-blur-md border border-white/15 text-xs font-semibold text-zinc-200 hover:text-white transition-all cursor-pointer"
           >
             <ArrowLeft size={14} />
             <span>Home</span>
@@ -348,7 +348,7 @@ export default function AuthScreen({ initialMode = 'signin', onNavigate }) {
         {/* CENTER PRO VALUE PROPOSITION */}
         <div className="relative z-10 my-8 lg:my-10">
           {/* Badge */}
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 backdrop-blur-md border border-[#F59E0B]/30 text-[#F59E0B] text-xs font-bold tracking-wide uppercase mb-4 shadow-sm">
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-white text-xs font-bold tracking-wide uppercase mb-4 shadow-sm">
             <Sparkles size={13} />
             <span>AKTU Exam & Career Preparation</span>
           </div>
@@ -356,54 +356,54 @@ export default function AuthScreen({ initialMode = 'signin', onNavigate }) {
           {/* Headline */}
           <h1 className="font-['Outfit',sans-serif] font-black text-3xl sm:text-4xl lg:text-5xl leading-[1.12] tracking-tight text-white mb-4">
             Study Smart.<br />
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-amber-300 via-rose-200 to-white">
+            <span className="text-zinc-300">
               Prepare Better.
             </span>
           </h1>
 
-          <p className="text-sm sm:text-base text-rose-100/90 leading-relaxed max-w-lg mb-8">
+          <p className="text-sm sm:text-base text-zinc-300 leading-relaxed max-w-lg mb-8">
             The single-stop academic ecosystem built for university engineers. Master your semester exams with verified unit notes and unlock dream tech careers with AI interview prep.
           </p>
 
           {/* 4 Feature Highlights Grid */}
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-8">
             <div className="p-3.5 rounded-xl bg-white/[0.07] border border-white/10 backdrop-blur-md flex items-start gap-3 hover:bg-white/[0.12] transition-all">
-              <div className="w-8 h-8 rounded-lg bg-amber-400/20 text-amber-300 flex items-center justify-center shrink-0">
+              <div className="w-8 h-8 rounded-lg bg-white/15 text-white flex items-center justify-center shrink-0">
                 <BookOpen size={16} />
               </div>
               <div>
                 <div className="text-xs font-bold text-white">Unit-Wise Notes</div>
-                <div className="text-[11px] text-rose-200/70 leading-snug">AKTU syllabus aligned chapters</div>
+                <div className="text-[11px] text-zinc-400 leading-snug">AKTU syllabus aligned chapters</div>
               </div>
             </div>
 
             <div className="p-3.5 rounded-xl bg-white/[0.07] border border-white/10 backdrop-blur-md flex items-start gap-3 hover:bg-white/[0.12] transition-all">
-              <div className="w-8 h-8 rounded-lg bg-emerald-400/20 text-emerald-300 flex items-center justify-center shrink-0">
+              <div className="w-8 h-8 rounded-lg bg-white/15 text-white flex items-center justify-center shrink-0">
                 <FileText size={16} />
               </div>
               <div>
                 <div className="text-xs font-bold text-white">5-Year Solved PYQs</div>
-                <div className="text-[11px] text-rose-200/70 leading-snug">Past question papers & keys</div>
+                <div className="text-[11px] text-zinc-400 leading-snug">Past question papers & keys</div>
               </div>
             </div>
 
             <div className="p-3.5 rounded-xl bg-white/[0.07] border border-white/10 backdrop-blur-md flex items-start gap-3 hover:bg-white/[0.12] transition-all">
-              <div className="w-8 h-8 rounded-lg bg-sky-400/20 text-sky-300 flex items-center justify-center shrink-0">
+              <div className="w-8 h-8 rounded-lg bg-white/15 text-white flex items-center justify-center shrink-0">
                 <Bot size={16} />
               </div>
               <div>
                 <div className="text-xs font-bold text-white">AI Technical Mock</div>
-                <div className="text-[11px] text-rose-200/70 leading-snug">Voice coding & DSA simulator</div>
+                <div className="text-[11px] text-zinc-400 leading-snug">Voice coding & DSA simulator</div>
               </div>
             </div>
 
             <div className="p-3.5 rounded-xl bg-white/[0.07] border border-white/10 backdrop-blur-md flex items-start gap-3 hover:bg-white/[0.12] transition-all">
-              <div className="w-8 h-8 rounded-lg bg-purple-400/20 text-purple-300 flex items-center justify-center shrink-0">
+              <div className="w-8 h-8 rounded-lg bg-white/15 text-white flex items-center justify-center shrink-0">
                 <ShieldCheck size={16} />
               </div>
               <div>
                 <div className="text-xs font-bold text-white">1-Page ATS Resume</div>
-                <div className="text-[11px] text-rose-200/70 leading-snug">ABES format LaTeX compiler</div>
+                <div className="text-[11px] text-zinc-400 leading-snug">ABES format LaTeX compiler</div>
               </div>
             </div>
           </div>
@@ -412,30 +412,30 @@ export default function AuthScreen({ initialMode = 'signin', onNavigate }) {
           <div className="p-4 rounded-2xl bg-white/[0.08] border border-white/15 backdrop-blur-lg flex items-center justify-around text-center">
             <div>
               <div className="font-['Outfit',sans-serif] font-extrabold text-lg sm:text-xl text-white">25,000+</div>
-              <div className="text-[10px] sm:text-[11px] font-semibold text-rose-200/75 uppercase tracking-wide">Active Students</div>
+              <div className="text-[10px] sm:text-[11px] font-semibold text-zinc-400 uppercase tracking-wide">Active Students</div>
             </div>
             <div className="w-px h-8 bg-white/20" />
             <div>
-              <div className="font-['Outfit',sans-serif] font-extrabold text-lg sm:text-xl text-[#F59E0B]">150+</div>
-              <div className="text-[10px] sm:text-[11px] font-semibold text-rose-200/75 uppercase tracking-wide">Solved Subjects</div>
+              <div className="font-['Outfit',sans-serif] font-extrabold text-lg sm:text-xl text-white">150+</div>
+              <div className="text-[10px] sm:text-[11px] font-semibold text-zinc-400 uppercase tracking-wide">Solved Subjects</div>
             </div>
             <div className="w-px h-8 bg-white/20" />
             <div>
-              <div className="font-['Outfit',sans-serif] font-extrabold text-lg sm:text-xl text-emerald-300 flex items-center justify-center gap-1">
-                <Star size={14} className="fill-emerald-300" /> 4.9
+              <div className="font-['Outfit',sans-serif] font-extrabold text-lg sm:text-xl text-white flex items-center justify-center gap-1">
+                <Star size={14} className="fill-white" /> 4.9
               </div>
-              <div className="text-[10px] sm:text-[11px] font-semibold text-rose-200/75 uppercase tracking-wide">Student Rating</div>
+              <div className="text-[10px] sm:text-[11px] font-semibold text-zinc-400 uppercase tracking-wide">Student Rating</div>
             </div>
           </div>
         </div>
 
         {/* BOTTOM BRAND FOOTER (Course chips) */}
-        <div className="relative z-10 pt-4 border-t border-white/10 flex flex-wrap items-center justify-between gap-2 text-[11px] text-rose-200/80 font-medium">
+        <div className="relative z-10 pt-4 border-t border-white/10 flex flex-wrap items-center justify-between gap-2 text-[11px] text-zinc-400 font-medium">
           <div className="flex items-center gap-2">
             <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
             <span>Open & Free For: B.Tech • BCA • MCA • M.Tech • MBA</span>
           </div>
-          <span className="italic font-['Kalam',cursive] text-[#F59E0B] text-xs">
+          <span className="italic font-['Kalam',cursive] text-zinc-300 text-xs">
             "Same Notes, Higher Grades!"
           </span>
         </div>
@@ -444,7 +444,7 @@ export default function AuthScreen({ initialMode = 'signin', onNavigate }) {
       {/* ======================================================== */}
       {/* RIGHT COLUMN: AUTHENTICATION FORM (DESKTOP CENTERED)     */}
       {/* ======================================================== */}
-      <div className="w-full lg:w-[52%] xl:w-[54%] 2xl:w-[56%] flex flex-col justify-center items-center p-6 sm:p-10 lg:p-12 xl:p-16 min-h-[600px] lg:min-h-screen bg-[#FAF7F2]">
+      <div className="w-full lg:w-[52%] xl:w-[54%] 2xl:w-[56%] flex flex-col justify-center items-center p-6 sm:p-10 lg:p-12 xl:p-16 min-h-[600px] lg:min-h-screen bg-[#FFFFFF]">
         
         {/* Responsive Desktop Form Card */}
         <div className="w-full max-w-[460px] flex flex-col justify-center">
@@ -456,7 +456,7 @@ export default function AuthScreen({ initialMode = 'signin', onNavigate }) {
               onClick={() => switchMode('signin')}
               className={`flex-1 py-2.5 px-4 rounded-xl text-xs sm:text-sm font-bold flex items-center justify-center gap-2 transition-all cursor-pointer ${
                 mode === 'signin'
-                  ? 'bg-white text-[#7A2327] shadow-md shadow-stone-900/5'
+                  ? 'bg-white text-[#111111] shadow-md shadow-stone-900/5'
                   : 'text-stone-600 hover:text-stone-900'
               }`}
             >
@@ -469,7 +469,7 @@ export default function AuthScreen({ initialMode = 'signin', onNavigate }) {
               onClick={() => switchMode('signup')}
               className={`flex-1 py-2.5 px-4 rounded-xl text-xs sm:text-sm font-bold flex items-center justify-center gap-2 transition-all cursor-pointer ${
                 mode === 'signup'
-                  ? 'bg-white text-[#7A2327] shadow-md shadow-stone-900/5'
+                  ? 'bg-white text-[#111111] shadow-md shadow-stone-900/5'
                   : 'text-stone-600 hover:text-stone-900'
               }`}
             >
@@ -520,7 +520,7 @@ export default function AuthScreen({ initialMode = 'signin', onNavigate }) {
                 <label className="block text-xs font-bold text-stone-700 uppercase tracking-wider mb-1.5">
                   Full Name
                 </label>
-                <div className="relative flex items-center bg-white rounded-xl border border-stone-300 hover:border-stone-400 focus-within:border-[#7A2327] focus-within:ring-2 focus-within:ring-[#7A2327]/10 transition-all shadow-xs">
+                <div className="relative flex items-center bg-white rounded-xl border border-stone-300 hover:border-stone-400 focus-within:border-[#111111] focus-within:ring-2 focus-within:ring-[#111111]/10 transition-all shadow-xs">
                   <div className="pl-3.5 text-stone-400">
                     <User size={18} />
                   </div>
@@ -544,7 +544,7 @@ export default function AuthScreen({ initialMode = 'signin', onNavigate }) {
               <label className="block text-xs font-bold text-stone-700 uppercase tracking-wider mb-1.5">
                 {mode === 'signin' ? 'Email or Student ID' : 'College / Personal Email'}
               </label>
-              <div className="relative flex items-center bg-white rounded-xl border border-stone-300 hover:border-stone-400 focus-within:border-[#7A2327] focus-within:ring-2 focus-within:ring-[#7A2327]/10 transition-all shadow-xs">
+              <div className="relative flex items-center bg-white rounded-xl border border-stone-300 hover:border-stone-400 focus-within:border-[#111111] focus-within:ring-2 focus-within:ring-[#111111]/10 transition-all shadow-xs">
                 <div className="pl-3.5 text-stone-400">
                   <Mail size={18} />
                 </div>
@@ -572,13 +572,13 @@ export default function AuthScreen({ initialMode = 'signin', onNavigate }) {
                   <button
                     type="button"
                     onClick={() => setActiveModal('forgot')}
-                    className="text-xs font-semibold text-[#7A2327] hover:text-[#5B181B] hover:underline cursor-pointer"
+                    className="text-xs font-semibold text-[#111111] hover:text-[#09090B] hover:underline cursor-pointer"
                   >
                     Forgot Password?
                   </button>
                 )}
               </div>
-              <div className="relative flex items-center bg-white rounded-xl border border-stone-300 hover:border-stone-400 focus-within:border-[#7A2327] focus-within:ring-2 focus-within:ring-[#7A2327]/10 transition-all shadow-xs">
+              <div className="relative flex items-center bg-white rounded-xl border border-stone-300 hover:border-stone-400 focus-within:border-[#111111] focus-within:ring-2 focus-within:ring-[#111111]/10 transition-all shadow-xs">
                 <div className="pl-3.5 text-stone-400">
                   <Lock size={18} />
                 </div>
@@ -610,7 +610,7 @@ export default function AuthScreen({ initialMode = 'signin', onNavigate }) {
                 <label className="block text-xs font-bold text-stone-700 uppercase tracking-wider mb-1.5">
                   Confirm Password
                 </label>
-                <div className="relative flex items-center bg-white rounded-xl border border-stone-300 hover:border-stone-400 focus-within:border-[#7A2327] focus-within:ring-2 focus-within:ring-[#7A2327]/10 transition-all shadow-xs">
+                <div className="relative flex items-center bg-white rounded-xl border border-stone-300 hover:border-stone-400 focus-within:border-[#111111] focus-within:ring-2 focus-within:ring-[#111111]/10 transition-all shadow-xs">
                   <div className="pl-3.5 text-stone-400">
                     <Lock size={18} />
                   </div>
@@ -645,7 +645,7 @@ export default function AuthScreen({ initialMode = 'signin', onNavigate }) {
                     type="checkbox"
                     checked={rememberMe}
                     onChange={(e) => setRememberMe(e.target.checked)}
-                    className="w-4 h-4 rounded text-[#7A2327] focus:ring-[#7A2327] accent-[#7A2327] cursor-pointer"
+                    className="w-4 h-4 rounded text-[#111111] focus:ring-[#111111] accent-[#111111] cursor-pointer"
                   />
                   <span>Keep me signed in on this computer</span>
                 </label>
@@ -656,7 +656,7 @@ export default function AuthScreen({ initialMode = 'signin', onNavigate }) {
             <button
               type="submit"
               disabled={loading}
-              className="w-full py-3.5 px-6 rounded-xl bg-gradient-to-r from-[#7A2327] via-[#8B1A20] to-[#7A2327] hover:from-[#661B1E] hover:to-[#661B1E] text-white text-xs sm:text-sm font-bold shadow-lg shadow-[#7A2327]/25 hover:shadow-xl hover:shadow-[#7A2327]/35 transition-all flex items-center justify-center gap-2 cursor-pointer disabled:opacity-75 disabled:cursor-not-allowed mt-2"
+              className="w-full py-3.5 px-6 rounded-xl bg-gradient-to-r from-[#111111] via-[#111111] to-[#111111] hover:from-[#27272A] hover:to-[#27272A] text-white text-xs sm:text-sm font-bold shadow-lg shadow-[#111111]/25 hover:shadow-xl hover:shadow-[#111111]/35 transition-all flex items-center justify-center gap-2 cursor-pointer disabled:opacity-75 disabled:cursor-not-allowed mt-2"
             >
               {loading ? (
                 <div className="w-5 h-5 border-2 border-white/30 border-t-white rounded-full animate-spin" />
@@ -671,7 +671,7 @@ export default function AuthScreen({ initialMode = 'signin', onNavigate }) {
             {/* DIVIDER */}
             <div className="relative flex items-center justify-center py-2">
               <div className="border-t border-stone-300 w-full" />
-              <span className="bg-[#FAF7F2] px-3 text-[11px] font-bold text-stone-400 tracking-wider uppercase absolute">
+              <span className="bg-[#FFFFFF] px-3 text-[11px] font-bold text-stone-400 tracking-wider uppercase absolute">
                 or continue with
               </span>
             </div>
@@ -695,7 +695,7 @@ export default function AuthScreen({ initialMode = 'signin', onNavigate }) {
             <button
               type="button"
               onClick={() => setActiveModal('terms')}
-              className="text-[#7A2327] hover:underline font-bold cursor-pointer"
+              className="text-[#111111] hover:underline font-bold cursor-pointer"
             >
               Terms of Service
             </button>{' '}
@@ -703,7 +703,7 @@ export default function AuthScreen({ initialMode = 'signin', onNavigate }) {
             <button
               type="button"
               onClick={() => setActiveModal('privacy')}
-              className="text-[#7A2327] hover:underline font-bold cursor-pointer"
+              className="text-[#111111] hover:underline font-bold cursor-pointer"
             >
               Privacy Policy
             </button>.
@@ -721,7 +721,7 @@ export default function AuthScreen({ initialMode = 'signin', onNavigate }) {
                 <button
                   type="button"
                   onClick={() => switchMode('signup')}
-                  className="text-[#7A2327] hover:underline font-bold cursor-pointer"
+                  className="text-[#111111] hover:underline font-bold cursor-pointer"
                 >
                   Create an account free
                 </button>
@@ -732,7 +732,7 @@ export default function AuthScreen({ initialMode = 'signin', onNavigate }) {
                 <button
                   type="button"
                   onClick={() => switchMode('signin')}
-                  className="text-[#7A2327] hover:underline font-bold cursor-pointer"
+                  className="text-[#111111] hover:underline font-bold cursor-pointer"
                 >
                   Sign in here
                 </button>
@@ -762,7 +762,7 @@ export default function AuthScreen({ initialMode = 'signin', onNavigate }) {
 
             {activeModal === 'terms' && (
               <div>
-                <div className="flex items-center gap-2 text-[#7A2327] font-['Outfit',sans-serif] font-bold text-xl mb-3">
+                <div className="flex items-center gap-2 text-[#111111] font-['Outfit',sans-serif] font-bold text-xl mb-3">
                   <BookOpen size={20} />
                   <span>Terms of Service</span>
                 </div>
@@ -775,7 +775,7 @@ export default function AuthScreen({ initialMode = 'signin', onNavigate }) {
                 <div className="mt-5 flex justify-end">
                   <button
                     onClick={() => setActiveModal(null)}
-                    className="px-4 py-2 rounded-xl bg-[#7A2327] hover:bg-[#661B1E] text-white text-xs font-bold transition-all"
+                    className="px-4 py-2 rounded-xl bg-[#111111] hover:bg-[#27272A] text-white text-xs font-bold transition-all"
                   >
                     Understood
                   </button>
@@ -785,7 +785,7 @@ export default function AuthScreen({ initialMode = 'signin', onNavigate }) {
 
             {activeModal === 'privacy' && (
               <div>
-                <div className="flex items-center gap-2 text-[#7A2327] font-['Outfit',sans-serif] font-bold text-xl mb-3">
+                <div className="flex items-center gap-2 text-[#111111] font-['Outfit',sans-serif] font-bold text-xl mb-3">
                   <ShieldCheck size={20} />
                   <span>Privacy Policy</span>
                 </div>
@@ -798,7 +798,7 @@ export default function AuthScreen({ initialMode = 'signin', onNavigate }) {
                 <div className="mt-5 flex justify-end">
                   <button
                     onClick={() => setActiveModal(null)}
-                    className="px-4 py-2 rounded-xl bg-[#7A2327] hover:bg-[#661B1E] text-white text-xs font-bold transition-all"
+                    className="px-4 py-2 rounded-xl bg-[#111111] hover:bg-[#27272A] text-white text-xs font-bold transition-all"
                   >
                     Got It
                   </button>
@@ -808,7 +808,7 @@ export default function AuthScreen({ initialMode = 'signin', onNavigate }) {
 
             {activeModal === 'forgot' && (
               <div>
-                <div className="flex items-center gap-2 text-[#7A2327] font-['Outfit',sans-serif] font-bold text-xl mb-2">
+                <div className="flex items-center gap-2 text-[#111111] font-['Outfit',sans-serif] font-bold text-xl mb-2">
                   <Mail size={20} />
                   <span>Reset Password</span>
                 </div>
@@ -828,7 +828,7 @@ export default function AuthScreen({ initialMode = 'signin', onNavigate }) {
                       placeholder="Enter your registered email"
                       value={forgotEmail}
                       onChange={(e) => setForgotEmail(e.target.value)}
-                      className="w-full py-2.5 px-3.5 text-xs rounded-xl border border-stone-300 focus:border-[#7A2327] outline-none text-stone-800"
+                      className="w-full py-2.5 px-3.5 text-xs rounded-xl border border-stone-300 focus:border-[#111111] outline-none text-stone-800"
                     />
                     <button
                       type="button"
@@ -837,7 +837,7 @@ export default function AuthScreen({ initialMode = 'signin', onNavigate }) {
                           setForgotSent(true);
                         }
                       }}
-                      className="w-full py-2.5 rounded-xl bg-[#7A2327] hover:bg-[#661B1E] text-white text-xs font-bold transition-all"
+                      className="w-full py-2.5 rounded-xl bg-[#111111] hover:bg-[#27272A] text-white text-xs font-bold transition-all"
                     >
                       Send Reset Instructions
                     </button>

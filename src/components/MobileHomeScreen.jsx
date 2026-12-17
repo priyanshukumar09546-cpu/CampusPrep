@@ -51,9 +51,9 @@ export default function MobileHomeScreen({
       title: 'Engineering Notes',
       desc: 'Verified notes, books & faculty materials',
       icon: FileText,
-      iconColor: '#861820',
-      iconBg: '#FDF2F2',
-      borderColor: '#E9D9CC',
+      iconColor: '#111111',
+      iconBg: '#F4F4F5',
+      borderColor: '#E4E4E7',
       category: 'Academics',
       route: 'notes',
       isFullWidth: false
@@ -64,9 +64,9 @@ export default function MobileHomeScreen({
       title: 'AKTU PYQs & Solutions',
       desc: 'Previous year papers with solutions',
       icon: FileText,
-      iconColor: '#861820',
-      iconBg: '#FDF2F2',
-      borderColor: '#E9D9CC',
+      iconColor: '#111111',
+      iconBg: '#F4F4F5',
+      borderColor: '#E4E4E7',
       category: 'Academics',
       route: 'pyqs',
       isFullWidth: false
@@ -103,9 +103,9 @@ export default function MobileHomeScreen({
       title: 'Result & CGPA Analyzer',
       desc: 'AKTU marksheet parser & CGPA analysis',
       icon: BarChart2,
-      iconColor: '#861820',
-      iconBg: '#FDF2F2',
-      borderColor: '#E9D9CC',
+      iconColor: '#111111',
+      iconBg: '#F4F4F5',
+      borderColor: '#E4E4E7',
       category: 'Productivity',
       route: 'result-cgpa',
       isFullWidth: false
@@ -118,7 +118,7 @@ export default function MobileHomeScreen({
       icon: Calendar,
       iconColor: '#D6A13D',
       iconBg: '#FFFDF5',
-      borderColor: '#F8EAC9',
+      borderColor: '#F4F4F5',
       category: 'Productivity',
       route: 'attendance-calculator',
       isFullWidth: false
@@ -156,9 +156,9 @@ export default function MobileHomeScreen({
       title: 'ATS Resume Maker',
       desc: 'Build professional resume in minutes',
       icon: FileText,
-      iconColor: '#861820',
-      iconBg: '#FDF2F2',
-      borderColor: '#E9D9CC',
+      iconColor: '#111111',
+      iconBg: '#F4F4F5',
+      borderColor: '#E4E4E7',
       category: 'Career',
       route: 'resume-maker',
       isFullWidth: false
@@ -197,7 +197,7 @@ export default function MobileHomeScreen({
       icon: GraduationCap,
       iconColor: '#D6A13D',
       iconBg: '#FFFDF5',
-      borderColor: '#F8EAC9',
+      borderColor: '#F4F4F5',
       category: 'Opportunities',
       route: 'scholarships',
       isFullWidth: false
@@ -221,9 +221,9 @@ export default function MobileHomeScreen({
       title: 'Project Ideas & Repos',
       desc: 'Mini & major projects with source code',
       icon: Lightbulb,
-      iconColor: '#861820',
-      iconBg: '#FDF2F2',
-      borderColor: '#E9D9CC',
+      iconColor: '#111111',
+      iconBg: '#F4F4F5',
+      borderColor: '#E4E4E7',
       category: 'Opportunities',
       route: 'project-ideas',
       isFullWidth: false
@@ -234,9 +234,9 @@ export default function MobileHomeScreen({
       title: 'Important University Links',
       desc: 'AKTU portal, result, admission, official resources & more',
       icon: Link2,
-      iconColor: '#861820',
-      iconBg: '#FDF2F2',
-      borderColor: '#E9D9CC',
+      iconColor: '#111111',
+      iconBg: '#F4F4F5',
+      borderColor: '#E4E4E7',
       category: 'Academics',
       route: 'important-links',
       isFullWidth: true
@@ -302,10 +302,10 @@ export default function MobileHomeScreen({
         style={{
           position: 'relative',
           borderRadius: '16px',
-          background: 'linear-gradient(135deg, #FFFCF7 0%, #F8EAC9 40%, #FFFFFF 100%)',
-          border: '1px solid #E9D9CC',
+          background: 'linear-gradient(135deg, #FFFCF7 0%, #F4F4F5 40%, #FFFFFF 100%)',
+          border: '1px solid #E4E4E7',
           padding: '10px 12px',
-          boxShadow: '0 3px 12px rgba(134, 24, 32, 0.05)',
+          boxShadow: '0 3px 12px rgba(17, 17, 17, 0.05)',
           display: 'flex',
           alignItems: 'center',
           justifyContent: 'space-between',
@@ -324,19 +324,19 @@ export default function MobileHomeScreen({
             display: 'inline-flex',
             alignItems: 'center',
             gap: '3.5px',
-            backgroundColor: '#F8EAC9',
+            backgroundColor: '#F4F4F5',
             border: '1px solid #D6A13D',
             padding: '2px 7px',
             borderRadius: '9999px',
             fontSize: '9px',
             fontWeight: 800,
-            color: '#681016',
+            color: '#27272A',
             letterSpacing: '0.02em',
             marginBottom: '3px',
             maxWidth: '100%',
             boxSizing: 'border-box'
           }}>
-            <span style={{ width: '4px', height: '4px', borderRadius: '50%', backgroundColor: '#861820', flexShrink: 0 }} />
+            <span style={{ width: '4px', height: '4px', borderRadius: '50%', backgroundColor: '#111111', flexShrink: 0 }} />
             <span style={{ overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>PROFESSOR VIRUS</span>
           </div>
 
@@ -352,7 +352,7 @@ export default function MobileHomeScreen({
           }}>
             Everything You Need,<br />
             <span style={{
-              background: 'linear-gradient(90deg, #861820 0%, #D6A13D 100%)',
+              background: 'linear-gradient(90deg, #111111 0%, #D6A13D 100%)',
               WebkitBackgroundClip: 'text',
               WebkitTextFillColor: 'transparent'
             }}>
@@ -379,12 +379,12 @@ export default function MobileHomeScreen({
           <svg width="86" height="66" viewBox="0 0 102 78" fill="none" xmlns="http://www.w3.org/2000/svg" style={{ maxWidth: '100%', height: 'auto', display: 'block' }}>
             <defs>
               <linearGradient id="capGrad" x1="0" y1="0" x2="38" y2="28" gradientUnits="userSpaceOnUse">
-                <stop stopColor="#861820" />
-                <stop offset="1" stopColor="#681016" />
+                <stop stopColor="#111111" />
+                <stop offset="1" stopColor="#27272A" />
               </linearGradient>
               <linearGradient id="book1" x1="0" y1="0" x2="48" y2="0" gradientUnits="userSpaceOnUse">
-                <stop stopColor="#861820" />
-                <stop offset="1" stopColor="#681016" />
+                <stop stopColor="#111111" />
+                <stop offset="1" stopColor="#27272A" />
               </linearGradient>
               <linearGradient id="book2" x1="0" y1="0" x2="52" y2="0" gradientUnits="userSpaceOnUse">
                 <stop stopColor="#D6A13D" />
@@ -395,7 +395,7 @@ export default function MobileHomeScreen({
             {/* Pencil Container */}
             <rect x="8" y="32" width="16" height="24" rx="3" fill="#D6A13D" opacity="0.8" />
             <path d="M12 20L15 32H10L12 20Z" fill="#D6A13D" />
-            <path d="M16 23L19 32H14L16 23Z" fill="#861820" />
+            <path d="M16 23L19 32H14L16 23Z" fill="#111111" />
             <path d="M20 22L22 32H18L20 22Z" fill="#14243D" />
 
             {/* Stack of Books */}
@@ -403,7 +403,7 @@ export default function MobileHomeScreen({
             <rect x="20" y="46" width="3" height="4" rx="1" fill="#FFFFFF" />
             <rect x="20" y="36" width="44" height="7" rx="2" fill="url(#book2)" />
             <rect x="18" y="38" width="3" height="3" rx="1" fill="#FFFFFF" />
-            <rect x="24" y="29" width="38" height="6" rx="2" fill="#681016" />
+            <rect x="24" y="29" width="38" height="6" rx="2" fill="#27272A" />
 
             {/* Graduation Cap */}
             <path d="M43 14L22 22L43 30L64 22L43 14Z" fill="url(#capGrad)" />
@@ -413,10 +413,10 @@ export default function MobileHomeScreen({
 
             {/* Sticky Notepad */}
             <g transform="rotate(7 78 40)">
-              <rect x="65" y="22" width="32" height="40" rx="3" fill="#FFFCF7" stroke="#E9D9CC" strokeWidth="1" />
-              <circle cx="81" cy="24" r="1.5" fill="#861820" />
-              <text x="81" y="32" fontSize="5.5" fontWeight="800" fill="#861820" textAnchor="middle">Study</text>
-              <text x="81" y="39" fontSize="5.5" fontWeight="800" fill="#681016" textAnchor="middle">Practice</text>
+              <rect x="65" y="22" width="32" height="40" rx="3" fill="#FFFCF7" stroke="#E4E4E7" strokeWidth="1" />
+              <circle cx="81" cy="24" r="1.5" fill="#111111" />
+              <text x="81" y="32" fontSize="5.5" fontWeight="800" fill="#111111" textAnchor="middle">Study</text>
+              <text x="81" y="39" fontSize="5.5" fontWeight="800" fill="#27272A" textAnchor="middle">Practice</text>
               <text x="81" y="46" fontSize="5.5" fontWeight="800" fill="#D6A13D" textAnchor="middle">Build</text>
               <text x="81" y="53" fontSize="5.5" fontWeight="800" fill="#14243D" textAnchor="middle">Grow</text>
             </g>
@@ -445,8 +445,8 @@ export default function MobileHomeScreen({
             alignItems: 'center',
             backgroundColor: '#0B0B0B',
             borderRadius: '12px',
-            border: isSearchFocused ? '1.5px solid #861820' : '1.5px solid #E9D9CC',
-            boxShadow: isSearchFocused ? '0 0 0 3px rgba(134, 24, 32, 0.12)' : '0 1px 3px rgba(20, 36, 61, 0.03)',
+            border: isSearchFocused ? '1.5px solid #111111' : '1.5px solid #E4E4E7',
+            boxShadow: isSearchFocused ? '0 0 0 3px rgba(17, 17, 17, 0.12)' : '0 1px 3px rgba(20, 36, 61, 0.03)',
             transition: 'all 0.2s ease',
             padding: '1px 6px 1px 10px',
             width: '100%',
@@ -503,7 +503,7 @@ export default function MobileHomeScreen({
               onClick={() => setShowFilterTray(prev => !prev)}
               aria-label="Filter Categories"
               style={{
-                background: showFilterTray ? '#F8EAC9' : 'none',
+                background: showFilterTray ? '#F4F4F5' : 'none',
                 border: 'none',
                 cursor: 'pointer',
                 padding: '5px',
@@ -512,7 +512,7 @@ export default function MobileHomeScreen({
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',
-                color: '#861820',
+                color: '#111111',
                 flexShrink: 0
               }}
             >
@@ -531,7 +531,7 @@ export default function MobileHomeScreen({
             marginTop: '5px',
             backgroundColor: '#0B0B0B',
             borderRadius: '12px',
-            border: '1px solid #E9D9CC',
+            border: '1px solid #E4E4E7',
             boxShadow: '0 10px 25px rgba(20, 36, 61, 0.12)',
             zIndex: 50,
             overflow: 'hidden'
@@ -557,7 +557,7 @@ export default function MobileHomeScreen({
                   justifyContent: 'space-between',
                   padding: '8px 11px',
                   border: 'none',
-                  borderBottom: idx !== searchResults.length - 1 ? '1px solid #F8EAC9' : 'none',
+                  borderBottom: idx !== searchResults.length - 1 ? '1px solid #F4F4F5' : 'none',
                   backgroundColor: '#0B0B0B',
                   cursor: 'pointer',
                   textAlign: 'left'
@@ -616,14 +616,14 @@ export default function MobileHomeScreen({
                 gap: '4px',
                 padding: '5px 11px',
                 borderRadius: '9999px',
-                border: isActive ? '1.5px solid #861820' : '1px solid #E9D9CC',
-                backgroundColor: isActive ? '#861820' : '#FFFFFF',
+                border: isActive ? '1.5px solid #111111' : '1px solid #E4E4E7',
+                backgroundColor: isActive ? '#111111' : '#FFFFFF',
                 color: isActive ? '#FFFFFF' : '#14243D',
                 fontSize: '10.5px',
                 fontWeight: isActive ? 800 : 600,
                 cursor: 'pointer',
                 whiteSpace: 'nowrap',
-                boxShadow: isActive ? '0 2px 6px rgba(134, 24, 32, 0.25)' : 'none',
+                boxShadow: isActive ? '0 2px 6px rgba(17, 17, 17, 0.25)' : 'none',
                 transition: 'all 0.15s ease',
                 flexShrink: 0
               }}
@@ -631,7 +631,7 @@ export default function MobileHomeScreen({
               {IconComp && (
                 <IconComp 
                   size={11} 
-                  color={isActive ? '#FFFFFF' : '#861820'} 
+                  color={isActive ? '#FFFFFF' : '#111111'} 
                 />
               )}
               <span>{cat.label}</span>
@@ -671,7 +671,7 @@ export default function MobileHomeScreen({
                   gridColumn: card.isFullWidth ? '1 / -1' : 'auto',
                   backgroundColor: '#0B0B0B',
                   borderRadius: '12px',
-                  border: '1px solid #E9D9CC',
+                  border: '1px solid #E4E4E7',
                   boxShadow: '0 1px 3px rgba(20, 36, 61, 0.03)',
                   padding: card.isFullWidth ? '10px 12px' : '8px 8px',
                   display: 'flex',
@@ -754,13 +754,13 @@ export default function MobileHomeScreen({
                   width: '18px',
                   height: '18px',
                   borderRadius: '50%',
-                  backgroundColor: '#F8EAC9',
+                  backgroundColor: '#F4F4F5',
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'center',
                   flexShrink: 0
                 }}>
-                  <ArrowRight size={9} color="#861820" strokeWidth={2.4} />
+                  <ArrowRight size={9} color="#111111" strokeWidth={2.4} />
                 </div>
               </div>
             );
@@ -776,7 +776,7 @@ export default function MobileHomeScreen({
             padding: '24px 16px',
             backgroundColor: '#0B0B0B',
             borderRadius: '14px',
-            border: '1px dashed #E9D9CC',
+            border: '1px dashed #E4E4E7',
             marginTop: '8px'
           }}>
             <p style={{ fontSize: '12px', fontWeight: 700, color: '#14243D', margin: '0 0 6px' }}>
@@ -786,7 +786,7 @@ export default function MobileHomeScreen({
               type="button"
               onClick={() => { setSearchQuery(''); setSelectedCategory('All'); }}
               style={{
-                backgroundColor: '#861820',
+                backgroundColor: '#111111',
                 color: '#FFFFFF',
                 border: 'none',
                 borderRadius: '8px',

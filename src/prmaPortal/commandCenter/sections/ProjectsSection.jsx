@@ -59,7 +59,7 @@ export default function ProjectsSection({
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 bg-white p-4 rounded-2xl border border-slate-200 shadow-xs">
         <div>
           <h2 className="text-lg font-extrabold text-slate-800 tracking-tight flex items-center gap-2">
-            <FolderGit2 className="w-5 h-5 text-[#780D29]" />
+            <FolderGit2 className="w-5 h-5 text-[#111111]" />
             Enterprise Project Management
           </h2>
           <p className="text-xs text-slate-500 font-medium mt-0.5">
@@ -95,7 +95,7 @@ export default function ProjectsSection({
           <button
             type="button"
             onClick={onAddProjectModal}
-            className="inline-flex items-center gap-1.5 px-3.5 py-2 bg-gradient-to-r from-[#780D29] to-[#57091E] text-white text-xs font-bold rounded-xl shadow-xs hover:shadow-md border border-[#D4A63F]/30"
+            className="inline-flex items-center gap-1.5 px-3.5 py-2 bg-gradient-to-r from-[#111111] to-[#09090B] text-white text-xs font-bold rounded-xl shadow-xs hover:shadow-md border border-[#D4A63F]/30"
           >
             <Plus className="w-4 h-4 text-[#D4A63F]" />
             <span>Create Project</span>
@@ -107,7 +107,7 @@ export default function ProjectsSection({
             className="p-2 rounded-xl text-slate-600 hover:text-slate-900 bg-slate-50 hover:bg-slate-100 border border-slate-200 transition-colors"
             title="Refresh Projects"
           >
-            <RefreshCw className={`w-4 h-4 ${loading ? 'animate-spin text-[#780D29]' : ''}`} />
+            <RefreshCw className={`w-4 h-4 ${loading ? 'animate-spin text-[#111111]' : ''}`} />
           </button>
         </div>
       </div>
@@ -121,7 +121,7 @@ export default function ProjectsSection({
             value={search}
             onChange={(e) => setSearch(e.target.value)}
             placeholder="Search projects by title, client, manager..."
-            className="w-full pl-9 pr-3 py-1.5 bg-slate-50 text-xs text-slate-800 rounded-xl border border-slate-200 focus:outline-none focus:border-[#780D29]"
+            className="w-full pl-9 pr-3 py-1.5 bg-slate-50 text-xs text-slate-800 rounded-xl border border-slate-200 focus:outline-none focus:border-[#111111]"
           />
         </div>
 
@@ -164,7 +164,7 @@ export default function ProjectsSection({
                     {colProjects.map((prj, pIdx) => (
                       <div
                         key={prj.projectId || pIdx}
-                        className="bg-white rounded-xl p-4 border border-slate-200 shadow-xs hover:border-[#780D29]/40 transition-all space-y-2.5"
+                        className="bg-white rounded-xl p-4 border border-slate-200 shadow-xs hover:border-[#111111]/40 transition-all space-y-2.5"
                       >
                         <div className="flex items-start justify-between gap-2">
                           <h4 className="text-xs font-extrabold text-slate-900 leading-snug">
@@ -187,7 +187,7 @@ export default function ProjectsSection({
                           </div>
                           <div className="w-full h-1.5 rounded-full bg-slate-100 overflow-hidden">
                             <div
-                              className="h-full rounded-full bg-[#780D29]"
+                              className="h-full rounded-full bg-[#111111]"
                               style={{ width: `${prj.progress || 0}%` }}
                             />
                           </div>

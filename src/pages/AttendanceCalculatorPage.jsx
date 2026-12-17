@@ -690,23 +690,23 @@ export default function AttendanceCalculatorPage({ onNavigate, onOpenAuth }) {
   return (
     <div style={{ backgroundColor: 'transparent', minHeight: '100vh', paddingBottom: '5rem', color: '#1F2421' }}>
       {/* 1. TOP HEADER & BREADCRUMB */}
-      <section style={{ backgroundColor: '#FFFFFF', borderBottom: '1px solid #E8E2D5', padding: '2rem 1.5rem 1.5rem' }}>
+      <section style={{ backgroundColor: '#FFFFFF', borderBottom: '1px solid #E4E4E7', padding: '2rem 1.5rem 1.5rem' }}>
         <div style={{ maxWidth: '1280px', margin: '0 auto' }}>
           {/* Breadcrumbs */}
           <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', fontSize: '0.85rem', color: '#6B7280', marginBottom: '0.75rem' }}>
-            <span style={{ cursor: 'pointer', hover: { color: '#781416' } }} onClick={() => onNavigate ? onNavigate('home') : (window.location.href = '/')}>Home</span>
+            <span style={{ cursor: 'pointer', hover: { color: '#111111' } }} onClick={() => onNavigate ? onNavigate('home') : (window.location.href = '/')}>Home</span>
             <span>/</span>
             <span style={{ cursor: 'pointer' }} onClick={() => onNavigate ? onNavigate('more') : (window.location.href = '/more')}>More Tools</span>
             <span>/</span>
-            <span style={{ color: '#781416', fontWeight: 600 }}>Attendance Calculator</span>
+            <span style={{ color: '#111111', fontWeight: 600 }}>Attendance Calculator</span>
           </div>
 
           {/* Title Row & Actions */}
           <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-between', gap: '1rem' }}>
             <div>
               <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem' }}>
-                <div style={{ width: '42px', height: '42px', borderRadius: '10px', backgroundColor: '#FEF2F2', border: '1px solid #FECACA', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-                  <BarChart2 size={24} color="#781416" />
+                <div style={{ width: '42px', height: '42px', borderRadius: '10px', backgroundColor: '#F4F4F5', border: '1px solid #E4E4E7', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+                  <BarChart2 size={24} color="#111111" />
                 </div>
                 <div>
                   <h1 style={{ fontFamily: "'Outfit', sans-serif", fontSize: '1.75rem', fontWeight: 800, color: '#1F2421', margin: 0 }}>
@@ -721,7 +721,7 @@ export default function AttendanceCalculatorPage({ onNavigate, onOpenAuth }) {
 
             {/* Target Attendance Selector & Refresh Button */}
             <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem', flexWrap: 'wrap' }}>
-              <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', backgroundColor: '#F8F9FA', padding: '0.4rem 0.75rem', borderRadius: '10px', border: '1px solid #E8E2D5' }}>
+              <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', backgroundColor: '#F8F9FA', padding: '0.4rem 0.75rem', borderRadius: '10px', border: '1px solid #E4E4E7' }}>
                 <span style={{ fontSize: '0.85rem', fontWeight: 600, color: '#4B5563' }}>Target:</span>
                 {[70, 75, 80, 85].map((tgt) => (
                   <button
@@ -734,7 +734,7 @@ export default function AttendanceCalculatorPage({ onNavigate, onOpenAuth }) {
                       fontWeight: 700,
                       cursor: 'pointer',
                       border: 'none',
-                      backgroundColor: globalTarget === tgt ? '#781416' : 'transparent',
+                      backgroundColor: globalTarget === tgt ? '#111111' : 'transparent',
                       color: globalTarget === tgt ? '#FFFFFF' : '#4B5563',
                       transition: 'all 0.15s ease'
                     }}
@@ -754,7 +754,7 @@ export default function AttendanceCalculatorPage({ onNavigate, onOpenAuth }) {
                   gap: '0.4rem',
                   padding: '0.5rem 0.85rem',
                   borderRadius: '10px',
-                  border: '1px solid #E8E2D5',
+                  border: '1px solid #E4E4E7',
                   backgroundColor: '#FFFFFF',
                   color: '#4B5563',
                   fontSize: '0.85rem',
@@ -801,7 +801,7 @@ export default function AttendanceCalculatorPage({ onNavigate, onOpenAuth }) {
       <section style={{ maxWidth: '1280px', margin: '1.25rem auto 0', padding: '0 1.5rem' }}>
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(230px, 1fr))', gap: '1rem' }}>
           {/* Total Lectures */}
-          <div style={{ backgroundColor: '#FFFFFF', borderRadius: '14px', border: '1px solid #E8E2D5', padding: '1.25rem', boxShadow: '0 2px 8px rgba(35,30,25,0.03)' }}>
+          <div style={{ backgroundColor: '#FFFFFF', borderRadius: '14px', border: '1px solid #E4E4E7', padding: '1.25rem', boxShadow: '0 2px 8px rgba(35,30,25,0.03)' }}>
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start' }}>
               <div>
                 <span style={{ fontSize: '0.8rem', fontWeight: 600, color: '#6B7280', textTransform: 'uppercase', letterSpacing: '0.04em' }}>Total Lectures</span>
@@ -819,7 +819,7 @@ export default function AttendanceCalculatorPage({ onNavigate, onOpenAuth }) {
           </div>
 
           {/* Attended Lectures */}
-          <div style={{ backgroundColor: '#FFFFFF', borderRadius: '14px', border: '1px solid #E8E2D5', padding: '1.25rem', boxShadow: '0 2px 8px rgba(35,30,25,0.03)' }}>
+          <div style={{ backgroundColor: '#FFFFFF', borderRadius: '14px', border: '1px solid #E4E4E7', padding: '1.25rem', boxShadow: '0 2px 8px rgba(35,30,25,0.03)' }}>
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start' }}>
               <div>
                 <span style={{ fontSize: '0.8rem', fontWeight: 600, color: '#059669', textTransform: 'uppercase', letterSpacing: '0.04em' }}>Attended Lectures</span>
@@ -837,7 +837,7 @@ export default function AttendanceCalculatorPage({ onNavigate, onOpenAuth }) {
           </div>
 
           {/* Absent Lectures */}
-          <div style={{ backgroundColor: '#FFFFFF', borderRadius: '14px', border: '1px solid #E8E2D5', padding: '1.25rem', boxShadow: '0 2px 8px rgba(35,30,25,0.03)' }}>
+          <div style={{ backgroundColor: '#FFFFFF', borderRadius: '14px', border: '1px solid #E4E4E7', padding: '1.25rem', boxShadow: '0 2px 8px rgba(35,30,25,0.03)' }}>
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start' }}>
               <div>
                 <span style={{ fontSize: '0.8rem', fontWeight: 600, color: '#DC2626', textTransform: 'uppercase', letterSpacing: '0.04em' }}>Absent Lectures</span>
@@ -855,16 +855,16 @@ export default function AttendanceCalculatorPage({ onNavigate, onOpenAuth }) {
           </div>
 
           {/* Target Attendance */}
-          <div style={{ backgroundColor: '#FFFFFF', borderRadius: '14px', border: '1px solid #E8E2D5', padding: '1.25rem', boxShadow: '0 2px 8px rgba(35,30,25,0.03)' }}>
+          <div style={{ backgroundColor: '#FFFFFF', borderRadius: '14px', border: '1px solid #E4E4E7', padding: '1.25rem', boxShadow: '0 2px 8px rgba(35,30,25,0.03)' }}>
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start' }}>
               <div>
-                <span style={{ fontSize: '0.8rem', fontWeight: 600, color: '#781416', textTransform: 'uppercase', letterSpacing: '0.04em' }}>Target Attendance</span>
-                <div style={{ fontFamily: "'Outfit', sans-serif", fontSize: '2rem', fontWeight: 800, color: '#781416', marginTop: '0.25rem' }}>
+                <span style={{ fontSize: '0.8rem', fontWeight: 600, color: '#111111', textTransform: 'uppercase', letterSpacing: '0.04em' }}>Target Attendance</span>
+                <div style={{ fontFamily: "'Outfit', sans-serif", fontSize: '2rem', fontWeight: 800, color: '#111111', marginTop: '0.25rem' }}>
                   {globalTarget}%
                 </div>
               </div>
-              <div style={{ width: '40px', height: '40px', borderRadius: '10px', backgroundColor: '#FEF2F2', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-                <Award size={20} color="#781416" />
+              <div style={{ width: '40px', height: '40px', borderRadius: '10px', backgroundColor: '#F4F4F5', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+                <Award size={20} color="#111111" />
               </div>
             </div>
             <div style={{ fontSize: '0.8rem', color: summary.percentage >= globalTarget ? '#059669' : '#DC2626', marginTop: '0.5rem', fontWeight: 600 }}>
@@ -886,10 +886,10 @@ export default function AttendanceCalculatorPage({ onNavigate, onOpenAuth }) {
           {/* COLUMN 1 (SPAN 4): ADD / UPDATE LECTURE */}
           {/* ================================================================== */}
           <div style={{ gridColumn: 'span 12', '@media (minWidth: 1024px)': { gridColumn: 'span 4' } }} className="lg:col-span-4 col-span-12">
-            <div style={{ backgroundColor: '#FFFFFF', borderRadius: '16px', border: '1px solid #E8E2D5', padding: '1.5rem', boxShadow: '0 2px 8px rgba(35,30,25,0.03)', height: '100%', display: 'flex', flexDirection: 'column' }}>
+            <div style={{ backgroundColor: '#FFFFFF', borderRadius: '16px', border: '1px solid #E4E4E7', padding: '1.5rem', boxShadow: '0 2px 8px rgba(35,30,25,0.03)', height: '100%', display: 'flex', flexDirection: 'column' }}>
               <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '1.25rem' }}>
                 <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
-                  <Clock size={18} color="#781416" />
+                  <Clock size={18} color="#111111" />
                   <h2 style={{ fontFamily: "'Outfit', sans-serif", fontSize: '1.15rem', fontWeight: 700, margin: 0 }}>Add / Update Lecture</h2>
                 </div>
               </div>
@@ -907,7 +907,7 @@ export default function AttendanceCalculatorPage({ onNavigate, onOpenAuth }) {
                     border: 'none',
                     cursor: 'pointer',
                     backgroundColor: leftTab === 'single' ? '#FFFFFF' : 'transparent',
-                    color: leftTab === 'single' ? '#781416' : '#6B7280',
+                    color: leftTab === 'single' ? '#111111' : '#6B7280',
                     boxShadow: leftTab === 'single' ? '0 1px 3px rgba(0,0,0,0.08)' : 'none',
                     transition: 'all 0.15s ease'
                   }}
@@ -925,7 +925,7 @@ export default function AttendanceCalculatorPage({ onNavigate, onOpenAuth }) {
                     border: 'none',
                     cursor: 'pointer',
                     backgroundColor: leftTab === 'bulk' ? '#FFFFFF' : 'transparent',
-                    color: leftTab === 'bulk' ? '#781416' : '#6B7280',
+                    color: leftTab === 'bulk' ? '#111111' : '#6B7280',
                     boxShadow: leftTab === 'bulk' ? '0 1px 3px rgba(0,0,0,0.08)' : 'none',
                     transition: 'all 0.15s ease'
                   }}
@@ -947,7 +947,7 @@ export default function AttendanceCalculatorPage({ onNavigate, onOpenAuth }) {
                   <button
                     onClick={() => setIsAddSubjectModalOpen(true)}
                     style={{
-                      backgroundColor: '#781416',
+                      backgroundColor: '#111111',
                       color: '#FFFFFF',
                       border: 'none',
                       padding: '0.55rem 1rem',
@@ -1086,7 +1086,7 @@ export default function AttendanceCalculatorPage({ onNavigate, onOpenAuth }) {
                       width: '100%',
                       padding: '0.75rem',
                       borderRadius: '10px',
-                      backgroundColor: '#781416',
+                      backgroundColor: '#111111',
                       color: '#FFFFFF',
                       fontSize: '0.9rem',
                       fontWeight: 700,
@@ -1096,7 +1096,7 @@ export default function AttendanceCalculatorPage({ onNavigate, onOpenAuth }) {
                       alignItems: 'center',
                       justifyContent: 'center',
                       gap: '0.5rem',
-                      boxShadow: '0 2px 6px rgba(120,20,22,0.25)',
+                      boxShadow: '0 2px 6px rgba(17, 17, 17,0.25)',
                       transition: 'background-color 0.15s ease'
                     }}
                   >
@@ -1112,7 +1112,7 @@ export default function AttendanceCalculatorPage({ onNavigate, onOpenAuth }) {
                       style={{
                         background: 'none',
                         border: 'none',
-                        color: '#781416',
+                        color: '#111111',
                         fontSize: '0.82rem',
                         fontWeight: 700,
                         cursor: 'pointer',
@@ -1126,7 +1126,7 @@ export default function AttendanceCalculatorPage({ onNavigate, onOpenAuth }) {
                   </div>
 
                   {/* Tip Callout Box */}
-                  <div style={{ marginTop: 'auto', backgroundColor: '#FEF9EE', border: '1px solid #FDE68A', borderRadius: '10px', padding: '0.75rem 0.85rem', display: 'flex', gap: '0.6rem', alignItems: 'flex-start' }}>
+                  <div style={{ marginTop: 'auto', backgroundColor: '#FAFAFA', border: '1px solid #FDE68A', borderRadius: '10px', padding: '0.75rem 0.85rem', display: 'flex', gap: '0.6rem', alignItems: 'flex-start' }}>
                     <span style={{ fontSize: '1rem' }}>💡</span>
                     <p style={{ margin: 0, fontSize: '0.78rem', color: '#92400E', lineHeight: 1.4 }}>
                       <strong>Tip:</strong> Mark attendance daily after each class for accurate bunk predictions and exam eligibility warnings.
@@ -1237,7 +1237,7 @@ export default function AttendanceCalculatorPage({ onNavigate, onOpenAuth }) {
                   {parseInt(bulkTotal, 10) > 0 && (
                     <div style={{ backgroundColor: '#F8F9FA', borderRadius: '8px', padding: '0.65rem 0.85rem', fontSize: '0.82rem' }}>
                       <span style={{ color: '#4B5563' }}>Calculated Percentage: </span>
-                      <strong style={{ color: '#781416', fontSize: '0.95rem' }}>
+                      <strong style={{ color: '#111111', fontSize: '0.95rem' }}>
                         {((parseInt(bulkAttended, 10) / parseInt(bulkTotal, 10)) * 100).toFixed(2)}%
                       </strong>
                     </div>
@@ -1251,7 +1251,7 @@ export default function AttendanceCalculatorPage({ onNavigate, onOpenAuth }) {
                       width: '100%',
                       padding: '0.75rem',
                       borderRadius: '10px',
-                      backgroundColor: '#781416',
+                      backgroundColor: '#111111',
                       color: '#FFFFFF',
                       fontSize: '0.9rem',
                       fontWeight: 700,
@@ -1261,7 +1261,7 @@ export default function AttendanceCalculatorPage({ onNavigate, onOpenAuth }) {
                       alignItems: 'center',
                       justifyContent: 'center',
                       gap: '0.5rem',
-                      boxShadow: '0 2px 6px rgba(120,20,22,0.25)'
+                      boxShadow: '0 2px 6px rgba(17, 17, 17,0.25)'
                     }}
                   >
                     <Check size={18} />
@@ -1276,10 +1276,10 @@ export default function AttendanceCalculatorPage({ onNavigate, onOpenAuth }) {
           {/* COLUMN 2 (SPAN 4): ATTENDANCE GAUGE & BUNK PREDICTIONS */}
           {/* ================================================================== */}
           <div style={{ gridColumn: 'span 12', '@media (minWidth: 1024px)': { gridColumn: 'span 4' } }} className="lg:col-span-4 col-span-12">
-            <div style={{ backgroundColor: '#FFFFFF', borderRadius: '16px', border: '1px solid #E8E2D5', padding: '1.5rem', boxShadow: '0 2px 8px rgba(35,30,25,0.03)', height: '100%', display: 'flex', flexDirection: 'column', alignItems: 'center' }}>
+            <div style={{ backgroundColor: '#FFFFFF', borderRadius: '16px', border: '1px solid #E4E4E7', padding: '1.5rem', boxShadow: '0 2px 8px rgba(35,30,25,0.03)', height: '100%', display: 'flex', flexDirection: 'column', alignItems: 'center' }}>
               <div style={{ width: '100%', display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '1rem' }}>
                 <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
-                  <TrendingUp size={18} color="#781416" />
+                  <TrendingUp size={18} color="#111111" />
                   <h2 style={{ fontFamily: "'Outfit', sans-serif", fontSize: '1.15rem', fontWeight: 700, margin: 0 }}>Attendance Gauge</h2>
                 </div>
                 <span style={{ fontSize: '0.78rem', fontWeight: 700, padding: '0.2rem 0.5rem', borderRadius: '9999px', backgroundColor: summary.percentage >= globalTarget ? '#ECFDF5' : '#FEF2F2', color: summary.percentage >= globalTarget ? '#065F46' : '#991B1B' }}>
@@ -1446,10 +1446,10 @@ export default function AttendanceCalculatorPage({ onNavigate, onOpenAuth }) {
             <div style={{ display: 'flex', flexDirection: 'column', gap: '1.25rem', height: '100%' }}>
 
               {/* CARD 1: TARGET & FUTURE PROJECTIONS */}
-              <div style={{ backgroundColor: '#FFFFFF', borderRadius: '16px', border: '1px solid #E8E2D5', padding: '1.25rem', boxShadow: '0 2px 8px rgba(35,30,25,0.03)' }}>
+              <div style={{ backgroundColor: '#FFFFFF', borderRadius: '16px', border: '1px solid #E4E4E7', padding: '1.25rem', boxShadow: '0 2px 8px rgba(35,30,25,0.03)' }}>
                 <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '0.75rem' }}>
                   <div style={{ display: 'flex', alignItems: 'center', gap: '0.4rem' }}>
-                    <BarChart2 size={16} color="#781416" />
+                    <BarChart2 size={16} color="#111111" />
                     <h3 style={{ fontFamily: "'Outfit', sans-serif", fontSize: '1rem', fontWeight: 700, margin: 0 }}>Target &amp; Projections</h3>
                   </div>
 
@@ -1536,10 +1536,10 @@ export default function AttendanceCalculatorPage({ onNavigate, onOpenAuth }) {
               </div>
 
               {/* CARD 2: RECENT LECTURES */}
-              <div style={{ backgroundColor: '#FFFFFF', borderRadius: '16px', border: '1px solid #E8E2D5', padding: '1.25rem', boxShadow: '0 2px 8px rgba(35,30,25,0.03)' }}>
+              <div style={{ backgroundColor: '#FFFFFF', borderRadius: '16px', border: '1px solid #E4E4E7', padding: '1.25rem', boxShadow: '0 2px 8px rgba(35,30,25,0.03)' }}>
                 <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '0.75rem' }}>
                   <div style={{ display: 'flex', alignItems: 'center', gap: '0.4rem' }}>
-                    <Clock size={16} color="#781416" />
+                    <Clock size={16} color="#111111" />
                     <h3 style={{ fontFamily: "'Outfit', sans-serif", fontSize: '1rem', fontWeight: 700, margin: 0 }}>Recent Lectures</h3>
                   </div>
                   <span style={{ fontSize: '0.72rem', color: '#6B7280' }}>Last 5 entries</span>
@@ -1601,9 +1601,9 @@ export default function AttendanceCalculatorPage({ onNavigate, onOpenAuth }) {
               </div>
 
               {/* CARD 3: QUICK STATS */}
-              <div style={{ backgroundColor: '#FFFFFF', borderRadius: '16px', border: '1px solid #E8E2D5', padding: '1.25rem', boxShadow: '0 2px 8px rgba(35,30,25,0.03)' }}>
+              <div style={{ backgroundColor: '#FFFFFF', borderRadius: '16px', border: '1px solid #E4E4E7', padding: '1.25rem', boxShadow: '0 2px 8px rgba(35,30,25,0.03)' }}>
                 <div style={{ display: 'flex', alignItems: 'center', gap: '0.4rem', marginBottom: '0.75rem' }}>
-                  <Award size={16} color="#781416" />
+                  <Award size={16} color="#111111" />
                   <h3 style={{ fontFamily: "'Outfit', sans-serif", fontSize: '1rem', fontWeight: 700, margin: 0 }}>Quick Stats</h3>
                 </div>
 
@@ -1638,7 +1638,7 @@ export default function AttendanceCalculatorPage({ onNavigate, onOpenAuth }) {
 
       {/* 4. SUBJECT-WISE ATTENDANCE TABLE */}
       <section style={{ maxWidth: '1280px', margin: '2rem auto 0', padding: '0 1.5rem' }}>
-        <div style={{ backgroundColor: '#FFFFFF', borderRadius: '16px', border: '1px solid #E8E2D5', padding: '1.5rem', boxShadow: '0 2px 8px rgba(35,30,25,0.03)' }}>
+        <div style={{ backgroundColor: '#FFFFFF', borderRadius: '16px', border: '1px solid #E4E4E7', padding: '1.5rem', boxShadow: '0 2px 8px rgba(35,30,25,0.03)' }}>
           {/* Table Header & Action Buttons */}
           <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-between', gap: '1rem', marginBottom: '1.25rem' }}>
             <div>
@@ -1654,7 +1654,7 @@ export default function AttendanceCalculatorPage({ onNavigate, onOpenAuth }) {
               <button
                 onClick={() => setIsAddSubjectModalOpen(true)}
                 style={{
-                  backgroundColor: '#781416',
+                  backgroundColor: '#111111',
                   color: '#FFFFFF',
                   border: 'none',
                   padding: '0.5rem 0.85rem',
@@ -1665,7 +1665,7 @@ export default function AttendanceCalculatorPage({ onNavigate, onOpenAuth }) {
                   display: 'flex',
                   alignItems: 'center',
                   gap: '0.35rem',
-                  boxShadow: '0 2px 4px rgba(120,20,22,0.2)'
+                  boxShadow: '0 2px 4px rgba(17, 17, 17,0.2)'
                 }}
               >
                 <Plus size={15} /> Add Subject
@@ -1747,7 +1747,7 @@ export default function AttendanceCalculatorPage({ onNavigate, onOpenAuth }) {
                 <button
                   onClick={() => setIsAddSubjectModalOpen(true)}
                   style={{
-                    backgroundColor: '#781416',
+                    backgroundColor: '#111111',
                     color: '#FFFFFF',
                     border: 'none',
                     padding: '0.65rem 1.25rem',
@@ -1812,7 +1812,7 @@ export default function AttendanceCalculatorPage({ onNavigate, onOpenAuth }) {
                         {/* Subject Code & Name */}
                         <td style={{ padding: '0.9rem 1rem' }}>
                           <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
-                            <span style={{ backgroundColor: '#FEF2F2', color: '#781416', fontWeight: 800, fontSize: '0.78rem', padding: '0.15rem 0.5rem', borderRadius: '6px' }}>
+                            <span style={{ backgroundColor: '#F4F4F5', color: '#111111', fontWeight: 800, fontSize: '0.78rem', padding: '0.15rem 0.5rem', borderRadius: '6px' }}>
                               {sub.code}
                             </span>
                             <span style={{ fontWeight: 600, fontSize: '0.9rem', color: '#1F2421' }}>
@@ -2013,7 +2013,7 @@ export default function AttendanceCalculatorPage({ onNavigate, onOpenAuth }) {
           <div style={{ backgroundColor: '#FFFFFF', borderRadius: '16px', maxWidth: '460px', width: '100%', padding: '1.5rem', boxShadow: '0 20px 25px -5px rgba(0,0,0,0.1)' }}>
             <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '1.25rem' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
-                <Plus size={20} color="#781416" />
+                <Plus size={20} color="#111111" />
                 <h3 style={{ fontFamily: "'Outfit', sans-serif", fontSize: '1.2rem', fontWeight: 800, margin: 0 }}>Add New Subject</h3>
               </div>
               <button onClick={() => setIsAddSubjectModalOpen(false)} style={{ background: 'none', border: 'none', cursor: 'pointer', color: '#9CA3AF' }}>
@@ -2103,7 +2103,7 @@ export default function AttendanceCalculatorPage({ onNavigate, onOpenAuth }) {
                 <button
                   type="submit"
                   disabled={addingSubject}
-                  style={{ padding: '0.6rem 1.25rem', borderRadius: '8px', border: 'none', backgroundColor: '#781416', color: '#FFFFFF', fontSize: '0.85rem', fontWeight: 700, cursor: addingSubject ? 'not-allowed' : 'pointer' }}
+                  style={{ padding: '0.6rem 1.25rem', borderRadius: '8px', border: 'none', backgroundColor: '#111111', color: '#FFFFFF', fontSize: '0.85rem', fontWeight: 700, cursor: addingSubject ? 'not-allowed' : 'pointer' }}
                 >
                   {addingSubject ? 'Adding...' : 'Add Subject'}
                 </button>
@@ -2121,7 +2121,7 @@ export default function AttendanceCalculatorPage({ onNavigate, onOpenAuth }) {
           <div style={{ backgroundColor: '#FFFFFF', borderRadius: '16px', maxWidth: '440px', width: '100%', padding: '1.5rem', boxShadow: '0 20px 25px -5px rgba(0,0,0,0.1)' }}>
             <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '1.25rem' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
-                <Edit2 size={18} color="#781416" />
+                <Edit2 size={18} color="#111111" />
                 <h3 style={{ fontFamily: "'Outfit', sans-serif", fontSize: '1.15rem', fontWeight: 800, margin: 0 }}>Edit Subject</h3>
               </div>
               <button onClick={() => setIsEditSubjectModalOpen(false)} style={{ background: 'none', border: 'none', cursor: 'pointer', color: '#9CA3AF' }}>
@@ -2175,7 +2175,7 @@ export default function AttendanceCalculatorPage({ onNavigate, onOpenAuth }) {
                 <button
                   type="submit"
                   disabled={updatingSubject}
-                  style={{ padding: '0.6rem 1.25rem', borderRadius: '8px', border: 'none', backgroundColor: '#781416', color: '#FFFFFF', fontSize: '0.85rem', fontWeight: 700, cursor: updatingSubject ? 'not-allowed' : 'pointer' }}
+                  style={{ padding: '0.6rem 1.25rem', borderRadius: '8px', border: 'none', backgroundColor: '#111111', color: '#FFFFFF', fontSize: '0.85rem', fontWeight: 700, cursor: updatingSubject ? 'not-allowed' : 'pointer' }}
                 >
                   {updatingSubject ? 'Saving...' : 'Update Subject'}
                 </button>
@@ -2193,7 +2193,7 @@ export default function AttendanceCalculatorPage({ onNavigate, onOpenAuth }) {
           <div style={{ backgroundColor: '#FFFFFF', borderRadius: '16px', maxWidth: '440px', width: '100%', padding: '1.5rem', boxShadow: '0 20px 25px -5px rgba(0,0,0,0.1)' }}>
             <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '1.25rem' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
-                <Layers size={18} color="#781416" />
+                <Layers size={18} color="#111111" />
                 <h3 style={{ fontFamily: "'Outfit', sans-serif", fontSize: '1.15rem', fontWeight: 800, margin: 0 }}>Add Multiple Lectures</h3>
               </div>
               <button onClick={() => setIsMultipleLecturesModalOpen(false)} style={{ background: 'none', border: 'none', cursor: 'pointer', color: '#9CA3AF' }}>
@@ -2259,7 +2259,7 @@ export default function AttendanceCalculatorPage({ onNavigate, onOpenAuth }) {
                 <button
                   type="submit"
                   disabled={multiSubmitting}
-                  style={{ padding: '0.6rem 1.25rem', borderRadius: '8px', border: 'none', backgroundColor: '#781416', color: '#FFFFFF', fontSize: '0.85rem', fontWeight: 700, cursor: multiSubmitting ? 'not-allowed' : 'pointer' }}
+                  style={{ padding: '0.6rem 1.25rem', borderRadius: '8px', border: 'none', backgroundColor: '#111111', color: '#FFFFFF', fontSize: '0.85rem', fontWeight: 700, cursor: multiSubmitting ? 'not-allowed' : 'pointer' }}
                 >
                   {multiSubmitting ? 'Adding...' : 'Add Lectures'}
                 </button>
@@ -2277,7 +2277,7 @@ export default function AttendanceCalculatorPage({ onNavigate, onOpenAuth }) {
           <div style={{ backgroundColor: '#FFFFFF', borderRadius: '16px', maxWidth: '520px', width: '100%', padding: '1.5rem', boxShadow: '0 20px 25px -5px rgba(0,0,0,0.1)' }}>
             <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '1.25rem' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
-                <FileSpreadsheet size={20} color="#781416" />
+                <FileSpreadsheet size={20} color="#111111" />
                 <h3 style={{ fontFamily: "'Outfit', sans-serif", fontSize: '1.2rem', fontWeight: 800, margin: 0 }}>Import Attendance CSV</h3>
               </div>
               <button onClick={() => setIsImportModalOpen(false)} style={{ background: 'none', border: 'none', cursor: 'pointer', color: '#9CA3AF' }}>
@@ -2293,7 +2293,7 @@ export default function AttendanceCalculatorPage({ onNavigate, onOpenAuth }) {
               <button
                 type="button"
                 onClick={downloadSampleCsv}
-                style={{ background: 'none', border: 'none', color: '#781416', fontSize: '0.8rem', fontWeight: 700, cursor: 'pointer', display: 'flex', alignItems: 'center', gap: '0.3rem' }}
+                style={{ background: 'none', border: 'none', color: '#111111', fontSize: '0.8rem', fontWeight: 700, cursor: 'pointer', display: 'flex', alignItems: 'center', gap: '0.3rem' }}
               >
                 <Download size={13} /> Download Sample Template
               </button>
@@ -2347,7 +2347,7 @@ export default function AttendanceCalculatorPage({ onNavigate, onOpenAuth }) {
                 type="button"
                 onClick={handleExecuteImport}
                 disabled={importing}
-                style={{ padding: '0.6rem 1.25rem', borderRadius: '8px', border: 'none', backgroundColor: '#781416', color: '#FFFFFF', fontSize: '0.85rem', fontWeight: 700, cursor: importing ? 'not-allowed' : 'pointer' }}
+                style={{ padding: '0.6rem 1.25rem', borderRadius: '8px', border: 'none', backgroundColor: '#111111', color: '#FFFFFF', fontSize: '0.85rem', fontWeight: 700, cursor: importing ? 'not-allowed' : 'pointer' }}
               >
                 {importing ? 'Importing...' : 'Execute Import'}
               </button>

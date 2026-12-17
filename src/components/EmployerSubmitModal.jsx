@@ -139,14 +139,14 @@ export default function EmployerSubmitModal({ isOpen, onClose, onSubmitted }) {
         display: 'flex',
         flexDirection: 'column',
         boxShadow: '0 24px 60px rgba(35, 30, 25, 0.2)',
-        border: '1.5px solid #E8E2D5',
+        border: '1.5px solid #E4E4E7',
         overflow: 'hidden'
       }}>
         {/* Header */}
         <div style={{
           padding: '1.4rem 1.75rem',
-          borderBottom: '1.5px solid #E8E2D5',
-          backgroundColor: '#FDFBF7',
+          borderBottom: '1.5px solid #E4E4E7',
+          backgroundColor: '#FFFFFF',
           display: 'flex',
           alignItems: 'center',
           justifyContent: 'space-between'
@@ -156,8 +156,8 @@ export default function EmployerSubmitModal({ isOpen, onClose, onSubmitted }) {
               width: '42px',
               height: '42px',
               borderRadius: '12px',
-              backgroundColor: '#FEF2F2',
-              color: '#781416',
+              backgroundColor: '#F4F4F5',
+              color: '#111111',
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'center'
@@ -241,7 +241,7 @@ export default function EmployerSubmitModal({ isOpen, onClose, onSubmitted }) {
               <button
                 onClick={onClose}
                 style={{
-                  backgroundColor: '#781416',
+                  backgroundColor: '#111111',
                   color: '#FFFFFF',
                   border: 'none',
                   padding: '0.65rem 2rem',
@@ -258,7 +258,7 @@ export default function EmployerSubmitModal({ isOpen, onClose, onSubmitted }) {
             <form onSubmit={handleSubmit} style={{ display: 'flex', flexDirection: 'column', gap: '1.1rem' }}>
               {/* Mandatory Policy Warning */}
               <div style={{
-                backgroundColor: '#FEF9EE',
+                backgroundColor: '#FAFAFA',
                 border: '1px solid #E8CDA1',
                 borderRadius: '12px',
                 padding: '0.85rem 1rem',
@@ -486,9 +486,9 @@ export default function EmployerSubmitModal({ isOpen, onClose, onSubmitted }) {
                         style={{
                           padding: '0.35rem 0.85rem',
                           borderRadius: '9999px',
-                          border: isSelected ? '1.5px solid #781416' : '1px solid #D1D5DB',
-                          backgroundColor: isSelected ? '#FEF2F2' : '#FFFFFF',
-                          color: isSelected ? '#781416' : '#4B5563',
+                          border: isSelected ? '1.5px solid #111111' : '1px solid #D1D5DB',
+                          backgroundColor: isSelected ? '#F4F4F5' : '#FFFFFF',
+                          color: isSelected ? '#111111' : '#4B5563',
                           fontSize: '0.82rem',
                           fontWeight: isSelected ? 800 : 500,
                           cursor: 'pointer'
@@ -669,12 +669,12 @@ export default function EmployerSubmitModal({ isOpen, onClose, onSubmitted }) {
                     padding: '0.6rem 1.6rem',
                     borderRadius: '10px',
                     border: 'none',
-                    backgroundColor: '#781416',
+                    backgroundColor: '#111111',
                     color: '#FFFFFF',
                     fontSize: '0.88rem',
                     fontWeight: 700,
                     cursor: submitting ? 'wait' : 'pointer',
-                    boxShadow: '0 4px 12px rgba(120, 20, 22, 0.25)',
+                    boxShadow: '0 4px 12px rgba(17, 17, 17, 0.25)',
                     opacity: submitting ? 0.7 : 1
                   }}
                 >
@@ -739,7 +739,7 @@ export default function EmployerSubmitModal({ isOpen, onClose, onSubmitted }) {
                 width: '36px',
                 height: '36px',
                 borderRadius: '10px',
-                backgroundColor: '#781416',
+                backgroundColor: '#111111',
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',
@@ -808,7 +808,7 @@ export default function EmployerSubmitModal({ isOpen, onClose, onSubmitted }) {
                   type="button"
                   onClick={onClose}
                   style={{
-                    backgroundColor: '#781416',
+                    backgroundColor: '#111111',
                     color: '#FFFFFF',
                     border: 'none',
                     padding: '0.65rem 2rem',
@@ -1026,8 +1026,8 @@ export default function EmployerSubmitModal({ isOpen, onClose, onSubmitted }) {
                             style={{
                               padding: '0.22rem 0.55rem',
                               borderRadius: '999px',
-                              border: sel ? '1.5px solid #781416' : '1px solid #CBD5E1',
-                              backgroundColor: sel ? '#781416' : '#FFFFFF',
+                              border: sel ? '1.5px solid #111111' : '1px solid #CBD5E1',
+                              backgroundColor: sel ? '#111111' : '#FFFFFF',
                               color: sel ? '#FFFFFF' : '#475569',
                               fontSize: '0.70rem',
                               fontWeight: sel ? 800 : 600,
@@ -1128,14 +1128,14 @@ export default function EmployerSubmitModal({ isOpen, onClose, onSubmitted }) {
                 style={{
                   flex: 1,
                   padding: '0.72rem 1rem',
-                  backgroundColor: '#781416',
+                  backgroundColor: '#111111',
                   border: 'none',
                   color: '#FFFFFF',
                   borderRadius: '10px',
                   fontWeight: 800,
                   fontSize: '0.82rem',
                   cursor: submitting ? 'not-allowed' : 'pointer',
-                  boxShadow: '0 3px 10px rgba(120, 20, 22, 0.25)',
+                  boxShadow: '0 3px 10px rgba(17, 17, 17, 0.25)',
                   textAlign: 'center'
                 }}
               >

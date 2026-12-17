@@ -11,7 +11,7 @@ export const DAYS_OF_WEEK = [
 ];
 
 export const SUBJECT_PALETTE = [
-  { bg: '#FFE4E6', border: '#FDA4AF', text: '#9F1239', badge: '#E11D48' }, // Rose / Pink
+  { bg: '#F4F4F5', border: '#FDA4AF', text: '#27272A', badge: '#E11D48' }, // Rose / Pink
   { bg: '#E0F2FE', border: '#BAE6FD', text: '#0369A1', badge: '#0284C7' }, // Sky / Cyan
   { bg: '#DCFCE7', border: '#BBF7D0', text: '#15803D', badge: '#16A34A' }, // Mint / Green
   { bg: '#F3E8FF', border: '#E9D5FF', text: '#7E22CE', badge: '#9333EA' }, // Lavender / Purple

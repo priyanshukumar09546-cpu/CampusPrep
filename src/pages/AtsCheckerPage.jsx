@@ -268,7 +268,7 @@ export default function AtsCheckerPage({ onNavigate, initialResumeData, initialR
       const fontRegular = await pdfDoc.embedFont(StandardFonts.Helvetica);
 
       // Colors
-      const burgundy = rgb(0.47, 0.08, 0.09); // #781416
+      const burgundy = rgb(0.47, 0.08, 0.09); // #111111
       const gold = rgb(0.78, 0.55, 0.18); // #C88D2D
       const dark = rgb(0.12, 0.14, 0.17);
       const grey = rgb(0.35, 0.38, 0.42);
@@ -443,14 +443,14 @@ export default function AtsCheckerPage({ onNavigate, initialResumeData, initialR
 
   const score = analysis?.overallScore ?? 0;
   const scoreColor = score >= 80 ? '#059669' : score >= 60 ? '#C88D2D' : '#DC2626';
-  const scoreBg = score >= 80 ? '#ECFDF5' : score >= 60 ? '#FEF9EE' : '#FEF2F2';
+  const scoreBg = score >= 80 ? '#ECFDF5' : score >= 60 ? '#FAFAFA' : '#FEF2F2';
   const scoreBorder = score >= 80 ? '#10B981' : score >= 60 ? '#F59E0B' : '#EF4444';
 
   return (
-    <div style={{ backgroundColor: '#FAF7F2', minHeight: '100vh', fontFamily: "'Plus Jakarta Sans', sans-serif", color: '#1F2421', paddingBottom: '4rem' }}>
+    <div style={{ backgroundColor: '#FFFFFF', minHeight: '100vh', fontFamily: "'Plus Jakarta Sans', sans-serif", color: '#1F2421', paddingBottom: '4rem' }}>
       
       {/* 1. TOP BREADCRUMB & HEADER */}
-      <div style={{ borderBottom: '1px solid #E8E2D5', backgroundColor: '#FFFFFF', position: 'sticky', top: 0, zIndex: 100 }}>
+      <div style={{ borderBottom: '1px solid #E4E4E7', backgroundColor: '#FFFFFF', position: 'sticky', top: 0, zIndex: 100 }}>
         <div style={{ maxWidth: '1280px', margin: '0 auto', padding: '0.75rem 1.25rem', display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '0.75rem' }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', fontSize: '0.84rem', color: '#78716C' }}>
             <span
@@ -469,7 +469,7 @@ export default function AtsCheckerPage({ onNavigate, initialResumeData, initialR
               Resume Maker
             </span>
             <span>/</span>
-            <span style={{ color: '#781416', fontWeight: 800 }}>
+            <span style={{ color: '#111111', fontWeight: 800 }}>
               ATS Score Checker
             </span>
           </div>
@@ -482,13 +482,13 @@ export default function AtsCheckerPage({ onNavigate, initialResumeData, initialR
                 display: 'inline-flex',
                 alignItems: 'center',
                 gap: '0.35rem',
-                backgroundColor: '#FAF5ED',
-                border: '1.5px solid #781416',
+                backgroundColor: '#FAFAFA',
+                border: '1.5px solid #111111',
                 borderRadius: '8px',
                 padding: '0.42rem 0.85rem',
                 fontSize: '0.78rem',
                 fontWeight: 800,
-                color: '#781416',
+                color: '#111111',
                 cursor: 'pointer'
               }}
             >
@@ -502,7 +502,7 @@ export default function AtsCheckerPage({ onNavigate, initialResumeData, initialR
       {/* 2. HERO / CONTROL STRIP */}
       <section style={{
         backgroundColor: '#FFFFFF',
-        borderBottom: '1px solid #E8E2D5',
+        borderBottom: '1px solid #E4E4E7',
         padding: '1.75rem 1.25rem'
       }}>
         <div style={{ maxWidth: '1280px', margin: '0 auto' }}>
@@ -512,7 +512,7 @@ export default function AtsCheckerPage({ onNavigate, initialResumeData, initialR
                 display: 'inline-flex',
                 alignItems: 'center',
                 gap: '0.4rem',
-                backgroundColor: '#FEF9EE',
+                backgroundColor: '#FAFAFA',
                 border: '1px solid #FCD34D',
                 borderRadius: '999px',
                 padding: '0.2rem 0.75rem',
@@ -549,17 +549,17 @@ export default function AtsCheckerPage({ onNavigate, initialResumeData, initialR
                     display: 'inline-flex',
                     alignItems: 'center',
                     gap: '0.4rem',
-                    backgroundColor: showJdInput ? '#FAF0F0' : '#FAF7F2',
-                    border: '1.5px solid #E8DFCF',
+                    backgroundColor: showJdInput ? '#FAF0F0' : '#FFFFFF',
+                    border: '1.5px solid #E4E4E7',
                     borderRadius: '8px',
                     padding: '0.35rem 0.75rem',
                     fontSize: '0.76rem',
                     fontWeight: 800,
-                    color: showJdInput ? '#781416' : '#57534E',
+                    color: showJdInput ? '#111111' : '#57534E',
                     cursor: 'pointer'
                   }}
                 >
-                  <FileSearch size={14} color={showJdInput ? '#781416' : '#C88D2D'} />
+                  <FileSearch size={14} color={showJdInput ? '#111111' : '#C88D2D'} />
                   <span>{showJdInput ? 'Hide Job Description Input' : 'Paste Job Description for JD-Specific Match (Optional)'}</span>
                   <ChevronDown size={14} style={{ transform: showJdInput ? 'rotate(180deg)' : 'none', transition: 'transform 0.2s' }} />
                 </button>
@@ -570,8 +570,8 @@ export default function AtsCheckerPage({ onNavigate, initialResumeData, initialR
                 <div style={{
                   marginTop: '0.85rem',
                   maxWidth: '680px',
-                  backgroundColor: '#FAF7F2',
-                  border: '1.5px solid #EDE5D6',
+                  backgroundColor: '#FFFFFF',
+                  border: '1.5px solid #E4E4E7',
                   borderRadius: '12px',
                   padding: '1rem'
                 }}>
@@ -588,7 +588,7 @@ export default function AtsCheckerPage({ onNavigate, initialResumeData, initialR
                       width: '100%',
                       padding: '0.65rem',
                       borderRadius: '8px',
-                      border: '1px solid #D5C7B2',
+                      border: '1px solid #D4D4D8',
                       fontSize: '0.80rem',
                       fontFamily: 'inherit',
                       outline: 'none',
@@ -604,7 +604,7 @@ export default function AtsCheckerPage({ onNavigate, initialResumeData, initialR
                       type="button"
                       onClick={() => runAtsAnalysis(resumeData, targetRole, activeResumeId, jobDescription)}
                       style={{
-                        backgroundColor: '#781416',
+                        backgroundColor: '#111111',
                         color: '#FFFFFF',
                         border: 'none',
                         borderRadius: '6px',
@@ -627,8 +627,8 @@ export default function AtsCheckerPage({ onNavigate, initialResumeData, initialR
               flexDirection: 'column',
               gap: '0.65rem',
               minWidth: '310px',
-              backgroundColor: '#FAF7F2',
-              border: '1.5px solid #EDE5D6',
+              backgroundColor: '#FFFFFF',
+              border: '1.5px solid #E4E4E7',
               borderRadius: '16px',
               padding: '1.15rem'
             }}>
@@ -650,7 +650,7 @@ export default function AtsCheckerPage({ onNavigate, initialResumeData, initialR
                       width: '100%',
                       padding: '0.4rem 0.65rem',
                       borderRadius: '8px',
-                      border: '1.5px solid #D5C7B2',
+                      border: '1.5px solid #D4D4D8',
                       fontSize: '0.78rem',
                       fontWeight: 700,
                       backgroundColor: '#FFFFFF',
@@ -716,7 +716,7 @@ export default function AtsCheckerPage({ onNavigate, initialResumeData, initialR
                       flex: 1,
                       padding: '0.38rem 0.55rem',
                       borderRadius: '8px',
-                      border: '1.5px solid #D5C7B2',
+                      border: '1.5px solid #D4D4D8',
                       fontSize: '0.76rem',
                       fontWeight: 700,
                       backgroundColor: '#FFFFFF',
@@ -735,7 +735,7 @@ export default function AtsCheckerPage({ onNavigate, initialResumeData, initialR
                     onClick={() => runAtsAnalysis(resumeData, targetRole, activeResumeId, jobDescription)}
                     disabled={isAnalyzing}
                     style={{
-                      backgroundColor: '#781416',
+                      backgroundColor: '#111111',
                       color: '#FFFFFF',
                       border: 'none',
                       borderRadius: '8px',
@@ -760,7 +760,7 @@ export default function AtsCheckerPage({ onNavigate, initialResumeData, initialR
                       width: '100%',
                       padding: '0.35rem 0.65rem',
                       borderRadius: '8px',
-                      border: '1.5px solid #D5C7B2',
+                      border: '1.5px solid #D4D4D8',
                       fontSize: '0.76rem',
                       outline: 'none',
                       boxSizing: 'border-box'
@@ -779,7 +779,7 @@ export default function AtsCheckerPage({ onNavigate, initialResumeData, initialR
         {/* DISCLAIMER BANNER */}
         <div style={{
           backgroundColor: '#FFFFFF',
-          border: '1px solid #E8E2D5',
+          border: '1px solid #E4E4E7',
           borderRadius: '12px',
           padding: '0.65rem 1rem',
           display: 'flex',
@@ -799,12 +799,12 @@ export default function AtsCheckerPage({ onNavigate, initialResumeData, initialR
           <div style={{
             backgroundColor: '#FFFFFF',
             borderRadius: '24px',
-            border: '1.5px solid #EDE5D6',
+            border: '1.5px solid #E4E4E7',
             padding: '4rem 1.5rem',
             textAlign: 'center',
             boxShadow: '0 4px 20px rgba(0,0,0,0.03)'
           }}>
-            <RefreshCw size={44} className="animate-spin" style={{ color: '#781416', margin: '0 auto 1.25rem auto' }} />
+            <RefreshCw size={44} className="animate-spin" style={{ color: '#111111', margin: '0 auto 1.25rem auto' }} />
             <h2 style={{ fontSize: '1.35rem', fontWeight: 900, color: '#1F2421', margin: '0 0 0.5rem 0' }}>
               Executing Python AI ATS Analysis Pipeline...
             </h2>
@@ -816,7 +816,7 @@ export default function AtsCheckerPage({ onNavigate, initialResumeData, initialR
           <div style={{
             backgroundColor: '#FFFFFF',
             borderRadius: '24px',
-            border: '1.5px solid #EDE5D6',
+            border: '1.5px solid #E4E4E7',
             padding: '3.5rem 1.5rem',
             textAlign: 'center'
           }}>
@@ -831,7 +831,7 @@ export default function AtsCheckerPage({ onNavigate, initialResumeData, initialR
               type="button"
               onClick={() => onNavigate && onNavigate('resume-maker')}
               style={{
-                backgroundColor: '#781416',
+                backgroundColor: '#111111',
                 color: '#FFFFFF',
                 border: 'none',
                 borderRadius: '10px',
@@ -927,8 +927,8 @@ export default function AtsCheckerPage({ onNavigate, initialResumeData, initialR
                       fontSize: '0.72rem',
                       fontWeight: 700,
                       color: '#44403C',
-                      backgroundColor: '#FAF5ED',
-                      border: '1px solid #E8DFCF',
+                      backgroundColor: '#FAFAFA',
+                      border: '1px solid #E4E4E7',
                       padding: '0.25rem 0.65rem',
                       borderRadius: '999px'
                     }}>
@@ -956,7 +956,7 @@ export default function AtsCheckerPage({ onNavigate, initialResumeData, initialR
                     display: 'inline-flex',
                     alignItems: 'center',
                     gap: '0.45rem',
-                    backgroundColor: '#781416',
+                    backgroundColor: '#111111',
                     color: '#FFFFFF',
                     border: 'none',
                     borderRadius: '10px',
@@ -964,7 +964,7 @@ export default function AtsCheckerPage({ onNavigate, initialResumeData, initialR
                     fontSize: '0.84rem',
                     fontWeight: 800,
                     cursor: isGeneratingReportPdf ? 'not-allowed' : 'pointer',
-                    boxShadow: '0 4px 14px rgba(120, 20, 22, 0.25)'
+                    boxShadow: '0 4px 14px rgba(17, 17, 17, 0.25)'
                   }}
                 >
                   <Download size={15} />
@@ -979,8 +979,8 @@ export default function AtsCheckerPage({ onNavigate, initialResumeData, initialR
                     alignItems: 'center',
                     gap: '0.45rem',
                     backgroundColor: '#FFFFFF',
-                    border: '1.5px solid #781416',
-                    color: '#781416',
+                    border: '1.5px solid #111111',
+                    color: '#111111',
                     borderRadius: '10px',
                     padding: '0.65rem 1.2rem',
                     fontSize: '0.84rem',
@@ -999,7 +999,7 @@ export default function AtsCheckerPage({ onNavigate, initialResumeData, initialR
                     display: 'inline-flex',
                     alignItems: 'center',
                     gap: '0.35rem',
-                    backgroundColor: '#FAF5ED',
+                    backgroundColor: '#FAFAFA',
                     border: '1.5px solid #C88D2D',
                     color: '#8A5D00',
                     borderRadius: '10px',
@@ -1016,7 +1016,7 @@ export default function AtsCheckerPage({ onNavigate, initialResumeData, initialR
             </div>
 
             {/* NAVIGATION TABS */}
-            <div style={{ display: 'flex', gap: '0.5rem', marginBottom: '1.5rem', borderBottom: '1.5px solid #E8E2D5', paddingBottom: '0.5rem', flexWrap: 'wrap' }}>
+            <div style={{ display: 'flex', gap: '0.5rem', marginBottom: '1.5rem', borderBottom: '1.5px solid #E4E4E7', paddingBottom: '0.5rem', flexWrap: 'wrap' }}>
               {[
                 { id: 'overview', label: 'Overview & Highlights' },
                 { id: 'breakdown', label: '6-Category Breakdown' },
@@ -1033,9 +1033,9 @@ export default function AtsCheckerPage({ onNavigate, initialResumeData, initialR
                   style={{
                     padding: '0.5rem 1rem',
                     borderRadius: '8px',
-                    border: activeTab === tab.id ? '1.5px solid #781416' : '1px solid transparent',
+                    border: activeTab === tab.id ? '1.5px solid #111111' : '1px solid transparent',
                     backgroundColor: activeTab === tab.id ? '#FAF0F0' : 'transparent',
-                    color: activeTab === tab.id ? '#781416' : '#66615B',
+                    color: activeTab === tab.id ? '#111111' : '#66615B',
                     fontSize: '0.82rem',
                     fontWeight: activeTab === tab.id ? 800 : 600,
                     cursor: 'pointer'
@@ -1109,7 +1109,7 @@ export default function AtsCheckerPage({ onNavigate, initialResumeData, initialR
                   <div style={{
                     backgroundColor: '#FFFFFF',
                     borderRadius: '18px',
-                    border: '1.5px solid #EDE5D6',
+                    border: '1.5px solid #E4E4E7',
                     padding: '1.25rem 1.5rem',
                     marginBottom: '1.5rem',
                     display: 'flex',
@@ -1120,7 +1120,7 @@ export default function AtsCheckerPage({ onNavigate, initialResumeData, initialR
                   }}>
                     <div>
                       <div style={{ fontSize: '0.86rem', fontWeight: 800, color: '#1F2421', display: 'flex', alignItems: 'center', gap: '0.4rem', marginBottom: '0.25rem' }}>
-                        <Cpu size={16} color="#781416" />
+                        <Cpu size={16} color="#111111" />
                         <span>ATS Parsing Quality & Layout Verification</span>
                       </div>
                       <div style={{ fontSize: '0.78rem', color: '#78716C' }}>
@@ -1129,19 +1129,19 @@ export default function AtsCheckerPage({ onNavigate, initialResumeData, initialR
                     </div>
 
                     <div style={{ display: 'flex', alignItems: 'center', gap: '1rem', flexWrap: 'wrap' }}>
-                      <div style={{ textAlign: 'center', padding: '0.35rem 0.75rem', backgroundColor: '#FAF7F2', borderRadius: '8px', border: '1px solid #E8DFCF' }}>
+                      <div style={{ textAlign: 'center', padding: '0.35rem 0.75rem', backgroundColor: '#FFFFFF', borderRadius: '8px', border: '1px solid #E4E4E7' }}>
                         <div style={{ fontSize: '0.70rem', color: '#78716C', textTransform: 'uppercase' }}>Word Count</div>
                         <div style={{ fontSize: '0.92rem', fontWeight: 800, color: '#1F2421' }}>{analysis.parsingQuality.wordCount || 0}</div>
                       </div>
 
-                      <div style={{ textAlign: 'center', padding: '0.35rem 0.75rem', backgroundColor: '#FAF7F2', borderRadius: '8px', border: '1px solid #E8DFCF' }}>
+                      <div style={{ textAlign: 'center', padding: '0.35rem 0.75rem', backgroundColor: '#FFFFFF', borderRadius: '8px', border: '1px solid #E4E4E7' }}>
                         <div style={{ fontSize: '0.70rem', color: '#78716C', textTransform: 'uppercase' }}>OCR Status</div>
                         <div style={{ fontSize: '0.92rem', fontWeight: 800, color: analysis.parsingQuality.ocrApplied ? '#DC2626' : '#059669' }}>
                           {analysis.parsingQuality.ocrApplied ? 'Scanned PDF' : 'Selectable Text'}
                         </div>
                       </div>
 
-                      <div style={{ textAlign: 'center', padding: '0.35rem 0.75rem', backgroundColor: '#FAF7F2', borderRadius: '8px', border: '1px solid #E8DFCF' }}>
+                      <div style={{ textAlign: 'center', padding: '0.35rem 0.75rem', backgroundColor: '#FFFFFF', borderRadius: '8px', border: '1px solid #E4E4E7' }}>
                         <div style={{ fontSize: '0.70rem', color: '#78716C', textTransform: 'uppercase' }}>Pages</div>
                         <div style={{ fontSize: '0.92rem', fontWeight: 800, color: '#1F2421' }}>{analysis.parsingQuality.pageCount || 1}</div>
                       </div>
@@ -1161,7 +1161,7 @@ export default function AtsCheckerPage({ onNavigate, initialResumeData, initialR
                   return (
                     <div key={sec.key} style={{
                       backgroundColor: '#FFFFFF',
-                      border: '1.5px solid #EDE5D6',
+                      border: '1.5px solid #E4E4E7',
                       borderRadius: '16px',
                       padding: '1.35rem'
                     }}>
@@ -1211,7 +1211,7 @@ export default function AtsCheckerPage({ onNavigate, initialResumeData, initialR
                   return (
                     <div key={cat.key} style={{
                       backgroundColor: '#FFFFFF',
-                      border: '1.5px solid #EDE5D6',
+                      border: '1.5px solid #E4E4E7',
                       borderRadius: '16px',
                       padding: '1.15rem'
                     }}>
@@ -1271,7 +1271,7 @@ export default function AtsCheckerPage({ onNavigate, initialResumeData, initialR
                 <div style={{
                   backgroundColor: '#FFFFFF',
                   borderRadius: '18px',
-                  border: '1.5px solid #EDE5D6',
+                  border: '1.5px solid #E4E4E7',
                   padding: '1.35rem'
                 }}>
                   <div style={{ fontSize: '0.92rem', fontWeight: 800, color: '#1F2421', marginBottom: '0.4rem', display: 'flex', alignItems: 'center', gap: '0.45rem' }}>
@@ -1307,7 +1307,7 @@ export default function AtsCheckerPage({ onNavigate, initialResumeData, initialR
                   <div key={i} style={{
                     backgroundColor: '#FFFFFF',
                     borderRadius: '18px',
-                    border: '1.5px solid #EDE5D6',
+                    border: '1.5px solid #E4E4E7',
                     padding: '1.5rem',
                     boxShadow: '0 4px 14px rgba(0,0,0,0.02)'
                   }}>
@@ -1317,7 +1317,7 @@ export default function AtsCheckerPage({ onNavigate, initialResumeData, initialR
                         fontSize: '0.72rem',
                         fontWeight: 800,
                         textTransform: 'uppercase',
-                        color: '#781416',
+                        color: '#111111',
                         backgroundColor: '#FAF0F0',
                         border: '1px solid #F8D7DA',
                         padding: '2px 8px',
@@ -1337,8 +1337,8 @@ export default function AtsCheckerPage({ onNavigate, initialResumeData, initialR
 
                     {/* How to fix */}
                     <div style={{
-                      backgroundColor: '#FAF7F2',
-                      border: '1px solid #E8DFCF',
+                      backgroundColor: '#FFFFFF',
+                      border: '1px solid #E4E4E7',
                       borderRadius: '10px',
                       padding: '0.85rem',
                       fontSize: '0.82rem',
@@ -1383,10 +1383,10 @@ export default function AtsCheckerPage({ onNavigate, initialResumeData, initialR
                   <div key={i} style={{
                     backgroundColor: '#FFFFFF',
                     borderRadius: '18px',
-                    border: '1.5px solid #EDE5D6',
+                    border: '1.5px solid #E4E4E7',
                     padding: '1.35rem'
                   }}>
-                    <div style={{ fontSize: '0.76rem', fontWeight: 800, color: '#781416', textTransform: 'uppercase', marginBottom: '0.65rem' }}>
+                    <div style={{ fontSize: '0.76rem', fontWeight: 800, color: '#111111', textTransform: 'uppercase', marginBottom: '0.65rem' }}>
                       {sug.section} Optimization
                     </div>
                     <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '1rem', marginBottom: '0.65rem' }}>
@@ -1421,7 +1421,7 @@ export default function AtsCheckerPage({ onNavigate, initialResumeData, initialR
               <div style={{
                 backgroundColor: '#FFFFFF',
                 borderRadius: '18px',
-                border: '1.5px solid #EDE5D6',
+                border: '1.5px solid #E4E4E7',
                 padding: '1.35rem'
               }}>
                 <div style={{ fontSize: '0.92rem', fontWeight: 800, color: '#1F2421', marginBottom: '1rem' }}>
@@ -1440,8 +1440,8 @@ export default function AtsCheckerPage({ onNavigate, initialResumeData, initialR
                         justifyContent: 'space-between',
                         padding: '0.75rem 1rem',
                         borderRadius: '10px',
-                        backgroundColor: '#FAF7F2',
-                        border: '1px solid #E8DFCF'
+                        backgroundColor: '#FFFFFF',
+                        border: '1px solid #E4E4E7'
                       }}>
                         <div>
                           <div style={{ fontSize: '0.84rem', fontWeight: 800, color: '#1F2421' }}>

@@ -276,7 +276,7 @@ export default function LoginPage({ initialMode = 'login', onLoginSuccess, onNav
     <div style={{
       minHeight: '100vh',
       width: '100%',
-      backgroundColor: '#FAF7F2',
+      backgroundColor: '#FFFFFF',
       display: 'flex',
       alignItems: 'stretch',
       fontFamily: "'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif",
@@ -381,7 +381,7 @@ export default function LoginPage({ initialMode = 'login', onLoginSuccess, onNav
             />
             <div>
               <div style={{ fontSize: '0.92rem', fontWeight: 900, color: '#1C1E21', lineHeight: 1.1 }}>
-                Professor<span style={{ color: '#781416' }}>Virus</span>
+                Professor<span style={{ color: '#111111' }}>Virus</span>
               </div>
               <div style={{ fontSize: '0.66rem', color: '#8C6D46', fontWeight: 700 }}>
                 Study Smart. Prepare Better.
@@ -408,7 +408,7 @@ export default function LoginPage({ initialMode = 'login', onLoginSuccess, onNav
               lineHeight: 1.2
             }}>
               Concept samajh aaya? <br />
-              <span style={{ color: '#64748B', fontWeight: 700 }}>Nahi aaya?</span> <span style={{ color: '#781416' }}>Toh padho!</span>
+              <span style={{ color: '#64748B', fontWeight: 700 }}>Nahi aaya?</span> <span style={{ color: '#111111' }}>Toh padho!</span>
             </h2>
             <div style={{
               fontFamily: "'Kalam', cursive",
@@ -429,7 +429,7 @@ export default function LoginPage({ initialMode = 'login', onLoginSuccess, onNav
           }}>
             {[
               { label: 'PYQs', sub: 'Past Papers', bg: '#FEF2F2', border: '#FECACA', color: '#991B1B' },
-              { label: 'Notes', sub: 'Unit-wise', bg: '#FEF9EE', border: '#FDE68A', color: '#92400E' },
+              { label: 'Notes', sub: 'Unit-wise', bg: '#FAFAFA', border: '#FDE68A', color: '#92400E' },
               { label: 'Syllabus', sub: 'Official', bg: '#F0FDFA', border: '#99F6E4', color: '#0F766E' },
               { label: 'Quizzes', sub: 'Practice', bg: '#F5F3FF', border: '#DDD6FE', color: '#6D28D9' },
               { label: 'Interview Pro', sub: 'Placement', bg: '#ECFDF5', border: '#A7F3D0', color: '#065F46' }
@@ -467,11 +467,11 @@ export default function LoginPage({ initialMode = 'login', onLoginSuccess, onNav
           backgroundColor: '#1E2320',
           backgroundImage: mode === 'login'
             ? `
-                linear-gradient(135deg, rgba(28, 30, 33, 0.65) 0%, rgba(120, 20, 22, 0.40) 50%, rgba(31, 36, 33, 0.65) 100%),
+                linear-gradient(135deg, rgba(28, 30, 33, 0.65) 0%, rgba(17, 17, 17, 0.40) 50%, rgba(31, 36, 33, 0.65) 100%),
                 url('/assets/auth_login_bg.jpg')
               `
             : `
-                linear-gradient(135deg, rgba(28, 30, 33, 0.60) 0%, rgba(120, 20, 22, 0.35) 50%, rgba(31, 36, 33, 0.60) 100%),
+                linear-gradient(135deg, rgba(28, 30, 33, 0.60) 0%, rgba(17, 17, 17, 0.35) 50%, rgba(31, 36, 33, 0.60) 100%),
                 url('/assets/auth_signup_bg.jpg')
               `,
           backgroundSize: 'cover',
@@ -518,7 +518,7 @@ export default function LoginPage({ initialMode = 'login', onLoginSuccess, onNav
               overflow: 'hidden',
               border: '2.5px solid #C88D2D',
               boxShadow: '0 4px 12px rgba(200, 141, 45, 0.25)',
-              backgroundColor: '#FAF7F2',
+              backgroundColor: '#FFFFFF',
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'center',
@@ -544,7 +544,7 @@ export default function LoginPage({ initialMode = 'login', onLoginSuccess, onNav
               letterSpacing: '-0.02em',
               color: '#1C1E21'
             }}>
-              Professor<span style={{ color: '#781416' }}>Virus</span>
+              Professor<span style={{ color: '#111111' }}>Virus</span>
             </div>
 
             {/* Brand Slogan */}
@@ -569,9 +569,9 @@ export default function LoginPage({ initialMode = 'login', onLoginSuccess, onNav
               lineHeight: 1.2
             }}>
               {mode === 'login' ? (
-                <>Welcome <span style={{ color: '#781416' }}>Back</span></>
+                <>Welcome <span style={{ color: '#111111' }}>Back</span></>
               ) : (
-                <>Create Your <span style={{ color: '#781416' }}>Account</span></>
+                <>Create Your <span style={{ color: '#111111' }}>Account</span></>
               )}
             </h1>
             <p style={{
@@ -679,7 +679,7 @@ export default function LoginPage({ initialMode = 'login', onLoginSuccess, onNav
                   style={{
                     fontSize: '0.8rem',
                     fontWeight: 600,
-                    color: '#781416',
+                    color: '#111111',
                     cursor: 'pointer',
                     userSelect: 'none'
                   }}
@@ -697,7 +697,7 @@ export default function LoginPage({ initialMode = 'login', onLoginSuccess, onNav
                 style={{
                   width: '100%',
                   height: '46px',
-                  backgroundColor: '#781416',
+                  backgroundColor: '#111111',
                   color: '#FFFFFF',
                   borderRadius: '14px',
                   border: 'none',
@@ -708,15 +708,15 @@ export default function LoginPage({ initialMode = 'login', onLoginSuccess, onNav
                   justifyContent: 'center',
                   gap: '0.5rem',
                   cursor: loading ? 'not-allowed' : 'pointer',
-                  boxShadow: '0 4px 14px rgba(120, 20, 22, 0.3)',
+                  boxShadow: '0 4px 14px rgba(17, 17, 17, 0.3)',
                   transition: 'all 0.2s',
                   marginTop: '0.2rem'
                 }}
                 onMouseEnter={(e) => {
-                  if (!loading) e.currentTarget.style.backgroundColor = '#601012';
+                  if (!loading) e.currentTarget.style.backgroundColor = '#27272A';
                 }}
                 onMouseLeave={(e) => {
-                  if (!loading) e.currentTarget.style.backgroundColor = '#781416';
+                  if (!loading) e.currentTarget.style.backgroundColor = '#111111';
                 }}
               >
                 {loading ? 'Signing In...' : <>Sign In <ArrowRight size={17} /></>}
@@ -751,7 +751,7 @@ export default function LoginPage({ initialMode = 'login', onLoginSuccess, onNav
                 <span
                   onClick={() => switchMode('signup')}
                   style={{
-                    color: '#781416',
+                    color: '#111111',
                     fontWeight: 700,
                     cursor: 'pointer'
                   }}
@@ -904,7 +904,7 @@ export default function LoginPage({ initialMode = 'login', onLoginSuccess, onNav
                   checked={agreeTerms}
                   onChange={(e) => setAgreeTerms(e.target.checked)}
                   style={{
-                    accentColor: '#781416',
+                    accentColor: '#111111',
                     width: '16px',
                     height: '16px',
                     marginTop: '2px',
@@ -916,14 +916,14 @@ export default function LoginPage({ initialMode = 'login', onLoginSuccess, onNav
                   I agree to the{' '}
                   <span
                     onClick={(e) => { e.preventDefault(); setShowTermsModal(true); }}
-                    style={{ color: '#781416', fontWeight: 600, cursor: 'pointer' }}
+                    style={{ color: '#111111', fontWeight: 600, cursor: 'pointer' }}
                   >
                     Terms & Conditions
                   </span>{' '}
                   and{' '}
                   <span
                     onClick={(e) => { e.preventDefault(); setShowTermsModal(true); }}
-                    style={{ color: '#781416', fontWeight: 600, cursor: 'pointer' }}
+                    style={{ color: '#111111', fontWeight: 600, cursor: 'pointer' }}
                   >
                     Privacy Policy
                   </span>
@@ -937,7 +937,7 @@ export default function LoginPage({ initialMode = 'login', onLoginSuccess, onNav
                 style={{
                   width: '100%',
                   height: '46px',
-                  backgroundColor: '#781416',
+                  backgroundColor: '#111111',
                   color: '#FFFFFF',
                   borderRadius: '14px',
                   border: 'none',
@@ -948,15 +948,15 @@ export default function LoginPage({ initialMode = 'login', onLoginSuccess, onNav
                   justifyContent: 'center',
                   gap: '0.5rem',
                   cursor: loading ? 'not-allowed' : 'pointer',
-                  boxShadow: '0 4px 14px rgba(120, 20, 22, 0.3)',
+                  boxShadow: '0 4px 14px rgba(17, 17, 17, 0.3)',
                   transition: 'all 0.2s',
                   marginTop: '0.3rem'
                 }}
                 onMouseEnter={(e) => {
-                  if (!loading) e.currentTarget.style.backgroundColor = '#601012';
+                  if (!loading) e.currentTarget.style.backgroundColor = '#27272A';
                 }}
                 onMouseLeave={(e) => {
-                  if (!loading) e.currentTarget.style.backgroundColor = '#781416';
+                  if (!loading) e.currentTarget.style.backgroundColor = '#111111';
                 }}
               >
                 {loading ? 'Creating Account...' : <>Create Account <ArrowRight size={17} /></>}
@@ -991,7 +991,7 @@ export default function LoginPage({ initialMode = 'login', onLoginSuccess, onNav
                 <span
                   onClick={() => switchMode('login')}
                   style={{
-                    color: '#781416',
+                    color: '#111111',
                     fontWeight: 700,
                     cursor: 'pointer'
                   }}
@@ -1086,7 +1086,7 @@ export default function LoginPage({ initialMode = 'login', onLoginSuccess, onNav
                   style={{
                     width: '100%',
                     height: '42px',
-                    backgroundColor: '#781416',
+                    backgroundColor: '#111111',
                     color: '#FFFFFF',
                     borderRadius: '12px',
                     border: 'none',
@@ -1145,7 +1145,7 @@ export default function LoginPage({ initialMode = 'login', onLoginSuccess, onNav
             </button>
 
             <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginBottom: '0.75rem' }}>
-              <ShieldCheck size={24} color="#781416" />
+              <ShieldCheck size={24} color="#111111" />
               <h3 style={{ fontSize: '1.2rem', fontWeight: 800, color: '#1C1E21', margin: 0 }}>
                 Terms & Privacy Policy
               </h3>
@@ -1164,7 +1164,7 @@ export default function LoginPage({ initialMode = 'login', onLoginSuccess, onNav
                 marginTop: '1.25rem',
                 width: '100%',
                 height: '40px',
-                backgroundColor: '#781416',
+                backgroundColor: '#111111',
                 color: '#FFFFFF',
                 borderRadius: '12px',
                 border: 'none',

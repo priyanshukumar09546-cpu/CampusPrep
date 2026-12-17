@@ -266,7 +266,7 @@ export default function HoollowPage({ onNavigate, onOpenAuth }) {
   return (
     <div
       style={{
-        backgroundColor: isDark ? '#030303' : '#FAF7F2',
+        backgroundColor: isDark ? '#030303' : '#FFFFFF',
         minHeight: '100vh',
         fontFamily: "'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif",
         color: '#1F2421',
@@ -280,11 +280,11 @@ export default function HoollowPage({ onNavigate, onOpenAuth }) {
             position: 'fixed',
             bottom: '24px',
             right: '24px',
-            backgroundColor: '#8B101D',
+            backgroundColor: '#111111',
             color: '#FFFFFF',
             padding: '0.85rem 1.4rem',
             borderRadius: '12px',
-            boxShadow: '0 10px 30px rgba(104, 19, 27, 0.35)',
+            boxShadow: '0 10px 30px rgba(17, 17, 17, 0.35)',
             zIndex: 10000,
             fontSize: '0.9rem',
             fontWeight: 700,
@@ -319,7 +319,7 @@ export default function HoollowPage({ onNavigate, onOpenAuth }) {
             <span
               style={{
                 backgroundColor: '#FFF0E8',
-                color: '#8B101D',
+                color: '#111111',
                 padding: '0.2rem 0.6rem',
                 borderRadius: '9999px',
                 fontSize: '0.72rem',
@@ -338,7 +338,7 @@ export default function HoollowPage({ onNavigate, onOpenAuth }) {
             <button
               onClick={() => setActiveTab(activeTab === 'dashboard' ? 'generator' : 'dashboard')}
               style={{
-                backgroundColor: activeTab === 'dashboard' ? '#F6F2E9' : '#8B101D',
+                backgroundColor: activeTab === 'dashboard' ? '#F4F4F5' : '#111111',
                 color: activeTab === 'dashboard' ? '#1F2421' : '#FFFFFF',
                 border: 'none',
                 borderRadius: '8px',
@@ -365,7 +365,7 @@ export default function HoollowPage({ onNavigate, onOpenAuth }) {
             <button
               onClick={() => setIsMentorOpen(true)}
               style={{
-                backgroundColor: '#8B101D',
+                backgroundColor: '#111111',
                 color: '#FFFFFF',
                 border: 'none',
                 borderRadius: '8px',
@@ -420,7 +420,7 @@ export default function HoollowPage({ onNavigate, onOpenAuth }) {
                 >
                   <span
                     style={{
-                      backgroundColor: '#8B101D',
+                      backgroundColor: '#111111',
                       color: '#FFF',
                       fontSize: '0.62rem',
                       fontWeight: 800,
@@ -435,7 +435,7 @@ export default function HoollowPage({ onNavigate, onOpenAuth }) {
                   </span>
                   <span
                     style={{
-                      color: '#8B101D',
+                      color: '#111111',
                       fontSize: '0.78rem',
                       fontWeight: 700,
                       letterSpacing: '0.02em'
@@ -454,7 +454,7 @@ export default function HoollowPage({ onNavigate, onOpenAuth }) {
                     lineHeight: 1.02,
                     margin: '0 0 0.35rem',
                     letterSpacing: '-0.02em',
-                    background: 'linear-gradient(90deg, #8B101D 0%, #D9381E 45%, #F28A16 100%)',
+                    background: 'linear-gradient(90deg, #111111 0%, #D9381E 45%, #F28A16 100%)',
                     WebkitBackgroundClip: 'text',
                     WebkitTextFillColor: 'transparent',
                     display: 'inline-block'
@@ -468,7 +468,7 @@ export default function HoollowPage({ onNavigate, onOpenAuth }) {
                     fontFamily: "'Outfit', sans-serif",
                     fontWeight: 800,
                     fontSize: 'clamp(1.5rem, 3.2vw, 2.2rem)',
-                    color: '#68131B',
+                    color: '#27272A',
                     lineHeight: 1.15,
                     marginBottom: '0.75rem'
                   }}
@@ -522,13 +522,13 @@ export default function HoollowPage({ onNavigate, onOpenAuth }) {
                         display: 'flex',
                         alignItems: 'center',
                         justifyContent: 'center',
-                        color: '#8B101D',
+                        color: '#111111',
                         marginBottom: '0.4rem'
                       }}
                     >
                       <Target size={20} />
                     </div>
-                    <span style={{ fontSize: '0.72rem', fontWeight: 800, color: '#68131B', lineHeight: 1.25 }}>
+                    <span style={{ fontSize: '0.72rem', fontWeight: 800, color: '#27272A', lineHeight: 1.25 }}>
                       Personalized Roadmap
                     </span>
                   </div>
@@ -545,13 +545,13 @@ export default function HoollowPage({ onNavigate, onOpenAuth }) {
                         display: 'flex',
                         alignItems: 'center',
                         justifyContent: 'center',
-                        color: '#8B101D',
+                        color: '#111111',
                         marginBottom: '0.4rem'
                       }}
                     >
                       <ListOrdered size={20} />
                     </div>
-                    <span style={{ fontSize: '0.72rem', fontWeight: 800, color: '#68131B', lineHeight: 1.25 }}>
+                    <span style={{ fontSize: '0.72rem', fontWeight: 800, color: '#27272A', lineHeight: 1.25 }}>
                       Step-by-Step Guidance
                     </span>
                   </div>
@@ -585,7 +585,7 @@ export default function HoollowPage({ onNavigate, onOpenAuth }) {
                     >
                       <Zap size={20} fill="#F28A16" />
                     </div>
-                    <span style={{ fontSize: '0.72rem', fontWeight: 800, color: '#68131B', lineHeight: 1.25 }}>
+                    <span style={{ fontSize: '0.72rem', fontWeight: 800, color: '#27272A', lineHeight: 1.25 }}>
                       60-Second Demo
                     </span>
                   </div>
@@ -602,13 +602,13 @@ export default function HoollowPage({ onNavigate, onOpenAuth }) {
                         display: 'flex',
                         alignItems: 'center',
                         justifyContent: 'center',
-                        color: '#8B101D',
+                        color: '#111111',
                         marginBottom: '0.4rem'
                       }}
                     >
                       <Trophy size={20} />
                     </div>
-                    <span style={{ fontSize: '0.72rem', fontWeight: 800, color: '#68131B', lineHeight: 1.25 }}>
+                    <span style={{ fontSize: '0.72rem', fontWeight: 800, color: '#27272A', lineHeight: 1.25 }}>
                       Streaks & Rewards
                     </span>
                   </div>
@@ -636,7 +636,7 @@ export default function HoollowPage({ onNavigate, onOpenAuth }) {
                     backgroundColor: '#FFFFFF',
                     borderRadius: '12px',
                     padding: '0.45rem 0.85rem',
-                    boxShadow: '0 8px 20px rgba(104, 19, 27, 0.08)',
+                    boxShadow: '0 8px 20px rgba(17, 17, 17, 0.08)',
                     border: '1px solid #F1E5D8',
                     display: 'flex',
                     alignItems: 'center',
@@ -661,14 +661,14 @@ export default function HoollowPage({ onNavigate, onOpenAuth }) {
                     backgroundColor: '#FFFFFF',
                     borderRadius: '12px',
                     padding: '0.45rem 0.85rem',
-                    boxShadow: '0 8px 20px rgba(104, 19, 27, 0.08)',
+                    boxShadow: '0 8px 20px rgba(17, 17, 17, 0.08)',
                     border: '1px solid #F1E5D8',
                     display: 'flex',
                     alignItems: 'center',
                     gap: '0.4rem',
                     fontSize: '0.75rem',
                     fontWeight: 700,
-                    color: '#8B101D',
+                    color: '#111111',
                     zIndex: 2
                   }}
                 >
@@ -686,7 +686,7 @@ export default function HoollowPage({ onNavigate, onOpenAuth }) {
                     backgroundColor: '#FFFFFF',
                     borderRadius: '12px',
                     padding: '0.45rem 0.85rem',
-                    boxShadow: '0 8px 20px rgba(104, 19, 27, 0.08)',
+                    boxShadow: '0 8px 20px rgba(17, 17, 17, 0.08)',
                     border: '1px solid #F1E5D8',
                     display: 'flex',
                     alignItems: 'center',
@@ -711,7 +711,7 @@ export default function HoollowPage({ onNavigate, onOpenAuth }) {
                     backgroundColor: '#FFFFFF',
                     borderRadius: '12px',
                     padding: '0.45rem 0.85rem',
-                    boxShadow: '0 8px 20px rgba(104, 19, 27, 0.08)',
+                    boxShadow: '0 8px 20px rgba(17, 17, 17, 0.08)',
                     border: '1px solid #F1E5D8',
                     display: 'flex',
                     alignItems: 'center',
@@ -758,7 +758,7 @@ export default function HoollowPage({ onNavigate, onOpenAuth }) {
                       objectFit: 'contain',
                       position: 'relative',
                       zIndex: 1,
-                      filter: 'drop-shadow(0 15px 25px rgba(104, 19, 27, 0.12))'
+                      filter: 'drop-shadow(0 15px 25px rgba(17, 17, 17, 0.12))'
                     }}
                   />
                 </div>
@@ -771,7 +771,7 @@ export default function HoollowPage({ onNavigate, onOpenAuth }) {
                 backgroundColor: '#FFFFFF',
                 borderRadius: '24px',
                 border: '1px solid #F1E5D8',
-                boxShadow: '0 10px 35px rgba(104, 19, 27, 0.04)',
+                boxShadow: '0 10px 35px rgba(17, 17, 17, 0.04)',
                 padding: 'clamp(1.2rem, 3vw, 2rem)',
                 marginTop: '1rem'
               }}
@@ -793,12 +793,12 @@ export default function HoollowPage({ onNavigate, onOpenAuth }) {
                       width: '44px',
                       height: '44px',
                       borderRadius: '12px',
-                      backgroundColor: '#68131B',
+                      backgroundColor: '#27272A',
                       color: '#FFFFFF',
                       display: 'flex',
                       alignItems: 'center',
                       justifyContent: 'center',
-                      boxShadow: '0 4px 12px rgba(104, 19, 27, 0.2)'
+                      boxShadow: '0 4px 12px rgba(17, 17, 17, 0.2)'
                     }}
                   >
                     <Sparkles size={22} />
@@ -825,13 +825,13 @@ export default function HoollowPage({ onNavigate, onOpenAuth }) {
                 <button
                   onClick={() => setSelectedGoal('Custom Goal')}
                   style={{
-                    backgroundColor: selectedGoal === 'Custom Goal' ? '#FFF5F3' : '#FFFFFF',
-                    border: selectedGoal === 'Custom Goal' ? '1.5px solid #8B101D' : '1px solid #E8E2D5',
+                    backgroundColor: selectedGoal === 'Custom Goal' ? '#F4F4F5' : '#FFFFFF',
+                    border: selectedGoal === 'Custom Goal' ? '1.5px solid #111111' : '1px solid #E4E4E7',
                     borderRadius: '9999px',
                     padding: '0.5rem 1.1rem',
                     fontSize: '0.82rem',
                     fontWeight: 700,
-                    color: selectedGoal === 'Custom Goal' ? '#8B101D' : '#1F2421',
+                    color: selectedGoal === 'Custom Goal' ? '#111111' : '#1F2421',
                     cursor: 'pointer',
                     display: 'inline-flex',
                     alignItems: 'center',
@@ -984,7 +984,7 @@ export default function HoollowPage({ onNavigate, onOpenAuth }) {
                               width: '36px',
                               height: '36px',
                               borderRadius: '50%',
-                              backgroundColor: '#FFE4E6',
+                              backgroundColor: '#F4F4F5',
                               color: '#E11D48',
                               display: 'flex',
                               alignItems: 'center',
@@ -1037,15 +1037,15 @@ export default function HoollowPage({ onNavigate, onOpenAuth }) {
                       key={g.id}
                       onClick={() => setSelectedGoal(g.title)}
                       style={{
-                        backgroundColor: isSelected ? '#FFF5F3' : '#FFFFFF',
-                        border: isSelected ? '2px solid #8B101D' : '1px solid #EFEAE2',
+                        backgroundColor: isSelected ? '#F4F4F5' : '#FFFFFF',
+                        border: isSelected ? '2px solid #111111' : '1px solid #E4E4E7',
                         borderRadius: '16px',
                         padding: '1rem',
                         position: 'relative',
                         cursor: 'pointer',
                         transition: 'all 0.18s ease',
                         boxShadow: isSelected
-                          ? '0 6px 18px rgba(139, 16, 29, 0.12)'
+                          ? '0 6px 18px rgba(17, 17, 17, 0.12)'
                           : '0 2px 6px rgba(0, 0, 0, 0.02)',
                         display: 'flex',
                         flexDirection: 'column',
@@ -1060,7 +1060,7 @@ export default function HoollowPage({ onNavigate, onOpenAuth }) {
                       }}
                       onMouseLeave={(e) => {
                         if (!isSelected) {
-                          e.currentTarget.style.borderColor = '#EFEAE2';
+                          e.currentTarget.style.borderColor = '#E4E4E7';
                           e.currentTarget.style.transform = 'translateY(0)';
                         }
                       }}
@@ -1075,7 +1075,7 @@ export default function HoollowPage({ onNavigate, onOpenAuth }) {
                             width: '20px',
                             height: '20px',
                             borderRadius: '50%',
-                            backgroundColor: '#8B101D',
+                            backgroundColor: '#111111',
                             color: '#FFFFFF',
                             display: 'flex',
                             alignItems: 'center',
@@ -1123,8 +1123,8 @@ export default function HoollowPage({ onNavigate, onOpenAuth }) {
               {selectedGoal === 'Custom Goal' && (
                 <div
                   style={{
-                    backgroundColor: isDark ? '#030303' : '#FAF7F2',
-                    border: '1.5px solid #8B101D',
+                    backgroundColor: isDark ? '#030303' : '#FFFFFF',
+                    border: '1.5px solid #111111',
                     borderRadius: '16px',
                     padding: '1.2rem',
                     marginBottom: '1.75rem',
@@ -1136,7 +1136,7 @@ export default function HoollowPage({ onNavigate, onOpenAuth }) {
                       display: 'block',
                       fontSize: '0.85rem',
                       fontWeight: 800,
-                      color: '#68131B',
+                      color: '#27272A',
                       marginBottom: '0.4rem'
                     }}
                   >
@@ -1152,7 +1152,7 @@ export default function HoollowPage({ onNavigate, onOpenAuth }) {
                         flex: 1,
                         padding: '0.7rem 1rem',
                         borderRadius: '10px',
-                        border: '1.5px solid #E8E2D5',
+                        border: '1.5px solid #E4E4E7',
                         fontSize: '0.88rem',
                         outline: 'none',
                         backgroundColor: '#FFFFFF'
@@ -1166,8 +1166,8 @@ export default function HoollowPage({ onNavigate, onOpenAuth }) {
               <div style={{ marginBottom: '2rem' }}>
                 {/* Header */}
                 <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginBottom: '0.75rem' }}>
-                  <Settings size={16} color="#68131B" />
-                  <span style={{ fontSize: '0.88rem', fontWeight: 800, color: '#68131B' }}>
+                  <Settings size={16} color="#27272A" />
+                  <span style={{ fontSize: '0.88rem', fontWeight: 800, color: '#27272A' }}>
                     Your Learning Preferences
                   </span>
                 </div>
@@ -1187,7 +1187,7 @@ export default function HoollowPage({ onNavigate, onOpenAuth }) {
                 >
                   {/* Control 1: Current Level */}
                   <div style={{ display: 'flex', alignItems: 'center', gap: '0.6rem', padding: '0.25rem 0.5rem' }}>
-                    <div style={{ color: '#8B101D', flexShrink: 0 }}>
+                    <div style={{ color: '#111111', flexShrink: 0 }}>
                       <User size={18} />
                     </div>
                     <div style={{ flex: 1 }}>
@@ -1218,7 +1218,7 @@ export default function HoollowPage({ onNavigate, onOpenAuth }) {
 
                   {/* Control 2: Daily Study Time */}
                   <div style={{ display: 'flex', alignItems: 'center', gap: '0.6rem', padding: '0.25rem 0.5rem', borderLeft: '1px solid #E8DFD3' }}>
-                    <div style={{ color: '#8B101D', flexShrink: 0 }}>
+                    <div style={{ color: '#111111', flexShrink: 0 }}>
                       <Clock size={18} />
                     </div>
                     <div style={{ flex: 1 }}>
@@ -1250,7 +1250,7 @@ export default function HoollowPage({ onNavigate, onOpenAuth }) {
 
                   {/* Control 3: Goal Timeline */}
                   <div style={{ display: 'flex', alignItems: 'center', gap: '0.6rem', padding: '0.25rem 0.5rem', borderLeft: '1px solid #E8DFD3' }}>
-                    <div style={{ color: '#8B101D', flexShrink: 0 }}>
+                    <div style={{ color: '#111111', flexShrink: 0 }}>
                       <Calendar size={18} />
                     </div>
                     <div style={{ flex: 1 }}>
@@ -1282,7 +1282,7 @@ export default function HoollowPage({ onNavigate, onOpenAuth }) {
 
                   {/* Control 4: Learning Style */}
                   <div style={{ display: 'flex', alignItems: 'center', gap: '0.6rem', padding: '0.25rem 0.5rem', borderLeft: '1px solid #E8DFD3' }}>
-                    <div style={{ color: '#8B101D', flexShrink: 0 }}>
+                    <div style={{ color: '#111111', flexShrink: 0 }}>
                       <BookOpen size={18} />
                     </div>
                     <div style={{ flex: 1 }}>
@@ -1329,7 +1329,7 @@ export default function HoollowPage({ onNavigate, onOpenAuth }) {
                   onClick={handleGenerateRoadmap}
                   disabled={isGenerating}
                   style={{
-                    backgroundColor: '#8B101D',
+                    backgroundColor: '#111111',
                     color: '#FFFFFF',
                     border: 'none',
                     borderRadius: '9999px',
@@ -1341,20 +1341,20 @@ export default function HoollowPage({ onNavigate, onOpenAuth }) {
                     display: 'inline-flex',
                     alignItems: 'center',
                     gap: '0.6rem',
-                    boxShadow: '0 8px 24px rgba(139, 16, 29, 0.35)',
+                    boxShadow: '0 8px 24px rgba(17, 17, 17, 0.35)',
                     transition: 'all 0.2s ease',
                     transform: isGenerating ? 'none' : 'scale(1)'
                   }}
                   onMouseEnter={(e) => {
                     if (!isGenerating) {
                       e.currentTarget.style.transform = 'scale(1.02)';
-                      e.currentTarget.style.backgroundColor = '#68131B';
+                      e.currentTarget.style.backgroundColor = '#27272A';
                     }
                   }}
                   onMouseLeave={(e) => {
                     if (!isGenerating) {
                       e.currentTarget.style.transform = 'scale(1)';
-                      e.currentTarget.style.backgroundColor = '#8B101D';
+                      e.currentTarget.style.backgroundColor = '#111111';
                     }
                   }}
                 >
@@ -1383,7 +1383,7 @@ export default function HoollowPage({ onNavigate, onOpenAuth }) {
                     fontWeight: 600
                   }}
                 >
-                  <ShieldCheck size={16} color="#8B101D" />
+                  <ShieldCheck size={16} color="#111111" />
                   <span>100% Personalized · Based on your goal, level and available time</span>
                 </div>
               </div>
@@ -1404,7 +1404,7 @@ export default function HoollowPage({ onNavigate, onOpenAuth }) {
                 border: '1px solid #F1E5D8',
                 padding: '1.5rem',
                 marginBottom: '1.5rem',
-                boxShadow: '0 8px 24px rgba(104, 19, 27, 0.04)',
+                boxShadow: '0 8px 24px rgba(17, 17, 17, 0.04)',
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'space-between',
@@ -1416,7 +1416,7 @@ export default function HoollowPage({ onNavigate, onOpenAuth }) {
                 <div style={{ display: 'flex', alignItems: 'center', gap: '0.6rem', marginBottom: '0.35rem' }}>
                   <span
                     style={{
-                      backgroundColor: '#8B101D',
+                      backgroundColor: '#111111',
                       color: '#FFF',
                       fontSize: '0.72rem',
                       fontWeight: 800,
@@ -1449,7 +1449,7 @@ export default function HoollowPage({ onNavigate, onOpenAuth }) {
               {/* Progress Summary Card */}
               <div
                 style={{
-                  backgroundColor: isDark ? '#030303' : '#FAF7F2',
+                  backgroundColor: isDark ? '#030303' : '#FFFFFF',
                   borderRadius: '16px',
                   border: '1px solid #F1E5D8',
                   padding: '1rem 1.4rem',
@@ -1462,10 +1462,10 @@ export default function HoollowPage({ onNavigate, onOpenAuth }) {
                   <div style={{ fontSize: '0.75rem', fontWeight: 700, color: '#7A6F62', textTransform: 'uppercase' }}>
                     Completion
                   </div>
-                  <div style={{ fontSize: '1.6rem', fontWeight: 900, color: '#8B101D', lineHeight: 1.1 }}>
+                  <div style={{ fontSize: '1.6rem', fontWeight: 900, color: '#111111', lineHeight: 1.1 }}>
                     {overallProgressPercent}%
                   </div>
-                  <div style={{ fontSize: '0.75rem', color: '#68131B', fontWeight: 600 }}>
+                  <div style={{ fontSize: '0.75rem', color: '#27272A', fontWeight: 600 }}>
                     {completedCount} of {totalTasksCount} tasks done
                   </div>
                 </div>
@@ -1475,7 +1475,7 @@ export default function HoollowPage({ onNavigate, onOpenAuth }) {
                     width: '56px',
                     height: '56px',
                     borderRadius: '50%',
-                    background: `conic-gradient(#8B101D ${overallProgressPercent * 3.6}deg, #EBE3D7 0deg)`,
+                    background: `conic-gradient(#111111 ${overallProgressPercent * 3.6}deg, #EBE3D7 0deg)`,
                     display: 'flex',
                     alignItems: 'center',
                     justifyContent: 'center',
@@ -1521,11 +1521,11 @@ export default function HoollowPage({ onNavigate, onOpenAuth }) {
                   borderRadius: '20px',
                   border: '1px solid #F1E5D8',
                   padding: '1.2rem',
-                  boxShadow: '0 4px 16px rgba(104, 19, 27, 0.03)'
+                  boxShadow: '0 4px 16px rgba(17, 17, 17, 0.03)'
                 }}
               >
                 <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginBottom: '1rem' }}>
-                  <Layers size={18} color="#8B101D" />
+                  <Layers size={18} color="#111111" />
                   <h3 style={{ margin: 0, fontSize: '0.95rem', fontWeight: 800, color: '#1F2421' }}>
                     Roadmap Phases
                   </h3>
@@ -1543,8 +1543,8 @@ export default function HoollowPage({ onNavigate, onOpenAuth }) {
                         key={phase.id || pIdx}
                         onClick={() => setActivePhaseIndex(pIdx)}
                         style={{
-                          backgroundColor: isSelected ? '#FFF5F3' : '#FAF7F2',
-                          border: isSelected ? '1.5px solid #8B101D' : '1px solid #EFEAE2',
+                          backgroundColor: isSelected ? '#F4F4F5' : '#FFFFFF',
+                          border: isSelected ? '1.5px solid #111111' : '1px solid #E4E4E7',
                           borderRadius: '12px',
                           padding: '0.85rem',
                           cursor: 'pointer',
@@ -1552,7 +1552,7 @@ export default function HoollowPage({ onNavigate, onOpenAuth }) {
                         }}
                       >
                         <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '0.25rem' }}>
-                          <span style={{ fontSize: '0.72rem', fontWeight: 800, color: isSelected ? '#8B101D' : '#7A6F62' }}>
+                          <span style={{ fontSize: '0.72rem', fontWeight: 800, color: isSelected ? '#111111' : '#7A6F62' }}>
                             Phase {pIdx + 1}
                           </span>
                           {isFullyDone ? (
@@ -1571,12 +1571,12 @@ export default function HoollowPage({ onNavigate, onOpenAuth }) {
                         </div>
 
                         {/* Phase Mini Progress Bar */}
-                        <div style={{ width: '100%', height: '4px', backgroundColor: '#E8E2D5', borderRadius: '9999px', marginTop: '0.5rem', overflow: 'hidden' }}>
+                        <div style={{ width: '100%', height: '4px', backgroundColor: '#E4E4E7', borderRadius: '9999px', marginTop: '0.5rem', overflow: 'hidden' }}>
                           <div
                             style={{
                               width: `${phaseTasks.length > 0 ? (pCompleted / phaseTasks.length) * 100 : 0}%`,
                               height: '100%',
-                              backgroundColor: '#8B101D'
+                              backgroundColor: '#111111'
                             }}
                           />
                         </div>
@@ -1597,14 +1597,14 @@ export default function HoollowPage({ onNavigate, onOpenAuth }) {
                     borderRadius: '20px',
                     border: '1px solid #F1E5D8',
                     padding: '1.25rem 1.5rem',
-                    boxShadow: '0 4px 16px rgba(104, 19, 27, 0.03)'
+                    boxShadow: '0 4px 16px rgba(17, 17, 17, 0.03)'
                   }}
                 >
                   <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '0.3rem' }}>
-                    <span style={{ fontSize: '0.75rem', fontWeight: 800, color: '#8B101D', textTransform: 'uppercase' }}>
+                    <span style={{ fontSize: '0.75rem', fontWeight: 800, color: '#111111', textTransform: 'uppercase' }}>
                       Phase {activePhaseIndex + 1} of {(activeRoadmap.phases || []).length}
                     </span>
-                    <span style={{ fontSize: '0.75rem', fontWeight: 700, color: '#646E78', background: '#F6F2E9', padding: '0.2rem 0.5rem', borderRadius: '6px' }}>
+                    <span style={{ fontSize: '0.75rem', fontWeight: 700, color: '#646E78', background: '#F4F4F5', padding: '0.2rem 0.5rem', borderRadius: '6px' }}>
                       {currentPhase?.duration || '3 Weeks'}
                     </span>
                   </div>
@@ -1626,7 +1626,7 @@ export default function HoollowPage({ onNavigate, onOpenAuth }) {
                       style={{
                         backgroundColor: '#FFFFFF',
                         borderRadius: '16px',
-                        border: isCompleted ? '1.5px solid #276749' : '1px solid #EFEAE2',
+                        border: isCompleted ? '1.5px solid #276749' : '1px solid #E4E4E7',
                         padding: '1.2rem',
                         boxShadow: '0 4px 12px rgba(0, 0, 0, 0.02)',
                         transition: 'all 0.15s ease'
@@ -1635,7 +1635,7 @@ export default function HoollowPage({ onNavigate, onOpenAuth }) {
                       <div style={{ display: 'flex', alignItems: 'flex-start', justifyContent: 'space-between', gap: '0.8rem', marginBottom: '0.4rem' }}>
                         <div>
                           <div style={{ display: 'flex', alignItems: 'center', gap: '0.4rem', marginBottom: '0.25rem' }}>
-                            <span style={{ fontSize: '0.72rem', fontWeight: 800, color: '#8B101D' }}>
+                            <span style={{ fontSize: '0.72rem', fontWeight: 800, color: '#111111' }}>
                               Task {tIdx + 1}
                             </span>
                             <span style={{ fontSize: '0.72rem', color: '#7A6F62', fontWeight: 600 }}>
@@ -1659,7 +1659,7 @@ export default function HoollowPage({ onNavigate, onOpenAuth }) {
                         <button
                           onClick={() => handleToggleTaskComplete(task.id)}
                           style={{
-                            backgroundColor: isCompleted ? '#DCFCE7' : '#F6F2E9',
+                            backgroundColor: isCompleted ? '#DCFCE7' : '#F4F4F5',
                             color: isCompleted ? '#16A34A' : '#4A5568',
                             border: 'none',
                             borderRadius: '9999px',
@@ -1768,7 +1768,7 @@ export default function HoollowPage({ onNavigate, onOpenAuth }) {
                             setSelectedPhaseForModal(currentPhase?.name || '');
                           }}
                           style={{
-                            backgroundColor: '#8B101D',
+                            backgroundColor: '#111111',
                             color: '#FFFFFF',
                             border: 'none',
                             borderRadius: '8px',
@@ -1800,7 +1800,7 @@ export default function HoollowPage({ onNavigate, onOpenAuth }) {
                     borderRadius: '20px',
                     border: '1px solid #F1E5D8',
                     padding: '1.25rem',
-                    boxShadow: '0 4px 16px rgba(104, 19, 27, 0.03)'
+                    boxShadow: '0 4px 16px rgba(17, 17, 17, 0.03)'
                   }}
                 >
                   <h3 style={{ margin: '0 0 1rem', fontSize: '0.95rem', fontWeight: 800, color: '#1F2421' }}>
@@ -1857,11 +1857,11 @@ export default function HoollowPage({ onNavigate, onOpenAuth }) {
 
                   {/* Unlocked Badges */}
                   <div>
-                    <div style={{ fontSize: '0.78rem', fontWeight: 800, color: '#68131B', marginBottom: '0.5rem' }}>
+                    <div style={{ fontSize: '0.78rem', fontWeight: 800, color: '#27272A', marginBottom: '0.5rem' }}>
                       Earned Badges
                     </div>
                     <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.4rem' }}>
-                      <span style={{ fontSize: '0.72rem', fontWeight: 700, backgroundColor: '#FFF0E8', color: '#8B101D', padding: '0.2rem 0.55rem', borderRadius: '6px', border: '1px solid #FAD6C5' }}>
+                      <span style={{ fontSize: '0.72rem', fontWeight: 700, backgroundColor: '#FFF0E8', color: '#111111', padding: '0.2rem 0.55rem', borderRadius: '6px', border: '1px solid #FAD6C5' }}>
                         🏆 First Step
                       </span>
                       {completedCount >= 3 && (
@@ -1881,11 +1881,11 @@ export default function HoollowPage({ onNavigate, onOpenAuth }) {
                 {/* AI Mentor Trigger Card */}
                 <div
                   style={{
-                    backgroundColor: isDark ? '#030303' : '#FAF7F2',
+                    backgroundColor: isDark ? '#030303' : '#FFFFFF',
                     borderRadius: '20px',
                     border: '1px solid #F1E5D8',
                     padding: '1.25rem',
-                    boxShadow: '0 4px 16px rgba(104, 19, 27, 0.03)'
+                    boxShadow: '0 4px 16px rgba(17, 17, 17, 0.03)'
                   }}
                 >
                   <div style={{ display: 'flex', alignItems: 'center', gap: '0.6rem', marginBottom: '0.5rem' }}>
@@ -1894,7 +1894,7 @@ export default function HoollowPage({ onNavigate, onOpenAuth }) {
                         width: '32px',
                         height: '32px',
                         borderRadius: '8px',
-                        backgroundColor: '#8B101D',
+                        backgroundColor: '#111111',
                         color: '#FFF',
                         display: 'flex',
                         alignItems: 'center',
@@ -1921,7 +1921,7 @@ export default function HoollowPage({ onNavigate, onOpenAuth }) {
                     onClick={() => setIsMentorOpen(true)}
                     style={{
                       width: '100%',
-                      backgroundColor: '#8B101D',
+                      backgroundColor: '#111111',
                       color: '#FFFFFF',
                       border: 'none',
                       borderRadius: '8px',

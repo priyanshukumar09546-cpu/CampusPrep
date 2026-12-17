@@ -70,7 +70,7 @@ export default function CommunicationsSection({
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 bg-white p-4 rounded-2xl border border-slate-200 shadow-xs">
         <div>
           <h2 className="text-lg font-extrabold text-slate-800 tracking-tight flex items-center gap-2">
-            <Mail className="w-5 h-5 text-[#780D29]" />
+            <Mail className="w-5 h-5 text-[#111111]" />
             {subTab === 'email-center' && 'Corporate Communications Hub'}
             {subTab === 'email-templates' && 'Institutional Email Templates'}
             {subTab === 'email-logs' && 'Transactional Email Delivery Logs'}
@@ -87,7 +87,7 @@ export default function CommunicationsSection({
             <button
               type="button"
               onClick={onOpenTestSmtpModal}
-              className="inline-flex items-center gap-1.5 px-3.5 py-2 bg-gradient-to-r from-[#780D29] to-[#57091E] text-white text-xs font-bold rounded-xl shadow-xs hover:shadow-md border border-[#D4A63F]/30"
+              className="inline-flex items-center gap-1.5 px-3.5 py-2 bg-gradient-to-r from-[#111111] to-[#09090B] text-white text-xs font-bold rounded-xl shadow-xs hover:shadow-md border border-[#D4A63F]/30"
             >
               <Play className="w-3.5 h-3.5 text-[#D4A63F]" />
               <span>Test SMTP Provider</span>
@@ -98,7 +98,7 @@ export default function CommunicationsSection({
             <button
               type="button"
               onClick={onAddAnnouncementModal}
-              className="inline-flex items-center gap-1.5 px-3.5 py-2 bg-gradient-to-r from-[#780D29] to-[#57091E] text-white text-xs font-bold rounded-xl shadow-xs hover:shadow-md border border-[#D4A63F]/30"
+              className="inline-flex items-center gap-1.5 px-3.5 py-2 bg-gradient-to-r from-[#111111] to-[#09090B] text-white text-xs font-bold rounded-xl shadow-xs hover:shadow-md border border-[#D4A63F]/30"
             >
               <Plus className="w-4 h-4 text-[#D4A63F]" />
               <span>New Announcement</span>
@@ -111,7 +111,7 @@ export default function CommunicationsSection({
             className="p-2 rounded-xl text-slate-600 hover:text-slate-900 bg-slate-50 hover:bg-slate-100 border border-slate-200 transition-colors"
             title="Refresh logs"
           >
-            <RefreshCw className={`w-4 h-4 ${loading ? 'animate-spin text-[#780D29]' : ''}`} />
+            <RefreshCw className={`w-4 h-4 ${loading ? 'animate-spin text-[#111111]' : ''}`} />
           </button>
         </div>
       </div>
@@ -123,7 +123,7 @@ export default function CommunicationsSection({
           <div className="bg-white rounded-2xl p-6 border border-slate-200 shadow-xs space-y-4">
             <div className="flex items-start justify-between">
               <div className="flex items-center gap-3">
-                <div className="w-12 h-12 rounded-2xl bg-[#780D29]/10 text-[#780D29] flex items-center justify-center">
+                <div className="w-12 h-12 rounded-2xl bg-[#111111]/10 text-[#111111] flex items-center justify-center">
                   <Mail className="w-6 h-6" />
                 </div>
                 <div>
@@ -142,7 +142,7 @@ export default function CommunicationsSection({
 
               <div className="p-3 bg-slate-50 rounded-xl border border-slate-200">
                 <span className="text-[10px] font-bold text-slate-400 uppercase">Sender Address</span>
-                <div className="text-xs font-mono font-bold text-[#780D29] mt-0.5">support@prmatech.com</div>
+                <div className="text-xs font-mono font-bold text-[#111111] mt-0.5">support@prmatech.com</div>
               </div>
 
               <div className="p-3 bg-slate-50 rounded-xl border border-slate-200">
@@ -182,7 +182,7 @@ export default function CommunicationsSection({
                 </div>
                 <p className="text-xs text-slate-500 leading-relaxed">{tpl.purpose}</p>
                 {tpl.attachments && (
-                  <div className="text-[11px] text-[#780D29] font-bold pt-1">
+                  <div className="text-[11px] text-[#111111] font-bold pt-1">
                     Attachments: {tpl.attachments}
                   </div>
                 )}
@@ -201,7 +201,7 @@ export default function CommunicationsSection({
               className="bg-white rounded-2xl p-5 border border-slate-200 shadow-xs space-y-2.5"
             >
               <div className="flex items-center justify-between">
-                <span className="text-[10px] font-extrabold uppercase px-2 py-0.5 rounded-full bg-[#780D29]/10 text-[#780D29]">
+                <span className="text-[10px] font-extrabold uppercase px-2 py-0.5 rounded-full bg-[#111111]/10 text-[#111111]">
                   {tpl.recipient}
                 </span>
                 <span className="text-xs font-bold text-emerald-600">Active Template</span>
@@ -278,7 +278,7 @@ export default function CommunicationsSection({
               >
                 <div className="flex items-start justify-between">
                   <div className="flex items-center gap-2">
-                    <Radio className="w-4 h-4 text-[#780D29]" />
+                    <Radio className="w-4 h-4 text-[#111111]" />
                     <span className="text-[11px] font-extrabold uppercase tracking-wider text-slate-500">
                       {ann.targetAudience || 'All Interns'}
                     </span>

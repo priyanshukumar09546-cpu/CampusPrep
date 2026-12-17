@@ -93,7 +93,7 @@ export default function ClientsSection({
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 bg-white p-4 rounded-2xl border border-slate-200 shadow-xs">
         <div>
           <h2 className="text-lg font-extrabold text-slate-800 tracking-tight flex items-center gap-2">
-            <UserSquare2 className="w-5 h-5 text-[#780D29]" />
+            <UserSquare2 className="w-5 h-5 text-[#111111]" />
             {subTab === 'clients' && 'Corporate Client Directory'}
             {subTab === 'client-enquiries' && 'Inbound Business Enquiries & Leads'}
             {subTab === 'services' && 'Technology Services Catalogue'}
@@ -112,7 +112,7 @@ export default function ClientsSection({
             <button
               type="button"
               onClick={onAddClientModal}
-              className="inline-flex items-center gap-1.5 px-3.5 py-2 bg-gradient-to-r from-[#780D29] to-[#57091E] text-white text-xs font-bold rounded-xl shadow-xs hover:shadow-md border border-[#D4A63F]/30"
+              className="inline-flex items-center gap-1.5 px-3.5 py-2 bg-gradient-to-r from-[#111111] to-[#09090B] text-white text-xs font-bold rounded-xl shadow-xs hover:shadow-md border border-[#D4A63F]/30"
             >
               <Plus className="w-4 h-4 text-[#D4A63F]" />
               <span>Add Client</span>
@@ -125,7 +125,7 @@ export default function ClientsSection({
             className="p-2 rounded-xl text-slate-600 hover:text-slate-900 bg-slate-50 hover:bg-slate-100 border border-slate-200 transition-colors"
             title="Refresh Client Data"
           >
-            <RefreshCw className={`w-4 h-4 ${loading ? 'animate-spin text-[#780D29]' : ''}`} />
+            <RefreshCw className={`w-4 h-4 ${loading ? 'animate-spin text-[#111111]' : ''}`} />
           </button>
         </div>
       </div>
@@ -142,7 +142,7 @@ export default function ClientsSection({
                 value={search}
                 onChange={(e) => setSearch(e.target.value)}
                 placeholder="Search clients by company name, contact person, email..."
-                className="w-full pl-9 pr-3 py-1.5 bg-slate-50 text-xs text-slate-800 rounded-xl border border-slate-200 focus:outline-none focus:border-[#780D29]"
+                className="w-full pl-9 pr-3 py-1.5 bg-slate-50 text-xs text-slate-800 rounded-xl border border-slate-200 focus:outline-none focus:border-[#111111]"
               />
             </div>
           </div>
@@ -234,7 +234,7 @@ export default function ClientsSection({
                           <div className="text-[11px] text-slate-400 font-mono">{enq.enquiryId}</div>
                           <div className="text-[11px] text-slate-500 font-mono">{enq.email}</div>
                         </td>
-                        <td className="py-3 px-4 font-semibold text-[#780D29]">
+                        <td className="py-3 px-4 font-semibold text-[#111111]">
                           {enq.serviceType || 'General Solution'}
                         </td>
                         <td className="py-3 px-4 max-w-xs">
@@ -280,10 +280,10 @@ export default function ClientsSection({
           {prmaOfficialServices.map(srv => (
             <div
               key={srv.id}
-              className="bg-white rounded-2xl p-5 border border-slate-200 shadow-xs hover:border-[#780D29]/40 transition-all space-y-2.5"
+              className="bg-white rounded-2xl p-5 border border-slate-200 shadow-xs hover:border-[#111111]/40 transition-all space-y-2.5"
             >
               <div className="flex items-center justify-between">
-                <span className="text-[10px] font-extrabold uppercase tracking-widest px-2.5 py-0.5 rounded-full bg-[#780D29]/10 text-[#780D29]">
+                <span className="text-[10px] font-extrabold uppercase tracking-widest px-2.5 py-0.5 rounded-full bg-[#111111]/10 text-[#111111]">
                   {srv.tier}
                 </span>
                 <span className="text-xs font-bold text-emerald-600">Active Service</span>

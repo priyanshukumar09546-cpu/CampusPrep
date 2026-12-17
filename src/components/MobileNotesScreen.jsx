@@ -122,7 +122,7 @@ function resolveAktuCode(subjectName, subjectCode) {
 
 // 10 Featured Courses matching Reference Screenshot Image 1
 const FEATURED_COURSES = [
-  { key: 'BTech', name: 'B.Tech', subLabel: '(All Branches)', icon: GraduationCap, color: '#861820', bg: '#FDF2F2' },
+  { key: 'BTech', name: 'B.Tech', subLabel: '(All Branches)', icon: GraduationCap, color: '#111111', bg: '#F4F4F5' },
   { key: 'MTech', name: 'M.Tech', subLabel: '', icon: Settings, color: '#0284C7', bg: '#F0F9FF' },
   { key: 'BCA', name: 'BCA', subLabel: '', icon: Monitor, color: '#0284C7', bg: '#F0F9FF' },
   { key: 'MCA', name: 'MCA', subLabel: '', icon: FileText, color: '#0284C7', bg: '#F0F9FF' },
@@ -130,7 +130,7 @@ const FEATURED_COURSES = [
   { key: 'BBA_BMS', name: 'BBA / BMS', subLabel: '', icon: BarChart2, color: '#DC2626', bg: '#FEF2F2' },
   { key: 'BArch', name: 'B.Arch', subLabel: '', icon: Compass, color: '#2563EB', bg: '#EFF6FF' },
   { key: 'BDes', name: 'B.Des', subLabel: '', icon: Palette, color: '#D97706', bg: '#FFFBEB' },
-  { key: 'BHMCT', name: 'BHMCT', subLabel: '', icon: ChefHat, color: '#E11D48', bg: '#FFF1F2' },
+  { key: 'BHMCT', name: 'BHMCT', subLabel: '', icon: ChefHat, color: '#E11D48', bg: '#F4F4F5' },
   { key: 'BTechAgriculture', name: 'Agriculture', subLabel: '', icon: Sprout, color: '#16A34A', bg: '#F0FDF4' }
 ];
 
@@ -156,9 +156,9 @@ function getSubjectIcon(name = '', code = '') {
     return { icon: Monitor, bg: '#F3E8FF', color: '#9333EA' };
   }
   if (n.includes('communication') || n.includes('english') || n.includes('soft skill') || n.includes('human value')) {
-    return { icon: FileText, bg: '#FFE4E6', color: '#E11D48' };
+    return { icon: FileText, bg: '#F4F4F5', color: '#E11D48' };
   }
-  return { icon: BookOpen, bg: '#FDF2F2', color: '#861820' };
+  return { icon: BookOpen, bg: '#F4F4F5', color: '#111111' };
 }
 
 // Helper to accurately extract unit number from a note object without fabricating
@@ -186,7 +186,7 @@ function NotesHeroArt() {
     <div style={{ flexShrink: 0, width: 'clamp(92px, 28vw, 125px)', maxWidth: '38%' }}>
       <svg viewBox="0 0 130 98" fill="none" xmlns="http://www.w3.org/2000/svg" style={{ width: '100%', height: 'auto', display: 'block' }}>
       {/* Background Soft Glow */}
-      <ellipse cx="65" cy="50" rx="55" ry="38" fill="#F8EAC9" fillOpacity="0.7" />
+      <ellipse cx="65" cy="50" rx="55" ry="38" fill="#F4F4F5" fillOpacity="0.7" />
 
       {/* Stack of 3 Books */}
       {/* Book 1 - Red / Bottom */}
@@ -198,13 +198,13 @@ function NotesHeroArt() {
       {/* Book 2 - Gold / Middle */}
       <path d="M44 58 L96 52 L106 60 L54 66 Z" fill="#D6A13D" />
       <path d="M44 58 L44 64 L54 72 L54 66 Z" fill="#B8860B" />
-      <path d="M54 66 L54 72 L106 66 L106 60 Z" fill="#F8EAC9" />
+      <path d="M54 66 L54 72 L106 66 L106 60 Z" fill="#F4F4F5" />
       <path d="M48 60 L98 54 L103 58 L53 64 Z" fill="#FFFDF5" />
 
       {/* Book 3 - Burgundy / Top */}
-      <path d="M48 46 L98 42 L107 50 L57 54 Z" fill="#861820" />
-      <path d="M48 46 L48 52 L57 60 L57 54 Z" fill="#681016" />
-      <path d="M57 54 L57 60 L107 56 L107 50 Z" fill="#A72832" />
+      <path d="M48 46 L98 42 L107 50 L57 54 Z" fill="#111111" />
+      <path d="M48 46 L48 52 L57 60 L57 54 Z" fill="#27272A" />
+      <path d="M57 54 L57 60 L107 56 L107 50 Z" fill="#27272A" />
 
       {/* Graduation Cap on top of books */}
       <polygon points="68,20 95,28 68,36 41,28" fill="#14243D" />
@@ -212,12 +212,12 @@ function NotesHeroArt() {
       {/* Cap button & tassel */}
       <circle cx="68" cy="28" r="2.5" fill="#D6A13D" />
       <path d="M68 28 C64 34 58 36 56 42" stroke="#D6A13D" strokeWidth="1.5" fill="none" />
-      <circle cx="56" cy="43" r="1.5" fill="#861820" />
+      <circle cx="56" cy="43" r="1.5" fill="#111111" />
 
       {/* Notepad with "NOTES" label */}
       <g transform="translate(14, 28) rotate(-6)">
-        <rect x="0" y="0" width="36" height="46" rx="4" fill="#FFFFFF" stroke="#E9D9CC" strokeWidth="1" filter="drop-shadow(0 2px 4px rgba(0,0,0,0.08))" />
-        <rect x="0" y="0" width="36" height="8" rx="4" fill="#861820" />
+        <rect x="0" y="0" width="36" height="46" rx="4" fill="#FFFFFF" stroke="#E4E4E7" strokeWidth="1" filter="drop-shadow(0 2px 4px rgba(0,0,0,0.08))" />
+        <rect x="0" y="0" width="36" height="8" rx="4" fill="#111111" />
         {/* Binder rings */}
         <circle cx="8" cy="4" r="1.5" fill="#FFFFFF" />
         <circle cx="18" cy="4" r="1.5" fill="#FFFFFF" />
@@ -747,7 +747,7 @@ export default function MobileNotesScreen({
             top: 0,
             zIndex: 10,
             backgroundColor: '#FFFCF7',
-            borderBottom: '1px solid #E9D9CC',
+            borderBottom: '1px solid #E4E4E7',
             padding: '12px 14px',
             display: 'flex',
             alignItems: 'center',
@@ -762,7 +762,7 @@ export default function MobileNotesScreen({
                 gap: '6px',
                 background: 'none',
                 border: 'none',
-                color: '#861820',
+                color: '#111111',
                 fontWeight: 800,
                 fontSize: '13px',
                 cursor: 'pointer',
@@ -805,8 +805,8 @@ export default function MobileNotesScreen({
                 <div style={{ display: 'flex', alignItems: 'center', gap: '6px', marginBottom: '2px' }}>
                   {activeSubjectDetail.code && (
                     <span style={{
-                      backgroundColor: '#F8EAC9',
-                      color: '#681016',
+                      backgroundColor: '#F4F4F5',
+                      color: '#27272A',
                       fontSize: '10px',
                       fontWeight: 800,
                       padding: '2px 6px',
@@ -829,7 +829,7 @@ export default function MobileNotesScreen({
             <div style={{
               display: 'grid',
               gridTemplateColumns: 'repeat(3, 1fr)',
-              backgroundColor: '#F8EAC9',
+              backgroundColor: '#F4F4F5',
               borderRadius: '10px',
               padding: '3px',
               gap: '4px',
@@ -849,12 +849,12 @@ export default function MobileNotesScreen({
                       padding: '7px 0',
                       borderRadius: '8px',
                       border: 'none',
-                      backgroundColor: isTabActive ? '#861820' : 'transparent',
-                      color: isTabActive ? '#FFFFFF' : '#681016',
+                      backgroundColor: isTabActive ? '#111111' : 'transparent',
+                      color: isTabActive ? '#FFFFFF' : '#27272A',
                       fontSize: '11.5px',
                       fontWeight: isTabActive ? 800 : 600,
                       cursor: 'pointer',
-                      boxShadow: isTabActive ? '0 1px 4px rgba(134, 24, 32, 0.25)' : 'none'
+                      boxShadow: isTabActive ? '0 1px 4px rgba(17, 17, 17, 0.25)' : 'none'
                     }}
                   >
                     {t.label}
@@ -888,15 +888,15 @@ export default function MobileNotesScreen({
                       style={{
                         padding: '5px 12px',
                         borderRadius: '9999px',
-                        border: selectedUnitFilter === 'ALL' ? 'none' : '1.5px solid #E9D9CC',
-                        backgroundColor: selectedUnitFilter === 'ALL' ? '#861820' : '#FFFFFF',
+                        border: selectedUnitFilter === 'ALL' ? 'none' : '1.5px solid #E4E4E7',
+                        backgroundColor: selectedUnitFilter === 'ALL' ? '#111111' : '#FFFFFF',
                         color: selectedUnitFilter === 'ALL' ? '#FFFFFF' : '#14243D',
                         fontSize: '11px',
                         fontWeight: selectedUnitFilter === 'ALL' ? 800 : 700,
                         whiteSpace: 'nowrap',
                         flexShrink: 0,
                         cursor: 'pointer',
-                        boxShadow: selectedUnitFilter === 'ALL' ? '0 2px 6px rgba(134, 24, 32, 0.22)' : 'none',
+                        boxShadow: selectedUnitFilter === 'ALL' ? '0 2px 6px rgba(17, 17, 17, 0.22)' : 'none',
                         transition: 'all 0.15s ease'
                       }}
                     >
@@ -915,15 +915,15 @@ export default function MobileNotesScreen({
                           style={{
                             padding: '5px 12px',
                             borderRadius: '9999px',
-                            border: isSelected ? 'none' : '1.5px solid #E9D9CC',
-                            backgroundColor: isSelected ? '#861820' : '#FFFFFF',
+                            border: isSelected ? 'none' : '1.5px solid #E4E4E7',
+                            backgroundColor: isSelected ? '#111111' : '#FFFFFF',
                             color: isSelected ? '#FFFFFF' : '#14243D',
                             fontSize: '11px',
                             fontWeight: isSelected ? 800 : 700,
                             whiteSpace: 'nowrap',
                             flexShrink: 0,
                             cursor: 'pointer',
-                            boxShadow: isSelected ? '0 2px 6px rgba(134, 24, 32, 0.22)' : 'none',
+                            boxShadow: isSelected ? '0 2px 6px rgba(17, 17, 17, 0.22)' : 'none',
                             transition: 'all 0.15s ease',
                             display: 'inline-flex',
                             alignItems: 'center',
@@ -937,8 +937,8 @@ export default function MobileNotesScreen({
                               fontWeight: 800,
                               padding: '1px 5px',
                               borderRadius: '9999px',
-                              backgroundColor: isSelected ? 'rgba(255, 255, 255, 0.28)' : '#F8EAC9',
-                              color: isSelected ? '#FFFFFF' : '#861820'
+                              backgroundColor: isSelected ? 'rgba(255, 255, 255, 0.28)' : '#F4F4F5',
+                              color: isSelected ? '#FFFFFF' : '#111111'
                             }}>
                               {countForUnit}
                             </span>
@@ -951,7 +951,7 @@ export default function MobileNotesScreen({
 
                 {isLoadingDetail ? (
                   <div style={{ textAlign: 'center', padding: '24px 10px', color: '#66758B' }}>
-                    <Sparkles size={24} style={{ animation: 'spin 1.5s linear infinite', color: '#861820', margin: '0 auto 8px' }} />
+                    <Sparkles size={24} style={{ animation: 'spin 1.5s linear infinite', color: '#111111', margin: '0 auto 8px' }} />
                     <p style={{ fontSize: '12px', fontWeight: 600 }}>Loading notes from library...</p>
                   </div>
                 ) : subjectLiveNotes.length === 0 ? (
@@ -971,8 +971,8 @@ export default function MobileNotesScreen({
                       <button
                         onClick={() => setSelectedUnitFilter('ALL')}
                         style={{
-                          backgroundColor: '#F8EAC9',
-                          color: '#681016',
+                          backgroundColor: '#F4F4F5',
+                          color: '#27272A',
                           border: '1px solid #D6A13D',
                           borderRadius: '8px',
                           padding: '7px 14px',
@@ -987,7 +987,7 @@ export default function MobileNotesScreen({
                         <button
                           onClick={() => onRequestNotes(activeSubjectDetail, selectedUnitFilter)}
                           style={{
-                            backgroundColor: '#861820',
+                            backgroundColor: '#111111',
                             color: '#FFFFFF',
                             border: 'none',
                             borderRadius: '8px',
@@ -1014,7 +1014,7 @@ export default function MobileNotesScreen({
                           backgroundColor: '#0B0B0B',
                           borderRadius: '12px',
                           padding: '12px',
-                          border: '1px solid #E9D9CC',
+                          border: '1px solid #E4E4E7',
                           boxShadow: '0 1px 3px rgba(20, 36, 61, 0.03)'
                         }}
                       >
@@ -1022,8 +1022,8 @@ export default function MobileNotesScreen({
                           <span style={{
                             fontSize: '10px',
                             fontWeight: 800,
-                            backgroundColor: unitNo ? '#F8EAC9' : '#F1F5F9',
-                            color: unitNo ? '#861820' : '#475569',
+                            backgroundColor: unitNo ? '#F4F4F5' : '#F1F5F9',
+                            color: unitNo ? '#111111' : '#475569',
                             padding: '2px 6px',
                             borderRadius: '4px'
                           }}>
@@ -1057,7 +1057,7 @@ export default function MobileNotesScreen({
                               alignItems: 'center',
                               justifyContent: 'center',
                               gap: '6px',
-                              backgroundColor: '#861820',
+                              backgroundColor: '#111111',
                               color: '#FFFFFF',
                               border: 'none',
                               borderRadius: '8px',
@@ -1083,7 +1083,7 @@ export default function MobileNotesScreen({
                                 padding: '8px 12px',
                                 backgroundColor: '#FFFCF7',
                                 color: '#14243D',
-                                border: '1px solid #E9D9CC',
+                                border: '1px solid #E4E4E7',
                                 borderRadius: '8px',
                                 textDecoration: 'none'
                               }}
@@ -1116,14 +1116,14 @@ export default function MobileNotesScreen({
                         backgroundColor: '#0B0B0B',
                         borderRadius: '12px',
                         padding: '12px',
-                        border: '1px solid #E9D9CC',
+                        border: '1px solid #E4E4E7',
                         display: 'flex',
                         alignItems: 'center',
                         justifyContent: 'space-between'
                       }}
                     >
                       <div>
-                        <span style={{ fontSize: '10px', fontWeight: 800, color: '#681016', backgroundColor: '#F8EAC9', padding: '2px 6px', borderRadius: '4px' }}>
+                        <span style={{ fontSize: '10px', fontWeight: 800, color: '#27272A', backgroundColor: '#F4F4F5', padding: '2px 6px', borderRadius: '4px' }}>
                           {pyq.year || pyq.session || 'Paper'}
                         </span>
                         <h4 style={{ fontSize: '12.5px', fontWeight: 800, color: '#14243D', margin: '4px 0 0' }}>
@@ -1136,8 +1136,8 @@ export default function MobileNotesScreen({
                           if (url) window.open(url, '_blank', 'noopener,noreferrer');
                         }}
                         style={{
-                          backgroundColor: '#F8EAC9',
-                          color: '#861820',
+                          backgroundColor: '#F4F4F5',
+                          color: '#111111',
                           border: 'none',
                           borderRadius: '8px',
                           padding: '6px 10px',
@@ -1159,7 +1159,7 @@ export default function MobileNotesScreen({
 
             {/* TAB CONTENT 3: Syllabus */}
             {activeDetailTab === 'syllabus' && (
-              <div style={{ backgroundColor: '#0B0B0B', borderRadius: '14px', border: '1px solid #E9D9CC', padding: '14px' }}>
+              <div style={{ backgroundColor: '#0B0B0B', borderRadius: '14px', border: '1px solid #E4E4E7', padding: '14px' }}>
                 <h3 style={{ fontSize: '13px', fontWeight: 800, color: '#14243D', margin: '0 0 6px' }}>
                   {activeSubjectDetail.name} Curriculum Structure
                 </h3>
@@ -1175,7 +1175,7 @@ export default function MobileNotesScreen({
                     alignItems: 'center',
                     justifyContent: 'center',
                     gap: '6px',
-                    backgroundColor: '#861820',
+                    backgroundColor: '#111111',
                     color: '#FFFFFF',
                     padding: '8px',
                     borderRadius: '8px',
@@ -1201,10 +1201,10 @@ export default function MobileNotesScreen({
         <div style={{
           position: 'relative',
           borderRadius: '20px',
-          background: 'linear-gradient(135deg, #FFFCF7 0%, #F8EAC9 40%, #FFFFFF 100%)',
-          border: '1px solid #E9D9CC',
+          background: 'linear-gradient(135deg, #FFFCF7 0%, #F4F4F5 40%, #FFFFFF 100%)',
+          border: '1px solid #E4E4E7',
           padding: '14px 14px',
-          boxShadow: '0 3px 12px rgba(134, 24, 32, 0.05)',
+          boxShadow: '0 3px 12px rgba(17, 17, 17, 0.05)',
           marginBottom: '10px',
           display: 'flex',
           alignItems: 'center',
@@ -1218,13 +1218,13 @@ export default function MobileNotesScreen({
             <div style={{
               display: 'inline-flex',
               alignItems: 'center',
-              backgroundColor: '#F8EAC9',
+              backgroundColor: '#F4F4F5',
               border: '1px solid #D6A13D',
               borderRadius: '9999px',
               padding: '2px 8px',
               fontSize: '9.5px',
               fontWeight: 800,
-              color: '#681016',
+              color: '#27272A',
               letterSpacing: '0.04em',
               marginBottom: '6px'
             }}>
@@ -1239,7 +1239,7 @@ export default function MobileNotesScreen({
               lineHeight: 1.22,
               letterSpacing: '-0.02em'
             }}>
-              Subject-wise Notes<br />for All <span style={{ color: '#861820' }}>Years</span>
+              Subject-wise Notes<br />for All <span style={{ color: '#111111' }}>Years</span>
             </h1>
 
             <p style={{
@@ -1263,7 +1263,7 @@ export default function MobileNotesScreen({
           alignItems: 'center',
           backgroundColor: '#0B0B0B',
           borderRadius: '9999px',
-          border: '1.5px solid #E9D9CC',
+          border: '1.5px solid #E4E4E7',
           padding: '6px 12px',
           boxShadow: '0 1px 3px rgba(20, 36, 61, 0.02)',
           marginBottom: '12px'
@@ -1303,7 +1303,7 @@ export default function MobileNotesScreen({
               cursor: 'pointer',
               display: 'flex',
               alignItems: 'center',
-              color: '#861820'
+              color: '#111111'
             }}
           >
             <SlidersHorizontal size={15} strokeWidth={2.4} />
@@ -1321,7 +1321,7 @@ export default function MobileNotesScreen({
               style={{
                 background: 'none',
                 border: 'none',
-                color: '#861820',
+                color: '#111111',
                 fontSize: '11px',
                 fontWeight: 700,
                 cursor: 'pointer',
@@ -1355,9 +1355,9 @@ export default function MobileNotesScreen({
                     justifyContent: 'center',
                     padding: '8px 2px 7px',
                     borderRadius: '12px',
-                    border: isSelected ? '1.5px solid #861820' : '1.5px solid #E9D9CC',
-                    backgroundColor: isSelected ? '#FDF2F2' : '#FFFFFF',
-                    boxShadow: isSelected ? '0 2px 6px rgba(134, 24, 32, 0.12)' : '0 1px 2px rgba(20, 36, 61, 0.02)',
+                    border: isSelected ? '1.5px solid #111111' : '1.5px solid #E4E4E7',
+                    backgroundColor: isSelected ? '#F4F4F5' : '#FFFFFF',
+                    boxShadow: isSelected ? '0 2px 6px rgba(17, 17, 17, 0.12)' : '0 1px 2px rgba(20, 36, 61, 0.02)',
                     cursor: 'pointer',
                     transition: 'all 0.15s ease',
                     minWidth: 0,
@@ -1366,7 +1366,7 @@ export default function MobileNotesScreen({
                   }}
                 >
                   <div style={{
-                    color: isSelected ? '#861820' : course.color,
+                    color: isSelected ? '#111111' : course.color,
                     marginBottom: '4px',
                     display: 'flex',
                     alignItems: 'center',
@@ -1377,7 +1377,7 @@ export default function MobileNotesScreen({
                   <span style={{
                     fontSize: '9.5px',
                     fontWeight: 800,
-                    color: isSelected ? '#861820' : '#14243D',
+                    color: isSelected ? '#111111' : '#14243D',
                     textAlign: 'center',
                     lineHeight: 1.15,
                     whiteSpace: 'nowrap',
@@ -1391,7 +1391,7 @@ export default function MobileNotesScreen({
                   {course.subLabel && (
                     <span style={{
                       fontSize: '7.5px',
-                      color: isSelected ? '#861820' : '#66758B',
+                      color: isSelected ? '#111111' : '#66758B',
                       fontWeight: 700,
                       lineHeight: 1,
                       marginTop: '1px'
@@ -1417,7 +1417,7 @@ export default function MobileNotesScreen({
                 style={{
                   background: 'none',
                   border: 'none',
-                  color: '#861820',
+                  color: '#111111',
                   fontSize: '11px',
                   fontWeight: 700,
                   cursor: 'pointer',
@@ -1450,15 +1450,15 @@ export default function MobileNotesScreen({
                     style={{
                       padding: '5px 14px',
                       borderRadius: '9999px',
-                      border: isSelected ? 'none' : '1.5px solid #E9D9CC',
-                      backgroundColor: isSelected ? '#861820' : '#FFFFFF',
+                      border: isSelected ? 'none' : '1.5px solid #E4E4E7',
+                      backgroundColor: isSelected ? '#111111' : '#FFFFFF',
                       color: isSelected ? '#FFFFFF' : '#14243D',
                       fontSize: '11px',
                       fontWeight: isSelected ? 800 : 700,
                       whiteSpace: 'nowrap',
                       flexShrink: 0,
                       cursor: 'pointer',
-                      boxShadow: isSelected ? '0 2px 6px rgba(134, 24, 32, 0.22)' : 'none'
+                      boxShadow: isSelected ? '0 2px 6px rgba(17, 17, 17, 0.22)' : 'none'
                     }}
                   >
                     {branch}
@@ -1480,7 +1480,7 @@ export default function MobileNotesScreen({
             display: 'grid',
             gridTemplateColumns: `repeat(${yearOptions.length}, minmax(0, 1fr))`,
             backgroundColor: '#0B0B0B',
-            border: '1.5px solid #E9D9CC',
+            border: '1.5px solid #E4E4E7',
             borderRadius: '9999px',
             padding: '3px',
             gap: '2px',
@@ -1496,13 +1496,13 @@ export default function MobileNotesScreen({
                     padding: '6px 0',
                     borderRadius: '9999px',
                     border: 'none',
-                    backgroundColor: isSelected ? '#861820' : 'transparent',
+                    backgroundColor: isSelected ? '#111111' : 'transparent',
                     color: isSelected ? '#FFFFFF' : '#66758B',
                     fontSize: '11px',
                     fontWeight: isSelected ? 800 : 700,
                     textAlign: 'center',
                     cursor: 'pointer',
-                    boxShadow: isSelected ? '0 2px 5px rgba(134, 24, 32, 0.2)' : 'none',
+                    boxShadow: isSelected ? '0 2px 5px rgba(17, 17, 17, 0.2)' : 'none',
                     transition: 'all 0.15s ease'
                   }}
                 >
@@ -1517,7 +1517,7 @@ export default function MobileNotesScreen({
             display: 'grid',
             gridTemplateColumns: `repeat(${semesterTabs.length}, minmax(0, 1fr))`,
             backgroundColor: '#0B0B0B',
-            border: '1.5px solid #E9D9CC',
+            border: '1.5px solid #E4E4E7',
             borderRadius: '9999px',
             padding: '3px',
             gap: '2px',
@@ -1534,8 +1534,8 @@ export default function MobileNotesScreen({
                     padding: '5px 0',
                     borderRadius: '9999px',
                     border: isSelected ? '1.5px solid #D6A13D' : '1.5px solid transparent',
-                    backgroundColor: isSelected ? '#F8EAC9' : 'transparent',
-                    color: isSelected ? '#681016' : '#66758B',
+                    backgroundColor: isSelected ? '#F4F4F5' : 'transparent',
+                    color: isSelected ? '#27272A' : '#66758B',
                     fontSize: '11px',
                     fontWeight: isSelected ? 800 : 600,
                     textAlign: 'center',
@@ -1561,7 +1561,7 @@ export default function MobileNotesScreen({
               style={{
                 background: 'none',
                 border: 'none',
-                color: '#861820',
+                color: '#111111',
                 fontSize: '11px',
                 fontWeight: 700,
                 cursor: 'pointer',
@@ -1614,7 +1614,7 @@ export default function MobileNotesScreen({
                       backgroundColor: '#0B0B0B',
                       borderRadius: '14px',
                       padding: '10px 10px',
-                      border: '1.5px solid #E9D9CC',
+                      border: '1.5px solid #E4E4E7',
                       boxShadow: '0 1px 3px rgba(20, 36, 61, 0.02)',
                       display: 'flex',
                       flexDirection: 'column',
@@ -1644,8 +1644,8 @@ export default function MobileNotesScreen({
                         width: '20px',
                         height: '20px',
                         borderRadius: '50%',
-                        backgroundColor: '#F8EAC9',
-                        color: '#861820',
+                        backgroundColor: '#F4F4F5',
+                        color: '#111111',
                         display: 'flex',
                         alignItems: 'center',
                         justifyContent: 'center'
@@ -1702,12 +1702,12 @@ export default function MobileNotesScreen({
                               alignItems: 'center', 
                               gap: '3px',
                               fontWeight: 700,
-                              color: '#861820',
-                              backgroundColor: '#FDF2F2',
+                              color: '#111111',
+                              backgroundColor: '#F4F4F5',
                               padding: '2px 6px',
                               borderRadius: '4px'
                             }}>
-                              <FileText size={10} color="#861820" /> Notes {counts.notes}
+                              <FileText size={10} color="#111111" /> Notes {counts.notes}
                             </span>
                           )}
                           {counts.pyqs > 0 && (
@@ -1787,9 +1787,9 @@ export default function MobileNotesScreen({
                   style={{
                     padding: '10px',
                     borderRadius: '10px',
-                    border: selectedCourse === c.key ? '1.5px solid #861820' : '1px solid #E9D9CC',
-                    backgroundColor: selectedCourse === c.key ? '#FDF2F2' : '#FFFFFF',
-                    color: selectedCourse === c.key ? '#861820' : '#14243D',
+                    border: selectedCourse === c.key ? '1.5px solid #111111' : '1px solid #E4E4E7',
+                    backgroundColor: selectedCourse === c.key ? '#F4F4F5' : '#FFFFFF',
+                    color: selectedCourse === c.key ? '#111111' : '#14243D',
                     fontSize: '11px',
                     fontWeight: 700,
                     textAlign: 'left',
@@ -1850,9 +1850,9 @@ export default function MobileNotesScreen({
                   style={{
                     padding: '10px',
                     borderRadius: '10px',
-                    border: selectedBranch === b ? '1.5px solid #861820' : '1px solid #E9D9CC',
-                    backgroundColor: selectedBranch === b ? '#FDF2F2' : '#FFFFFF',
-                    color: selectedBranch === b ? '#861820' : '#14243D',
+                    border: selectedBranch === b ? '1.5px solid #111111' : '1px solid #E4E4E7',
+                    backgroundColor: selectedBranch === b ? '#F4F4F5' : '#FFFFFF',
+                    color: selectedBranch === b ? '#111111' : '#14243D',
                     fontSize: '11.5px',
                     fontWeight: 800,
                     textAlign: 'center',
@@ -1916,7 +1916,7 @@ export default function MobileNotesScreen({
                   alignItems: 'center',
                   justifyContent: 'center',
                   gap: '6px',
-                  backgroundColor: '#861820',
+                  backgroundColor: '#111111',
                   color: '#FFFFFF',
                   padding: '9px',
                   borderRadius: '10px',
@@ -1932,7 +1932,7 @@ export default function MobileNotesScreen({
                 style={{
                   padding: '9px 16px',
                   borderRadius: '10px',
-                  border: '1px solid #E9D9CC',
+                  border: '1px solid #E4E4E7',
                   backgroundColor: '#FFFCF7',
                   color: '#14243D',
                   fontSize: '12px',
@@ -1995,9 +1995,9 @@ export default function MobileNotesScreen({
                     style={{
                       padding: '8px',
                       borderRadius: '8px',
-                      border: selectedSem === sem ? '1.5px solid #861820' : '1px solid #E9D9CC',
-                      backgroundColor: selectedSem === sem ? '#FDF2F2' : '#FFFFFF',
-                      color: selectedSem === sem ? '#861820' : '#14243D',
+                      border: selectedSem === sem ? '1.5px solid #111111' : '1px solid #E4E4E7',
+                      backgroundColor: selectedSem === sem ? '#F4F4F5' : '#FFFFFF',
+                      color: selectedSem === sem ? '#111111' : '#14243D',
                       fontSize: '11px',
                       fontWeight: 700,
                       cursor: 'pointer'

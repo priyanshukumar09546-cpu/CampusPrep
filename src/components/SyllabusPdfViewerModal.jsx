@@ -233,7 +233,7 @@ export default function SyllabusPdfViewerModal({ syllabus, onClose }) {
           display: 'flex',
           flexDirection: 'column',
           boxShadow: '0 25px 50px -12px rgba(0, 0, 0, 0.35)',
-          border: isFullscreen ? 'none' : '1.5px solid #E8E2D5',
+          border: isFullscreen ? 'none' : '1.5px solid #E4E4E7',
           overflow: 'hidden',
           transition: 'all 0.2s ease'
         }}
@@ -241,7 +241,7 @@ export default function SyllabusPdfViewerModal({ syllabus, onClose }) {
         {/* HEADER BAR */}
         <div style={{
           backgroundColor: 'transparent',
-          borderBottom: '2px solid #E8D3B0',
+          borderBottom: '2px solid #E4E4E7',
           padding: '0.85rem 1.25rem',
           display: 'flex',
           alignItems: 'center',
@@ -256,9 +256,9 @@ export default function SyllabusPdfViewerModal({ syllabus, onClose }) {
               width: '42px',
               height: '42px',
               borderRadius: '12px',
-              backgroundColor: '#FEF2F2',
-              border: '1.5px solid #FECACA',
-              color: '#781416',
+              backgroundColor: '#F4F4F5',
+              border: '1.5px solid #E4E4E7',
+              color: '#111111',
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'center',
@@ -272,7 +272,7 @@ export default function SyllabusPdfViewerModal({ syllabus, onClose }) {
                 <span style={{
                   fontSize: '0.72rem',
                   fontWeight: 800,
-                  backgroundColor: '#781416',
+                  backgroundColor: '#111111',
                   color: '#FFFFFF',
                   padding: '0.15rem 0.55rem',
                   borderRadius: '9999px',
@@ -284,9 +284,9 @@ export default function SyllabusPdfViewerModal({ syllabus, onClose }) {
                 <span style={{
                   fontSize: '0.72rem',
                   fontWeight: 700,
-                  backgroundColor: '#FEF9EE',
+                  backgroundColor: '#FAFAFA',
                   color: '#8A5D00',
-                  border: '1px solid #E8D3B0',
+                  border: '1px solid #E4E4E7',
                   padding: '0.15rem 0.55rem',
                   borderRadius: '9999px',
                   display: 'inline-flex',
@@ -344,10 +344,10 @@ export default function SyllabusPdfViewerModal({ syllabus, onClose }) {
                     fontSize: '0.72rem',
                     color: '#8A5D00',
                     fontWeight: 600,
-                    backgroundColor: '#FEF9EE',
+                    backgroundColor: '#FAFAFA',
                     padding: '0.1rem 0.45rem',
                     borderRadius: '4px',
-                    border: '1px dashed #E8D3B0'
+                    border: '1px dashed #E4E4E7'
                   }}>
                     Includes in Official {syllabus.branch} Curriculum Document
                   </span>
@@ -370,7 +370,7 @@ export default function SyllabusPdfViewerModal({ syllabus, onClose }) {
                 onClick={() => setActiveTab('pdf')}
                 style={{
                   backgroundColor: activeTab === 'pdf' ? '#FFFFFF' : 'transparent',
-                  color: activeTab === 'pdf' ? '#781416' : '#64748B',
+                  color: activeTab === 'pdf' ? '#111111' : '#64748B',
                   fontWeight: activeTab === 'pdf' ? 800 : 600,
                   border: 'none',
                   borderRadius: '7px',
@@ -392,7 +392,7 @@ export default function SyllabusPdfViewerModal({ syllabus, onClose }) {
                 onClick={() => setActiveTab('units')}
                 style={{
                   backgroundColor: activeTab === 'units' ? '#FFFFFF' : 'transparent',
-                  color: activeTab === 'units' ? '#781416' : '#64748B',
+                  color: activeTab === 'units' ? '#111111' : '#64748B',
                   fontWeight: activeTab === 'units' ? 800 : 600,
                   border: 'none',
                   borderRadius: '7px',
@@ -417,7 +417,7 @@ export default function SyllabusPdfViewerModal({ syllabus, onClose }) {
                 display: 'inline-flex',
                 alignItems: 'center',
                 backgroundColor: '#0B0B0B',
-                border: '1px solid #E8E2D5',
+                border: '1px solid #E4E4E7',
                 borderRadius: '8px',
                 padding: '0.15rem'
               }}>
@@ -474,7 +474,7 @@ export default function SyllabusPdfViewerModal({ syllabus, onClose }) {
                 display: 'inline-flex',
                 alignItems: 'center',
                 backgroundColor: '#0B0B0B',
-                border: '1px solid #E8E2D5',
+                border: '1px solid #E4E4E7',
                 borderRadius: '8px',
                 padding: '0.15rem'
               }}>
@@ -535,7 +535,7 @@ export default function SyllabusPdfViewerModal({ syllabus, onClose }) {
               title={isFullscreen ? 'Exit Fullscreen (Esc)' : 'Fullscreen'}
               style={{
                 backgroundColor: '#0B0B0B',
-                border: '1px solid #E8E2D5',
+                border: '1px solid #E4E4E7',
                 padding: '0.45rem 0.65rem',
                 borderRadius: '8px',
                 cursor: 'pointer',
@@ -556,8 +556,8 @@ export default function SyllabusPdfViewerModal({ syllabus, onClose }) {
                 onClick={handleDownload}
                 title="Download Official Syllabus PDF"
                 style={{
-                  backgroundColor: '#FEF9EE',
-                  border: '1.5px solid #E8D3B0',
+                  backgroundColor: '#FAFAFA',
+                  border: '1.5px solid #E4E4E7',
                   color: '#8A5D00',
                   padding: '0.45rem 0.85rem',
                   borderRadius: '8px',
@@ -582,7 +582,7 @@ export default function SyllabusPdfViewerModal({ syllabus, onClose }) {
               rel="noopener noreferrer"
               title="Open direct official AKTU portal source in new tab"
               style={{
-                backgroundColor: '#781416',
+                backgroundColor: '#111111',
                 color: '#FFFFFF',
                 padding: '0.45rem 0.85rem',
                 borderRadius: '8px',
@@ -606,7 +606,7 @@ export default function SyllabusPdfViewerModal({ syllabus, onClose }) {
               title="Close Viewer (Esc)"
               style={{
                 backgroundColor: '#0B0B0B',
-                border: '1px solid #E8E2D5',
+                border: '1px solid #E4E4E7',
                 color: '#64748B',
                 width: '36px',
                 height: '36px',
@@ -648,7 +648,7 @@ export default function SyllabusPdfViewerModal({ syllabus, onClose }) {
               style={{
                 background: 'none',
                 border: 'none',
-                color: '#781416',
+                color: '#111111',
                 fontWeight: 800,
                 cursor: 'pointer',
                 textDecoration: 'underline',
@@ -686,14 +686,14 @@ export default function SyllabusPdfViewerModal({ syllabus, onClose }) {
                   backgroundColor: '#0B0B0B',
                   padding: '1.5rem 2.25rem',
                   borderRadius: '16px',
-                  border: '1.5px solid #E8D3B0',
+                  border: '1.5px solid #E4E4E7',
                   boxShadow: '0 10px 25px rgba(0,0,0,0.2)',
                   display: 'flex',
                   flexDirection: 'column',
                   alignItems: 'center',
                   gap: '0.85rem'
                 }}>
-                  <Loader2 size={36} color="#781416" className="animate-spin" />
+                  <Loader2 size={36} color="#111111" className="animate-spin" />
                   <div style={{ textAlign: 'center' }}>
                     <div style={{ fontSize: '0.95rem', fontWeight: 800, color: '#1F2421' }}>
                       Loading Official AKTU Syllabus...
@@ -714,7 +714,7 @@ export default function SyllabusPdfViewerModal({ syllabus, onClose }) {
                   textAlign: 'center',
                   maxWidth: '520px',
                   margin: '2rem auto',
-                  border: '1.5px solid #E8E2D5',
+                  border: '1.5px solid #E4E4E7',
                   boxShadow: '0 8px 24px rgba(0,0,0,0.1)'
                 }}>
                   <AlertCircle size={44} color="#C88D2D" style={{ margin: '0 auto 1rem auto' }} />
@@ -730,7 +730,7 @@ export default function SyllabusPdfViewerModal({ syllabus, onClose }) {
                       style={{
                         padding: '0.6rem 1.25rem',
                         borderRadius: '9999px',
-                        backgroundColor: '#781416',
+                        backgroundColor: '#111111',
                         color: '#FFFFFF',
                         fontSize: '0.85rem',
                         fontWeight: 700,
@@ -750,8 +750,8 @@ export default function SyllabusPdfViewerModal({ syllabus, onClose }) {
                         gap: '0.4rem',
                         padding: '0.6rem 1.25rem',
                         borderRadius: '9999px',
-                        backgroundColor: '#FEF9EE',
-                        border: '1.5px solid #E8D3B0',
+                        backgroundColor: '#FAFAFA',
+                        border: '1.5px solid #E4E4E7',
                         color: '#8A5D00',
                         fontSize: '0.85rem',
                         fontWeight: 700,
@@ -775,14 +775,14 @@ export default function SyllabusPdfViewerModal({ syllabus, onClose }) {
                   maxWidth: '560px',
                   margin: '2rem auto',
                   border: '1.5px solid #FCA5A5',
-                  boxShadow: '0 8px 25px rgba(120,20,22,0.12)'
+                  boxShadow: '0 8px 25px rgba(17, 17, 17,0.12)'
                 }}>
                   <div style={{
                     width: '52px',
                     height: '52px',
                     borderRadius: '50%',
-                    backgroundColor: '#FEF2F2',
-                    color: '#781416',
+                    backgroundColor: '#F4F4F5',
+                    color: '#111111',
                     display: 'flex',
                     alignItems: 'center',
                     justifyContent: 'center',
@@ -818,7 +818,7 @@ export default function SyllabusPdfViewerModal({ syllabus, onClose }) {
                         gap: '0.4rem',
                         padding: '0.55rem 1.15rem',
                         borderRadius: '9999px',
-                        backgroundColor: '#781416',
+                        backgroundColor: '#111111',
                         color: '#FFFFFF',
                         fontSize: '0.82rem',
                         fontWeight: 700,
@@ -837,8 +837,8 @@ export default function SyllabusPdfViewerModal({ syllabus, onClose }) {
                         gap: '0.4rem',
                         padding: '0.55rem 1.15rem',
                         borderRadius: '9999px',
-                        backgroundColor: '#FEF9EE',
-                        border: '1.5px solid #E8D3B0',
+                        backgroundColor: '#FAFAFA',
+                        border: '1.5px solid #E4E4E7',
                         color: '#8A5D00',
                         fontSize: '0.82rem',
                         fontWeight: 700,
@@ -934,7 +934,7 @@ export default function SyllabusPdfViewerModal({ syllabus, onClose }) {
                   bottom: '12px',
                   backgroundColor: 'rgba(255, 255, 255, 0.96)',
                   backdropFilter: 'blur(8px)',
-                  border: '1px solid #E8D3B0',
+                  border: '1px solid #E4E4E7',
                   borderRadius: '9999px',
                   padding: '0.4rem 1.15rem',
                   boxShadow: '0 4px 15px rgba(0,0,0,0.15)',
@@ -950,7 +950,7 @@ export default function SyllabusPdfViewerModal({ syllabus, onClose }) {
                     target="_blank"
                     rel="noopener noreferrer"
                     style={{
-                      color: '#781416',
+                      color: '#111111',
                       fontWeight: 700,
                       textDecoration: 'underline',
                       display: 'inline-flex',
@@ -981,7 +981,7 @@ export default function SyllabusPdfViewerModal({ syllabus, onClose }) {
                     style={{
                       background: 'none',
                       border: 'none',
-                      color: '#781416',
+                      color: '#111111',
                       fontWeight: 700,
                       cursor: 'pointer',
                       padding: 0
@@ -1008,7 +1008,7 @@ export default function SyllabusPdfViewerModal({ syllabus, onClose }) {
               <div style={{
                 backgroundColor: '#0B0B0B',
                 borderRadius: '16px',
-                border: '1.5px solid #E8D3B0',
+                border: '1.5px solid #E4E4E7',
                 padding: '1.25rem 1.5rem',
                 display: 'flex',
                 alignItems: 'center',
@@ -1018,7 +1018,7 @@ export default function SyllabusPdfViewerModal({ syllabus, onClose }) {
                 boxShadow: '0 2px 8px rgba(0,0,0,0.04)'
               }}>
                 <div>
-                  <div style={{ fontSize: '0.75rem', fontWeight: 800, color: '#781416', textTransform: 'uppercase', letterSpacing: '0.04em' }}>
+                  <div style={{ fontSize: '0.75rem', fontWeight: 800, color: '#111111', textTransform: 'uppercase', letterSpacing: '0.04em' }}>
                     Academic Syllabus Details
                   </div>
                   <h4 style={{ margin: '0.25rem 0', fontSize: '1.2rem', fontWeight: 800, color: '#1F2421' }}>
@@ -1032,8 +1032,8 @@ export default function SyllabusPdfViewerModal({ syllabus, onClose }) {
                 <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem', flexWrap: 'wrap' }}>
                   {syllabus.credits && (
                     <div style={{
-                      backgroundColor: '#FEF9EE',
-                      border: '1px solid #E8D3B0',
+                      backgroundColor: '#FAFAFA',
+                      border: '1px solid #E4E4E7',
                       padding: '0.5rem 0.85rem',
                       borderRadius: '10px',
                       textAlign: 'center'
@@ -1060,7 +1060,7 @@ export default function SyllabusPdfViewerModal({ syllabus, onClose }) {
                     <button
                       onClick={() => setActiveTab('pdf')}
                       style={{
-                        backgroundColor: '#781416',
+                        backgroundColor: '#111111',
                         color: '#FFFFFF',
                         border: 'none',
                         padding: '0.6rem 1.1rem',
@@ -1071,7 +1071,7 @@ export default function SyllabusPdfViewerModal({ syllabus, onClose }) {
                         display: 'flex',
                         alignItems: 'center',
                         gap: '0.4rem',
-                        boxShadow: '0 2px 6px rgba(120,20,22,0.2)'
+                        boxShadow: '0 2px 6px rgba(17, 17, 17,0.2)'
                       }}
                     >
                       <FileText size={15} />
@@ -1090,7 +1090,7 @@ export default function SyllabusPdfViewerModal({ syllabus, onClose }) {
                       style={{
                         backgroundColor: '#0B0B0B',
                         borderRadius: '14px',
-                        border: '1px solid #E8E2D5',
+                        border: '1px solid #E4E4E7',
                         padding: '1.15rem 1.35rem',
                         boxShadow: '0 2px 6px rgba(0,0,0,0.03)',
                         transition: 'transform 0.15s ease, box-shadow 0.15s ease'
@@ -1098,7 +1098,7 @@ export default function SyllabusPdfViewerModal({ syllabus, onClose }) {
                     >
                       <div style={{ display: 'flex', alignItems: 'center', gap: '0.6rem', marginBottom: '0.5rem' }}>
                         <span style={{
-                          backgroundColor: '#781416',
+                          backgroundColor: '#111111',
                           color: '#FFFFFF',
                           fontSize: '0.72rem',
                           fontWeight: 800,
@@ -1133,7 +1133,7 @@ export default function SyllabusPdfViewerModal({ syllabus, onClose }) {
                 <div style={{
                   backgroundColor: '#0B0B0B',
                   borderRadius: '14px',
-                  border: '1px solid #E8E2D5',
+                  border: '1px solid #E4E4E7',
                   padding: '2.5rem',
                   textAlign: 'center'
                 }}>
@@ -1147,7 +1147,7 @@ export default function SyllabusPdfViewerModal({ syllabus, onClose }) {
                   <button
                     onClick={() => setActiveTab('pdf')}
                     style={{
-                      backgroundColor: '#781416',
+                      backgroundColor: '#111111',
                       color: '#FFFFFF',
                       border: 'none',
                       padding: '0.55rem 1.25rem',

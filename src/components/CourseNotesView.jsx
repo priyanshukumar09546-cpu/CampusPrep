@@ -861,7 +861,7 @@ export default function CourseNotesView({
         {/* Course Tagline Badge */}
         <div style={{
           backgroundColor: isDark ? 'rgba(255, 184, 0, 0.08)' : 'transparent',
-          border: isDark ? '1px solid rgba(255, 184, 0, 0.25)' : '1px solid #E8E2D5',
+          border: isDark ? '1px solid rgba(255, 184, 0, 0.25)' : '1px solid #E4E4E7',
           borderRadius: '14px',
           padding: '0.6rem 1.15rem',
           fontFamily: "'Kalam', cursive",
@@ -880,7 +880,7 @@ export default function CourseNotesView({
       {/* 2. NAVIGATION FILTERS BAR */}
       <div style={{
         backgroundColor: isDark ? '#0B0B0B' : '#ffffff',
-        border: isDark ? '1px solid rgba(255, 255, 255, 0.08)' : '1.5px solid #E8E2D5',
+        border: isDark ? '1px solid rgba(255, 255, 255, 0.08)' : '1.5px solid #E4E4E7',
         borderRadius: '20px',
         padding: '1.25rem',
         boxShadow: isDark ? '0 8px 30px rgba(0, 0, 0, 0.6)' : '0 4px 16px rgba(35,30,25,0.03)',
@@ -916,7 +916,7 @@ export default function CourseNotesView({
                       padding: '0.45rem 1.15rem',
                       borderRadius: '9999px',
                       border: isSel ? `2px solid ${courseMeta.btnColor}` : (isDark ? '1.5px solid rgba(255, 255, 255, 0.15)' : '1.5px solid #E2E8F0'),
-                      backgroundColor: isSel ? courseMeta.btnColor : (isDark ? '#141414' : '#FAF7F2'),
+                      backgroundColor: isSel ? courseMeta.btnColor : (isDark ? '#141414' : '#FFFFFF'),
                       color: isSel ? '#ffffff' : (isDark ? '#D4D4D8' : '#334155'),
                       fontWeight: isSel ? 800 : 600,
                       fontSize: '0.85rem',
@@ -999,7 +999,7 @@ export default function CourseNotesView({
                     padding: '0.45rem 1.15rem',
                     borderRadius: '9999px',
                     border: isSel ? `2px solid ${courseMeta.btnColor}` : (isDark ? '1.5px solid rgba(255, 255, 255, 0.15)' : '1.5px solid #E2E8F0'),
-                    backgroundColor: isSel ? courseMeta.btnColor : (isDark ? '#141414' : '#FAF7F2'),
+                    backgroundColor: isSel ? courseMeta.btnColor : (isDark ? '#141414' : '#FFFFFF'),
                     color: isSel ? '#ffffff' : (isDark ? '#D4D4D8' : '#334155'),
                     fontWeight: isSel ? 800 : 600,
                     fontSize: '0.85rem',
@@ -1100,7 +1100,7 @@ export default function CourseNotesView({
         {/* LEFT COLUMN: Subjects List */}
         <div id="subjects-list-container" style={{
           backgroundColor: isDark ? '#0B0B0B' : '#ffffff',
-          border: isDark ? '1px solid rgba(255, 255, 255, 0.08)' : '1.5px solid #E8E2D5',
+          border: isDark ? '1px solid rgba(255, 255, 255, 0.08)' : '1.5px solid #E4E4E7',
           borderRadius: '20px',
           padding: 'clamp(0.85rem, 2vw, 1.25rem)',
           scrollMarginTop: '80px',
@@ -1169,7 +1169,7 @@ export default function CourseNotesView({
                       padding: '0.85rem 1rem',
                       borderRadius: '14px',
                       border: isSel ? `1.5px solid ${courseMeta.btnColor}` : (isDark ? '1px solid rgba(255, 255, 255, 0.08)' : '1px solid #E2E8F0'),
-                      backgroundColor: isSel ? (courseMeta.btnColor + (isDark ? '25' : '0D')) : (isDark ? '#141414' : '#FAF7F2'),
+                      backgroundColor: isSel ? (courseMeta.btnColor + (isDark ? '25' : '0D')) : (isDark ? '#141414' : '#FFFFFF'),
                       cursor: 'pointer',
                       transition: 'all 0.2s ease'
                     }}
@@ -1241,7 +1241,7 @@ export default function CourseNotesView({
                 borderRadius: '999px',
                 border: isDark ? '1px solid rgba(255, 255, 255, 0.15)' : '1.5px solid #CBD5E1',
                 backgroundColor: isDark ? '#141414' : '#F1F5F9',
-                color: isDark ? '#FFB800' : '#861820',
+                color: isDark ? '#FFB800' : '#111111',
                 fontSize: '0.78rem',
                 fontWeight: 700,
                 cursor: 'pointer'
@@ -1256,7 +1256,7 @@ export default function CourseNotesView({
           {activeSubject && (
             <div style={{
               backgroundColor: isDark ? '#0B0B0B' : '#ffffff',
-              border: isDark ? '1px solid rgba(255, 255, 255, 0.08)' : '1.5px solid #E8E2D5',
+              border: isDark ? '1px solid rgba(255, 255, 255, 0.08)' : '1.5px solid #E4E4E7',
               borderRadius: '20px',
               padding: '1.25rem 1.5rem',
               boxShadow: isDark ? '0 8px 30px rgba(0, 0, 0, 0.6)' : '0 4px 16px rgba(35,30,25,0.03)',
@@ -1305,7 +1305,7 @@ export default function CourseNotesView({
                       gap: '0.4rem',
                       padding: '0.35rem 0.85rem',
                       borderRadius: '999px',
-                      backgroundColor: isDark ? 'rgba(255, 184, 0, 0.12)' : '#FDF6E8',
+                      backgroundColor: isDark ? 'rgba(255, 184, 0, 0.12)' : '#F4F4F5',
                       border: isDark ? '1.5px solid rgba(255, 184, 0, 0.4)' : '1.5px solid #C88D2D',
                       color: isDark ? '#FFB800' : '#1C1E21',
                       fontSize: '0.78rem',
@@ -1314,7 +1314,7 @@ export default function CourseNotesView({
                       transition: 'all 0.15s ease'
                     }}
                     onMouseEnter={(e) => { e.currentTarget.style.backgroundColor = isDark ? 'rgba(255, 184, 0, 0.2)' : '#FAF0D7'; }}
-                    onMouseLeave={(e) => { e.currentTarget.style.backgroundColor = isDark ? 'rgba(255, 184, 0, 0.12)' : '#FDF6E8'; }}
+                    onMouseLeave={(e) => { e.currentTarget.style.backgroundColor = isDark ? 'rgba(255, 184, 0, 0.12)' : '#F4F4F5'; }}
                   >
                     <Sparkles size={13} style={{ color: isDark ? '#FFB800' : '#C88D2D' }} />
                     <span>Open Subject Hub (Notes, PYQs & Syllabus)</span>
@@ -1340,7 +1340,7 @@ export default function CourseNotesView({
                         height: '38px',
                         borderRadius: (u === 'All' || u === 'Extra') ? '9999px' : '50%',
                         border: isUnitSel ? `2px solid ${courseMeta.btnColor}` : (isDark ? '1.5px solid rgba(255, 255, 255, 0.15)' : '1.5px solid #E2E8F0'),
-                        backgroundColor: isUnitSel ? courseMeta.btnColor : (isDark ? '#141414' : '#FAF7F2'),
+                        backgroundColor: isUnitSel ? courseMeta.btnColor : (isDark ? '#141414' : '#FFFFFF'),
                         color: isUnitSel ? '#ffffff' : (isDark ? '#D4D4D8' : '#334155'),
                         fontWeight: 800,
                         fontSize: '0.82rem',
@@ -1384,7 +1384,7 @@ export default function CourseNotesView({
                     key={note.id || idx}
                     style={{
                       backgroundColor: isDark ? '#0B0B0B' : '#ffffff',
-                      border: isDark ? '1px solid rgba(255, 255, 255, 0.08)' : '1.5px solid #E8E2D5',
+                      border: isDark ? '1px solid rgba(255, 255, 255, 0.08)' : '1.5px solid #E4E4E7',
                       borderRadius: '18px',
                       padding: '1.25rem',
                       boxShadow: isDark ? '0 4px 14px rgba(0,0,0,0.5)' : '0 4px 14px rgba(35,30,25,0.03)',
@@ -1434,7 +1434,7 @@ export default function CourseNotesView({
                             padding: '0.5rem',
                             borderRadius: '8px',
                             border: 'none',
-                            backgroundColor: isDark ? '#FFB800' : '#861820',
+                            backgroundColor: isDark ? '#FFB800' : '#111111',
                             color: isDark ? '#000000' : '#ffffff',
                             fontWeight: 700,
                             fontSize: '0.8rem',
@@ -1484,7 +1484,7 @@ export default function CourseNotesView({
               borderRadius: '20px',
               padding: '3rem 2rem',
               textAlign: 'center',
-              boxShadow: isDark ? '0 8px 30px rgba(0, 0, 0, 0.6)' : '0 4px 16px rgba(122,35,39,0.03)',
+              boxShadow: isDark ? '0 8px 30px rgba(0, 0, 0, 0.6)' : '0 4px 16px rgba(17, 17, 17,0.03)',
               display: 'flex',
               flexDirection: 'column',
               alignItems: 'center',
