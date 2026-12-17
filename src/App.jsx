@@ -17,6 +17,7 @@ import MobileBottomNav from './components/MobileBottomNav';
 import MobileHeader from './components/MobileHeader';
 import CookieConsent from './components/CookieConsent';
 import SplashScreen from './components/SplashScreen';
+import CursorEffect from './components/CursorEffect';
 import ErrorBoundary from './components/ErrorBoundary';
 import SeoHead from './components/SeoHead';
 import StarfieldBackground from './components/StarfieldBackground';
@@ -1323,8 +1324,8 @@ export default function App() {
         </ErrorBoundary>
       </main>
 
-      {/* Universal Footer: Rendered on all pages across desktop and mobile */}
-      {!hideTopNav && (
+      {/* Home-Only Footer: Rendered exclusively on the Home page */}
+      {!hideTopNav && activeTab === 'home' && (
         <Footer
           onNavigate={(tab) => {
             setActiveTab(tab);
@@ -1374,6 +1375,9 @@ export default function App() {
 
       {/* Universal Cookie Consent System (Desktop + Mobile) */}
       <CookieConsent />
+
+      {/* Smooth Dolphin-Style Interactive Cursor Animation (Desktop) */}
+      <CursorEffect />
     </div>
   );
 }

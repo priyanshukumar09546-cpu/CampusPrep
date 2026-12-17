@@ -280,7 +280,7 @@ export default function Navbar({ onSearch, onOpenAuth, activeTab, setActiveTab, 
                 }}
               >
                 <span>Professor</span>
-                <span style={{ color: '#52525B' }}>Virus</span>
+                <span style={{ color: '#2563EB' }}>Virus</span>
               </div>
             </a>
           </div>
@@ -353,7 +353,7 @@ export default function Navbar({ onSearch, onOpenAuth, activeTab, setActiveTab, 
                 if (activeTab !== 'hoollow') e.currentTarget.style.color = '#52525B';
               }}
             >
-              <Sparkles size={14} color={activeTab === 'hoollow' ? '#FFFFFF' : '#111111'} />
+              <Sparkles size={14} color={activeTab === 'hoollow' ? '#FFFFFF' : '#4F46E5'} />
               <span>HOOLLOW</span>
             </button>
 
@@ -516,7 +516,7 @@ export default function Navbar({ onSearch, onOpenAuth, activeTab, setActiveTab, 
               <span>Interview Pro</span>
               <span
                 style={{
-                  backgroundColor: activeTab === 'interview-pro' ? '#FFFFFF' : '#111111',
+                  backgroundColor: activeTab === 'interview-pro' ? '#FFFFFF' : '#2563EB',
                   color: activeTab === 'interview-pro' ? '#111111' : '#FFFFFF',
                   fontSize: '0.62rem',
                   fontWeight: 800,

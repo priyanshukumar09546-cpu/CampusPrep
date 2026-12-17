@@ -69,7 +69,7 @@ export default function WhyStudentsLoveSection() {
             marginBottom: '0.45rem'
           }}>
             <span>💡</span>
-            <h2>Why Students Love <span style={{ color: isDark ? '#FFB800' : '#111111' }}>ProfessorVirus</span>?</h2>
+            <h2>Why Students Love <span style={{ color: isDark ? '#FFB800' : '#2563EB' }}>ProfessorVirus</span>?</h2>
           </div>
           <p style={{
             fontSize: '0.95rem',

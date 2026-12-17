@@ -138,14 +138,15 @@ export default function ExploreToolsSection({ onNavigate }) {
                 display: 'inline-flex',
                 alignItems: 'center',
                 gap: '0.45rem',
-                backgroundColor: '#111111',
-                color: '#FFFFFF',
+                backgroundColor: '#EEF2FF',
+                color: '#4F46E5',
+                border: '1px solid #C7D2FE',
                 borderRadius: '999px',
                 padding: '0.35rem 0.95rem',
                 fontSize: '0.78rem',
                 fontWeight: 800,
                 marginBottom: '1rem',
-                boxShadow: '0 2px 8px rgba(17, 17, 17, 0.25)'
+                boxShadow: '0 2px 8px rgba(79, 70, 229, 0.08)'
               }}
             >
               <span>⭐</span>
@@ -165,7 +166,15 @@ export default function ExploreToolsSection({ onNavigate }) {
               }}
             >
               Everything You Need for <br />
-              <span style={{ color: '#111111' }}>Academic Success</span>
+              <span
+                style={{
+                  background: 'linear-gradient(135deg, #2563EB 0%, #7C3AED 100%)',
+                  WebkitBackgroundClip: 'text',
+                  WebkitTextFillColor: 'transparent'
+                }}
+              >
+                Academic Success
+              </span>
             </h2>
 
             {/* Subtitle */}
@@ -189,7 +198,7 @@ export default function ExploreToolsSection({ onNavigate }) {
                 display: 'inline-flex',
                 alignItems: 'center',
                 gap: '0.5rem',
-                backgroundColor: '#111111',
+                background: 'linear-gradient(135deg, #2563EB 0%, #4F46E5 100%)',
                 color: '#FFFFFF',
                 borderRadius: '999px',
                 padding: '0.75rem 1.6rem',
@@ -198,14 +207,12 @@ export default function ExploreToolsSection({ onNavigate }) {
                 border: 'none',
                 cursor: 'pointer',
                 transition: 'all 0.15s ease',
-                boxShadow: '0 4px 14px rgba(17, 17, 17, 0.3)'
+                boxShadow: '0 4px 14px rgba(37, 99, 235, 0.28)'
               }}
               onMouseEnter={(e) => {
-                e.currentTarget.style.backgroundColor = '#27272A';
                 e.currentTarget.style.transform = 'translateY(-2px)';
               }}
               onMouseLeave={(e) => {
-                e.currentTarget.style.backgroundColor = '#111111';
                 e.currentTarget.style.transform = 'translateY(0)';
               }}
             >

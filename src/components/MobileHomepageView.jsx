@@ -335,7 +335,7 @@ export default function MobileHomepageView({
               left: 0,
               right: 0,
               height: '4px',
-              background: 'linear-gradient(90deg, #09090B 0%, #52525B 100%)',
+              background: 'linear-gradient(90deg, #2563EB 0%, #7C3AED 55%, #10B981 100%)',
               opacity: 0.95
             }} 
           />
@@ -349,17 +349,17 @@ export default function MobileHomepageView({
                 display: 'inline-flex',
                 alignItems: 'center',
                 gap: '3.5px',
-                backgroundColor: '#111111',
-                border: '1px solid #111111',
+                backgroundColor: '#EFF6FF',
+                border: '1px solid #BFDBFE',
                 padding: '2px 7px',
                 borderRadius: '9999px',
                 fontSize: '8.5px',
                 fontWeight: 800,
-                color: '#FFFFFF',
+                color: '#1D4ED8',
                 letterSpacing: '0.02em',
                 marginBottom: '3px'
               }}>
-                <span style={{ width: '4px', height: '4px', borderRadius: '50%', backgroundColor: '#FFFFFF' }} />
+                <span style={{ width: '4px', height: '4px', borderRadius: '50%', backgroundColor: '#2563EB' }} />
                 PROFESSOR VIRUS
               </div>
 
@@ -374,7 +374,7 @@ export default function MobileHomepageView({
               }}>
                 All Course{' '}
                 <span style={{
-                  background: 'linear-gradient(90deg, #09090B 0%, #52525B 100%)',
+                  background: 'linear-gradient(90deg, #2563EB 0%, #7C3AED 55%, #10B981 100%)',
                   WebkitBackgroundClip: 'text',
                   WebkitTextFillColor: 'transparent'
                 }}>
@@ -386,16 +386,16 @@ export default function MobileHomepageView({
               {/* 4 Feature Badges */}
               <div style={{ display: 'flex', flexWrap: 'wrap', gap: '3px 4px' }}>
                 <span style={dynamicHeroPillStyle}>
-                  <FileText size={8.5} color="#111111" /> Subject-wise Notes
+                  <FileText size={8.5} color="#2563EB" /> Subject-wise Notes
                 </span>
                 <span style={dynamicHeroPillStyle}>
-                  <FileText size={8.5} color="#111111" /> Previous Year Questions
+                  <FileText size={8.5} color="#D97706" /> Previous Year Questions
                 </span>
                 <span style={dynamicHeroPillStyle}>
-                  <BookOpen size={8.5} color="#111111" /> Updated Syllabus
+                  <BookOpen size={8.5} color="#059669" /> Updated Syllabus
                 </span>
                 <span style={dynamicHeroPillStyle}>
-                  <Layers size={8.5} color="#111111" /> All in One Place
+                  <Layers size={8.5} color="#7C3AED" /> All in One Place
                 </span>
               </div>
             </div>

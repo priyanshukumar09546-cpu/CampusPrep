@@ -37,12 +37,12 @@ export default function HeroSection({ onNavigate }) {
         maxWidth: '1920px',
         margin: '0 auto',
         overflow: 'hidden',
-        background: '#FFFFFF',
+        background: 'linear-gradient(180deg, #FFFFFF 0%, #F8FAFF 55%, #FFFFFF 100%)',
         boxSizing: 'border-box'
       }}
     >
       {/* ===================================================================
-          1. PURE CSS & SVG AMBIENT BACKGROUND: Monochrome Black & White Theme
+          1. PURE CSS & SVG AMBIENT BACKGROUND: Modern Multi-Accent Editorial Mesh
           =================================================================== */}
       <div
         className="pv-hero-css-bg"
@@ -58,33 +58,33 @@ export default function HeroSection({ onNavigate }) {
         }}
         aria-hidden="true"
       >
-        {/* Subtle Monochrome Ambient Glows */}
+        {/* Soft Modern Mesh Ambient Glows */}
         <div
           style={{
             position: 'absolute',
-            top: '-10%',
-            right: '5%',
-            width: '650px',
-            height: '650px',
-            background: 'radial-gradient(circle, rgba(0, 0, 0, 0.03) 0%, transparent 70%)',
+            top: '-12%',
+            right: '4%',
+            width: '680px',
+            height: '680px',
+            background: 'radial-gradient(circle, rgba(37, 99, 235, 0.09) 0%, rgba(124, 58, 237, 0.04) 45%, transparent 70%)',
             borderRadius: '50%',
-            filter: 'blur(40px)'
+            filter: 'blur(42px)'
           }}
         />
         <div
           style={{
             position: 'absolute',
-            top: '20%',
-            left: '-5%',
-            width: '500px',
-            height: '500px',
-            background: 'radial-gradient(circle, rgba(0, 0, 0, 0.025) 0%, transparent 65%)',
+            top: '18%',
+            left: '-6%',
+            width: '540px',
+            height: '540px',
+            background: 'radial-gradient(circle, rgba(16, 185, 129, 0.07) 0%, rgba(56, 189, 248, 0.04) 50%, transparent 70%)',
             borderRadius: '50%',
-            filter: 'blur(50px)'
+            filter: 'blur(48px)'
           }}
         />
 
-        {/* Minimalist Monochrome Curved Accent */}
+        {/* Subtle Indigo-Sky Curved Wave */}
         <svg
           viewBox="0 0 1440 320"
           fill="none"
@@ -95,18 +95,18 @@ export default function HeroSection({ onNavigate }) {
             left: 0,
             width: '100%',
             height: '280px',
-            opacity: 0.5,
+            opacity: 0.55,
             pointerEvents: 'none'
           }}
         >
           <path
             d="M-40 0C180 80 420 120 720 70C1020 20 1260 90 1480 30V0H-40Z"
-            fill="url(#monoGradientWave)"
+            fill="url(#heroModernWave)"
           />
           <defs>
-            <linearGradient id="monoGradientWave" x1="0%" y1="0%" x2="100%" y2="100%">
-              <stop offset="0%" stopColor="#F4F4F5" stopOpacity="0.8" />
-              <stop offset="50%" stopColor="#FAFAFA" stopOpacity="0.4" />
+            <linearGradient id="heroModernWave" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stopColor="#EFF6FF" stopOpacity="0.9" />
+              <stop offset="50%" stopColor="#F5F3FF" stopOpacity="0.55" />
               <stop offset="100%" stopColor="#FFFFFF" stopOpacity="0" />
             </linearGradient>
           </defs>
@@ -170,24 +170,24 @@ export default function HeroSection({ onNavigate }) {
                 display: 'inline-flex',
                 alignItems: 'center',
                 gap: '0.45rem',
-                backgroundColor: 'rgba(255, 255, 255, 0.95)',
-                border: '1.5px solid #E4E4E7',
+                backgroundColor: 'rgba(255, 255, 255, 0.96)',
+                border: '1.5px solid #E0E7FF',
                 borderRadius: '999px',
                 padding: '0.35rem 1rem',
                 fontSize: '0.8rem',
                 fontWeight: 800,
-                color: '#09090B',
+                color: '#0F172A',
                 marginBottom: '1rem',
-                boxShadow: '0 2px 10px rgba(0, 0, 0, 0.04)',
+                boxShadow: '0 2px 12px rgba(37, 99, 235, 0.08)',
                 backdropFilter: 'blur(8px)'
               }}
             >
-              <GraduationCap size={16} color="#111111" />
+              <GraduationCap size={16} color="#2563EB" />
               <span>Trusted by 50,000+ Engineering Students</span>
-              <span style={{ color: '#111111', fontSize: '0.85rem' }}>★</span>
+              <span style={{ color: '#F59E0B', fontSize: '0.9rem' }}>★</span>
             </div>
 
-            {/* Main Brand Title: ProfessorVirus (Solid Obsidian Black) */}
+            {/* Main Brand Title: ProfessorVirus (Crisp Vibrant Gradient) */}
             <h1
               className="pv-hero-main-title"
               style={{
@@ -197,13 +197,15 @@ export default function HeroSection({ onNavigate }) {
                 lineHeight: 1.05,
                 margin: '0 0 0.35rem 0',
                 letterSpacing: '-0.03em',
-                color: '#09090B'
+                background: 'linear-gradient(135deg, #0F172A 0%, #2563EB 55%, #7C3AED 100%)',
+                WebkitBackgroundClip: 'text',
+                WebkitTextFillColor: 'transparent'
               }}
             >
               <span>ProfessorVirus</span>
             </h1>
 
-            {/* Slogan with Crisp Monochrome Accent: Study Smart. Prepare Better. */}
+            {/* Slogan with Vibrant Accent Brush Curve */}
             <div className="pv-hero-slogan-wrap" style={{ position: 'relative', display: 'inline-block', marginBottom: '1.15rem' }}>
               <h2
                 style={{
@@ -211,7 +213,7 @@ export default function HeroSection({ onNavigate }) {
                   fontSize: 'clamp(1.4rem, 2.6vw, 2.4rem)',
                   fontWeight: 900,
                   lineHeight: 1.15,
-                  color: '#52525B',
+                  color: '#0F172A',
                   margin: 0,
                   letterSpacing: '-0.02em'
                 }}
@@ -231,9 +233,16 @@ export default function HeroSection({ onNavigate }) {
                   pointerEvents: 'none'
                 }}
               >
+                <defs>
+                  <linearGradient id="pvSloganBrush" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" stopColor="#2563EB" />
+                    <stop offset="55%" stopColor="#7C3AED" />
+                    <stop offset="100%" stopColor="#F59E0B" />
+                  </linearGradient>
+                </defs>
                 <path
                   d="M4 12C60 4 180 3 276 11C230 15 110 16 4 12Z"
-                  fill="#111111"
+                  fill="url(#pvSloganBrush)"
                 />
               </svg>
             </div>
@@ -279,21 +288,18 @@ export default function HeroSection({ onNavigate }) {
                   alignItems: 'center',
                   gap: '0.55rem',
                   transition: 'all 0.2s cubic-bezier(0.16, 1, 0.3, 1)',
-                  backgroundColor: '#111111',
+                  background: 'linear-gradient(135deg, #2563EB 0%, #4F46E5 100%)',
                   color: '#FFFFFF',
                   border: 'none',
-                  boxShadow: '0 6px 20px rgba(0, 0, 0, 0.18)'
+                  boxShadow: '0 6px 20px rgba(37, 99, 235, 0.28)'
                 }}
-                className="pv-btn-burgundy"
                 onMouseEnter={(e) => {
-                  e.currentTarget.style.backgroundColor = '#27272A';
                   e.currentTarget.style.transform = 'translateY(-2px)';
-                  e.currentTarget.style.boxShadow = '0 10px 28px rgba(0, 0, 0, 0.25)';
+                  e.currentTarget.style.boxShadow = '0 10px 28px rgba(37, 99, 235, 0.38)';
                 }}
                 onMouseLeave={(e) => {
-                  e.currentTarget.style.backgroundColor = '#111111';
                   e.currentTarget.style.transform = 'translateY(0)';
-                  e.currentTarget.style.boxShadow = '0 6px 20px rgba(0, 0, 0, 0.18)';
+                  e.currentTarget.style.boxShadow = '0 6px 20px rgba(37, 99, 235, 0.28)';
                 }}
               >
                 <Rocket size={17} color="#FFFFFF" />
@@ -322,11 +328,11 @@ export default function HeroSection({ onNavigate }) {
                 }}
                 onMouseEnter={(e) => {
                   e.currentTarget.style.transform = 'translateY(-2px)';
-                  e.currentTarget.style.borderColor = '#111111';
+                  e.currentTarget.style.borderColor = '#2563EB';
                 }}
                 onMouseLeave={(e) => {
                   e.currentTarget.style.transform = 'translateY(0)';
-                  e.currentTarget.style.borderColor = '#E4E4E7';
+                  e.currentTarget.style.borderColor = '#E2E8F0';
                 }}
               >
                 <div
@@ -334,14 +340,14 @@ export default function HeroSection({ onNavigate }) {
                     width: '24px',
                     height: '24px',
                     borderRadius: '50%',
-                    backgroundColor: '#F4F4F5',
+                    backgroundColor: '#EFF6FF',
                     display: 'flex',
                     alignItems: 'center',
                     justifyContent: 'center',
-                    color: '#111111'
+                    color: '#2563EB'
                   }}
                 >
-                  <Play size={12} fill="#111111" />
+                  <Play size={12} fill="#2563EB" />
                 </div>
                 <span>Watch Demo</span>
               </button>
@@ -375,11 +381,11 @@ export default function HeroSection({ onNavigate }) {
                     width: '28px',
                     height: '28px',
                     borderRadius: '8px',
-                    backgroundColor: '#F4F4F5',
+                    backgroundColor: '#EEF2FF',
                     display: 'flex',
                     alignItems: 'center',
                     justifyContent: 'center',
-                    color: '#111111'
+                    color: '#4F46E5'
                   }}
                 >
                   <Users size={15} strokeWidth={2.5} />
@@ -768,7 +774,7 @@ export default function HeroSection({ onNavigate }) {
                   >
                     Kickstart your career with a{' '}
                     <strong style={{ color: '#0F172A', fontWeight: 800 }}>real industry internship</strong> at{' '}
-                    <strong style={{ color: '#09090B', fontWeight: 800 }}>PRMA Tech, an MSME Udyam Approved Enterprise</strong>.
+                    <strong style={{ color: '#2563EB', fontWeight: 800 }}>PRMA Tech, an MSME Udyam Approved Enterprise</strong>.
                   </p>
                 </div>
 
@@ -785,28 +791,25 @@ export default function HeroSection({ onNavigate }) {
                     gap: '0.4rem',
                     padding: '0.52rem 1.25rem',
                     borderRadius: '999px',
-                    backgroundColor: '#111111',
+                    background: 'linear-gradient(135deg, #2563EB 0%, #4F46E5 100%)',
                     color: '#FFFFFF',
                     fontFamily: "'Outfit', sans-serif",
                     fontSize: '0.82rem',
                     fontWeight: 800,
                     textDecoration: 'none',
                     whiteSpace: 'nowrap',
-                    boxShadow: '0 4px 14px rgba(0, 0, 0, 0.16)',
+                    boxShadow: '0 4px 14px rgba(37, 99, 235, 0.28)',
                     cursor: 'pointer',
                     transition: 'all 0.2s cubic-bezier(0.16, 1, 0.3, 1)',
                     flexShrink: 0
                   }}
-                  className="pv-btn-burgundy"
                   onMouseEnter={(e) => {
-                    e.currentTarget.style.backgroundColor = '#27272A';
                     e.currentTarget.style.transform = 'translateY(-1px)';
-                    e.currentTarget.style.boxShadow = '0 6px 18px rgba(0, 0, 0, 0.22)';
+                    e.currentTarget.style.boxShadow = '0 6px 18px rgba(37, 99, 235, 0.38)';
                   }}
                   onMouseLeave={(e) => {
-                    e.currentTarget.style.backgroundColor = '#111111';
                     e.currentTarget.style.transform = 'translateY(0)';
-                    e.currentTarget.style.boxShadow = '0 4px 14px rgba(0, 0, 0, 0.16)';
+                    e.currentTarget.style.boxShadow = '0 4px 14px rgba(37, 99, 235, 0.28)';
                   }}
                 >
                   <span>Apply Now</span>
@@ -876,7 +879,7 @@ export default function HeroSection({ onNavigate }) {
                     gap: '0.3rem'
                   }}
                 >
-                  <span>Join <strong style={{ color: '#09090B' }}>ProfessorVirus</strong> Community</span>
+                  <span>Join <strong style={{ color: '#059669' }}>ProfessorVirus</strong> Community</span>
                 </div>
                 <div
                   style={{
@@ -894,7 +897,7 @@ export default function HeroSection({ onNavigate }) {
               </div>
 
               {/* Arrow */}
-              <div style={{ color: '#111111', display: 'flex', alignItems: 'center', flexShrink: 0, marginLeft: '0.25rem' }}>
+              <div style={{ color: '#059669', display: 'flex', alignItems: 'center', flexShrink: 0, marginLeft: '0.25rem' }}>
                 <ArrowRight size={16} strokeWidth={2.4} />
               </div>
             </a>
@@ -1008,11 +1011,11 @@ export default function HeroSection({ onNavigate }) {
           <div
             className="pv-hero-trust-stripe"
             style={{
-              background: '#111111',
+              background: 'linear-gradient(90deg, #0F172A 0%, #1E1B4B 50%, #0F172A 100%)',
               borderRadius: '999px',
               padding: '0.68rem 1.6rem',
-              border: '1px solid #27272A',
-              boxShadow: '0 8px 24px rgba(0, 0, 0, 0.16)',
+              border: '1px solid rgba(99, 102, 241, 0.28)',
+              boxShadow: '0 8px 24px rgba(15, 23, 42, 0.18)',
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'space-around',
@@ -1027,7 +1030,7 @@ export default function HeroSection({ onNavigate }) {
               onClick={() => onNavigate && onNavigate('notes')}
               style={{ display: 'flex', alignItems: 'center', gap: '0.55rem', cursor: 'pointer' }}
             >
-              <Layers size={19} color="#FFFFFF" strokeWidth={2.4} style={{ flexShrink: 0 }} />
+              <Layers size={19} color="#60A5FA" strokeWidth={2.4} style={{ flexShrink: 0 }} />
               <div>
                 <span style={{ fontFamily: "'Outfit', sans-serif", fontWeight: 800, fontSize: '0.86rem', color: '#FFFFFF' }}>
                   24+ University
@@ -1046,7 +1049,7 @@ export default function HeroSection({ onNavigate }) {
               onClick={() => onNavigate && onNavigate('notes')}
               style={{ display: 'flex', alignItems: 'center', gap: '0.55rem', cursor: 'pointer' }}
             >
-              <BookOpen size={19} color="#FFFFFF" strokeWidth={2.4} style={{ flexShrink: 0 }} />
+              <BookOpen size={19} color="#FBBF24" strokeWidth={2.4} style={{ flexShrink: 0 }} />
               <div>
                 <span style={{ fontFamily: "'Outfit', sans-serif", fontWeight: 800, fontSize: '0.86rem', color: '#FFFFFF' }}>
                   25,000+
@@ -1065,7 +1068,7 @@ export default function HeroSection({ onNavigate }) {
               onClick={() => onNavigate && onNavigate('pyqs')}
               style={{ display: 'flex', alignItems: 'center', gap: '0.55rem', cursor: 'pointer' }}
             >
-              <FileText size={19} color="#FFFFFF" strokeWidth={2.4} style={{ flexShrink: 0 }} />
+              <FileText size={19} color="#34D399" strokeWidth={2.4} style={{ flexShrink: 0 }} />
               <div>
                 <span style={{ fontFamily: "'Outfit', sans-serif", fontWeight: 800, fontSize: '0.86rem', color: '#FFFFFF' }}>
                   8 Years
@@ -1084,7 +1087,7 @@ export default function HeroSection({ onNavigate }) {
               onClick={() => onNavigate && onNavigate('tools')}
               style={{ display: 'flex', alignItems: 'center', gap: '0.55rem', cursor: 'pointer' }}
             >
-              <Wrench size={19} color="#FFFFFF" strokeWidth={2.4} style={{ flexShrink: 0 }} />
+              <Wrench size={19} color="#C084FC" strokeWidth={2.4} style={{ flexShrink: 0 }} />
               <div>
                 <span style={{ fontFamily: "'Outfit', sans-serif", fontWeight: 800, fontSize: '0.86rem', color: '#FFFFFF' }}>
                   Free
@@ -1103,7 +1106,7 @@ export default function HeroSection({ onNavigate }) {
               onClick={() => onNavigate && onNavigate('interview-pro')}
               style={{ display: 'flex', alignItems: 'center', gap: '0.55rem', cursor: 'pointer' }}
             >
-              <Bot size={19} color="#FFFFFF" strokeWidth={2.4} style={{ flexShrink: 0 }} />
+              <Bot size={19} color="#38BDF8" strokeWidth={2.4} style={{ flexShrink: 0 }} />
               <div>
                 <span style={{ fontFamily: "'Outfit', sans-serif", fontWeight: 800, fontSize: '0.86rem', color: '#FFFFFF' }}>
                   AI-Powered
