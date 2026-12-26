@@ -706,6 +706,19 @@ export default function AdminDashboard({ onNavigate, onLogout }) {
   const [scholarshipEditModalOpen, setScholarshipEditModalOpen] = useState(false);
   const [editingScholarship, setEditingScholarship] = useState(null);
   const [savingScholarship, setSavingScholarship] = useState(false);
+  const [adminScholarshipView, setAdminScholarshipView] = useState('listings');
+  const [adminScholarshipReports, setAdminScholarshipReports] = useState([]);
+  const [uploadingSchLogo, setUploadingSchLogo] = useState(false);
+
+  const fetchAdminScholarshipReports = async () => {
+    const token = getAdminToken();
+    const headers = token ? { 'Authorization': `Bearer ${token}` } : {};
+    try {
+      const res = await fetch('/api/admin/scholarships/reports', { headers });
+      const data = await res.json();
+      if (data.success) setAdminScholarshipReports(data.reports || []);
+    } catch {}
+  };
 
   const fetchAdminScholarships = async () => {
     setLoadingAdminScholarships(true);
@@ -718,10 +731,63 @@ export default function AdminDashboard({ onNavigate, onLogout }) {
         setAdminScholarships(data.scholarships || []);
         if (data.stats) setAdminScholarshipStats(data.stats);
       }
+      fetchAdminScholarshipReports();
     } catch (err) {
       console.error('Error fetching admin scholarships:', err);
     } finally {
       setLoadingAdminScholarships(false);
+    }
+  };
+
+  const handleToggleScholarshipLifecycle = async (id, patch) => {
+    try {
+      const token = getAdminToken();
+      const res = await fetch(`/api/admin/scholarships/${id}/toggle-status`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'Authorization': `Bearer ${token}` },
+        body: JSON.stringify(patch)
+      });
+      if (res.ok) fetchAdminScholarships();
+    } catch (err) {
+      console.error('Toggle status error:', err);
+    }
+  };
+
+  const handleResolveScholarshipReport = async (reportId, status) => {
+    try {
+      const token = getAdminToken();
+      const adminNote = window.prompt('Resolution note (optional):', status === 'resolved' ? 'Updated verified listing' : 'Dismissed after verification') || '';
+      const res = await fetch(`/api/admin/scholarships/reports/${reportId}`, {
+        method: 'PATCH',
+        headers: { 'Content-Type': 'application/json', 'Authorization': `Bearer ${token}` },
+        body: JSON.stringify({ status, adminNote })
+      });
+      if (res.ok) fetchAdminScholarshipReports();
+    } catch {}
+  };
+
+  const handleUploadScholarshipLogo = async (file) => {
+    if (!file) return;
+    setUploadingSchLogo(true);
+    try {
+      const token = getAdminToken();
+      const formData = new FormData();
+      formData.append('logo', file);
+      const res = await fetch('/api/admin/scholarships/upload-logo', {
+        method: 'POST',
+        headers: { 'Authorization': `Bearer ${token}` },
+        body: formData
+      });
+      const data = await res.json();
+      if (data.success && data.logoUrl) {
+        setEditingScholarship(prev => ({ ...prev, providerLogo: data.logoUrl }));
+      } else {
+        alert(data.message || 'Logo upload failed');
+      }
+    } catch {
+      alert('Failed to upload logo');
+    } finally {
+      setUploadingSchLogo(false);
     }
   };
 
@@ -6435,7 +6501,34 @@ export default function AdminDashboard({ onNavigate, onLogout }) {
                     <Search size={15} color="#94a3b8" style={{ position: 'absolute', left: '0.75rem', top: '50%', transform: 'translateY(-50%)' }} />
                   </div>
 
-                  <select
+                    <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', flexWrap: 'wrap' }}>
+                      <button
+                        type="button"
+                        onClick={() => setAdminScholarshipView('listings')}
+                        style={{
+                          padding: '0.5rem 0.9rem', borderRadius: '8px', border: 'none',
+                          backgroundColor: adminScholarshipView === 'listings' ? '#111111' : '#f1f5f9',
+                          color: adminScholarshipView === 'listings' ? '#ffffff' : '#334155',
+                          fontWeight: 700, fontSize: '0.82rem', cursor: 'pointer'
+                        }}
+                      >
+                        Listings ({adminScholarships.length})
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() => setAdminScholarshipView('reports')}
+                        style={{
+                          padding: '0.5rem 0.9rem', borderRadius: '8px', border: 'none',
+                          backgroundColor: adminScholarshipView === 'reports' ? '#dc2626' : '#fef2f2',
+                          color: adminScholarshipView === 'reports' ? '#ffffff' : '#b91c1c',
+                          fontWeight: 700, fontSize: '0.82rem', cursor: 'pointer'
+                        }}
+                      >
+                        Student Reports ({adminScholarshipReports.filter(r => r.status === 'open').length} Open)
+                      </button>
+                    </div>
+
+                    <select
                     value={adminScholarshipFilterStatus}
                     onChange={e => setAdminScholarshipFilterStatus(e.target.value)}
                     style={{
@@ -6446,8 +6539,11 @@ export default function AdminDashboard({ onNavigate, onLogout }) {
                     <option value="all">All Statuses</option>
                     <option value="published">Published</option>
                     <option value="pending_verification">Pending Verification</option>
-                    <option value="needs_review">Needs Review</option>
-                    <option value="closed">Closed</option>
+                    <option value="needs_review">Unverified / Needs Review</option>
+                    <option value="open">Cycle: Open</option>
+                    <option value="upcoming">Cycle: Upcoming</option>
+                    <option value="always_open">Cycle: Always Open</option>
+                    <option value="closed">Expired / Closed</option>
                   </select>
 
                   <select
@@ -6471,7 +6567,10 @@ export default function AdminDashboard({ onNavigate, onLogout }) {
 
                 <div style={{ fontSize: '0.82rem', color: '#64748b', fontWeight: 600 }}>
                   Showing {adminScholarships.filter(s => {
-                    if (adminScholarshipFilterStatus !== 'all' && s.status !== adminScholarshipFilterStatus) return false;
+                    if (adminScholarshipFilterStatus === 'needs_review') { if (s.applicationLinkVerified && s.verificationStatus === 'verified') return false; }
+                    else if (adminScholarshipFilterStatus === 'closed') { if (s.applicationStatus !== 'closed' && s.status !== 'expired') return false; }
+                    else if (['open', 'upcoming', 'always_open'].includes(adminScholarshipFilterStatus)) { if (s.applicationStatus !== adminScholarshipFilterStatus) return false; }
+                    else if (adminScholarshipFilterStatus !== 'all' && s.status !== adminScholarshipFilterStatus) return false;
                     if (adminScholarshipFilterCategory !== 'all' && s.category !== adminScholarshipFilterCategory) return false;
                     if (adminScholarshipSearch.trim()) {
                       const q = adminScholarshipSearch.toLowerCase();
@@ -6484,7 +6583,44 @@ export default function AdminDashboard({ onNavigate, onLogout }) {
                 </div>
               </div>
 
-              {/* SCHOLARSHIPS TABLE */}
+              {adminScholarshipView === 'reports' ? (
+                <div style={{ backgroundColor: '#ffffff', borderRadius: '16px', border: '1.5px solid #e2e8f0', padding: '1.5rem' }}>
+                  <h3 style={{ margin: '0 0 1rem', fontSize: '1.05rem', fontWeight: 800, color: '#1e293b' }}>
+                    Student Incorrect Information & Broken Link Reports
+                  </h3>
+                  {adminScholarshipReports.length === 0 ? (
+                    <p style={{ color: '#64748b', fontSize: '0.86rem' }}>No student reports logged yet.</p>
+                  ) : (
+                    <div style={{ display: 'flex', flexDirection: 'column', gap: '0.75rem' }}>
+                      {adminScholarshipReports.map(rep => (
+                        <div key={rep.id} style={{ padding: '1rem', borderRadius: '12px', border: '1px solid #e2e8f0', backgroundColor: '#f8fafc', display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '0.75rem' }}>
+                          <div>
+                            <div style={{ display: 'flex', alignItems: 'center', gap: '0.45rem' }}>
+                              <span style={{ fontSize: '0.72rem', fontWeight: 800, padding: '0.16rem 0.5rem', borderRadius: '6px', backgroundColor: rep.status === 'open' ? '#fee2e2' : '#dcfce7', color: rep.status === 'open' ? '#dc2626' : '#166534', textTransform: 'uppercase' }}>
+                                {rep.status}
+                              </span>
+                              <span style={{ fontWeight: 800, color: '#1e293b', fontSize: '0.9rem' }}>{rep.scholarshipTitle || rep.scholarshipId}</span>
+                            </div>
+                            <div style={{ fontSize: '0.82rem', fontWeight: 700, color: '#b91c1c', marginTop: '0.25rem' }}>{rep.reason}</div>
+                            {rep.details && <div style={{ fontSize: '0.78rem', color: '#475569', marginTop: '0.2rem' }}>{rep.details}</div>}
+                          </div>
+                          {rep.status === 'open' && (
+                            <div style={{ display: 'flex', gap: '0.45rem' }}>
+                              <button type="button" onClick={() => handleResolveScholarshipReport(rep.id, 'resolved')} style={{ padding: '0.4rem 0.75rem', borderRadius: '8px', border: 'none', backgroundColor: '#059669', color: '#ffffff', fontWeight: 700, fontSize: '0.76rem', cursor: 'pointer' }}>
+                                Mark Resolved
+                              </button>
+                              <button type="button" onClick={() => handleResolveScholarshipReport(rep.id, 'dismissed')} style={{ padding: '0.4rem 0.75rem', borderRadius: '8px', border: '1px solid #cbd5e1', backgroundColor: '#ffffff', color: '#475569', fontWeight: 700, fontSize: '0.76rem', cursor: 'pointer' }}>
+                                Dismiss
+                              </button>
+                            </div>
+                          )}
+                        </div>
+                      ))}
+                    </div>
+                  )}
+                </div>
+              ) : (
+              /* SCHOLARSHIPS TABLE */
               <div style={{
                 backgroundColor: '#ffffff', borderRadius: '16px', border: '1.5px solid #e2e8f0',
                 overflow: 'hidden', boxShadow: '0 4px 12px rgba(0,0,0,0.02)'
@@ -6512,7 +6648,10 @@ export default function AdminDashboard({ onNavigate, onLogout }) {
                           </td>
                         </tr>
                       ) : adminScholarships.filter(s => {
-                        if (adminScholarshipFilterStatus !== 'all' && s.status !== adminScholarshipFilterStatus) return false;
+                        if (adminScholarshipFilterStatus === 'needs_review') { if (s.applicationLinkVerified && s.verificationStatus === 'verified') return false; }
+                        else if (adminScholarshipFilterStatus === 'closed') { if (s.applicationStatus !== 'closed' && s.status !== 'expired') return false; }
+                        else if (['open', 'upcoming', 'always_open'].includes(adminScholarshipFilterStatus)) { if (s.applicationStatus !== adminScholarshipFilterStatus) return false; }
+                        else if (adminScholarshipFilterStatus !== 'all' && s.status !== adminScholarshipFilterStatus) return false;
                         if (adminScholarshipFilterCategory !== 'all' && s.category !== adminScholarshipFilterCategory) return false;
                         if (adminScholarshipSearch.trim()) {
                           const q = adminScholarshipSearch.toLowerCase();
@@ -6529,7 +6668,10 @@ export default function AdminDashboard({ onNavigate, onLogout }) {
                         </tr>
                       ) : (
                         adminScholarships.filter(s => {
-                          if (adminScholarshipFilterStatus !== 'all' && s.status !== adminScholarshipFilterStatus) return false;
+                          if (adminScholarshipFilterStatus === 'needs_review') { if (s.applicationLinkVerified && s.verificationStatus === 'verified') return false; }
+                          else if (adminScholarshipFilterStatus === 'closed') { if (s.applicationStatus !== 'closed' && s.status !== 'expired') return false; }
+                          else if (['open', 'upcoming', 'always_open'].includes(adminScholarshipFilterStatus)) { if (s.applicationStatus !== adminScholarshipFilterStatus) return false; }
+                          else if (adminScholarshipFilterStatus !== 'all' && s.status !== adminScholarshipFilterStatus) return false;
                           if (adminScholarshipFilterCategory !== 'all' && s.category !== adminScholarshipFilterCategory) return false;
                           if (adminScholarshipSearch.trim()) {
                             const q = adminScholarshipSearch.toLowerCase();
@@ -6663,8 +6805,21 @@ export default function AdminDashboard({ onNavigate, onLogout }) {
                                     </>
                                   )}
 
+                                  <button
+                                    type="button"
+                                    onClick={() => handleToggleScholarshipLifecycle(s.id, { status: s.status === 'published' ? 'archived' : 'published' })}
+                                    title={s.status === 'published' ? 'Unpublish' : 'Publish'}
+                                    style={{
+                                      padding: '0.28rem 0.55rem', borderRadius: '6px', border: '1px solid #cbd5e1',
+                                      backgroundColor: s.status === 'published' ? '#f8fafc' : '#ecfdf5',
+                                      color: s.status === 'published' ? '#475569' : '#059669', fontSize: '0.72rem', fontWeight: 700, cursor: 'pointer'
+                                    }}
+                                  >
+                                    {s.status === 'published' ? 'Unpublish' : 'Publish'}
+                                  </button>
+
                                   <a
-                                    href={s.applicationUrl}
+                                    href={s.rawApplicationUrl || s.applicationUrl || s.officialWebsite || '#'}
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     title="Open Official Portal"
@@ -6678,7 +6833,7 @@ export default function AdminDashboard({ onNavigate, onLogout }) {
 
                                   <button
                                     onClick={() => {
-                                      setEditingScholarship({ ...s });
+                                      setEditingScholarship({ ...s, applicationUrl: s.rawApplicationUrl || s.applicationUrl || '' });
                                       setScholarshipEditModalOpen(true);
                                     }}
                                     title="Edit Scholarship"
@@ -6710,6 +6865,7 @@ export default function AdminDashboard({ onNavigate, onLogout }) {
                   </table>
                 </div>
               </div>
+              )}
 
               {/* EDIT / CREATE SCHOLARSHIP MODAL */}
               {scholarshipEditModalOpen && editingScholarship && (
@@ -6837,21 +6993,139 @@ export default function AdminDashboard({ onNavigate, onLogout }) {
                         </div>
                       </div>
 
-                      <div>
-                        <label style={{ display: 'block', fontSize: '0.78rem', fontWeight: 700, color: '#334155', marginBottom: '0.35rem' }}>
-                          Official Application / Portal URL *
+                      <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1rem' }}>
+                        <div>
+                          <label style={{ display: 'block', fontSize: '0.78rem', fontWeight: 700, color: '#334155', marginBottom: '0.35rem' }}>
+                            Official Application / Portal URL
+                          </label>
+                          <input
+                            type="url"
+                            value={editingScholarship.applicationUrl || ''}
+                            onChange={e => setEditingScholarship({ ...editingScholarship, applicationUrl: e.target.value })}
+                            style={{ width: '100%', padding: '0.6rem 0.8rem', borderRadius: '8px', border: '1px solid #cbd5e1', fontSize: '0.85rem' }}
+                            placeholder="https://scholarships.gov.in/"
+                          />
+                        </div>
+                        <div>
+                          <label style={{ display: 'block', fontSize: '0.78rem', fontWeight: 700, color: '#334155', marginBottom: '0.35rem' }}>
+                            Official Provider Website
+                          </label>
+                          <input
+                            type="url"
+                            value={editingScholarship.officialWebsite || ''}
+                            onChange={e => setEditingScholarship({ ...editingScholarship, officialWebsite: e.target.value })}
+                            style={{ width: '100%', padding: '0.6rem 0.8rem', borderRadius: '8px', border: '1px solid #cbd5e1', fontSize: '0.85rem' }}
+                            placeholder="https://provider-official-site.org/"
+                          />
+                        </div>
+                      </div>
+
+                      <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr 1fr', gap: '0.85rem' }}>
+                        <div>
+                          <label style={{ display: 'block', fontSize: '0.78rem', fontWeight: 700, color: '#334155', marginBottom: '0.35rem' }}>
+                            Application Cycle Status
+                          </label>
+                          <select
+                            value={editingScholarship.applicationStatus || 'open'}
+                            onChange={e => setEditingScholarship({ ...editingScholarship, applicationStatus: e.target.value })}
+                            style={{ width: '100%', padding: '0.6rem 0.8rem', borderRadius: '8px', border: '1px solid #cbd5e1', fontSize: '0.85rem', backgroundColor: '#ffffff' }}
+                          >
+                            <option value="open">Open</option>
+                            <option value="upcoming">Upcoming</option>
+                            <option value="always_open">Always Open</option>
+                            <option value="closed">Closed</option>
+                          </select>
+                        </div>
+
+                        <div>
+                          <label style={{ display: 'block', fontSize: '0.78rem', fontWeight: 700, color: '#334155', marginBottom: '0.35rem' }}>
+                            Publish Visibility
+                          </label>
+                          <select
+                            value={editingScholarship.status || 'published'}
+                            onChange={e => setEditingScholarship({ ...editingScholarship, status: e.target.value, verified: e.target.value === 'published' })}
+                            style={{ width: '100%', padding: '0.6rem 0.8rem', borderRadius: '8px', border: '1px solid #cbd5e1', fontSize: '0.85rem', backgroundColor: '#ffffff' }}
+                          >
+                            <option value="published">Published (Live)</option>
+                            <option value="pending_verification">Pending Verification</option>
+                            <option value="archived">Archived / Unpublished</option>
+                            <option value="expired">Expired</option>
+                          </select>
+                        </div>
+
+                        <div>
+                          <label style={{ display: 'block', fontSize: '0.78rem', fontWeight: 700, color: '#334155', marginBottom: '0.35rem' }}>
+                            Provider Logo Upload
+                          </label>
+                          <input
+                            type="file"
+                            accept="image/png,image/jpeg,image/webp,image/svg+xml"
+                            disabled={uploadingSchLogo}
+                            onChange={e => handleUploadScholarshipLogo(e.target.files?.[0])}
+                            style={{ fontSize: '0.76rem', width: '100%' }}
+                          />
+                        </div>
+                      </div>
+
+                      <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr 1fr', gap: '0.85rem' }}>
+                        <div>
+                          <label style={{ display: 'block', fontSize: '0.78rem', fontWeight: 700, color: '#334155', marginBottom: '0.35rem' }}>
+                            States (comma-separated)
+                          </label>
+                          <input
+                            type="text"
+                            value={Array.isArray(editingScholarship.states) ? editingScholarship.states.join(', ') : (editingScholarship.location || 'All India')}
+                            onChange={e => {
+                              const arr = e.target.value.split(',').map(x => x.trim()).filter(Boolean);
+                              setEditingScholarship({ ...editingScholarship, states: arr, location: arr[0] || 'All India' });
+                            }}
+                            style={{ width: '100%', padding: '0.6rem 0.8rem', borderRadius: '8px', border: '1px solid #cbd5e1', fontSize: '0.85rem' }}
+                          />
+                        </div>
+                        <div>
+                          <label style={{ display: 'block', fontSize: '0.78rem', fontWeight: 700, color: '#334155', marginBottom: '0.35rem' }}>
+                            Income Cap INR (Numeric)
+                          </label>
+                          <input
+                            type="number"
+                            value={editingScholarship.incomeLimitNumeric ?? ''}
+                            onChange={e => setEditingScholarship({ ...editingScholarship, incomeLimitNumeric: e.target.value ? Number(e.target.value) : null })}
+                            style={{ width: '100%', padding: '0.6rem 0.8rem', borderRadius: '8px', border: '1px solid #cbd5e1', fontSize: '0.85rem' }}
+                            placeholder="e.g. 450000"
+                          />
+                        </div>
+                        <div>
+                          <label style={{ display: 'block', fontSize: '0.78rem', fontWeight: 700, color: '#334155', marginBottom: '0.35rem' }}>
+                            Min Percentage (Numeric)
+                          </label>
+                          <input
+                            type="number"
+                            step="0.5"
+                            value={editingScholarship.percentageRequirement ?? ''}
+                            onChange={e => setEditingScholarship({ ...editingScholarship, percentageRequirement: e.target.value ? Number(e.target.value) : null })}
+                            style={{ width: '100%', padding: '0.6rem 0.8rem', borderRadius: '8px', border: '1px solid #cbd5e1', fontSize: '0.85rem' }}
+                            placeholder="e.g. 60"
+                          />
+                        </div>
+                      </div>
+
+                      <div style={{ display: 'flex', flexWrap: 'wrap', gap: '1.25rem', alignItems: 'center' }}>
+                        <label style={{ display: 'flex', alignItems: 'center', gap: '0.4rem', fontSize: '0.8rem', fontWeight: 700, color: '#334155' }}>
+                          <input
+                            type="checkbox"
+                            checked={Boolean(editingScholarship.applicationLinkVerified)}
+                            onChange={e => setEditingScholarship({ ...editingScholarship, applicationLinkVerified: e.target.checked, verificationStatus: e.target.checked ? 'verified' : 'needs_review' })}
+                          />
+                          <span>Official Application Link Verified</span>
                         </label>
-                        <input
-                          type="url"
-                          required
-                          value={editingScholarship.applicationUrl || ''}
-                          onChange={e => setEditingScholarship({ ...editingScholarship, applicationUrl: e.target.value })}
-                          style={{ width: '100%', padding: '0.6rem 0.8rem', borderRadius: '8px', border: '1px solid #cbd5e1', fontSize: '0.85rem' }}
-                          placeholder="https://scholarships.gov.in/ or official foundation portal"
-                        />
-                        <span style={{ fontSize: '0.72rem', color: '#64748b', marginTop: '0.2rem', display: 'block' }}>
-                          Must be an authentic official government or registered trust portal.
-                        </span>
+                        <label style={{ display: 'flex', alignItems: 'center', gap: '0.4rem', fontSize: '0.8rem', fontWeight: 700, color: '#334155' }}>
+                          <input type="checkbox" checked={Boolean(editingScholarship.meritBased)} onChange={e => setEditingScholarship({ ...editingScholarship, meritBased: e.target.checked })} />
+                          <span>Merit-Based</span>
+                        </label>
+                        <label style={{ display: 'flex', alignItems: 'center', gap: '0.4rem', fontSize: '0.8rem', fontWeight: 700, color: '#334155' }}>
+                          <input type="checkbox" checked={Boolean(editingScholarship.needBased)} onChange={e => setEditingScholarship({ ...editingScholarship, needBased: e.target.checked })} />
+                          <span>Need-Based</span>
+                        </label>
                       </div>
 
                       <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1rem' }}>

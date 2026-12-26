@@ -1,83 +1,86 @@
 // src/pages/ScholarshipDetailPage.jsx
 import React, { useState, useEffect } from 'react';
 import {
-  GraduationCap, MapPin, Building2, Calendar, ArrowLeft, ArrowUpRight,
-  Bookmark, CheckCircle2, ShieldCheck, Share2, AlertCircle, Clock,
-  Globe, DollarSign, Award, ChevronRight, UserCheck, Layers, ListChecks,
-  ExternalLink, Check, Copy, HeartHandshake, Landmark, Sparkles, Star
+  ArrowLeft, ArrowUpRight, Bookmark, CheckCircle2, ShieldCheck, Share2,
+  AlertTriangle, Clock, Globe, Award, Layers, ListChecks, ExternalLink,
+  Check, Copy, Sparkles, HelpCircle, Flag, Calendar, ChevronDown,
+  ChevronUp, FilePlus2, XCircle, X
 } from 'lucide-react';
 import ScholarshipTrackModal from '../components/ScholarshipTrackModal';
 import ProviderLogo from '../components/ProviderLogo';
+import { scholarshipFetch, getAuthToken, formatLastVerifiedDate } from '../utils/scholarshipApi';
+import { useTheme } from '../context/ThemeContext';
 
 export default function ScholarshipDetailPage({ slug, onNavigate, onOpenAuth }) {
+  const { isDark } = useTheme();
+  const isLoggedIn = Boolean(getAuthToken());
+
   const [scholarship, setScholarship] = useState(null);
+  const [userMatch, setUserMatch] = useState(null);
   const [relatedScholarships, setRelatedScholarships] = useState([]);
   const [loading, setLoading] = useState(true);
   const [errorMsg, setErrorMsg] = useState('');
+
   const [isBookmarked, setIsBookmarked] = useState(false);
   const [trackingModalOpen, setTrackingModalOpen] = useState(false);
   const [trackingRecord, setTrackingRecord] = useState(null);
   const [copied, setCopied] = useState(false);
   const [copiedDocs, setCopiedDocs] = useState(false);
+  const [syncedDocsMsg, setSyncedDocsMsg] = useState('');
+  const [openFaqIdx, setOpenFaqIdx] = useState(0);
+
+  // Report Incorrect Information Modal
+  const [reportModalOpen, setReportModalOpen] = useState(false);
+  const [reportReason, setReportReason] = useState('Broken or Dead Application Link');
+  const [reportDetails, setReportDetails] = useState('');
+  const [submittingReport, setSubmittingReport] = useState(false);
+  const [reportFeedback, setReportFeedback] = useState('');
 
   useEffect(() => {
     if (!slug) return;
-    const fetchDetail = async () => {
+    const loadDetail = async () => {
       setLoading(true);
       setErrorMsg('');
       try {
-        const res = await fetch(`/api/scholarships/${slug}`);
-        if (!res.ok || !(res.headers.get('content-type') || '').includes('application/json')) {
-          setErrorMsg('Unable to connect to scholarship service. Please ensure the backend server is running.');
-          return;
-        }
-        const data = await res.json();
+        const data = await scholarshipFetch(`/api/scholarships/${slug}`);
         if (data.success && data.scholarship) {
           setScholarship(data.scholarship);
+          setUserMatch(data.userMatch || null);
           setRelatedScholarships(data.relatedScholarships || []);
         } else {
-          setErrorMsg(data.message || 'Scholarship not found or is no longer active.');
+          setErrorMsg(data.message || 'Scholarship not found or unpublished.');
         }
-      } catch (err) {
+      } catch {
         setErrorMsg('Network error while retrieving scholarship details.');
       } finally {
         setLoading(false);
       }
     };
-
-    fetchDetail();
+    loadDetail();
   }, [slug]);
 
-  // Fetch bookmark status and user application tracking
   useEffect(() => {
     if (!scholarship) return;
-    const fetchUserStatus = async () => {
-      try {
-        const [bmRes, trackRes] = await Promise.all([
-          fetch('/api/scholarships/user/bookmarks').then(r => r.json()).catch(() => ({})),
-          fetch('/api/scholarships/user/applications').then(r => r.json()).catch(() => ({}))
-        ]);
-        if (bmRes.success && Array.isArray(bmRes.bookmarkedIds)) {
-          setIsBookmarked(bmRes.bookmarkedIds.includes(scholarship.id));
-        }
-        if (trackRes.success && Array.isArray(trackRes.applications)) {
-          const rec = trackRes.applications.find(a => a.scholarshipId === scholarship.id);
-          if (rec) setTrackingRecord(rec);
-        }
-      } catch (e) {}
+    const fetchUserState = async () => {
+      const [bmRes, appRes] = await Promise.all([
+        scholarshipFetch('/api/scholarships/user/bookmarks'),
+        scholarshipFetch('/api/scholarships/user/applications')
+      ]);
+      if (bmRes.success && Array.isArray(bmRes.bookmarkedIds)) {
+        setIsBookmarked(bmRes.bookmarkedIds.includes(scholarship.id));
+      }
+      if (appRes.success && Array.isArray(appRes.applications)) {
+        const rec = appRes.applications.find((a) => a.scholarshipId === scholarship.id);
+        if (rec) setTrackingRecord(rec);
+      }
     };
-    fetchUserStatus();
+    fetchUserState();
   }, [scholarship]);
 
   const handleToggleBookmark = async () => {
     if (!scholarship) return;
-    try {
-      const res = await fetch(`/api/scholarships/${scholarship.id}/bookmark`, { method: 'POST' });
-      const data = await res.json();
-      if (data.success) {
-        setIsBookmarked(data.isBookmarked);
-      }
-    } catch (e) {}
+    const res = await scholarshipFetch(`/api/scholarships/${scholarship.id}/bookmark`, { method: 'POST' });
+    if (res.success) setIsBookmarked(res.isBookmarked);
   };
 
   const handleShare = () => {
@@ -88,895 +91,628 @@ export default function ScholarshipDetailPage({ slug, onNavigate, onOpenAuth }) 
     }
   };
 
-  const handleCopyDocsList = () => {
-    if (!scholarship || !scholarship.documentsRequired) return;
-    const listText = scholarship.documentsRequired.map((d, i) => `${i + 1}. ${d}`).join('\n');
-    if (navigator.clipboard) {
-      navigator.clipboard.writeText(`Documents Required for ${scholarship.title}:\n\n${listText}`);
-      setCopiedDocs(true);
-      setTimeout(() => setCopiedDocs(false), 2000);
+  const handleCopyDocs = () => {
+    const docs = scholarship?.documentsRequired || scholarship?.required_documents || [];
+    if (!docs.length || !navigator.clipboard) return;
+    navigator.clipboard.writeText(
+      `Documents Required for ${scholarship.title}:\n\n${docs.map((d, i) => `${i + 1}. ${d}`).join('\n')}`
+    );
+    setCopiedDocs(true);
+    setTimeout(() => setCopiedDocs(false), 2000);
+  };
+
+  const handleSyncDocsToChecklist = async () => {
+    if (!isLoggedIn) {
+      onOpenAuth?.('login');
+      return;
+    }
+    const docs = scholarship?.documentsRequired || scholarship?.required_documents || [];
+    const res = await scholarshipFetch('/api/scholarships/user/checklist/add-scheme-docs', {
+      method: 'POST',
+      body: JSON.stringify({ documents: docs, scholarshipTitle: scholarship.title })
+    });
+    if (res.success) {
+      setSyncedDocsMsg(
+        res.addedCount > 0
+          ? `Added ${res.addedCount} document(s) to your personal checklist.`
+          : 'All required documents are already covered in your checklist.'
+      );
+      setTimeout(() => setSyncedDocsMsg(''), 4000);
     }
   };
 
-  // Provider Logo / Emblem Helper
-  const renderProviderLogo = (sch, size = 64) => {
-    if (!sch) return null;
-    return (
-      <ProviderLogo
-        logoUrl={sch.providerLogo}
-        providerName={sch.providerName}
-        size={size}
-        borderRadius={16}
-      />
-    );
+  const handleSubmitReport = async (e) => {
+    e.preventDefault();
+    if (!scholarship) return;
+    setSubmittingReport(true);
+    try {
+      const res = await scholarshipFetch(`/api/scholarships/${scholarship.id}/report`, {
+        method: 'POST',
+        body: JSON.stringify({ reason: reportReason, details: reportDetails })
+      });
+      if (res.success) {
+        setReportFeedback('Report submitted. Thank you for helping keep scholarship links accurate.');
+        setReportDetails('');
+        setTimeout(() => {
+          setReportModalOpen(false);
+          setReportFeedback('');
+        }, 1600);
+      }
+    } finally {
+      setSubmittingReport(false);
+    }
   };
 
+  const pageBg = isDark ? '#070709' : '#F8FAFC';
+  const cardBg = isDark ? '#111114' : '#FFFFFF';
+  const surfaceBg = isDark ? '#18181C' : '#F1F5F9';
+  const borderCol = isDark ? '#27272A' : '#E2E8F0';
+  const textPrimary = isDark ? '#F4F4F5' : '#0F172A';
+  const textSecondary = isDark ? '#A1A1AA' : '#475569';
 
   if (loading) {
     return (
-      <div style={{ minHeight: '80vh', display: 'flex', alignItems: 'center', justifyContent: 'center', backgroundColor: '#F8F9FA' }}>
-        <div style={{ textAlign: 'center' }}>
-          <div style={{
-            width: '48px',
-            height: '48px',
-            borderRadius: '50%',
-            border: '3px solid #EEDBBE',
-            borderTopColor: '#8A5D00',
-            animation: 'spin 0.8s linear infinite',
-            margin: '0 auto 1rem'
-          }} />
-          <div style={{ fontSize: '0.95rem', fontWeight: 700, color: '#334155' }}>
-            Loading scholarship verification details...
-          </div>
-          <style>{`@keyframes spin { 100% { transform: rotate(360deg); } }`}</style>
-        </div>
+      <div style={{ minHeight: '70vh', backgroundColor: pageBg, padding: '3rem 1.25rem', textAlign: 'center', color: textSecondary }}>
+        Loading verified scholarship details...
       </div>
     );
   }
 
   if (errorMsg || !scholarship) {
     return (
-      <div style={{ maxWidth: '800px', margin: '4rem auto', padding: '2rem 1.5rem', textAlign: 'center', backgroundColor: '#FFFFFF', borderRadius: '24px', border: '1.5px solid #E4E4E7' }}>
-        <div style={{
-          width: '56px',
-          height: '56px',
-          borderRadius: '50%',
-          backgroundColor: '#FEF2F2',
-          display: 'inline-flex',
-          alignItems: 'center',
-          justifyContent: 'center',
-          color: '#DC2626',
-          marginBottom: '1rem'
-        }}>
-          <AlertCircle size={28} />
+      <div style={{ minHeight: '70vh', backgroundColor: pageBg, padding: '3rem 1.25rem', textAlign: 'center' }}>
+        <div style={{ maxWidth: '500px', margin: '0 auto', backgroundColor: cardBg, border: `1.5px solid ${borderCol}`, borderRadius: '20px', padding: '2rem' }}>
+          <AlertTriangle size={38} color="#DC2626" style={{ marginBottom: '0.75rem' }} />
+          <h2 style={{ margin: '0 0 0.5rem', color: textPrimary }}>{errorMsg || 'Scholarship Not Found'}</h2>
+          <button
+            type="button"
+            onClick={() => (onNavigate ? onNavigate('scholarships') : (window.location.href = '/scholarships'))}
+            style={{ marginTop: '1rem', padding: '0.65rem 1.25rem', borderRadius: '10px', border: 'none', backgroundColor: isDark ? '#F59E0B' : '#111111', color: isDark ? '#111111' : '#FFFFFF', fontWeight: 800, cursor: 'pointer' }}
+          >
+            Back to Scholarships
+          </button>
         </div>
-        <h2 style={{ fontSize: '1.4rem', fontWeight: 800, color: '#1C1E21', margin: '0 0 0.5rem' }}>
-          Scholarship Listing Unavailable
-        </h2>
-        <p style={{ fontSize: '0.9rem', color: '#65676B', maxWidth: '440px', margin: '0 auto 1.5rem' }}>
-          {errorMsg || 'The scholarship could not be found or has concluded.'}
-        </p>
-        <button
-          onClick={() => onNavigate ? onNavigate('scholarships') : window.location.href = '/scholarships'}
-          style={{
-            padding: '0.65rem 1.5rem',
-            backgroundColor: '#111111',
-            color: '#FFFFFF',
-            borderRadius: '9999px',
-            fontWeight: 700,
-            fontSize: '0.88rem',
-            border: 'none',
-            cursor: 'pointer'
-          }}
-        >
-          Return to Scholarships Board
-        </button>
       </div>
     );
   }
 
-  return (
-    <div style={{ backgroundColor: '#F8F9FA', minHeight: '100vh', fontFamily: "'Plus Jakarta Sans', sans-serif", color: '#1C1E21', paddingBottom: '5rem' }}>
-      
-      {/* 1. BREADCRUMBS & BACK BUTTON */}
-      <div className="container" style={{ padding: '1.25rem 1.5rem 0.75rem' }}>
-        <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '0.75rem' }}>
-          <div style={{ display: 'flex', alignItems: 'center', gap: '0.45rem', fontSize: '0.82rem', color: '#65676B', fontWeight: 600 }}>
-            <button
-              onClick={() => onNavigate ? onNavigate('home') : window.location.href = '/'}
-              style={{ background: 'none', border: 'none', color: '#65676B', cursor: 'pointer', padding: 0, fontWeight: 600 }}
-            >
-              Home
-            </button>
-            <ChevronRight size={14} />
-            <button
-              onClick={() => onNavigate ? onNavigate('more') : window.location.href = '/more'}
-              style={{ background: 'none', border: 'none', color: '#65676B', cursor: 'pointer', padding: 0, fontWeight: 600 }}
-            >
-              More
-            </button>
-            <ChevronRight size={14} />
-            <button
-              onClick={() => onNavigate ? onNavigate('scholarships') : window.location.href = '/scholarships'}
-              style={{ background: 'none', border: 'none', color: '#65676B', cursor: 'pointer', padding: 0, fontWeight: 600 }}
-            >
-              Scholarships
-            </button>
-            <ChevronRight size={14} />
-            <span style={{ color: '#1C1E21', fontWeight: 800, maxWidth: '280px', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>
-              {scholarship.title}
-            </span>
-          </div>
+  const s = scholarship;
+  const docsList = s.documentsRequired || s.required_documents || [];
+  const hasVerifiedApplyLink = Boolean(s.applicationLinkVerified && s.applicationUrl);
 
+  return (
+    <div style={{ minHeight: '100vh', backgroundColor: pageBg, color: textPrimary, padding: '1.75rem 1.25rem 4rem' }}>
+      <div style={{ maxWidth: '1200px', margin: '0 auto', display: 'flex', flexDirection: 'column', gap: '1.5rem' }}>
+        {/* Breadcrumb Bar */}
+        <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '0.75rem' }}>
           <button
-            onClick={() => onNavigate ? onNavigate('scholarships') : window.location.href = '/scholarships'}
+            type="button"
+            onClick={() => (onNavigate ? onNavigate('scholarships') : (window.location.href = '/scholarships'))}
             style={{
               display: 'inline-flex',
               alignItems: 'center',
               gap: '0.4rem',
-              backgroundColor: '#FFFFFF',
-              border: '1.5px solid #E2E8F0',
-              borderRadius: '9999px',
-              padding: '0.4rem 0.9rem',
-              fontSize: '0.8rem',
+              padding: '0.48rem 0.9rem',
+              borderRadius: '10px',
+              border: `1.5px solid ${borderCol}`,
+              backgroundColor: cardBg,
+              color: textPrimary,
+              fontSize: '0.82rem',
               fontWeight: 700,
-              color: '#334155',
               cursor: 'pointer'
             }}
           >
-            <ArrowLeft size={14} /> Back to All Scholarships
+            <ArrowLeft size={15} />
+            <span>Back to All Scholarships</span>
           </button>
-        </div>
-      </div>
 
-      {/* 2. VERIFIED OFFICIAL NOTIFICATION BANNER */}
-      <div className="container" style={{ margin: '0.25rem auto 1.25rem' }}>
-        <div style={{
-          backgroundColor: '#ECFDF5',
-          border: '1.5px solid #A7F3D0',
-          borderRadius: '16px',
-          padding: '0.85rem 1.25rem',
-          display: 'flex',
-          alignItems: 'center',
-          justifyContent: 'space-between',
-          flexWrap: 'wrap',
-          gap: '0.75rem'
-        }}>
-          <div style={{ display: 'flex', alignItems: 'center', gap: '0.65rem' }}>
-            <div style={{
-              width: '32px',
-              height: '32px',
-              borderRadius: '50%',
-              backgroundColor: '#059669',
-              color: '#FFFFFF',
-              display: 'flex',
-              alignItems: 'center',
-              justifyContent: 'center',
-              flexShrink: 0
-            }}>
-              <ShieldCheck size={18} />
-            </div>
-            <div>
-              <div style={{ fontSize: '0.88rem', fontWeight: 800, color: '#065F46' }}>
-                Verified Official Portal Listing
-              </div>
-              <div style={{ fontSize: '0.78rem', color: '#047857' }}>
-                This scheme was verified with the authentic official government / trust portal. Never pay any fee or registration charges.
-              </div>
-            </div>
+          <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
+            <button
+              type="button"
+              onClick={handleToggleBookmark}
+              style={{
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: '0.35rem',
+                padding: '0.48rem 0.85rem',
+                borderRadius: '10px',
+                border: `1.5px solid ${isBookmarked ? '#F59E0B' : borderCol}`,
+                backgroundColor: isBookmarked ? (isDark ? 'rgba(245,158,11,0.16)' : '#FFFBEB') : cardBg,
+                color: isBookmarked ? '#D97706' : textPrimary,
+                fontSize: '0.8rem',
+                fontWeight: 700,
+                cursor: 'pointer'
+              }}
+            >
+              <Bookmark size={14} fill={isBookmarked ? '#D97706' : 'none'} />
+              <span>{isBookmarked ? 'Saved' : 'Save'}</span>
+            </button>
+
+            <button
+              type="button"
+              onClick={handleShare}
+              style={{
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: '0.35rem',
+                padding: '0.48rem 0.85rem',
+                borderRadius: '10px',
+                border: `1.5px solid ${borderCol}`,
+                backgroundColor: cardBg,
+                color: textPrimary,
+                fontSize: '0.8rem',
+                fontWeight: 700,
+                cursor: 'pointer'
+              }}
+            >
+              {copied ? <Check size={14} color="#16A34A" /> : <Share2 size={14} />}
+              <span>{copied ? 'Link Copied' : 'Share'}</span>
+            </button>
+
+            <button
+              type="button"
+              onClick={() => setReportModalOpen(true)}
+              style={{
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: '0.35rem',
+                padding: '0.48rem 0.85rem',
+                borderRadius: '10px',
+                border: `1.5px solid ${borderCol}`,
+                backgroundColor: cardBg,
+                color: textSecondary,
+                fontSize: '0.8rem',
+                fontWeight: 700,
+                cursor: 'pointer'
+              }}
+            >
+              <Flag size={13} />
+              <span>Report Issue</span>
+            </button>
           </div>
-
-          <a
-            href={scholarship.applicationUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            style={{
-              display: 'inline-flex',
-              alignItems: 'center',
-              gap: '0.35rem',
-              backgroundColor: '#059669',
-              color: '#FFFFFF',
-              padding: '0.45rem 0.95rem',
-              borderRadius: '9999px',
-              fontSize: '0.8rem',
-              fontWeight: 800,
-              textDecoration: 'none'
-            }}
-          >
-            <span>Open Official Portal</span>
-            <ExternalLink size={13} />
-          </a>
         </div>
-      </div>
 
-      {/* 3. MAIN 2-COLUMN LAYOUT */}
-      <div className="container" style={{ margin: '0 auto' }}>
-        <div style={{
-          display: 'grid',
-          gridTemplateColumns: '1fr 340px',
-          gap: '1.75rem',
-          alignItems: 'start'
-        }} className="scholarship-detail-grid">
-          
-          {/* ======================================================== */}
-          {/* LEFT COLUMN: Main Scholarship Breakdown */}
-          {/* ======================================================== */}
-          <div style={{ display: 'flex', flexDirection: 'column', gap: '1.5rem' }}>
-            
-            {/* CARD 1: Header & Key Metrics */}
-            <div style={{
-              backgroundColor: '#FFFFFF',
-              border: '1.5px solid #E4E4E7',
-              borderRadius: '24px',
-              padding: '2rem',
-              boxShadow: '0 4px 16px rgba(0,0,0,0.03)'
-            }}>
-              {/* Badges & Actions */}
-              <div style={{ display: 'flex', alignItems: 'flex-start', justifyContent: 'space-between', gap: '1rem', marginBottom: '1.25rem' }}>
-                <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.45rem', alignItems: 'center' }}>
-                  <span style={{
-                    fontSize: '0.74rem',
+        {/* MASTER 2-COLUMN LAYOUT */}
+        <div style={{ display: 'grid', gridTemplateColumns: '1fr 360px', gap: '1.5rem', alignItems: 'start' }} className="pv-sch-detail-grid">
+          {/* LEFT MAIN CONTENT */}
+          <div style={{ display: 'flex', flexDirection: 'column', gap: '1.35rem', minWidth: 0 }}>
+            {/* OVERVIEW HERO CARD */}
+            <div style={{ backgroundColor: cardBg, border: `1.5px solid ${borderCol}`, borderRadius: '22px', padding: '1.75rem' }}>
+              <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.45rem', marginBottom: '0.9rem' }}>
+                <span
+                  style={{
+                    fontSize: '0.72rem',
                     fontWeight: 800,
-                    padding: '0.2rem 0.65rem',
+                    padding: '0.24rem 0.65rem',
                     borderRadius: '9999px',
-                    backgroundColor: scholarship.type === 'Government' ? '#EFF6FF' : scholarship.type === 'International' ? '#FAF5FF' : '#FAFAFA',
-                    color: scholarship.type === 'Government' ? '#1D4ED8' : scholarship.type === 'International' ? '#7E22CE' : '#8A5D00',
-                    border: '1px solid currentColor'
-                  }}>
-                    {scholarship.type}
+                    backgroundColor: s.applicationStatus === 'closed' ? '#FEE2E2' : s.applicationStatus === 'always_open' ? '#F3E8FF' : '#DCFCE7',
+                    color: s.applicationStatus === 'closed' ? '#991B1B' : s.applicationStatus === 'always_open' ? '#6B21A8' : '#166534',
+                    textTransform: 'uppercase'
+                  }}
+                >
+                  {s.applicationStatus === 'always_open' ? 'Always Open' : s.applicationStatus}
+                </span>
+                {s.isClosingSoon && s.daysLeft !== null && (
+                  <span style={{ fontSize: '0.72rem', fontWeight: 800, padding: '0.24rem 0.65rem', borderRadius: '9999px', backgroundColor: '#FEF2F2', color: '#DC2626' }}>
+                    Closing in {s.daysLeft} days
                   </span>
-
-                  <span style={{
-                    fontSize: '0.74rem',
-                    fontWeight: 700,
-                    padding: '0.2rem 0.65rem',
-                    borderRadius: '9999px',
-                    backgroundColor: '#F1F5F9',
-                    color: '#475569'
-                  }}>
-                    {scholarship.category}
-                  </span>
-
-                  {scholarship.featured && (
-                    <span style={{
-                      display: 'inline-flex',
-                      alignItems: 'center',
-                      gap: '0.25rem',
-                      fontSize: '0.74rem',
-                      fontWeight: 800,
-                      padding: '0.2rem 0.65rem',
-                      borderRadius: '9999px',
-                      backgroundColor: '#FAFAFA',
-                      color: '#8A5D00',
-                      border: '1px solid #F4F4F5'
-                    }}>
-                      <Star size={12} fill="#C88D2D" /> Featured Grant
-                    </span>
-                  )}
-                </div>
-
-                <div style={{ display: 'flex', alignItems: 'center', gap: '0.4rem' }}>
-                  <button
-                    onClick={handleShare}
-                    title="Copy Share Link"
-                    style={{
-                      background: '#F8FAFC',
-                      border: '1px solid #E2E8F0',
-                      borderRadius: '50%',
-                      width: '36px',
-                      height: '36px',
-                      display: 'flex',
-                      alignItems: 'center',
-                      justifyContent: 'center',
-                      cursor: 'pointer',
-                      color: copied ? '#059669' : '#64748B'
-                    }}
-                  >
-                    {copied ? <Check size={16} /> : <Share2 size={16} />}
-                  </button>
-
-                  <button
-                    onClick={handleToggleBookmark}
-                    title="Bookmark Scholarship"
-                    style={{
-                      background: isBookmarked ? '#FEF2F2' : '#F8FAFC',
-                      border: isBookmarked ? '1px solid #FCA5A5' : '1px solid #E2E8F0',
-                      borderRadius: '50%',
-                      width: '36px',
-                      height: '36px',
-                      display: 'flex',
-                      alignItems: 'center',
-                      justifyContent: 'center',
-                      cursor: 'pointer',
-                      color: isBookmarked ? '#DC2626' : '#64748B'
-                    }}
-                  >
-                    <Bookmark size={16} fill={isBookmarked ? '#DC2626' : 'none'} />
-                  </button>
-                </div>
+                )}
+                <span style={{ fontSize: '0.72rem', fontWeight: 700, padding: '0.24rem 0.65rem', borderRadius: '9999px', backgroundColor: surfaceBg, color: textSecondary }}>
+                  {s.type} • {s.category}
+                </span>
               </div>
 
-              {/* Title & Organization */}
-              <div style={{ display: 'flex', gap: '1.25rem', alignItems: 'flex-start', marginBottom: '1.75rem' }}>
-                {renderProviderLogo(scholarship, 64)}
-
-                <div style={{ flex: 1 }}>
-                  <h1 style={{
-                    margin: '0 0 0.45rem',
-                    fontSize: '1.65rem',
-                    fontWeight: 900,
-                    color: '#1C1E21',
-                    lineHeight: 1.25,
-                    letterSpacing: '-0.01em'
-                  }}>
-                    {scholarship.title}
+              <div style={{ display: 'flex', alignItems: 'flex-start', gap: '1rem', marginBottom: '1.25rem' }}>
+                <ProviderLogo src={s.providerLogo} providerName={s.providerName} type={s.type} size={56} />
+                <div>
+                  <h1 style={{ margin: 0, fontSize: 'clamp(1.35rem, 2.5vw, 1.85rem)', fontWeight: 900, lineHeight: 1.2, color: textPrimary }}>
+                    {s.title}
                   </h1>
-
-                  <div style={{
-                    display: 'flex',
-                    flexWrap: 'wrap',
-                    alignItems: 'center',
-                    gap: '1rem',
-                    fontSize: '0.88rem',
-                    color: '#65676B',
-                    fontWeight: 600
-                  }}>
-                    <span style={{ display: 'inline-flex', alignItems: 'center', gap: '0.35rem' }}>
-                      <Building2 size={15} color="#8A5D00" />
-                      <strong style={{ color: '#1E293B' }}>{scholarship.providerName}</strong>
-                    </span>
-                    <span style={{ display: 'inline-flex', alignItems: 'center', gap: '0.35rem' }}>
-                      <MapPin size={15} color="#94A3B8" />
-                      <span>{scholarship.location || 'All India'}</span>
-                    </span>
+                  <div style={{ marginTop: '0.3rem', fontSize: '0.92rem', fontWeight: 700, color: textSecondary }}>
+                    Offered by {s.providerName}
                   </div>
                 </div>
               </div>
 
-              {/* 4-Item Key Attribute Ribbon */}
-              <div style={{
-                backgroundColor: '#FFFFFF',
-                border: '1.5px solid #F4F4F5',
-                borderRadius: '16px',
-                padding: '1.25rem',
-                display: 'grid',
-                gridTemplateColumns: 'repeat(auto-fit, minmax(180px, 1fr))',
-                gap: '1rem'
-              }}>
+              {/* Overview Key Attributes Grid */}
+              <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(170px, 1fr))', gap: '0.75rem', padding: '1rem', borderRadius: '14px', backgroundColor: surfaceBg, border: `1px solid ${borderCol}` }}>
                 <div>
-                  <div style={{ fontSize: '0.72rem', color: '#8A5D00', fontWeight: 800, textTransform: 'uppercase' }}>
-                    GRANT AMOUNT
-                  </div>
-                  <div style={{ fontSize: '1.25rem', fontWeight: 900, color: '#8A5D00', marginTop: '0.15rem' }}>
-                    {scholarship.amount}
+                  <div style={{ fontSize: '0.68rem', fontWeight: 800, color: textSecondary, textTransform: 'uppercase' }}>Benefits & Amount</div>
+                  <div style={{ fontSize: '0.96rem', fontWeight: 900, color: '#D97706', marginTop: '0.15rem' }}>{s.amount}</div>
+                </div>
+                <div>
+                  <div style={{ fontSize: '0.68rem', fontWeight: 800, color: textSecondary, textTransform: 'uppercase' }}>Application Deadline</div>
+                  <div style={{ fontSize: '0.9rem', fontWeight: 800, color: textPrimary, marginTop: '0.15rem' }}>{s.deadline}</div>
+                </div>
+                <div>
+                  <div style={{ fontSize: '0.68rem', fontWeight: 800, color: textSecondary, textTransform: 'uppercase' }}>Eligible Level & State</div>
+                  <div style={{ fontSize: '0.86rem', fontWeight: 700, color: textPrimary, marginTop: '0.15rem' }}>
+                    {(s.educationLevels || []).join(', ')} • {s.location}
                   </div>
                 </div>
-
                 <div>
-                  <div style={{ fontSize: '0.72rem', color: '#64748B', fontWeight: 800, textTransform: 'uppercase' }}>
-                    APPLICATION DEADLINE
-                  </div>
-                  <div style={{ fontSize: '1.1rem', fontWeight: 800, color: '#1E293B', marginTop: '0.15rem', display: 'flex', alignItems: 'center', gap: '0.35rem' }}>
-                    <Clock size={16} color="#C88D2D" />
-                    <span>{scholarship.deadline}</span>
-                  </div>
-                </div>
-
-                <div>
-                  <div style={{ fontSize: '0.72rem', color: '#64748B', fontWeight: 800, textTransform: 'uppercase' }}>
-                    ELIGIBLE COURSES
-                  </div>
-                  <div style={{ fontSize: '0.88rem', fontWeight: 700, color: '#334155', marginTop: '0.15rem' }}>
-                    {scholarship.eligibleCourses ? scholarship.eligibleCourses.join(', ') : 'All Technical Courses'}
-                  </div>
-                </div>
-
-                <div>
-                  <div style={{ fontSize: '0.72rem', color: '#64748B', fontWeight: 800, textTransform: 'uppercase' }}>
-                    INCOME CEILING
-                  </div>
-                  <div style={{ fontSize: '0.88rem', fontWeight: 700, color: '#334155', marginTop: '0.15rem' }}>
-                    {scholarship.incomeCriteria || 'No Specific Income Limit'}
+                  <div style={{ fontSize: '0.68rem', fontWeight: 800, color: textSecondary, textTransform: 'uppercase' }}>Last Verified</div>
+                  <div style={{ fontSize: '0.86rem', fontWeight: 700, color: textPrimary, marginTop: '0.15rem' }}>
+                    {formatLastVerifiedDate(s.last_verified_at || s.lastVerifiedAt)}
                   </div>
                 </div>
               </div>
             </div>
 
-            {/* CARD 2: About This Scholarship */}
-            <div style={{
-              backgroundColor: '#FFFFFF',
-              border: '1.5px solid #E4E4E7',
-              borderRadius: '24px',
-              padding: '2rem',
-              boxShadow: '0 4px 16px rgba(0,0,0,0.03)'
-            }}>
-              <div style={{ display: 'flex', alignItems: 'center', gap: '0.55rem', marginBottom: '1rem' }}>
-                <GraduationCap size={20} color="#8A5D00" />
-                <h2 style={{ margin: 0, fontSize: '1.25rem', fontWeight: 800, color: '#1C1E21' }}>
-                  About This Scholarship
-                </h2>
+            {/* PERSONAL ELIGIBILITY VERDICT (WHEN SIGNED IN & PROFILED) */}
+            {userMatch && (
+              <div style={{ backgroundColor: cardBg, border: `1.5px solid ${userMatch.matchStatus === 'eligible' ? '#16A34A' : userMatch.matchStatus === 'not_eligible' ? '#DC2626' : '#F59E0B'}`, borderRadius: '20px', padding: '1.35rem' }}>
+                <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '0.5rem', marginBottom: '0.6rem' }}>
+                  <div style={{ display: 'flex', alignItems: 'center', gap: '0.45rem', fontWeight: 900, fontSize: '1rem', color: textPrimary }}>
+                    <Sparkles size={18} color="#F59E0B" />
+                    <span>Your Profile Match: {userMatch.matchScore}%</span>
+                  </div>
+                  <span style={{ fontSize: '0.75rem', fontWeight: 800, textTransform: 'uppercase', color: userMatch.matchStatus === 'eligible' ? '#16A34A' : userMatch.matchStatus === 'not_eligible' ? '#DC2626' : '#D97706' }}>
+                    {userMatch.matchStatus.replace('_', ' ')}
+                  </span>
+                </div>
+                <p style={{ margin: '0 0 0.75rem', fontSize: '0.84rem', color: textSecondary }}>{userMatch.explanation}</p>
+                <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.4rem' }}>
+                  {userMatch.passedRules.map((r, i) => (
+                    <span key={`p-${i}`} style={{ fontSize: '0.72rem', fontWeight: 700, padding: '0.22rem 0.55rem', borderRadius: '6px', backgroundColor: '#DCFCE7', color: '#166534' }}>✓ {r.reason}</span>
+                  ))}
+                  {userMatch.missingFields.map((r, i) => (
+                    <span key={`m-${i}`} style={{ fontSize: '0.72rem', fontWeight: 700, padding: '0.22rem 0.55rem', borderRadius: '6px', backgroundColor: '#FEF3C7', color: '#92400E' }}>? Missing {r.label}</span>
+                  ))}
+                  {userMatch.failedRules.map((r, i) => (
+                    <span key={`f-${i}`} style={{ fontSize: '0.72rem', fontWeight: 700, padding: '0.22rem 0.55rem', borderRadius: '6px', backgroundColor: '#FEE2E2', color: '#991B1B' }}>✗ {r.reason}</span>
+                  ))}
+                </div>
+              </div>
+            )}
+
+            {/* ABOUT & BENEFITS */}
+            <div style={{ backgroundColor: cardBg, border: `1.5px solid ${borderCol}`, borderRadius: '20px', padding: '1.5rem' }}>
+              <h2 style={{ margin: '0 0 0.75rem', fontSize: '1.15rem', fontWeight: 800, color: textPrimary }}>About the Scholarship</h2>
+              <p style={{ margin: 0, fontSize: '0.92rem', color: textSecondary, lineHeight: 1.65 }}>{s.description}</p>
+
+              <div style={{ marginTop: '1.15rem', padding: '1rem', borderRadius: '12px', backgroundColor: isDark ? 'rgba(245,158,11,0.1)' : '#FFFBEB', border: `1px solid ${isDark ? 'rgba(245,158,11,0.28)' : '#FDE68A'}` }}>
+                <div style={{ fontSize: '0.74rem', fontWeight: 800, color: '#D97706', textTransform: 'uppercase' }}>Scholarship Benefits & Award</div>
+                <div style={{ fontSize: '1.05rem', fontWeight: 900, color: textPrimary, marginTop: '0.2rem' }}>{s.amount}</div>
+              </div>
+            </div>
+
+            {/* ELIGIBILITY MATRIX */}
+            <div style={{ backgroundColor: cardBg, border: `1.5px solid ${borderCol}`, borderRadius: '20px', padding: '1.5rem' }}>
+              <h2 style={{ margin: '0 0 1rem', fontSize: '1.15rem', fontWeight: 800, color: textPrimary }}>Eligibility Criteria</h2>
+              <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: '0.85rem' }}>
+                <div style={{ padding: '0.9rem', borderRadius: '12px', backgroundColor: surfaceBg, border: `1px solid ${borderCol}` }}>
+                  <div style={{ fontSize: '0.72rem', fontWeight: 800, color: textSecondary, textTransform: 'uppercase' }}>Academic Requirements</div>
+                  <div style={{ fontSize: '0.86rem', fontWeight: 600, color: textPrimary, marginTop: '0.25rem', lineHeight: 1.45 }}>{s.academicCriteria}</div>
+                </div>
+                <div style={{ padding: '0.9rem', borderRadius: '12px', backgroundColor: surfaceBg, border: `1px solid ${borderCol}` }}>
+                  <div style={{ fontSize: '0.72rem', fontWeight: 800, color: textSecondary, textTransform: 'uppercase' }}>Family Income Limit</div>
+                  <div style={{ fontSize: '0.86rem', fontWeight: 600, color: textPrimary, marginTop: '0.25rem', lineHeight: 1.45 }}>{s.incomeCriteria}</div>
+                </div>
+                <div style={{ padding: '0.9rem', borderRadius: '12px', backgroundColor: surfaceBg, border: `1px solid ${borderCol}` }}>
+                  <div style={{ fontSize: '0.72rem', fontWeight: 800, color: textSecondary, textTransform: 'uppercase' }}>Category & Gender</div>
+                  <div style={{ fontSize: '0.86rem', fontWeight: 600, color: textPrimary, marginTop: '0.25rem' }}>
+                    Categories: {(s.categories || []).join(', ')} • Gender: {s.genderEligibility || 'All'}
+                  </div>
+                </div>
+                <div style={{ padding: '0.9rem', borderRadius: '12px', backgroundColor: surfaceBg, border: `1px solid ${borderCol}` }}>
+                  <div style={{ fontSize: '0.72rem', fontWeight: 800, color: textSecondary, textTransform: 'uppercase' }}>Courses & Branches</div>
+                  <div style={{ fontSize: '0.86rem', fontWeight: 600, color: textPrimary, marginTop: '0.25rem' }}>
+                    {(s.courses || s.eligibleCourses || []).join(', ')} ({(s.branches || ['All Branches']).join(', ')})
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* REQUIRED DOCUMENTS CHECKLIST */}
+            {docsList.length > 0 && (
+              <div style={{ backgroundColor: cardBg, border: `1.5px solid ${borderCol}`, borderRadius: '20px', padding: '1.5rem' }}>
+                <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '0.6rem', marginBottom: '1rem' }}>
+                  <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
+                    <ListChecks size={20} color="#F59E0B" />
+                    <h2 style={{ margin: 0, fontSize: '1.15rem', fontWeight: 800, color: textPrimary }}>Required Documents</h2>
+                  </div>
+                  <div style={{ display: 'flex', gap: '0.5rem', flexWrap: 'wrap' }}>
+                    <button
+                      type="button"
+                      onClick={handleSyncDocsToChecklist}
+                      style={{ display: 'inline-flex', alignItems: 'center', gap: '0.35rem', padding: '0.4rem 0.78rem', borderRadius: '8px', border: 'none', backgroundColor: '#16A34A', color: '#FFFFFF', fontSize: '0.75rem', fontWeight: 800, cursor: 'pointer' }}
+                    >
+                      <FilePlus2 size={13} /> Add to My Checklist
+                    </button>
+                    <button
+                      type="button"
+                      onClick={handleCopyDocs}
+                      style={{ display: 'inline-flex', alignItems: 'center', gap: '0.35rem', padding: '0.4rem 0.78rem', borderRadius: '8px', border: `1px solid ${borderCol}`, backgroundColor: surfaceBg, color: textPrimary, fontSize: '0.75rem', fontWeight: 700, cursor: 'pointer' }}
+                    >
+                      {copiedDocs ? <Check size={13} color="#16A34A" /> : <Copy size={13} />} {copiedDocs ? 'Copied' : 'Copy List'}
+                    </button>
+                  </div>
+                </div>
+
+                {syncedDocsMsg && (
+                  <div style={{ padding: '0.55rem 0.8rem', borderRadius: '9px', backgroundColor: '#ECFDF5', color: '#065F46', fontSize: '0.78rem', fontWeight: 700, marginBottom: '0.85rem' }}>
+                    {syncedDocsMsg}
+                  </div>
+                )}
+
+                <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(260px, 1fr))', gap: '0.6rem' }}>
+                  {docsList.map((doc, idx) => (
+                    <div key={idx} style={{ display: 'flex', alignItems: 'flex-start', gap: '0.5rem', padding: '0.7rem 0.85rem', borderRadius: '10px', backgroundColor: surfaceBg, border: `1px solid ${borderCol}` }}>
+                      <CheckCircle2 size={16} color="#16A34A" style={{ flexShrink: 0, marginTop: '2px' }} />
+                      <span style={{ fontSize: '0.84rem', fontWeight: 600, color: textPrimary }}>{doc}</span>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            )}
+
+            {/* APPLICATION & SELECTION PROCEDURES */}
+            <div style={{ backgroundColor: cardBg, border: `1.5px solid ${borderCol}`, borderRadius: '20px', padding: '1.5rem' }}>
+              <h2 style={{ margin: '0 0 1rem', fontSize: '1.15rem', fontWeight: 800, color: textPrimary }}>Application Procedure</h2>
+              <div style={{ display: 'flex', flexDirection: 'column', gap: '0.75rem', marginBottom: '1.5rem' }}>
+                {(s.applicationProcess || []).map((step, idx) => (
+                  <div key={idx} style={{ display: 'flex', alignItems: 'flex-start', gap: '0.75rem' }}>
+                    <div style={{ width: '28px', height: '28px', borderRadius: '8px', backgroundColor: isDark ? 'rgba(245,158,11,0.18)' : '#FEF3C7', color: '#D97706', fontWeight: 900, fontSize: '0.82rem', display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0 }}>
+                      {idx + 1}
+                    </div>
+                    <div style={{ fontSize: '0.88rem', color: textSecondary, lineHeight: 1.55, paddingTop: '0.15rem' }}>{step}</div>
+                  </div>
+                ))}
               </div>
 
-              <p style={{
-                fontSize: '0.95rem',
-                color: '#374151',
-                lineHeight: 1.7,
-                margin: 0,
-                whiteSpace: 'pre-line'
-              }}>
-                {scholarship.description}
-              </p>
+              <h3 style={{ margin: '0 0 0.5rem', fontSize: '1rem', fontWeight: 800, color: textPrimary }}>Selection & Disbursement Procedure</h3>
+              <p style={{ margin: 0, fontSize: '0.88rem', color: textSecondary, lineHeight: 1.6 }}>{s.selectionProcess}</p>
+            </div>
 
-              {scholarship.tags && scholarship.tags.length > 0 && (
-                <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.45rem', marginTop: '1.25rem' }}>
-                  {scholarship.tags.map((tag, tIdx) => (
-                    <span
-                      key={tIdx}
-                      style={{
-                        fontSize: '0.74rem',
-                        fontWeight: 700,
-                        padding: '0.2rem 0.65rem',
-                        borderRadius: '9999px',
-                        backgroundColor: '#F8FAFC',
-                        border: '1px solid #E2E8F0',
-                        color: '#475569'
-                      }}
-                    >
-                      #{tag}
-                    </span>
+            {/* IMPORTANT DATES & FAQ */}
+            <div style={{ backgroundColor: cardBg, border: `1.5px solid ${borderCol}`, borderRadius: '20px', padding: '1.5rem' }}>
+              <h2 style={{ margin: '0 0 0.85rem', fontSize: '1.15rem', fontWeight: 800, color: textPrimary }}>Important Dates & FAQs</h2>
+              <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: '0.75rem', marginBottom: '1.25rem' }}>
+                <div style={{ padding: '0.85rem', borderRadius: '12px', backgroundColor: surfaceBg }}>
+                  <div style={{ fontSize: '0.7rem', fontWeight: 800, color: textSecondary }}>APPLICATION DEADLINE</div>
+                  <div style={{ fontSize: '0.92rem', fontWeight: 900, color: textPrimary, marginTop: '0.2rem' }}>{s.deadline}</div>
+                </div>
+                <div style={{ padding: '0.85rem', borderRadius: '12px', backgroundColor: surfaceBg }}>
+                  <div style={{ fontSize: '0.7rem', fontWeight: 800, color: textSecondary }}>PORTAL CYCLE</div>
+                  <div style={{ fontSize: '0.92rem', fontWeight: 800, color: textPrimary, marginTop: '0.2rem' }}>{s.importantDates?.applicationStart || 'Annual Official Cycle'}</div>
+                </div>
+                <div style={{ padding: '0.85rem', borderRadius: '12px', backgroundColor: surfaceBg }}>
+                  <div style={{ fontSize: '0.7rem', fontWeight: 800, color: textSecondary }}>LAST VERIFIED DATE</div>
+                  <div style={{ fontSize: '0.92rem', fontWeight: 800, color: textPrimary, marginTop: '0.2rem' }}>{formatLastVerifiedDate(s.last_verified_at || s.lastVerifiedAt)}</div>
+                </div>
+              </div>
+
+              {(s.faqs || []).length > 0 && (
+                <div style={{ display: 'flex', flexDirection: 'column', gap: '0.55rem' }}>
+                  {s.faqs.map((f, idx) => (
+                    <div key={idx} style={{ border: `1px solid ${borderCol}`, borderRadius: '12px', overflow: 'hidden' }}>
+                      <button
+                        type="button"
+                        onClick={() => setOpenFaqIdx(openFaqIdx === idx ? -1 : idx)}
+                        style={{ width: '100%', padding: '0.8rem 1rem', border: 'none', backgroundColor: surfaceBg, color: textPrimary, fontWeight: 800, fontSize: '0.85rem', textAlign: 'left', cursor: 'pointer', display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}
+                      >
+                        <span>{f.q}</span>
+                        {openFaqIdx === idx ? <ChevronUp size={16} /> : <ChevronDown size={16} />}
+                      </button>
+                      {openFaqIdx === idx && (
+                        <div style={{ padding: '0.8rem 1rem', fontSize: '0.84rem', color: textSecondary, lineHeight: 1.55 }}>{f.a}</div>
+                      )}
+                    </div>
                   ))}
                 </div>
               )}
             </div>
-
-            {/* CARD 3: Eligibility Matrix */}
-            <div style={{
-              backgroundColor: '#FFFFFF',
-              border: '1.5px solid #E4E4E7',
-              borderRadius: '24px',
-              padding: '2rem',
-              boxShadow: '0 4px 16px rgba(0,0,0,0.03)'
-            }}>
-              <div style={{ display: 'flex', alignItems: 'center', gap: '0.55rem', marginBottom: '1.25rem' }}>
-                <Award size={20} color="#8A5D00" />
-                <h2 style={{ margin: 0, fontSize: '1.25rem', fontWeight: 800, color: '#1C1E21' }}>
-                  Eligibility Matrix & Criteria
-                </h2>
-              </div>
-
-              <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
-                {scholarship.academicCriteria && (
-                  <div style={{ backgroundColor: '#F8FAFC', padding: '1rem 1.25rem', borderRadius: '14px', border: '1px solid #E2E8F0' }}>
-                    <div style={{ fontSize: '0.78rem', fontWeight: 800, color: '#0F172A', textTransform: 'uppercase', marginBottom: '0.25rem' }}>
-                      Academic Performance Requirement:
-                    </div>
-                    <div style={{ fontSize: '0.9rem', color: '#334155', lineHeight: 1.5 }}>
-                      {scholarship.academicCriteria}
-                    </div>
-                  </div>
-                )}
-
-                {scholarship.incomeCriteria && (
-                  <div style={{ backgroundColor: '#F8FAFC', padding: '1rem 1.25rem', borderRadius: '14px', border: '1px solid #E2E8F0' }}>
-                    <div style={{ fontSize: '0.78rem', fontWeight: 800, color: '#0F172A', textTransform: 'uppercase', marginBottom: '0.25rem' }}>
-                      Family Income Limit:
-                    </div>
-                    <div style={{ fontSize: '0.9rem', color: '#334155', lineHeight: 1.5 }}>
-                      {scholarship.incomeCriteria}
-                    </div>
-                  </div>
-                )}
-
-                <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '1rem' }}>
-                  <div style={{ backgroundColor: '#F8FAFC', padding: '1rem 1.25rem', borderRadius: '14px', border: '1px solid #E2E8F0' }}>
-                    <div style={{ fontSize: '0.78rem', fontWeight: 800, color: '#0F172A', textTransform: 'uppercase', marginBottom: '0.25rem' }}>
-                      Eligible Years:
-                    </div>
-                    <div style={{ fontSize: '0.88rem', color: '#334155', fontWeight: 600 }}>
-                      {scholarship.eligibleYears ? scholarship.eligibleYears.join(', ') : 'All Academic Years'}
-                    </div>
-                  </div>
-
-                  <div style={{ backgroundColor: '#F8FAFC', padding: '1rem 1.25rem', borderRadius: '14px', border: '1px solid #E2E8F0' }}>
-                    <div style={{ fontSize: '0.78rem', fontWeight: 800, color: '#0F172A', textTransform: 'uppercase', marginBottom: '0.25rem' }}>
-                      Gender / Category Scope:
-                    </div>
-                    <div style={{ fontSize: '0.88rem', color: '#334155', fontWeight: 600 }}>
-                      Gender: {scholarship.genderEligibility || 'All'} • Category: {scholarship.categoryEligibility || 'All Categories'}
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            {/* CARD 4: Documents Required Checklist */}
-            {scholarship.documentsRequired && scholarship.documentsRequired.length > 0 && (
-              <div style={{
-                backgroundColor: '#FFFFFF',
-                border: '1.5px solid #E4E4E7',
-                borderRadius: '24px',
-                padding: '2rem',
-                boxShadow: '0 4px 16px rgba(0,0,0,0.03)'
-              }}>
-                <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '1.25rem' }}>
-                  <div style={{ display: 'flex', alignItems: 'center', gap: '0.55rem' }}>
-                    <ListChecks size={20} color="#8A5D00" />
-                    <h2 style={{ margin: 0, fontSize: '1.25rem', fontWeight: 800, color: '#1C1E21' }}>
-                      Documents Required Checklist
-                    </h2>
-                  </div>
-
-                  <button
-                    onClick={handleCopyDocsList}
-                    style={{
-                      display: 'inline-flex',
-                      alignItems: 'center',
-                      gap: '0.35rem',
-                      padding: '0.35rem 0.75rem',
-                      borderRadius: '8px',
-                      border: '1px solid #CBD5E1',
-                      backgroundColor: '#F8FAFC',
-                      fontSize: '0.75rem',
-                      fontWeight: 700,
-                      color: copiedDocs ? '#059669' : '#475569',
-                      cursor: 'pointer'
-                    }}
-                  >
-                    {copiedDocs ? <Check size={12} /> : <Copy size={12} />}
-                    <span>{copiedDocs ? 'List Copied' : 'Copy Checklist'}</span>
-                  </button>
-                </div>
-
-                <div style={{ display: 'flex', flexDirection: 'column', gap: '0.65rem' }}>
-                  {scholarship.documentsRequired.map((doc, dIdx) => (
-                    <div
-                      key={dIdx}
-                      style={{
-                        display: 'flex',
-                        alignItems: 'flex-start',
-                        gap: '0.65rem',
-                        padding: '0.75rem 1rem',
-                        borderRadius: '12px',
-                        backgroundColor: '#FFFFFF',
-                        border: '1px solid #F4F4F5'
-                      }}
-                    >
-                      <div style={{
-                        width: '20px',
-                        height: '20px',
-                        borderRadius: '50%',
-                        backgroundColor: '#ECFDF5',
-                        color: '#059669',
-                        display: 'flex',
-                        alignItems: 'center',
-                        justifyContent: 'center',
-                        flexShrink: 0,
-                        marginTop: '0.1rem'
-                      }}>
-                        <Check size={12} strokeWidth={3} />
-                      </div>
-                      <span style={{ fontSize: '0.88rem', color: '#2D3238', fontWeight: 600, lineHeight: 1.45 }}>
-                        {doc}
-                      </span>
-                    </div>
-                  ))}
-                </div>
-              </div>
-            )}
-
-            {/* CARD 5: Step-by-Step Application Process */}
-            {scholarship.applicationProcess && scholarship.applicationProcess.length > 0 && (
-              <div style={{
-                backgroundColor: '#FFFFFF',
-                border: '1.5px solid #E4E4E7',
-                borderRadius: '24px',
-                padding: '2rem',
-                boxShadow: '0 4px 16px rgba(0,0,0,0.03)'
-              }}>
-                <div style={{ display: 'flex', alignItems: 'center', gap: '0.55rem', marginBottom: '1.25rem' }}>
-                  <Layers size={20} color="#8A5D00" />
-                  <h2 style={{ margin: 0, fontSize: '1.25rem', fontWeight: 800, color: '#1C1E21' }}>
-                    How to Apply (Step-by-Step)
-                  </h2>
-                </div>
-
-                <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
-                  {scholarship.applicationProcess.map((step, sIdx) => (
-                    <div key={sIdx} style={{ display: 'flex', alignItems: 'flex-start', gap: '0.85rem' }}>
-                      <div style={{
-                        width: '32px',
-                        height: '32px',
-                        borderRadius: '10px',
-                        backgroundColor: '#FAFAFA',
-                        border: '1.5px solid #F4F4F5',
-                        color: '#8A5D00',
-                        fontWeight: 900,
-                        fontSize: '0.88rem',
-                        display: 'flex',
-                        alignItems: 'center',
-                        justifyContent: 'center',
-                        flexShrink: 0
-                      }}>
-                        {sIdx + 1}
-                      </div>
-                      <div style={{ fontSize: '0.92rem', color: '#374151', lineHeight: 1.6, paddingTop: '0.2rem' }}>
-                        {step}
-                      </div>
-                    </div>
-                  ))}
-                </div>
-              </div>
-            )}
-
-            {/* CARD 6: Selection & Disbursement Process */}
-            {scholarship.selectionProcess && (
-              <div style={{
-                backgroundColor: '#FFFFFF',
-                border: '1.5px solid #E4E4E7',
-                borderRadius: '24px',
-                padding: '2rem',
-                boxShadow: '0 4px 16px rgba(0,0,0,0.03)'
-              }}>
-                <div style={{ display: 'flex', alignItems: 'center', gap: '0.55rem', marginBottom: '0.85rem' }}>
-                  <Sparkles size={20} color="#8A5D00" />
-                  <h2 style={{ margin: 0, fontSize: '1.25rem', fontWeight: 800, color: '#1C1E21' }}>
-                    Selection & Disbursement Process
-                  </h2>
-                </div>
-
-                <p style={{
-                  fontSize: '0.92rem',
-                  color: '#374151',
-                  lineHeight: 1.65,
-                  margin: 0
-                }}>
-                  {scholarship.selectionProcess}
-                </p>
-              </div>
-            )}
-
           </div>
 
-          {/* ======================================================== */}
-          {/* RIGHT SIDEBAR: Action Card + Advisory + Related */}
-          {/* ======================================================== */}
-          <div style={{ display: 'flex', flexDirection: 'column', gap: '1.5rem' }}>
-            
-            {/* CARD 1: Action Box */}
-            <div style={{
-              backgroundColor: '#FFFFFF',
-              border: '1.5px solid #F4F4F5',
-              borderRadius: '24px',
-              padding: '1.5rem',
-              boxShadow: '0 8px 24px rgba(138, 93, 0, 0.06)'
-            }}>
-              <div style={{ fontSize: '0.74rem', color: '#8A5D00', fontWeight: 800, textTransform: 'uppercase' }}>
-                DIRECT OFFICIAL PORTAL
+          {/* RIGHT SIDEBAR: APPLY NOW / UNVERIFIED LINK GUARD + TRACKER + PROVIDER */}
+          <div style={{ display: 'flex', flexDirection: 'column', gap: '1.25rem', position: 'sticky', top: '84px' }}>
+            <div style={{ backgroundColor: cardBg, border: `1.5px solid ${borderCol}`, borderRadius: '22px', padding: '1.4rem' }}>
+              <div style={{ fontSize: '0.72rem', fontWeight: 800, color: '#D97706', textTransform: 'uppercase' }}>
+                Official Application Destination
               </div>
-              <div style={{ fontSize: '1.35rem', fontWeight: 900, color: '#1C1E21', margin: '0.25rem 0 0.85rem' }}>
-                {scholarship.amount}
+              <div style={{ fontSize: '1.3rem', fontWeight: 900, color: textPrimary, margin: '0.25rem 0 0.9rem' }}>
+                {s.amount}
               </div>
 
-              <div style={{
-                backgroundColor: '#FFFFFF',
-                border: '1px solid #F4F4F5',
-                borderRadius: '12px',
-                padding: '0.75rem',
-                marginBottom: '1.25rem',
-                display: 'flex',
-                alignItems: 'center',
-                gap: '0.5rem',
-                fontSize: '0.82rem',
-                color: '#4B5563'
-              }}>
-                <Clock size={16} color="#8A5D00" />
-                <span>Deadline: <strong style={{ color: '#1E293B' }}>{scholarship.deadline}</strong></span>
+              <div style={{ padding: '0.7rem 0.85rem', borderRadius: '10px', backgroundColor: surfaceBg, display: 'flex', alignItems: 'center', gap: '0.45rem', fontSize: '0.82rem', color: textSecondary, marginBottom: '1rem' }}>
+                <Clock size={15} color="#F59E0B" />
+                <span>Deadline: <strong style={{ color: textPrimary }}>{s.deadline}</strong></span>
               </div>
 
-              {/* Primary Apply Button */}
-              <a
-                href={scholarship.applicationUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                style={{
-                  display: 'flex',
-                  alignItems: 'center',
-                  justifyContent: 'center',
-                  gap: '0.45rem',
-                  width: '100%',
-                  padding: '0.85rem',
-                  borderRadius: '12px',
-                  backgroundColor: '#111111',
-                  color: '#FFFFFF',
-                  fontWeight: 800,
-                  fontSize: '0.92rem',
-                  textDecoration: 'none',
-                  boxShadow: '0 4px 14px rgba(17, 17, 17, 0.28)',
-                  boxSizing: 'border-box',
-                  marginBottom: '0.75rem'
-                }}
-              >
-                <span>Apply on Official Portal</span>
-                <ArrowUpRight size={16} />
-              </a>
+              {/* CRITICAL LINK REQUIREMENT */}
+              {hasVerifiedApplyLink ? (
+                <a
+                  href={s.applicationUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  style={{
+                    display: 'flex',
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                    gap: '0.45rem',
+                    width: '100%',
+                    padding: '0.9rem',
+                    borderRadius: '12px',
+                    backgroundColor: isDark ? '#F59E0B' : '#111111',
+                    color: isDark ? '#111111' : '#FFFFFF',
+                    fontWeight: 900,
+                    fontSize: '0.94rem',
+                    textDecoration: 'none',
+                    boxSizing: 'border-box',
+                    marginBottom: '0.75rem'
+                  }}
+                >
+                  <span>APPLY NOW</span>
+                  <ArrowUpRight size={17} />
+                </a>
+              ) : (
+                <div
+                  style={{
+                    padding: '0.9rem',
+                    borderRadius: '12px',
+                    backgroundColor: isDark ? 'rgba(245, 158, 11, 0.14)' : '#FFFBEB',
+                    border: `1.5px solid ${isDark ? 'rgba(245,158,11,0.4)' : '#FCD34D'}`,
+                    marginBottom: '0.75rem'
+                  }}
+                >
+                  <div style={{ display: 'flex', alignItems: 'center', gap: '0.45rem', fontWeight: 900, fontSize: '0.86rem', color: isDark ? '#FCD34D' : '#92400E', marginBottom: '0.35rem' }}>
+                    <AlertTriangle size={16} />
+                    <span>Official Application Link Not Verified</span>
+                  </div>
+                  <p style={{ margin: 0, fontSize: '0.76rem', color: textSecondary, lineHeight: 1.45 }}>
+                    {s.verificationNotes || 'We could not confirm a direct working application page for this cycle. We do not display unverified or fabricated Apply links.'}
+                  </p>
+                  {s.officialWebsite && (
+                    <a
+                      href={s.officialWebsite}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      style={{
+                        marginTop: '0.7rem',
+                        display: 'inline-flex',
+                        alignItems: 'center',
+                        gap: '0.35rem',
+                        padding: '0.5rem 0.85rem',
+                        borderRadius: '9px',
+                        backgroundColor: cardBg,
+                        border: `1px solid ${borderCol}`,
+                        color: textPrimary,
+                        fontSize: '0.78rem',
+                        fontWeight: 800,
+                        textDecoration: 'none'
+                      }}
+                    >
+                      <span>Visit Official Provider Website</span>
+                      <ExternalLink size={13} />
+                    </a>
+                  )}
+                </div>
+              )}
 
-              {/* Track Status Button */}
               <button
+                type="button"
                 onClick={() => setTrackingModalOpen(true)}
                 style={{
                   width: '100%',
                   padding: '0.75rem',
-                  borderRadius: '12px',
-                  border: '1.5px solid #E2E8F0',
-                  backgroundColor: '#FFFFFF',
-                  color: '#1E293B',
-                  fontWeight: 700,
-                  fontSize: '0.88rem',
-                  cursor: 'pointer',
-                  display: 'flex',
-                  alignItems: 'center',
-                  justifyContent: 'center',
-                  gap: '0.45rem'
+                  borderRadius: '11px',
+                  border: `1.5px solid ${borderCol}`,
+                  backgroundColor: surfaceBg,
+                  color: textPrimary,
+                  fontWeight: 800,
+                  fontSize: '0.84rem',
+                  cursor: 'pointer'
                 }}
               >
-                <span>{trackingRecord ? `Status: ${trackingRecord.status}` : 'Track My Application'}</span>
+                {trackingRecord ? `Application Status: ${trackingRecord.status}` : 'Track My Application'}
               </button>
 
               {trackingRecord && (
-                <div style={{
-                  marginTop: '0.75rem',
-                  padding: '0.65rem',
-                  borderRadius: '10px',
-                  backgroundColor: '#EFF6FF',
-                  border: '1px solid #BFDBFE',
-                  fontSize: '0.75rem',
-                  color: '#1E40AF'
-                }}>
-                  <strong>Your Tracker:</strong> {trackingRecord.status}
-                  {trackingRecord.notes && (
-                    <div style={{ marginTop: '0.25rem', color: '#1E3A8A' }}>
-                      "{trackingRecord.notes}"
-                    </div>
-                  )}
+                <div style={{ marginTop: '0.65rem', padding: '0.65rem', borderRadius: '10px', backgroundColor: isDark ? 'rgba(59,130,246,0.14)' : '#EFF6FF', fontSize: '0.74rem', color: isDark ? '#93C5FD' : '#1E40AF' }}>
+                  <strong>{trackingRecord.status}</strong> ({trackingRecord.statusSource === 'provider_verified' ? 'Verified by Provider' : 'Self-Reported'})
+                  {trackingRecord.notes && <div style={{ marginTop: '0.2rem' }}>{trackingRecord.notes}</div>}
                 </div>
               )}
             </div>
 
-            {/* CARD 2: Critical Advisory Checklist */}
-            <div style={{
-              backgroundColor: '#FAFAFA',
-              border: '1.5px solid #F4F4F5',
-              borderRadius: '20px',
-              padding: '1.35rem'
-            }}>
-              <div style={{ display: 'flex', alignItems: 'center', gap: '0.45rem', fontWeight: 800, color: '#8A5D00', fontSize: '0.92rem', marginBottom: '0.75rem' }}>
-                <ShieldCheck size={18} /> Important Student Advisory
+            {/* Official Provider Card */}
+            <div style={{ backgroundColor: cardBg, border: `1.5px solid ${borderCol}`, borderRadius: '20px', padding: '1.35rem' }}>
+              <div style={{ fontSize: '0.72rem', fontWeight: 800, color: textSecondary, textTransform: 'uppercase', marginBottom: '0.4rem' }}>
+                Official Provider Information
               </div>
-
-              <div style={{ display: 'flex', flexDirection: 'column', gap: '0.65rem' }}>
-                <div style={{ fontSize: '0.8rem', color: '#57410D', lineHeight: 1.45 }}>
-                  • <strong>Aadhaar-Seeded Bank Account</strong>: All government DBT disbursements require NPCI mapping to your active savings account.
-                </div>
-                <div style={{ fontSize: '0.8rem', color: '#57410D', lineHeight: 1.45 }}>
-                  • <strong>Bonafide Certificate</strong>: Request your college registrar/dean for the stamped Bonafide certificate in advance.
-                </div>
-                <div style={{ fontSize: '0.8rem', color: '#57410D', lineHeight: 1.45 }}>
-                  • <strong>Zero Fees</strong>: All official scholarship schemes are free. Never share bank passwords, OTPs, or pay any agent.
-                </div>
+              <div style={{ fontSize: '0.98rem', fontWeight: 800, color: textPrimary }}>{s.providerName}</div>
+              <div style={{ fontSize: '0.78rem', color: textSecondary, margin: '0.2rem 0 0.75rem' }}>
+                Source: {s.sourceType}
               </div>
+              {s.officialWebsite && (
+                <a
+                  href={s.officialWebsite}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  style={{ display: 'inline-flex', alignItems: 'center', gap: '0.35rem', fontSize: '0.8rem', fontWeight: 800, color: '#D97706', textDecoration: 'none' }}
+                >
+                  <Globe size={14} />
+                  <span>{s.officialWebsite}</span>
+                  <ExternalLink size={12} />
+                </a>
+              )}
             </div>
 
-            {/* CARD 3: Organization Info */}
-            <div style={{
-              backgroundColor: '#FFFFFF',
-              border: '1.5px solid #E4E4E7',
-              borderRadius: '20px',
-              padding: '1.35rem'
-            }}>
-              <div style={{ fontSize: '0.78rem', color: '#64748B', fontWeight: 800, textTransform: 'uppercase', marginBottom: '0.45rem' }}>
-                Awarding Organization
-              </div>
-              <div style={{ fontSize: '1rem', fontWeight: 800, color: '#1C1E21', marginBottom: '0.25rem' }}>
-                {scholarship.providerName}
-              </div>
-              <div style={{ fontSize: '0.8rem', color: '#65676B', marginBottom: '0.85rem' }}>
-                Source: {scholarship.sourceType || 'Official Portal'}
-              </div>
-
-              <a
-                href={scholarship.applicationUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                style={{
-                  display: 'inline-flex',
-                  alignItems: 'center',
-                  gap: '0.35rem',
-                  fontSize: '0.82rem',
-                  fontWeight: 700,
-                  color: '#8A5D00',
-                  textDecoration: 'none'
-                }}
-              >
-                <span>Visit Official Web Portal</span>
-                <ExternalLink size={13} />
-              </a>
-            </div>
-
-            {/* CARD 4: Related Scholarships */}
-            {relatedScholarships && relatedScholarships.length > 0 && (
-              <div style={{
-                backgroundColor: '#FFFFFF',
-                border: '1.5px solid #E4E4E7',
-                borderRadius: '20px',
-                padding: '1.35rem'
-              }}>
-                <div style={{ fontSize: '0.92rem', fontWeight: 800, color: '#1C1E21', marginBottom: '0.85rem' }}>
-                  Related Scholarships
-                </div>
-
-                <div style={{ display: 'flex', flexDirection: 'column', gap: '0.75rem' }}>
-                  {relatedScholarships.map(rel => (
+            {/* Related Scholarships */}
+            {relatedScholarships.length > 0 && (
+              <div style={{ backgroundColor: cardBg, border: `1.5px solid ${borderCol}`, borderRadius: '20px', padding: '1.35rem' }}>
+                <div style={{ fontSize: '0.94rem', fontWeight: 800, color: textPrimary, marginBottom: '0.75rem' }}>Related Scholarships</div>
+                <div style={{ display: 'flex', flexDirection: 'column', gap: '0.6rem' }}>
+                  {relatedScholarships.map((rel) => (
                     <div
                       key={rel.id}
-                      onClick={() => onNavigate ? onNavigate(`scholarships:${rel.slug || rel.id}`) : window.location.href = `/scholarships/${rel.slug || rel.id}`}
-                      style={{
-                        padding: '0.75rem',
-                        borderRadius: '12px',
-                        border: '1px solid #E2E8F0',
-                        backgroundColor: '#F8FAFC',
-                        cursor: 'pointer',
-                        transition: 'all 0.15s ease'
-                      }}
-                      onMouseEnter={e => {
-                        e.currentTarget.style.borderColor = '#C88D2D';
-                        e.currentTarget.style.backgroundColor = '#FAFAFA';
-                      }}
-                      onMouseLeave={e => {
-                        e.currentTarget.style.borderColor = '#E2E8F0';
-                        e.currentTarget.style.backgroundColor = '#F8FAFC';
-                      }}
+                      onClick={() => (onNavigate ? onNavigate(`scholarships:${rel.slug || rel.id}`) : (window.location.href = `/scholarships/${rel.slug || rel.id}`))}
+                      style={{ padding: '0.75rem', borderRadius: '12px', border: `1px solid ${borderCol}`, backgroundColor: surfaceBg, cursor: 'pointer' }}
                     >
-                      <div style={{ fontSize: '0.84rem', fontWeight: 700, color: '#1E293B', marginBottom: '0.2rem' }}>
-                        {rel.title}
-                      </div>
-                      <div style={{ fontSize: '0.74rem', color: '#64748B' }}>
-                        {rel.providerName}
-                      </div>
-                      <div style={{ fontSize: '0.78rem', fontWeight: 800, color: '#8A5D00', marginTop: '0.35rem' }}>
-                        {rel.amount}
-                      </div>
+                      <div style={{ fontSize: '0.83rem', fontWeight: 800, color: textPrimary }}>{rel.title}</div>
+                      <div style={{ fontSize: '0.72rem', color: textSecondary }}>{rel.providerName}</div>
+                      <div style={{ fontSize: '0.76rem', fontWeight: 800, color: '#D97706', marginTop: '0.25rem' }}>{rel.amount}</div>
                     </div>
                   ))}
                 </div>
               </div>
             )}
-
           </div>
-
         </div>
       </div>
 
       {/* TRACKING MODAL */}
       {trackingModalOpen && (
         <ScholarshipTrackModal
-          scholarship={scholarship}
+          scholarship={s}
           currentTracking={trackingRecord}
           onClose={() => setTrackingModalOpen(false)}
-          onTrackUpdated={(rec) => {
-            setTrackingRecord(rec);
-          }}
+          onTrackUpdated={(rec) => setTrackingRecord(rec)}
         />
       )}
 
-      {/* Responsive Styles */}
+      {/* REPORT INCORRECT INFORMATION MODAL */}
+      {reportModalOpen && (
+        <div style={{ position: 'fixed', inset: 0, backgroundColor: 'rgba(0,0,0,0.68)', zIndex: 9999, display: 'flex', alignItems: 'center', justifyContent: 'center', padding: '1rem' }} onClick={() => setReportModalOpen(false)}>
+          <div style={{ backgroundColor: cardBg, border: `1.5px solid ${borderCol}`, borderRadius: '20px', maxWidth: '460px', width: '100%', padding: '1.5rem' }} onClick={(e) => e.stopPropagation()}>
+            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '1rem' }}>
+              <h3 style={{ margin: 0, fontSize: '1.05rem', fontWeight: 800, color: textPrimary }}>Report Incorrect Information</h3>
+              <button type="button" onClick={() => setReportModalOpen(false)} style={{ background: 'none', border: 'none', color: textSecondary, cursor: 'pointer' }}><X size={18} /></button>
+            </div>
+            {reportFeedback && (
+              <div style={{ padding: '0.65rem', borderRadius: '9px', backgroundColor: '#DCFCE7', color: '#166534', fontSize: '0.8rem', fontWeight: 700, marginBottom: '0.75rem' }}>{reportFeedback}</div>
+            )}
+            <form onSubmit={handleSubmitReport} style={{ display: 'flex', flexDirection: 'column', gap: '0.85rem' }}>
+              <div>
+                <label style={{ fontSize: '0.76rem', fontWeight: 700, color: textSecondary, display: 'block', marginBottom: '0.3rem' }}>Issue Type</label>
+                <select value={reportReason} onChange={(e) => setReportReason(e.target.value)} style={{ width: '100%', padding: '0.58rem', borderRadius: '10px', border: `1.5px solid ${borderCol}`, backgroundColor: surfaceBg, color: textPrimary }}>
+                  <option value="Broken or Dead Application Link">Broken or Dead Application Link</option>
+                  <option value="Expired Deadline">Expired Deadline</option>
+                  <option value="Incorrect Eligibility Criteria / Income Limit">Incorrect Eligibility Criteria / Income Limit</option>
+                  <option value="Incorrect Scholarship Amount">Incorrect Scholarship Amount</option>
+                  <option value="Suspicious / Non-Official Portal">Suspicious / Non-Official Portal</option>
+                </select>
+              </div>
+              <div>
+                <label style={{ fontSize: '0.76rem', fontWeight: 700, color: textSecondary, display: 'block', marginBottom: '0.3rem' }}>Details</label>
+                <textarea rows={3} value={reportDetails} onChange={(e) => setReportDetails(e.target.value)} placeholder="Describe what needs to be updated or share the official circular URL..." style={{ width: '100%', padding: '0.6rem', borderRadius: '10px', border: `1.5px solid ${borderCol}`, backgroundColor: surfaceBg, color: textPrimary, boxSizing: 'border-box' }} />
+              </div>
+              <button type="submit" disabled={submittingReport} style={{ padding: '0.7rem', borderRadius: '10px', border: 'none', backgroundColor: '#DC2626', color: '#FFFFFF', fontWeight: 800, cursor: 'pointer' }}>
+                {submittingReport ? 'Submitting Report...' : 'Submit Report to Verification Desk'}
+              </button>
+            </form>
+          </div>
+        </div>
+      )}
+
       <style>{`
         @media (max-width: 900px) {
-          .scholarship-detail-grid {
+          .pv-sch-detail-grid {
             grid-template-columns: 1fr !important;
           }
         }
       `}</style>
-
     </div>
   );
 }

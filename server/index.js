@@ -27,6 +27,7 @@ import { createQuizRouter } from './routes/quizRoutes.js';
 import { createHoollowRouter } from './routes/hoollowRoutes.js';
 import { createSyllabusRouter } from './routes/syllabusRoutes.js';
 import { createPrmaRouter } from './routes/prmaRoutes.js';
+import createScholarshipRouter from './routes/scholarshipRoutes.js';
 import SyllabusModel from './models/Syllabus.js';
 import OpenAI from 'openai';
 
@@ -949,21 +950,39 @@ const ScholarshipSchema = new mongoose.Schema({
   amount: { type: String, required: true },
   currency: { type: String, default: 'INR' },
   eligibleCourses: [{ type: String }],
+  courses: [{ type: String }],
   eligibleBranches: [{ type: String }],
+  branches: [{ type: String }],
   eligibleYears: [{ type: String }],
+  educationLevels: [{ type: String }],
+  states: [{ type: String }],
+  categories: [{ type: String }],
   academicCriteria: { type: String, default: 'Not specified' },
   incomeCriteria: { type: String, default: 'Not specified' },
+  incomeLimitNumeric: { type: Number, default: null },
+  percentageRequirement: { type: Number, default: null },
+  meritBased: { type: Boolean, default: false },
+  needBased: { type: Boolean, default: false },
+  amountNumeric: { type: Number, default: 0 },
+  applicationStatus: { type: String, default: 'open' },
+  applicationStartDate: { type: Date, default: null },
+  importantDates: { type: mongoose.Schema.Types.Mixed, default: {} },
+  faqs: [{ q: String, a: String }],
+  eligibility_rules: { type: mongoose.Schema.Types.Mixed, default: {} },
   genderEligibility: { type: String, default: 'All' },
   categoryEligibility: { type: String, default: 'All' },
   location: { type: String, default: 'All India' },
   country: { type: String, default: 'India' },
   deadline: { type: String, default: 'Deadline not specified' },
   deadlineDate: { type: Date, default: null },
+  officialWebsite: { type: String, default: '' },
   documentsRequired: [{ type: String }],
+  required_documents: [{ type: String }],
   applicationProcess: [{ type: String }],
   selectionProcess: { type: String, default: 'Not specified' },
   sourceUrl: { type: String, required: true },
-  applicationUrl: { type: String, required: true },
+  applicationUrl: { type: String, default: '' },
+  applicationLinkVerified: { type: Boolean, default: true },
   sourceType: { type: String, default: 'Official Government / Organization Portal' },
   verified: { type: Boolean, default: true },
   verificationStatus: { type: String, default: 'verified' },
@@ -998,15 +1017,83 @@ ScholarshipBookmarkSchema.index({ userId: 1, scholarshipId: 1 }, { unique: true 
 const ScholarshipApplicationSchema = new mongoose.Schema({
   userId: { type: String, required: true, index: true },
   scholarshipId: { type: String, required: true, index: true },
-  status: { type: String, enum: ['Saved', 'Applied', 'Under Review', 'Selected', 'Rejected', 'Withdrawn'], default: 'Applied' },
+  status: {
+    type: String,
+    enum: ['Interested', 'Preparing Documents', 'Applied', 'Under Review', 'Selected', 'Rejected', 'Saved', 'Withdrawn'],
+    default: 'Interested'
+  },
+  statusSource: { type: String, enum: ['self_reported', 'provider_verified'], default: 'self_reported' },
+  applicationReference: { type: String, default: '' },
   notes: { type: String, default: '' },
   appliedAt: { type: Date, default: Date.now }
 }, { timestamps: true });
 ScholarshipApplicationSchema.index({ userId: 1, scholarshipId: 1 }, { unique: true });
 
+const ScholarshipProfileSchema = new mongoose.Schema({
+  userId: { type: String, required: true, unique: true, index: true },
+  name: { type: String, default: '' },
+  dob: { type: String, default: '' },
+  gender: { type: String, default: '' },
+  state: { type: String, default: '' },
+  educationLevel: { type: String, default: '' },
+  collegeName: { type: String, default: '' },
+  course: { type: String, default: '' },
+  branch: { type: String, default: '' },
+  academicYear: { type: String, default: '' },
+  academicPercentage: { type: Number, default: null },
+  cgpa: { type: Number, default: null },
+  annualIncome: { type: Number, default: null },
+  category: { type: String, default: '' },
+  disabilityStatus: { type: Boolean, default: false },
+  otherDetails: { type: String, default: '' },
+  emailAlertsEnabled: { type: Boolean, default: true }
+}, { timestamps: true });
+
+const ScholarshipChecklistSchema = new mongoose.Schema({
+  userId: { type: String, required: true, unique: true, index: true },
+  documents: [{
+    key: String,
+    name: String,
+    category: String,
+    description: String,
+    ready: { type: Boolean, default: false },
+    custom: { type: Boolean, default: false },
+    scholarshipTitle: { type: String, default: '' },
+    updatedAt: { type: Date, default: null }
+  }]
+}, { timestamps: true });
+
+const ScholarshipReportSchema = new mongoose.Schema({
+  id: { type: String, required: true, unique: true },
+  scholarshipId: { type: String, required: true, index: true },
+  scholarshipTitle: { type: String, default: '' },
+  reporterId: { type: String, default: '' },
+  reporterEmail: { type: String, default: '' },
+  reason: { type: String, required: true },
+  details: { type: String, default: '' },
+  status: { type: String, default: 'open' },
+  adminNote: { type: String, default: '' },
+  resolvedAt: { type: Date, default: null }
+}, { timestamps: true });
+
+const ScholarshipNotificationSchema = new mongoose.Schema({
+  id: { type: String, required: true, unique: true },
+  userId: { type: String, required: true, index: true },
+  type: { type: String, required: true },
+  title: { type: String, required: true },
+  message: { type: String, required: true },
+  scholarshipId: { type: String, default: '' },
+  scholarshipSlug: { type: String, default: '' },
+  read: { type: Boolean, default: false }
+}, { timestamps: true });
+
 const ScholarshipModel = mongoose.models.Scholarship || mongoose.model('Scholarship', ScholarshipSchema);
 const ScholarshipBookmarkModel = mongoose.models.ScholarshipBookmark || mongoose.model('ScholarshipBookmark', ScholarshipBookmarkSchema);
 const ScholarshipApplicationModel = mongoose.models.ScholarshipApplication || mongoose.model('ScholarshipApplication', ScholarshipApplicationSchema);
+const ScholarshipProfileModel = mongoose.models.ScholarshipProfile || mongoose.model('ScholarshipProfile', ScholarshipProfileSchema);
+const ScholarshipChecklistModel = mongoose.models.ScholarshipChecklist || mongoose.model('ScholarshipChecklist', ScholarshipChecklistSchema);
+const ScholarshipReportModel = mongoose.models.ScholarshipReport || mongoose.model('ScholarshipReport', ScholarshipReportSchema);
+const ScholarshipNotificationModel = mongoose.models.ScholarshipNotification || mongoose.model('ScholarshipNotification', ScholarshipNotificationSchema);
 
 // MONGODB ATLAS DATABASE CONNECTION WITH DUAL SYNC & DISK FALLBACK
 const MONGODB_URI = process.env.MONGODB_URI || 'mongodb://127.0.0.1:27017/ProfessorVirus';
@@ -1430,14 +1517,20 @@ let dbOpportunityApplications = loadOpportunityApplicationsFromDisk();
 
 // SCHOLARSHIP DISK STORAGE HELPERS
 function loadScholarshipsFromDisk() {
-  try {
-    if (fs.existsSync(SCHOLARSHIPS_FILE)) {
-      const content = fs.readFileSync(SCHOLARSHIPS_FILE, 'utf-8');
-      const parsed = JSON.parse(content);
-      if (Array.isArray(parsed)) return parsed;
+  const candidates = [
+    SCHOLARSHIPS_FILE,
+    path.join(__dirname, 'data', 'scholarships.json')
+  ];
+  for (const filePath of candidates) {
+    try {
+      if (fs.existsSync(filePath)) {
+        const content = fs.readFileSync(filePath, 'utf-8');
+        const parsed = JSON.parse(content);
+        if (Array.isArray(parsed) && parsed.length > 0) return parsed;
+      }
+    } catch (e) {
+      console.warn('[DISK] Error loading scholarships from disk:', e.message);
     }
-  } catch (e) {
-    console.warn('[DISK] Error loading scholarships from disk:', e.message);
   }
   return [];
 }
@@ -10568,1016 +10661,31 @@ app.post('/api/admin/opportunities/:id/toggle-feature', verifyAdminToken, async 
 // ============================================================
 // 22D. SCHOLARSHIPS MODULE (100% REAL & VERIFIED SCHOLARSHIPS)
 // ============================================================
-
-const PREDEFINED_SCHOLARSHIP_CATEGORIES = [
-  { name: 'All Scholarships', id: 'all', icon: 'GraduationCap' },
-  { name: 'Government Scholarships', id: 'government-scholarships', icon: 'Landmark' },
-  { name: 'Private Scholarships', id: 'private-scholarships', icon: 'Briefcase' },
-  { name: 'Merit Based', id: 'merit-based', icon: 'Award' },
-  { name: 'Need Based', id: 'need-based', icon: 'HandHeart' },
-  { name: 'International Scholarships', id: 'international-scholarships', icon: 'Globe' },
-  { name: 'State Scholarships', id: 'state-scholarships', icon: 'MapPin' },
-  { name: 'Minority Scholarships', id: 'minority-scholarships', icon: 'Users' },
-  { name: 'SC/ST/OBC Scholarships', id: 'sc-st-obc-scholarships', icon: 'ShieldCheck' },
-  { name: 'Women Scholarships', id: 'women-scholarships', icon: 'HeartHandshake' },
-  { name: 'PwD Scholarships', id: 'pwd-scholarships', icon: 'Accessibility' },
-  { name: 'Research Scholarships', id: 'research-scholarships', icon: 'Microscope' },
-  { name: 'Sports Scholarships', id: 'sports-scholarships', icon: 'Trophy' },
-  { name: 'Other Scholarships', id: 'other-scholarships', icon: 'Sparkles' }
-];
-
-function isScholarshipActive(sch, showExpired = false) {
-  if (showExpired) return true;
-  if (sch.status !== 'published' || !sch.verified) return false;
-  if (sch.deadlineDate) {
-    const d = new Date(sch.deadlineDate);
-    if (!isNaN(d.getTime()) && d.getTime() < Date.now() - 86400000) {
-      return false;
-    }
-  }
-  return true;
-}
-
-// 1. PUBLIC GET SCHOLARSHIPS (Search, Filter, Dynamic Stats & Counts)
-app.get('/api/scholarships', async (req, res) => {
-  try {
-    const {
-      search = '',
-      category = 'all',
-      course = 'all',
-      type = 'all',
-      eligibleYear = 'all',
-      location = 'all',
-      gender = 'all',
-      sort = 'latest',
-      showExpired = 'false',
-      page = 1,
-      limit = 20
-    } = req.query;
-
-    const pageNum = Math.max(1, parseInt(page, 10) || 1);
-    const limitNum = Math.max(1, Math.min(50, parseInt(limit, 10) || 20));
-    const allowExpired = showExpired === 'true';
-
-    let allItems = [];
-    if (isDbConnected) {
-      allItems = await ScholarshipModel.find({ status: 'published', verified: true }).sort({ createdAt: -1 }).lean();
-    } else {
-      allItems = dbScholarships.filter(s => s.status === 'published' && s.verified);
-    }
-
-    const activePool = allItems.filter(s => isScholarshipActive(s, allowExpired));
-
-    // Dynamic Category Counts from active database records
-    const categoryCounts = { all: activePool.length };
-    PREDEFINED_SCHOLARSHIP_CATEGORIES.forEach(cat => {
-      if (cat.id === 'all') return;
-      const count = activePool.filter(item => {
-        const itemCat = (item.category || '').toLowerCase();
-        const itemCatSlug = (item.categorySlug || '').toLowerCase();
-        if (itemCat === cat.name.toLowerCase() || itemCatSlug === cat.id) return true;
-        if (Array.isArray(item.tags) && item.tags.some(t => t.toLowerCase().includes(cat.name.toLowerCase().replace(' scholarships', '')))) return true;
-        if (cat.id === 'merit-based' && (itemCat.includes('merit') || (Array.isArray(item.tags) && item.tags.some(t => t.toLowerCase().includes('merit'))))) return true;
-        if (cat.id === 'need-based' && (itemCat.includes('need') || (Array.isArray(item.tags) && item.tags.some(t => t.toLowerCase().includes('need'))))) return true;
-        if (cat.id === 'women-scholarships' && (itemCat.includes('women') || item.genderEligibility === 'Female' || (Array.isArray(item.tags) && item.tags.some(t => t.toLowerCase().includes('women'))))) return true;
-        if (cat.id === 'pwd-scholarships' && (itemCat.includes('pwd') || item.categoryEligibility === 'PwD' || (Array.isArray(item.tags) && item.tags.some(t => t.toLowerCase().includes('pwd'))))) return true;
-        if (cat.id === 'research-scholarships' && (itemCat.includes('research') || (Array.isArray(item.tags) && item.tags.some(t => t.toLowerCase().includes('research'))))) return true;
-        if (cat.id === 'state-scholarships' && (itemCat.includes('state') || item.location !== 'All India')) return true;
-        if (cat.id === 'minority-scholarships' && (itemCat.includes('minority') || item.categoryEligibility === 'Minority')) return true;
-        if (cat.id === 'sc-st-obc-scholarships' && (itemCat.includes('sc') || itemCat.includes('st') || itemCat.includes('obc') || ['SC', 'ST', 'OBC', 'SC, ST, OBC, EWS'].includes(item.categoryEligibility))) return true;
-        return false;
-      }).length;
-      categoryCounts[cat.name] = count;
-      categoryCounts[cat.id] = count;
-    });
-
-    // Dynamic Course Counts from active database records
-    const courseCounts = {};
-    ['B.Tech', 'MCA', 'MBA', 'B.Pharm', 'Other Courses'].forEach(cKey => {
-      courseCounts[cKey] = activePool.filter(item => {
-        if (!item.eligibleCourses || !Array.isArray(item.eligibleCourses) || item.eligibleCourses.length === 0) return true;
-        const norm = item.eligibleCourses.map(c => c.toLowerCase());
-        if (norm.includes('all courses') || norm.includes('all degrees') || norm.includes('all streams')) return true;
-        if (cKey === 'Other Courses') {
-          return norm.some(c => c.includes('other') || c.includes('science') || c.includes('integrated') || c.includes('b.sc') || c.includes('mbbs'));
-        }
-        return norm.some(c => c.includes(cKey.toLowerCase()));
-      }).length;
-    });
-
-    // Dynamic Stats Summary
-    const stats = {
-      total: activePool.length,
-      government: activePool.filter(s => (s.type || '').toLowerCase() === 'government').length,
-      private: activePool.filter(s => (s.type || '').toLowerCase() === 'private').length,
-      international: activePool.filter(s => (s.type || '').toLowerCase() === 'international').length
-    };
-
-    // Filter Pipeline
-    let filtered = activePool;
-
-    // Search filter across title, provider, description, tags, courses, branches, location
-    if (search && search.trim()) {
-      const q = search.trim().toLowerCase();
-      filtered = filtered.filter(item => {
-        const titleMatch = (item.title || '').toLowerCase().includes(q);
-        const providerMatch = (item.providerName || '').toLowerCase().includes(q);
-        const descMatch = (item.description || '').toLowerCase().includes(q);
-        const locMatch = (item.location || '').toLowerCase().includes(q) || (item.country || '').toLowerCase().includes(q);
-        const tagsMatch = Array.isArray(item.tags) && item.tags.some(t => t.toLowerCase().includes(q));
-        const coursesMatch = Array.isArray(item.eligibleCourses) && item.eligibleCourses.some(c => c.toLowerCase().includes(q));
-        const categoryMatch = (item.category || '').toLowerCase().includes(q);
-        return titleMatch || providerMatch || descMatch || locMatch || tagsMatch || coursesMatch || categoryMatch;
-      });
-    }
-
-    // Category Filter
-    if (category && category !== 'all') {
-      const targetCat = PREDEFINED_SCHOLARSHIP_CATEGORIES.find(c => c.id === category || c.name.toLowerCase() === category.toLowerCase());
-      const catName = targetCat ? targetCat.name.toLowerCase() : category.toLowerCase();
-      filtered = filtered.filter(item => {
-        const itemCat = (item.category || '').toLowerCase();
-        const itemCatSlug = (item.categorySlug || '').toLowerCase();
-        if (itemCat === catName || itemCatSlug === category.toLowerCase()) return true;
-        if (Array.isArray(item.tags) && item.tags.some(t => t.toLowerCase().includes(catName.replace(' scholarships', '')))) return true;
-        if (category === 'merit-based' && (itemCat.includes('merit') || (Array.isArray(item.tags) && item.tags.some(t => t.toLowerCase().includes('merit'))))) return true;
-        if (category === 'need-based' && (itemCat.includes('need') || (Array.isArray(item.tags) && item.tags.some(t => t.toLowerCase().includes('need'))))) return true;
-        if (category === 'women-scholarships' && (itemCat.includes('women') || item.genderEligibility === 'Female' || (Array.isArray(item.tags) && item.tags.some(t => t.toLowerCase().includes('women'))))) return true;
-        if (category === 'pwd-scholarships' && (itemCat.includes('pwd') || item.categoryEligibility === 'PwD' || (Array.isArray(item.tags) && item.tags.some(t => t.toLowerCase().includes('pwd'))))) return true;
-        if (category === 'research-scholarships' && (itemCat.includes('research') || (Array.isArray(item.tags) && item.tags.some(t => t.toLowerCase().includes('research'))))) return true;
-        if (category === 'state-scholarships' && (itemCat.includes('state') || item.location !== 'All India')) return true;
-        if (category === 'minority-scholarships' && (itemCat.includes('minority') || item.categoryEligibility === 'Minority')) return true;
-        if (category === 'sc-st-obc-scholarships' && (itemCat.includes('sc') || itemCat.includes('st') || itemCat.includes('obc') || ['SC', 'ST', 'OBC', 'SC, ST, OBC, EWS'].includes(item.categoryEligibility))) return true;
-        return false;
-      });
-    }
-
-    // Course Filter
-    if (course && course !== 'all') {
-      filtered = filtered.filter(item => {
-        if (!item.eligibleCourses || !Array.isArray(item.eligibleCourses) || item.eligibleCourses.length === 0) return true;
-        const normalized = item.eligibleCourses.map(c => c.toLowerCase());
-        if (normalized.includes('all courses') || normalized.includes('all degrees') || normalized.includes('all streams')) return true;
-        if (course === 'Other Courses') {
-          return normalized.some(c => c.includes('other') || c.includes('science') || c.includes('integrated') || c.includes('b.sc') || c.includes('mbbs'));
-        }
-        return normalized.some(c => c.includes(course.toLowerCase()));
-      });
-    }
-
-    // Type Filter (Government, Private, International)
-    if (type && type !== 'all') {
-      filtered = filtered.filter(item => (item.type || '').toLowerCase() === type.toLowerCase());
-    }
-
-    // Eligible Year Filter
-    if (eligibleYear && eligibleYear !== 'all') {
-      filtered = filtered.filter(item => {
-        if (!item.eligibleYears || !Array.isArray(item.eligibleYears) || item.eligibleYears.length === 0) return true;
-        const normYears = item.eligibleYears.map(y => y.toLowerCase());
-        if (normYears.includes('all years') || normYears.includes('all')) return true;
-        return normYears.some(y => y.includes(eligibleYear.toLowerCase()));
-      });
-    }
-
-    // Location Filter
-    if (location && location !== 'all') {
-      filtered = filtered.filter(item => {
-        const l = (item.location || '').toLowerCase();
-        const c = (item.country || '').toLowerCase();
-        const qLoc = location.toLowerCase();
-        return l.includes(qLoc) || c.includes(qLoc) || (qLoc === 'india' && l === 'all india');
-      });
-    }
-
-    // Gender Filter
-    if (gender && gender !== 'all') {
-      filtered = filtered.filter(item => {
-        const g = (item.genderEligibility || 'All').toLowerCase();
-        return g === 'all' || g === gender.toLowerCase();
-      });
-    }
-
-    // Sorting
-    if (sort === 'deadline') {
-      filtered.sort((a, b) => {
-        const da = a.deadlineDate ? new Date(a.deadlineDate).getTime() : 9999999999999;
-        const db = b.deadlineDate ? new Date(b.deadlineDate).getTime() : 9999999999999;
-        return da - db;
-      });
-    } else if (sort === 'popular') {
-      filtered.sort((a, b) => ((b.viewsCount || 0) + (b.bookmarksCount || 0) * 3) - ((a.viewsCount || 0) + (a.bookmarksCount || 0) * 3));
-    } else {
-      // Default: latest
-      filtered.sort((a, b) => new Date(b.publishedAt || b.createdAt || 0) - new Date(a.publishedAt || a.createdAt || 0));
-    }
-
-    // Top Featured list (up to 3 items)
-    const featuredList = activePool.filter(item => item.featured).slice(0, 3);
-
-    // Pagination
-    const total = filtered.length;
-    const startIndex = (pageNum - 1) * limitNum;
-    const paginated = filtered.slice(startIndex, startIndex + limitNum);
-
-    res.json({
-      success: true,
-      scholarships: paginated,
-      featuredScholarships: featuredList,
-      total,
-      page: pageNum,
-      totalPages: Math.ceil(total / limitNum) || 1,
-      categoryCounts,
-      courseCounts,
-      stats
-    });
-  } catch (err) {
-    console.error('Error fetching scholarships:', err);
-    res.status(500).json({ success: false, message: 'Failed to fetch scholarships' });
-  }
-});
-
-// 2. PUBLIC CATEGORIES WITH REAL COUNTS
-app.get('/api/scholarships/categories', async (req, res) => {
-  try {
-    let all = [];
-    if (isDbConnected) {
-      all = await ScholarshipModel.find({ status: 'published', verified: true }).lean();
-    } else {
-      all = dbScholarships.filter(s => s.status === 'published' && s.verified);
-    }
-    const active = all.filter(s => isScholarshipActive(s, false));
-
-    const categoriesWithCounts = PREDEFINED_SCHOLARSHIP_CATEGORIES.map(cat => {
-      if (cat.id === 'all') {
-        return { ...cat, count: active.length };
-      }
-      const count = active.filter(item => {
-        const itemCat = (item.category || '').toLowerCase();
-        const itemCatSlug = (item.categorySlug || '').toLowerCase();
-        if (itemCat === cat.name.toLowerCase() || itemCatSlug === cat.id) return true;
-        if (Array.isArray(item.tags) && item.tags.some(t => t.toLowerCase().includes(cat.name.toLowerCase().replace(' scholarships', '')))) return true;
-        if (cat.id === 'merit-based' && (itemCat.includes('merit') || (Array.isArray(item.tags) && item.tags.some(t => t.toLowerCase().includes('merit'))))) return true;
-        if (cat.id === 'need-based' && (itemCat.includes('need') || (Array.isArray(item.tags) && item.tags.some(t => t.toLowerCase().includes('need'))))) return true;
-        if (cat.id === 'women-scholarships' && (itemCat.includes('women') || item.genderEligibility === 'Female' || (Array.isArray(item.tags) && item.tags.some(t => t.toLowerCase().includes('women'))))) return true;
-        if (cat.id === 'pwd-scholarships' && (itemCat.includes('pwd') || item.categoryEligibility === 'PwD' || (Array.isArray(item.tags) && item.tags.some(t => t.toLowerCase().includes('pwd'))))) return true;
-        if (cat.id === 'research-scholarships' && (itemCat.includes('research') || (Array.isArray(item.tags) && item.tags.some(t => t.toLowerCase().includes('research'))))) return true;
-        if (cat.id === 'state-scholarships' && (itemCat.includes('state') || item.location !== 'All India')) return true;
-        if (cat.id === 'minority-scholarships' && (itemCat.includes('minority') || item.categoryEligibility === 'Minority')) return true;
-        if (cat.id === 'sc-st-obc-scholarships' && (itemCat.includes('sc') || itemCat.includes('st') || itemCat.includes('obc') || ['SC', 'ST', 'OBC', 'SC, ST, OBC, EWS'].includes(item.categoryEligibility))) return true;
-        return false;
-      }).length;
-      return { ...cat, count };
-    });
-
-    res.json({ success: true, categories: categoriesWithCounts });
-  } catch (err) {
-    res.status(500).json({ success: false, message: 'Failed to fetch categories' });
-  }
-});
-
-// 3. PUBLIC STATS ENDPOINT (Total, Government, Private, International)
-app.get('/api/scholarships/stats', async (req, res) => {
-  try {
-    let all = [];
-    if (isDbConnected) {
-      all = await ScholarshipModel.find({ status: 'published', verified: true }).lean();
-    } else {
-      all = dbScholarships.filter(s => s.status === 'published' && s.verified);
-    }
-    const active = all.filter(s => isScholarshipActive(s, false));
-
-    res.json({
-      success: true,
-      stats: {
-        total: active.length,
-        government: active.filter(s => (s.type || '').toLowerCase() === 'government').length,
-        private: active.filter(s => (s.type || '').toLowerCase() === 'private').length,
-        international: active.filter(s => (s.type || '').toLowerCase() === 'international').length
-      }
-    });
-  } catch (err) {
-    res.status(500).json({ success: false, message: 'Failed to fetch stats' });
-  }
-});
-
-// 3b. PUBLIC GET SCHOLARSHIP COURSE COUNTS
-app.get('/api/scholarships/courses', async (req, res) => {
-  try {
-    let all = [];
-    if (isDbConnected) {
-      all = await ScholarshipModel.find({ status: 'published' }).lean();
-    }
-    if (!all || all.length === 0) {
-      all = localScholarshipsStore.filter(s => s.status === 'published');
-    }
-    const active = all.filter(s => isScholarshipActive(s, false));
-    const courseCounts = {
-      'B.Tech': 0,
-      'MCA': 0,
-      'MBA': 0,
-      'B.Pharm': 0,
-      'Other Courses': 0
-    };
-    active.forEach(s => {
-      if (Array.isArray(s.eligibleCourses)) {
-        s.eligibleCourses.forEach(c => {
-          if (courseCounts[c] !== undefined) courseCounts[c]++;
-        });
-      }
-    });
-
-    res.json({
-      success: true,
-      courses: courseCounts
-    });
-  } catch (err) {
-    res.status(500).json({ success: false, message: 'Failed to fetch course counts' });
-  }
-});
-
-// 4. PUBLIC GET SCHOLARSHIP DETAILS BY SLUG
-app.get('/api/scholarships/:slug', async (req, res) => {
-  try {
-    const { slug } = req.params;
-    let scholarship = null;
-
-    if (isDbConnected) {
-      scholarship = await ScholarshipModel.findOne({
-        $or: [{ slug }, { id: slug }]
-      }).lean();
-      if (scholarship) {
-        await ScholarshipModel.updateOne({ id: scholarship.id }, { $inc: { viewsCount: 1 } });
-        scholarship.viewsCount = (scholarship.viewsCount || 0) + 1;
-      }
-    } else {
-      scholarship = dbScholarships.find(s => s.slug === slug || s.id === slug);
-      if (scholarship) {
-        scholarship.viewsCount = (scholarship.viewsCount || 0) + 1;
-        saveScholarshipsToDisk(dbScholarships);
-      }
-    }
-
-    if (!scholarship) {
-      return res.status(404).json({ success: false, message: 'Scholarship not found' });
-    }
-
-    // Related Scholarships in the same category
-    let related = [];
-    if (isDbConnected) {
-      related = await ScholarshipModel.find({
-        status: 'published',
-        verified: true,
-        category: scholarship.category,
-        id: { $ne: scholarship.id }
-      }).limit(4).lean();
-    } else {
-      related = dbScholarships.filter(s =>
-        s.status === 'published' && s.verified && s.category === scholarship.category && s.id !== scholarship.id
-      ).slice(0, 4);
-    }
-
-    res.json({
-      success: true,
-      scholarship,
-      relatedScholarships: related
-    });
-  } catch (err) {
-    console.error('Error fetching scholarship by slug:', err);
-    res.status(500).json({ success: false, message: 'Failed to fetch scholarship' });
-  }
-});
-
-// 5. PUBLIC SUGGEST / SUBMIT A SCHOLARSHIP (Goes to Pending Verification)
-app.post('/api/scholarships/submit', async (req, res) => {
-  try {
-    const {
-      title,
-      scholarshipName,
-      providerName,
-      provider,
-      officialWebsite,
-      website,
-      applicationUrl,
-      sourceUrl,
-      description,
-      category = 'Government Scholarships',
-      type = 'Government',
-      eligibleCourses,
-      eligibleBranches = [],
-      eligibleYears = [],
-      amount = 'Not specified',
-      deadline = 'Deadline not specified',
-      documentsRequired = [],
-      submitterName,
-      submitterEmail
-    } = req.body;
-
-    const resolvedTitle = (title || scholarshipName || '').trim();
-    const resolvedProvider = (providerName || provider || '').trim();
-    const resolvedTargetUrl = (applicationUrl || sourceUrl || officialWebsite || website || '').trim();
-
-    let resolvedWebsite = (officialWebsite || website || '').trim();
-    if (!resolvedWebsite && resolvedTargetUrl) {
-      try {
-        const u = new URL(resolvedTargetUrl);
-        resolvedWebsite = `${u.protocol}//${u.host}`;
-      } catch (e) {
-        resolvedWebsite = resolvedTargetUrl;
-      }
-    }
-
-    if (!resolvedTitle || !resolvedProvider || !resolvedTargetUrl || !description || !submitterName || !submitterEmail) {
-      return res.status(400).json({
-        success: false,
-        message: 'Please provide all required fields (Scholarship Name, Provider, Official URL, Description, Your Name, and Email).'
-      });
-    }
-
-    const reachability = await verifyUrlReachability(resolvedTargetUrl);
-    const linkStatus = reachability.ok ? 'verified' : 'needs_review';
-
-    const baseSlug = `${resolvedProvider}-${resolvedTitle}`.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)+/g, '');
-    const uniqueSuffix = Date.now().toString(36);
-    const slug = `${baseSlug}-${uniqueSuffix}`;
-    const id = `sch-sub-${uniqueSuffix}`;
-
-    const rawCourse = eligibleCourses || ['B.Tech', 'MCA', 'MBA', 'B.Pharm'];
-    const courseArray = Array.isArray(rawCourse)
-      ? rawCourse
-      : (typeof rawCourse === 'string' ? rawCourse.split(',').map(c => c.trim()).filter(Boolean) : ['B.Tech']);
-
-    const newSch = {
-      id,
-      slug,
-      title: resolvedTitle,
-      providerId: resolvedProvider.toLowerCase().replace(/[^a-z0-9]+/g, '-'),
-      providerName: resolvedProvider,
-      providerLogo: '',
-      description: description.trim(),
-      category: category.trim(),
-      categorySlug: category.toLowerCase().replace(/[^a-z0-9]+/g, '-'),
-      type: type.trim(),
-      amount: amount.trim(),
-      currency: 'INR',
-      eligibleCourses: courseArray,
-      eligibleBranches: Array.isArray(eligibleBranches) ? eligibleBranches : ['All Streams'],
-      eligibleYears: Array.isArray(eligibleYears) ? eligibleYears : ['All Years'],
-      academicCriteria: req.body.academicCriteria || 'Not specified',
-      incomeCriteria: req.body.incomeCriteria || 'Not specified',
-      genderEligibility: req.body.genderEligibility || 'All',
-      categoryEligibility: req.body.categoryEligibility || 'All',
-      location: req.body.location || 'All India',
-      country: req.body.country || 'India',
-      deadline: deadline.trim(),
-      deadlineDate: deadline && !isNaN(new Date(deadline).getTime()) ? new Date(deadline) : null,
-      documentsRequired: Array.isArray(documentsRequired) && documentsRequired.length ? documentsRequired : ['Academic Marksheets', 'Admission Fee Receipt', 'Income Certificate'],
-      applicationProcess: [
-        'Visit the official scholarship portal.',
-        'Complete registration and document verification.'
-      ],
-      selectionProcess: req.body.selectionProcess || 'Verification of eligibility criteria and merit',
-      sourceUrl: resolvedWebsite,
-      applicationUrl: resolvedTargetUrl,
-      sourceType: 'Community / Provider Direct Submission',
-      verified: false,
-      verificationStatus: linkStatus,
-      lastVerifiedAt: new Date(),
-      httpStatusCode: reachability.statusCode || (reachability.ok ? 200 : 0),
-      verificationNotes: reachability.ok ? 'Live URL check passed; awaiting admin content review' : 'URL check flagged; awaiting admin review',
-      publishedAt: new Date(),
-      featured: false,
-      status: 'pending_verification',
-      tags: ['Student Submission', category],
-      submittedBy: {
-        name: submitterName.trim(),
-        email: submitterEmail.trim(),
-        isStudentSubmission: true
-      },
-      viewsCount: 1,
-      bookmarksCount: 0
-    };
-
-    if (isDbConnected) {
-      await ScholarshipModel.create(newSch);
-    }
-    dbScholarships.unshift(newSch);
-    saveScholarshipsToDisk(dbScholarships);
-
-    logSystemActivity('Scholarship Submitted', `Submission: "${resolvedTitle}" by ${resolvedProvider}`, submitterName, '#10b981');
-
-    res.status(201).json({
-      success: true,
-      message: 'Thank you! Your scholarship suggestion has been received for verification. Once approved by our academic verification desk, it will be published.',
-      scholarship: { id: newSch.id, slug: newSch.slug, status: newSch.status, verificationStatus: newSch.verificationStatus }
-    });
-  } catch (err) {
-    console.error('Error submitting scholarship:', err);
-    res.status(500).json({ success: false, message: 'Server error while submitting scholarship' });
-  }
-});
-
-// 6. USER SCHOLARSHIP BOOKMARKS
-app.get('/api/scholarships/user/bookmarks', async (req, res) => {
-  try {
-    const authHeader = req.headers['authorization'];
-    const token = authHeader && authHeader.split(' ')[1];
-    let userId = null;
-    if (token) {
-      const payload = verifyJwtToken(token, JWT_SECRET);
-      if (payload) userId = payload.userId;
-    }
-    if (!userId) userId = req.headers['x-guest-id'] || req.headers['x-user-id'] || 'guest';
-
-    let bookmarkedIds = [];
-    if (isDbConnected && userId !== 'guest') {
-      const bms = await ScholarshipBookmarkModel.find({ userId }).select('scholarshipId').lean();
-      bookmarkedIds = bms.map(b => b.scholarshipId);
-    } else {
-      bookmarkedIds = dbScholarshipBookmarks.filter(b => b.userId === userId).map(b => b.scholarshipId);
-    }
-
-    res.json({ success: true, bookmarkedIds });
-  } catch (err) {
-    res.status(500).json({ success: false, message: 'Failed to fetch scholarship bookmarks' });
-  }
-});
-
-app.post('/api/scholarships/:id/bookmark', async (req, res) => {
-  try {
-    const { id } = req.params;
-    const authHeader = req.headers['authorization'];
-    const token = authHeader && authHeader.split(' ')[1];
-    let userId = null;
-    if (token) {
-      const payload = verifyJwtToken(token, JWT_SECRET);
-      if (payload) userId = payload.userId;
-    }
-    if (!userId) userId = req.headers['x-guest-id'] || req.headers['x-user-id'] || 'guest';
-
-    let isBookmarked = false;
-    let bookmarksCount = 0;
-
-    if (isDbConnected && userId !== 'guest') {
-      const existing = await ScholarshipBookmarkModel.findOne({ userId, scholarshipId: id });
-      if (existing) {
-        await ScholarshipBookmarkModel.deleteOne({ _id: existing._id });
-        await ScholarshipModel.updateOne({ id }, { $inc: { bookmarksCount: -1 } });
-        isBookmarked = false;
-      } else {
-        await ScholarshipBookmarkModel.create({ userId, scholarshipId: id });
-        await ScholarshipModel.updateOne({ id }, { $inc: { bookmarksCount: 1 } });
-        isBookmarked = true;
-      }
-      const updated = await ScholarshipModel.findOne({ id }).select('bookmarksCount').lean();
-      bookmarksCount = updated ? updated.bookmarksCount : 0;
-    } else {
-      const idx = dbScholarshipBookmarks.findIndex(m => m.userId === userId && m.scholarshipId === id);
-      const sch = dbScholarships.find(s => s.id === id);
-      if (idx !== -1) {
-        dbScholarshipBookmarks.splice(idx, 1);
-        isBookmarked = false;
-        if (sch && sch.bookmarksCount > 0) sch.bookmarksCount--;
-      } else {
-        dbScholarshipBookmarks.push({ userId, scholarshipId: id, createdAt: new Date() });
-        isBookmarked = true;
-        if (sch) sch.bookmarksCount = (sch.bookmarksCount || 0) + 1;
-      }
-      saveScholarshipBookmarksToDisk(dbScholarshipBookmarks);
-      saveScholarshipsToDisk(dbScholarships);
-      bookmarksCount = sch ? sch.bookmarksCount : 0;
-    }
-
-    res.json({ success: true, isBookmarked, bookmarked: isBookmarked, bookmarksCount });
-  } catch (err) {
-    res.status(500).json({ success: false, message: 'Failed to toggle scholarship bookmark' });
-  }
-});
-
-// 7. USER PRIVATE APPLICATION TRACKER (Saved, Applied, Under Review, Selected, Rejected, Withdrawn)
-app.get('/api/scholarships/user/applications', async (req, res) => {
-  try {
-    const authHeader = req.headers['authorization'];
-    const token = authHeader && authHeader.split(' ')[1];
-    let userId = null;
-    if (token) {
-      const payload = verifyJwtToken(token, JWT_SECRET);
-      if (payload) userId = payload.userId;
-    }
-    if (!userId) userId = req.headers['x-guest-id'] || req.headers['x-user-id'] || 'guest';
-
-    let applications = [];
-    if (isDbConnected && userId !== 'guest') {
-      applications = await ScholarshipApplicationModel.find({ userId }).sort({ appliedAt: -1 }).lean();
-    } else {
-      applications = dbScholarshipApplications.filter(a => a.userId === userId);
-    }
-
-    const mapped = applications.map(a => ({
-      ...a,
-      stage: a.status || 'Saved',
-      status: a.status || 'Saved'
-    }));
-
-    res.json({ success: true, applications: mapped });
-  } catch (err) {
-    res.status(500).json({ success: false, message: 'Failed to fetch scholarship applications' });
-  }
-});
-
-app.post('/api/scholarships/:id/track', async (req, res) => {
-  try {
-    const { id } = req.params;
-    const { status, stage, notes = '' } = req.body;
-    const authHeader = req.headers['authorization'];
-    const token = authHeader && authHeader.split(' ')[1];
-    let userId = null;
-    if (token) {
-      const payload = verifyJwtToken(token, JWT_SECRET);
-      if (payload) userId = payload.userId;
-    }
-    if (!userId) userId = req.headers['x-guest-id'] || req.headers['x-user-id'] || 'guest';
-
-    const validStatuses = ['Saved', 'Applied', 'Under Review', 'Selected', 'Rejected', 'Withdrawn'];
-    const candidateStatus = status || stage || 'Applied';
-    const finalStatus = validStatuses.includes(candidateStatus) ? candidateStatus : 'Applied';
-
-    let record = null;
-    if (isDbConnected && userId !== 'guest') {
-      record = await ScholarshipApplicationModel.findOneAndUpdate(
-        { userId, scholarshipId: id },
-        { $set: { status: finalStatus, notes, appliedAt: new Date() } },
-        { upsert: true, new: true }
-      ).lean();
-    } else {
-      const idx = dbScholarshipApplications.findIndex(a => a.userId === userId && a.scholarshipId === id);
-      const data = { userId, scholarshipId: id, status: finalStatus, notes, appliedAt: new Date() };
-      if (idx !== -1) {
-        dbScholarshipApplications[idx] = data;
-      } else {
-        dbScholarshipApplications.push(data);
-      }
-      saveScholarshipApplicationsToDisk(dbScholarshipApplications);
-      record = data;
-    }
-
-    const mappedRecord = {
-      ...(record || {}),
-      status: finalStatus,
-      stage: finalStatus
-    };
-
-    res.json({ success: true, application: mappedRecord });
-  } catch (err) {
-    res.status(500).json({ success: false, message: 'Failed to update scholarship application status' });
-  }
-});
+app.use('/api', createScholarshipRouter({
+  ScholarshipModel,
+  ScholarshipBookmarkModel,
+  ScholarshipApplicationModel,
+  ScholarshipProfileModel,
+  ScholarshipChecklistModel,
+  ScholarshipReportModel,
+  ScholarshipNotificationModel,
+  getScholarshipsList: () => dbScholarships,
+  setScholarshipsList: (arr) => { dbScholarships = arr; },
+  saveScholarshipsToDisk,
+  getBookmarksList: () => dbScholarshipBookmarks,
+  saveBookmarksToDisk: saveScholarshipBookmarksToDisk,
+  getApplicationsList: () => dbScholarshipApplications,
+  saveApplicationsToDisk: saveScholarshipApplicationsToDisk,
+  isDbConnected: () => isDbConnected,
+  verifyUserToken,
+  optionalUserToken,
+  verifyAdminToken,
+  logSystemActivity,
+  dataDir: DATA_DIR,
+  uploadsDir: IS_VERCEL ? '/tmp/uploads' : path.join(PROJECT_ROOT, 'uploads')
+}));
 
 // ============================================================
-// ADMIN SCHOLARSHIP MANAGEMENT ENDPOINTS (RESTRICTED TO ADMINS)
-// ============================================================
-
-// 8. ADMIN GET ALL SCHOLARSHIPS (With Overview Statistics)
-app.get('/api/admin/scholarships', verifyAdminToken, async (req, res) => {
-  try {
-    const { status = 'all', category = 'all', search = '' } = req.query;
-
-    let all = [];
-    if (isDbConnected) {
-      all = await ScholarshipModel.find({}).sort({ createdAt: -1 }).lean();
-    } else {
-      all = [...dbScholarships];
-      all.sort((a, b) => new Date(b.createdAt || 0) - new Date(a.createdAt || 0));
-    }
-
-    const totalScholarships = all.length;
-    const published = all.filter(s => s.status === 'published').length;
-    const pendingVerification = all.filter(s => s.status === 'pending_verification').length;
-    const verifiedLinks = all.filter(s => s.verificationStatus === 'verified').length;
-    const needsReview = all.filter(s => s.verificationStatus === 'needs_review' || s.verificationStatus === 'broken_link').length;
-    const expired = all.filter(s => s.status === 'expired' || (s.deadlineDate && new Date(s.deadlineDate).getTime() < Date.now())).length;
-
-    let filtered = all;
-    if (status && status !== 'all') {
-      filtered = filtered.filter(s => s.status === status);
-    }
-    if (category && category !== 'all') {
-      filtered = filtered.filter(s => s.category === category || s.categorySlug === category);
-    }
-    if (search && search.trim()) {
-      const q = search.trim().toLowerCase();
-      filtered = filtered.filter(s =>
-        (s.title || '').toLowerCase().includes(q) ||
-        (s.providerName || '').toLowerCase().includes(q) ||
-        (s.category || '').toLowerCase().includes(q) ||
-        (s.location || '').toLowerCase().includes(q)
-      );
-    }
-
-    res.json({
-      success: true,
-      scholarships: filtered,
-      stats: {
-        totalScholarships,
-        published,
-        pendingVerification,
-        verifiedLinks,
-        needsReview,
-        expired
-      }
-    });
-  } catch (err) {
-    console.error('Error fetching admin scholarships:', err);
-    res.status(500).json({ success: false, message: 'Failed to load scholarships' });
-  }
-});
-
-// 9. ADMIN CREATE SCHOLARSHIP
-app.post('/api/admin/scholarships', verifyAdminToken, async (req, res) => {
-  try {
-    const {
-      title,
-      providerName,
-      providerLogo = '',
-      category = 'Government Scholarships',
-      type = 'Government',
-      amount,
-      eligibleCourses = ['B.Tech'],
-      eligibleBranches = ['All Streams'],
-      eligibleYears = ['All Years'],
-      academicCriteria = 'Not specified',
-      incomeCriteria = 'Not specified',
-      genderEligibility = 'All',
-      categoryEligibility = 'All',
-      location = 'All India',
-      country = 'India',
-      deadline = 'Deadline not specified',
-      applicationUrl,
-      sourceUrl,
-      description = '',
-      featured = false,
-      status = 'published'
-    } = req.body;
-
-    if (!title || !providerName || !applicationUrl) {
-      return res.status(400).json({ success: false, message: 'Title, Provider Name, and Application URL are required.' });
-    }
-
-    const reachability = await verifyUrlReachability(applicationUrl);
-    const linkStatus = reachability.ok ? 'verified' : (reachability.statusCode === 404 ? 'broken_link' : 'needs_review');
-
-    const baseSlug = `${providerName}-${title}`.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)+/g, '');
-    const uniqueSuffix = Date.now().toString(36);
-    const slug = `${baseSlug}-${uniqueSuffix}`;
-    const id = `sch-admin-${uniqueSuffix}`;
-
-    const newSch = {
-      id,
-      slug,
-      title: title.trim(),
-      providerId: providerName.toLowerCase().replace(/[^a-z0-9]+/g, '-'),
-      providerName: providerName.trim(),
-      providerLogo: providerLogo.trim(),
-      description: description.trim(),
-      category: category.trim(),
-      categorySlug: category.toLowerCase().replace(/[^a-z0-9]+/g, '-'),
-      type: type.trim(),
-      amount: (amount || 'Not specified').trim(),
-      currency: 'INR',
-      eligibleCourses: Array.isArray(eligibleCourses) ? eligibleCourses : eligibleCourses.split(',').map(c => c.trim()),
-      eligibleBranches: Array.isArray(eligibleBranches) ? eligibleBranches : ['All Streams'],
-      eligibleYears: Array.isArray(eligibleYears) ? eligibleYears : ['All Years'],
-      academicCriteria,
-      incomeCriteria,
-      genderEligibility,
-      categoryEligibility,
-      location: location.trim(),
-      country: country.trim(),
-      deadline: deadline.trim(),
-      deadlineDate: deadline && !isNaN(new Date(deadline).getTime()) ? new Date(deadline) : null,
-      documentsRequired: Array.isArray(req.body.documentsRequired) ? req.body.documentsRequired : ['Academic Marksheets', 'College Bonafide', 'Income Certificate'],
-      applicationProcess: Array.isArray(req.body.applicationProcess) ? req.body.applicationProcess : ['Apply online on official portal.'],
-      selectionProcess: req.body.selectionProcess || 'Verification of eligibility and academic merit',
-      sourceUrl: (sourceUrl || applicationUrl).trim(),
-      applicationUrl: applicationUrl.trim(),
-      sourceType: req.body.sourceType || 'Official Portal',
-      verified: reachability.ok,
-      verificationStatus: linkStatus,
-      lastVerifiedAt: new Date(),
-      httpStatusCode: reachability.statusCode || (reachability.ok ? 200 : 0),
-      verificationNotes: reachability.ok ? 'Live HTTP check passed' : (reachability.error || 'Link check issue'),
-      publishedAt: status === 'published' ? new Date() : null,
-      featured: !!featured,
-      status: status || 'published',
-      tags: Array.isArray(req.body.tags) ? req.body.tags : [category],
-      submittedBy: {
-        name: req.adminUser?.name || 'Administrator',
-        email: req.adminUser?.email || 'admin@professorvirus.in',
-        isStudentSubmission: false
-      },
-      viewsCount: 0,
-      bookmarksCount: 0
-    };
-
-    if (isDbConnected) {
-      await ScholarshipModel.create(newSch);
-    }
-    dbScholarships.unshift(newSch);
-    saveScholarshipsToDisk(dbScholarships);
-
-    logSystemActivity('Scholarship Created', `Admin created: "${title}" by ${providerName}`, req.adminUser?.name, '#10b981');
-    res.status(201).json({ success: true, scholarship: newSch });
-  } catch (err) {
-    console.error('Error creating scholarship:', err);
-    res.status(500).json({ success: false, message: 'Failed to create scholarship' });
-  }
-});
-
-// 10. ADMIN UPDATE SCHOLARSHIP
-app.put('/api/admin/scholarships/:id', verifyAdminToken, async (req, res) => {
-  try {
-    const { id } = req.params;
-    const updates = { ...req.body, updatedAt: new Date() };
-
-    if (updates.applicationUrl) {
-      const reachability = await verifyUrlReachability(updates.applicationUrl);
-      updates.verificationStatus = reachability.ok ? 'verified' : (reachability.statusCode === 404 ? 'broken_link' : 'needs_review');
-      updates.httpStatusCode = reachability.statusCode || 0;
-      updates.lastVerifiedAt = new Date();
-    }
-
-    if (updates.deadline && !isNaN(new Date(updates.deadline).getTime())) {
-      updates.deadlineDate = new Date(updates.deadline);
-    }
-
-    let updated = null;
-    if (isDbConnected) {
-      updated = await ScholarshipModel.findOneAndUpdate({ id }, { $set: updates }, { returnDocument: 'after' }).lean();
-    }
-    const idx = dbScholarships.findIndex(s => s.id === id);
-    if (idx !== -1) {
-      dbScholarships[idx] = { ...dbScholarships[idx], ...updates };
-      saveScholarshipsToDisk(dbScholarships);
-      if (!updated) updated = dbScholarships[idx];
-    }
-
-    logSystemActivity('Scholarship Updated', `Updated scholarship #${id}`, req.adminUser?.name, '#0284c7');
-    res.json({ success: true, scholarship: updated });
-  } catch (err) {
-    console.error('Error updating scholarship:', err);
-    res.status(500).json({ success: false, message: 'Failed to update scholarship' });
-  }
-});
-
-// 11. ADMIN DELETE SCHOLARSHIP
-app.delete('/api/admin/scholarships/:id', verifyAdminToken, async (req, res) => {
-  try {
-    const { id } = req.params;
-    if (isDbConnected) {
-      await ScholarshipModel.deleteOne({ id });
-      await ScholarshipBookmarkModel.deleteMany({ scholarshipId: id });
-      await ScholarshipApplicationModel.deleteMany({ scholarshipId: id });
-    }
-    const idx = dbScholarships.findIndex(s => s.id === id);
-    if (idx !== -1) {
-      dbScholarships.splice(idx, 1);
-      saveScholarshipsToDisk(dbScholarships);
-    }
-
-    logSystemActivity('Scholarship Deleted', `Deleted scholarship #${id}`, req.adminUser?.name, '#ef4444');
-    res.json({ success: true, message: 'Scholarship deleted successfully' });
-  } catch (err) {
-    res.status(500).json({ success: false, message: 'Failed to delete scholarship' });
-  }
-});
-
-// 12. ADMIN VERIFY LINK HEALTH (Real-time HTTP Check)
-app.post('/api/admin/scholarships/:id/verify-link', verifyAdminToken, async (req, res) => {
-  try {
-    const { id } = req.params;
-    let sch = dbScholarships.find(s => s.id === id);
-    if (isDbConnected && !sch) {
-      sch = await ScholarshipModel.findOne({ id }).lean();
-    }
-
-    if (!sch) {
-      return res.status(404).json({ success: false, message: 'Scholarship not found' });
-    }
-
-    const reachability = await verifyUrlReachability(sch.applicationUrl || sch.sourceUrl);
-    const newStatus = reachability.ok 
-      ? 'verified' 
-      : (reachability.statusCode === 404 ? 'broken_link' : 'needs_review');
-
-    const updatePayload = {
-      verificationStatus: newStatus,
-      httpStatusCode: reachability.statusCode || 0,
-      lastVerifiedAt: new Date(),
-      verificationNotes: reachability.ok 
-        ? `Re-verified live (HTTP ${reachability.statusCode || 200})` 
-        : `Check flagged (HTTP ${reachability.statusCode || 'ERR'}: ${reachability.error || reachability.statusText})`
-    };
-
-    if (isDbConnected) {
-      await ScholarshipModel.updateOne({ id }, { $set: updatePayload });
-    }
-    const idx = dbScholarships.findIndex(s => s.id === id);
-    if (idx !== -1) {
-      dbScholarships[idx] = { ...dbScholarships[idx], ...updatePayload };
-      saveScholarshipsToDisk(dbScholarships);
-    }
-
-    res.json({
-      success: true,
-      verificationStatus: newStatus,
-      statusCode: reachability.statusCode,
-      notes: updatePayload.verificationNotes
-    });
-  } catch (err) {
-    res.status(500).json({ success: false, message: 'Verification error' });
-  }
-});
-
-// 13. ADMIN APPROVE SUBMISSION
-app.post('/api/admin/scholarships/:id/approve', verifyAdminToken, async (req, res) => {
-  try {
-    const { id } = req.params;
-    const updatePayload = {
-      status: 'published',
-      verified: true,
-      verificationStatus: 'verified',
-      publishedAt: new Date()
-    };
-
-    if (isDbConnected) {
-      await ScholarshipModel.updateOne({ id }, { $set: updatePayload });
-    }
-    const idx = dbScholarships.findIndex(s => s.id === id);
-    if (idx !== -1) {
-      dbScholarships[idx] = { ...dbScholarships[idx], ...updatePayload };
-      saveScholarshipsToDisk(dbScholarships);
-    }
-
-    logSystemActivity('Scholarship Approved', `Approved scholarship #${id}`, req.adminUser?.name, '#10b981');
-    res.json({ success: true, message: 'Scholarship approved and published', scholarship: { id, status: 'published', verified: true } });
-  } catch (err) {
-    res.status(500).json({ success: false, message: 'Failed to approve scholarship' });
-  }
-});
-
-// 14. ADMIN REJECT SUBMISSION
-app.post('/api/admin/scholarships/:id/reject', verifyAdminToken, async (req, res) => {
-  try {
-    const { id } = req.params;
-    const { reason = 'Does not meet academic verification standards.' } = req.body;
-    const updatePayload = {
-      status: 'rejected',
-      verificationStatus: 'rejected',
-      verificationNotes: `Rejected by Admin: ${reason}`
-    };
-
-    if (isDbConnected) {
-      await ScholarshipModel.updateOne({ id }, { $set: updatePayload });
-    }
-    const idx = dbScholarships.findIndex(s => s.id === id);
-    if (idx !== -1) {
-      dbScholarships[idx] = { ...dbScholarships[idx], ...updatePayload };
-      saveScholarshipsToDisk(dbScholarships);
-    }
-
-    logSystemActivity('Scholarship Rejected', `Rejected scholarship #${id} (${reason})`, req.adminUser?.name, '#ea580c');
-    res.json({ success: true, message: 'Scholarship rejected' });
-  } catch (err) {
-    res.status(500).json({ success: false, message: 'Failed to reject scholarship' });
-  }
-});
-
-// 15. ADMIN TOGGLE FEATURED
-app.post('/api/admin/scholarships/:id/toggle-feature', verifyAdminToken, async (req, res) => {
-  try {
-    const { id } = req.params;
-    let sch = dbScholarships.find(s => s.id === id);
-    if (isDbConnected && !sch) {
-      sch = await ScholarshipModel.findOne({ id }).lean();
-    }
-    if (!sch) return res.status(404).json({ success: false, message: 'Scholarship not found' });
-
-    const newFeatured = !sch.featured;
-    if (isDbConnected) {
-      await ScholarshipModel.updateOne({ id }, { $set: { featured: newFeatured } });
-    }
-    const idx = dbScholarships.findIndex(s => s.id === id);
-    if (idx !== -1) {
-      dbScholarships[idx].featured = newFeatured;
-      saveScholarshipsToDisk(dbScholarships);
-    }
-
-    res.json({ success: true, featured: newFeatured });
-  } catch (err) {
-    res.status(500).json({ success: false, message: 'Failed to toggle featured status' });
-  }
-});
-
 // 23. PUBLIC METRICS ENDPOINT (100% Real Database Counts)
 app.get('/api/stats', (req, res) => {
   const studentsCount = dbUsers.filter(u => u.role === 'student').length;

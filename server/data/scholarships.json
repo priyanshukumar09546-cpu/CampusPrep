@@ -1,0 +1,3158 @@
+[
+  {
+    "id": "sch-central-sector-csss",
+    "title": "Central Sector Scheme of Scholarship (CSSS)",
+    "providerName": "Ministry of Education, Government of India",
+    "providerLogo": "/assets/scholarships/emblem_of_india.svg",
+    "providerType": "Government Authority",
+    "scholarshipAmount": "₹12,000 to ₹20,000 / year",
+    "amount": "₹12,000 to ₹20,000 / year",
+    "eligibility": "Top 20th percentile in Class 12 board examination with family income below ₹4,50,000 p.a.",
+    "academicCriteria": "Above 80th percentile of successful candidates in relevant stream in Class 12 board examination.",
+    "incomeCriteria": "Gross family income must not exceed ₹4,50,000 per annum.",
+    "eligibleCourses": [
+      "B.Tech",
+      "MCA",
+      "MBA",
+      "B.Pharm",
+      "Other Courses"
+    ],
+    "eligibleYears": [
+      "1st Year",
+      "2nd Year",
+      "3rd Year",
+      "4th Year"
+    ],
+    "category": "Government Scholarships",
+    "categorySlug": "government-scholarships",
+    "type": "Government",
+    "location": "All India",
+    "country": "India",
+    "currency": "INR",
+    "deadline": "Dec 31, 2026",
+    "deadlineDate": "2026-12-31T23:59:59.000Z",
+    "officialWebsite": "https://scholarships.gov.in/",
+    "applicationUrl": "https://scholarships.gov.in/",
+    "sourceUrl": "https://scholarships.gov.in/",
+    "sourceType": "Official National Scholarship Portal (NSP)",
+    "status": "published",
+    "verified": true,
+    "verificationStatus": "verified",
+    "featured": true,
+    "viewsCount": 1420,
+    "bookmarksCount": 230,
+    "slug": "central-sector-scholarship-scheme-csss",
+    "description": "The Central Sector Scheme of Scholarship for College and University Students is implemented by the Department of Higher Education to provide financial assistance to meritorious students from low-income families for meeting their day-to-day expenses while pursuing higher studies.",
+    "documentsRequired": [
+      "Class 12 Passing Certificate & Marksheet",
+      "Income Certificate issued by competent government revenue authority",
+      "College Admission Fee Receipt & Bonafide Student Certificate",
+      "Aadhaar Card linked to Bank Account (DBT enabled)",
+      "Bank Account Passbook showing IFSC and Account Number"
+    ],
+    "applicationProcess": [
+      "Register on the official National Scholarship Portal (scholarships.gov.in).",
+      "Select Central Sector Scheme of Scholarship under Department of Higher Education.",
+      "Fill academic details and upload verified income certificate and marksheet.",
+      "Submit application and complete physical verification at your college nodal officer desk."
+    ],
+    "lastVerifiedAt": "2026-12-26T00:00:00.000Z",
+    "last_verified_at": "2026-12-26T00:00:00.000Z",
+    "applicationLinkVerified": true,
+    "httpStatusCode": 200,
+    "faqs": [
+      {
+        "q": "Is there any application fee for this scholarship?",
+        "a": "No. Applying through the official portal is completely free. Beware of third-party agents asking for money."
+      },
+      {
+        "q": "Is Aadhaar-seeded bank account mandatory?",
+        "a": "Yes, for most DBT and bank-transfer scholarship disbursements, your bank account must be active and Aadhaar-linked (NPCI seeded)."
+      }
+    ],
+    "scholarship_name": "Central Sector Scheme of Scholarship (CSSS)",
+    "provider": "Ministry of Education, Government of India",
+    "official_website": "https://scholarships.gov.in/",
+    "application_url": "https://scholarships.gov.in/",
+    "rawApplicationUrl": "https://scholarships.gov.in/",
+    "source_url": "https://scholarships.gov.in/",
+    "educationLevels": [
+      "Undergraduate",
+      "Postgraduate"
+    ],
+    "education_level": [
+      "Undergraduate",
+      "Postgraduate"
+    ],
+    "courses": [
+      "B.Tech",
+      "MCA",
+      "MBA",
+      "B.Pharm",
+      "Other Courses"
+    ],
+    "branches": [
+      "All Branches"
+    ],
+    "eligibleBranches": [
+      "All Branches"
+    ],
+    "states": [
+      "All India"
+    ],
+    "categories": [
+      "General",
+      "OBC",
+      "SC",
+      "ST",
+      "EWS"
+    ],
+    "incomeLimitNumeric": 450000,
+    "income_limit": 450000,
+    "percentageRequirement": null,
+    "percentage_requirement": null,
+    "meritBased": true,
+    "needBased": true,
+    "amountNumeric": 20000,
+    "applicationStatus": "open",
+    "daysLeft": 6,
+    "isClosingSoon": true,
+    "required_documents": [
+      "Class 12 Passing Certificate & Marksheet",
+      "Income Certificate issued by competent government revenue authority",
+      "College Admission Fee Receipt & Bonafide Student Certificate",
+      "Aadhaar Card linked to Bank Account (DBT enabled)",
+      "Bank Account Passbook showing IFSC and Account Number"
+    ],
+    "importantDates": {
+      "applicationStart": "Annual Cycle",
+      "deadline": "Dec 31, 2026",
+      "verificationNote": "Official link verified"
+    }
+  },
+  {
+    "id": "sch-reliance-foundation-ug",
+    "title": "Reliance Foundation Undergraduate Scholarship",
+    "providerName": "Reliance Foundation",
+    "providerLogo": "/assets/scholarships/reliance_logo.png",
+    "providerType": "Corporate CSR Foundation",
+    "scholarshipAmount": "Up to ₹2,00,000 over degree duration",
+    "amount": "Up to ₹2,00,000 over degree duration",
+    "eligibility": "Minimum 60% marks in Class 12; 1st-year regular undergraduate student with family income < ₹15 Lakhs (priority < ₹2.5L).",
+    "academicCriteria": "Passed Class 12 with minimum 60% aggregate marks; enrolled in 1st year of full-time undergraduate degree program in India.",
+    "incomeCriteria": "Household income less than ₹15,00,000 (preference given to < ₹2,50,000).",
+    "eligibleCourses": [
+      "B.Tech",
+      "MCA",
+      "MBA",
+      "B.Pharm",
+      "Other Courses"
+    ],
+    "eligibleYears": [
+      "1st Year"
+    ],
+    "category": "Private Scholarships",
+    "categorySlug": "private-scholarships",
+    "type": "Private",
+    "location": "All India",
+    "country": "India",
+    "currency": "INR",
+    "deadline": "Nov 30, 2026",
+    "deadlineDate": "2026-11-30T23:59:59.000Z",
+    "officialWebsite": "https://www.scholarships.reliancefoundation.org/",
+    "applicationUrl": "https://www.scholarships.reliancefoundation.org/",
+    "sourceUrl": "https://www.scholarships.reliancefoundation.org/",
+    "sourceType": "Reliance Foundation Official Portal",
+    "status": "published",
+    "verified": true,
+    "verificationStatus": "verified",
+    "featured": true,
+    "viewsCount": 1840,
+    "bookmarksCount": 312,
+    "slug": "reliance-foundation-undergraduate-scholarship",
+    "description": "The Reliance Foundation Undergraduate Scholarship aims to support up to 5,000 meritorious undergraduate students from all corners of India, helping them complete their higher education without financial burden and emerge as productive future leaders.",
+    "documentsRequired": [
+      "Class 10 & 12 Marksheets",
+      "Proof of Admission to 1st year full-time undergraduate degree",
+      "Family Income Proof (ITR / Ration Card / Income Certificate from Tehsildar)",
+      "Government ID Proof (Aadhaar / Voter ID)",
+      "Photograph & Signature of Applicant"
+    ],
+    "applicationProcess": [
+      "Visit the official Reliance Foundation Scholarships portal (scholarships.reliancefoundation.org).",
+      "Complete eligibility questionnaire and register with valid email and phone.",
+      "Take the mandatory online aptitude test (60 minutes, MCQ format).",
+      "Upload required documents and submit application for review."
+    ],
+    "lastVerifiedAt": "2026-12-26T00:00:00.000Z",
+    "last_verified_at": "2026-12-26T00:00:00.000Z",
+    "applicationLinkVerified": true,
+    "httpStatusCode": 200,
+    "faqs": [
+      {
+        "q": "Is there any application fee for this scholarship?",
+        "a": "No. Applying through the official portal is completely free. Beware of third-party agents asking for money."
+      },
+      {
+        "q": "Is Aadhaar-seeded bank account mandatory?",
+        "a": "Yes, for most DBT and bank-transfer scholarship disbursements, your bank account must be active and Aadhaar-linked (NPCI seeded)."
+      }
+    ],
+    "scholarship_name": "Reliance Foundation Undergraduate Scholarship",
+    "provider": "Reliance Foundation",
+    "official_website": "https://www.scholarships.reliancefoundation.org/",
+    "application_url": "https://www.scholarships.reliancefoundation.org/",
+    "rawApplicationUrl": "https://www.scholarships.reliancefoundation.org/",
+    "source_url": "https://www.scholarships.reliancefoundation.org/",
+    "educationLevels": [
+      "Undergraduate",
+      "Postgraduate"
+    ],
+    "education_level": [
+      "Undergraduate",
+      "Postgraduate"
+    ],
+    "courses": [
+      "B.Tech",
+      "MCA",
+      "MBA",
+      "B.Pharm",
+      "Other Courses"
+    ],
+    "branches": [
+      "All Branches"
+    ],
+    "eligibleBranches": [
+      "All Branches"
+    ],
+    "states": [
+      "All India"
+    ],
+    "categories": [
+      "General",
+      "OBC",
+      "SC",
+      "ST",
+      "EWS"
+    ],
+    "incomeLimitNumeric": 1500000,
+    "income_limit": 1500000,
+    "percentageRequirement": 60,
+    "percentage_requirement": 60,
+    "meritBased": false,
+    "needBased": true,
+    "amountNumeric": 200000,
+    "applicationStatus": "closed",
+    "daysLeft": -25,
+    "isClosingSoon": false,
+    "required_documents": [
+      "Class 10 & 12 Marksheets",
+      "Proof of Admission to 1st year full-time undergraduate degree",
+      "Family Income Proof (ITR / Ration Card / Income Certificate from Tehsildar)",
+      "Government ID Proof (Aadhaar / Voter ID)",
+      "Photograph & Signature of Applicant"
+    ],
+    "importantDates": {
+      "applicationStart": "Annual Cycle",
+      "deadline": "Nov 30, 2026",
+      "verificationNote": "Official link verified"
+    }
+  },
+  {
+    "id": "sch-hdfc-parivartan-ecss",
+    "title": "HDFC Bank Parivartan's ECSS Programme",
+    "providerName": "HDFC Bank / HDFC Foundation",
+    "providerLogo": "/assets/scholarships/hdfc_logo.svg",
+    "providerType": "Corporate CSR Foundation",
+    "scholarshipAmount": "Up to ₹75,000 / year",
+    "amount": "Up to ₹75,000 / year",
+    "eligibility": "Undergraduate & postgraduate students facing personal or financial crisis, with family income <= ₹2.5 Lakh p.a. & min 55% marks.",
+    "academicCriteria": "Must have passed the previous qualifying examination with at least 55% marks.",
+    "incomeCriteria": "Annual family income must be less than or equal to ₹2,50,000.",
+    "eligibleCourses": [
+      "B.Tech",
+      "MCA",
+      "MBA",
+      "B.Pharm",
+      "Other Courses"
+    ],
+    "eligibleYears": [
+      "1st Year",
+      "2nd Year",
+      "3rd Year",
+      "4th Year"
+    ],
+    "category": "Corporate Grants",
+    "categorySlug": "corporate-grants",
+    "type": "Private",
+    "location": "All India",
+    "country": "India",
+    "currency": "INR",
+    "deadline": "Dec 31, 2026",
+    "deadlineDate": "2026-12-31T23:59:59.000Z",
+    "officialWebsite": "https://www.hdfcbank.com/personal/about-us/corporate-social-responsibility",
+    "applicationUrl": "https://www.parivartanecss.com/",
+    "sourceUrl": "https://www.hdfcbank.com/personal/about-us/corporate-social-responsibility",
+    "sourceType": "HDFC Bank Parivartan CSR Desk",
+    "status": "published",
+    "verified": true,
+    "verificationStatus": "verified",
+    "featured": true,
+    "viewsCount": 1650,
+    "bookmarksCount": 290,
+    "slug": "hdfc-bank-parivartan-ecss-programme",
+    "description": "HDFC Bank Parivartan’s Educational Crisis Support Scholarship (ECSS) aims to support students in distress due to personal or financial crisis to prevent dropouts and help them complete school, college and university education.",
+    "documentsRequired": [
+      "Previous year marksheet (min 55% marks)",
+      "Proof of admission (college ID / fee receipt)",
+      "Income proof (Ration card / income certificate / salary slip)",
+      "Proof of family crisis (if applicable)",
+      "Bank account details & Aadhaar card"
+    ],
+    "applicationProcess": [
+      "Visit the official HDFC Bank Parivartan application portal.",
+      "Complete registration and select undergraduate/postgraduate category.",
+      "Fill in academic records, income credentials and crisis documentation.",
+      "Submit application and track status online."
+    ],
+    "applicationLinkVerified": true,
+    "httpStatusCode": 200,
+    "verificationNotes": "Verified official HDFC Bank Parivartan ECSS portal (https://www.parivartanecss.com/)",
+    "educationLevels": [
+      "10th",
+      "12th",
+      "Diploma",
+      "Undergraduate",
+      "Postgraduate"
+    ],
+    "branches": [
+      "All Branches"
+    ],
+    "states": [
+      "All India"
+    ],
+    "categories": [
+      "General",
+      "OBC",
+      "SC",
+      "ST",
+      "EWS"
+    ],
+    "incomeLimitNumeric": 250000,
+    "percentageRequirement": 55,
+    "needBased": true,
+    "meritBased": true,
+    "lastVerifiedAt": "2026-12-26T00:00:00.000Z",
+    "last_verified_at": "2026-12-26T00:00:00.000Z",
+    "faqs": [
+      {
+        "q": "Is there any application fee for this scholarship?",
+        "a": "No. Applying through the official portal is completely free. Beware of third-party agents asking for money."
+      },
+      {
+        "q": "Is Aadhaar-seeded bank account mandatory?",
+        "a": "Yes, for most DBT and bank-transfer scholarship disbursements, your bank account must be active and Aadhaar-linked (NPCI seeded)."
+      }
+    ],
+    "scholarship_name": "HDFC Bank Parivartan's ECSS Programme",
+    "provider": "HDFC Bank / HDFC Foundation",
+    "official_website": "https://www.hdfcbank.com/personal/about-us/corporate-social-responsibility",
+    "application_url": "https://www.parivartanecss.com/",
+    "rawApplicationUrl": "https://www.parivartanecss.com/",
+    "source_url": "https://www.hdfcbank.com/personal/about-us/corporate-social-responsibility",
+    "education_level": [
+      "10th",
+      "12th",
+      "Diploma",
+      "Undergraduate",
+      "Postgraduate"
+    ],
+    "courses": [
+      "B.Tech",
+      "MCA",
+      "MBA",
+      "B.Pharm",
+      "Other Courses"
+    ],
+    "eligibleBranches": [
+      "All Branches"
+    ],
+    "income_limit": 250000,
+    "percentage_requirement": 55,
+    "amountNumeric": 75000,
+    "applicationStatus": "open",
+    "daysLeft": 6,
+    "isClosingSoon": true,
+    "required_documents": [
+      "Previous year marksheet (min 55% marks)",
+      "Proof of admission (college ID / fee receipt)",
+      "Income proof (Ration card / income certificate / salary slip)",
+      "Proof of family crisis (if applicable)",
+      "Bank account details & Aadhaar card"
+    ],
+    "importantDates": {
+      "applicationStart": "Annual Cycle",
+      "deadline": "Dec 31, 2026",
+      "verificationNote": "Official link verified"
+    }
+  },
+  {
+    "id": "sch-tata-scholarships-higher-ed",
+    "title": "Tata Scholarships for Higher Education",
+    "providerName": "Tata Trusts",
+    "providerLogo": "/assets/scholarships/tata_logo.svg",
+    "providerType": "Philanthropic Trust",
+    "scholarshipAmount": "Covers Tuition Fees (Up to ₹50,000 – ₹1,00,000)",
+    "amount": "Covers Tuition Fees (Up to ₹50,000 – ₹1,00,000)",
+    "eligibility": "Indian students pursuing recognized undergraduate or postgraduate degree courses in India with outstanding academic record.",
+    "academicCriteria": "Minimum 60% aggregate marks in preceding academic year or qualifying entrance examination.",
+    "incomeCriteria": "Family income must not exceed ₹6,00,000 per annum.",
+    "eligibleCourses": [
+      "B.Tech",
+      "MCA",
+      "MBA",
+      "B.Pharm",
+      "Other Courses"
+    ],
+    "eligibleYears": [
+      "1st Year",
+      "2nd Year",
+      "3rd Year",
+      "4th Year"
+    ],
+    "category": "Private Scholarships",
+    "categorySlug": "private-scholarships",
+    "type": "Private",
+    "location": "All India",
+    "country": "India",
+    "currency": "INR",
+    "deadline": "Dec 15, 2026",
+    "deadlineDate": "2026-12-15T23:59:59.000Z",
+    "officialWebsite": "https://www.tatatrusts.org/",
+    "applicationUrl": "https://www.tatatrusts.org/our-work/individual-grants-programme/education-grants",
+    "sourceUrl": "https://www.tatatrusts.org/our-work/individual-grants-programme/education-grants",
+    "sourceType": "Tata Trusts Official Grants Portal",
+    "status": "published",
+    "verified": true,
+    "verificationStatus": "verified",
+    "featured": true,
+    "viewsCount": 1540,
+    "bookmarksCount": 280,
+    "slug": "tata-scholarships-higher-education",
+    "description": "Tata Trusts provide need-and-merit based financial assistance to Indian students enrolled in recognized higher education institutions across India, ensuring financial hardship does not truncate promising academic careers.",
+    "documentsRequired": [
+      "Attested marksheets of all previous academic years",
+      "Current year fee structure & payment receipts from college",
+      "Income tax returns or authentic tehsildar income certificate",
+      "Aadhaar card copy & student bank passbook"
+    ],
+    "applicationProcess": [
+      "Access the Tata Trusts Education Grants portal during the active application cycle.",
+      "Complete the individual grant application form with accurate institute affiliation.",
+      "Upload verified semester marksheets and fee receipts.",
+      "Submit and await institutional verification & sanction letter."
+    ],
+    "lastVerifiedAt": "2026-12-26T00:00:00.000Z",
+    "last_verified_at": "2026-12-26T00:00:00.000Z",
+    "applicationLinkVerified": true,
+    "httpStatusCode": 200,
+    "faqs": [
+      {
+        "q": "Is there any application fee for this scholarship?",
+        "a": "No. Applying through the official portal is completely free. Beware of third-party agents asking for money."
+      },
+      {
+        "q": "Is Aadhaar-seeded bank account mandatory?",
+        "a": "Yes, for most DBT and bank-transfer scholarship disbursements, your bank account must be active and Aadhaar-linked (NPCI seeded)."
+      }
+    ],
+    "scholarship_name": "Tata Scholarships for Higher Education",
+    "provider": "Tata Trusts",
+    "official_website": "https://www.tatatrusts.org/",
+    "application_url": "https://www.tatatrusts.org/our-work/individual-grants-programme/education-grants",
+    "rawApplicationUrl": "https://www.tatatrusts.org/our-work/individual-grants-programme/education-grants",
+    "source_url": "https://www.tatatrusts.org/our-work/individual-grants-programme/education-grants",
+    "educationLevels": [
+      "Undergraduate",
+      "Postgraduate"
+    ],
+    "education_level": [
+      "Undergraduate",
+      "Postgraduate"
+    ],
+    "courses": [
+      "B.Tech",
+      "MCA",
+      "MBA",
+      "B.Pharm",
+      "Other Courses"
+    ],
+    "branches": [
+      "All Branches"
+    ],
+    "eligibleBranches": [
+      "All Branches"
+    ],
+    "states": [
+      "All India"
+    ],
+    "categories": [
+      "General",
+      "OBC",
+      "SC",
+      "ST",
+      "EWS"
+    ],
+    "incomeLimitNumeric": 600000,
+    "income_limit": 600000,
+    "percentageRequirement": 60,
+    "percentage_requirement": 60,
+    "meritBased": false,
+    "needBased": true,
+    "amountNumeric": 100000,
+    "applicationStatus": "closed",
+    "daysLeft": -10,
+    "isClosingSoon": false,
+    "required_documents": [
+      "Attested marksheets of all previous academic years",
+      "Current year fee structure & payment receipts from college",
+      "Income tax returns or authentic tehsildar income certificate",
+      "Aadhaar card copy & student bank passbook"
+    ],
+    "importantDates": {
+      "applicationStart": "Annual Cycle",
+      "deadline": "Dec 15, 2026",
+      "verificationNote": "Official link verified"
+    }
+  },
+  {
+    "id": "sch-incred-higher-education",
+    "title": "InCred Foundation Scholarship for Higher Education",
+    "providerName": "InCred Foundation",
+    "providerLogo": "/assets/scholarships/incred_logo.svg",
+    "providerType": "Philanthropic Foundation",
+    "scholarshipAmount": "Up to ₹1,00,000 / year",
+    "amount": "Up to ₹1,00,000 / year",
+    "eligibility": "Meritorious students enrolled in STEM, Management and Professional UG/PG programs with family income < ₹6 Lakhs p.a.",
+    "academicCriteria": "Minimum 65% aggregate in 12th board exams and enrolled in recognized university.",
+    "incomeCriteria": "Annual household income below ₹6,00,000.",
+    "eligibleCourses": [
+      "B.Tech",
+      "MCA",
+      "MBA",
+      "Other Courses"
+    ],
+    "eligibleYears": [
+      "1st Year",
+      "2nd Year"
+    ],
+    "category": "Private Scholarships",
+    "categorySlug": "private-scholarships",
+    "type": "Private",
+    "location": "All India",
+    "country": "India",
+    "currency": "INR",
+    "deadline": "Nov 15, 2026",
+    "deadlineDate": "2026-11-15T23:59:59.000Z",
+    "officialWebsite": "https://www.incred.com/",
+    "applicationUrl": "",
+    "sourceUrl": "https://www.incred.com/",
+    "sourceType": "InCred Foundation CSR Desk",
+    "status": "published",
+    "verified": true,
+    "verificationStatus": "needs_review",
+    "featured": false,
+    "viewsCount": 880,
+    "bookmarksCount": 145,
+    "slug": "incred-foundation-scholarship-higher-education",
+    "description": "The InCred Foundation Scholarship supports aspiring Indian engineers, technologists and managers by subsidizing tuition fees, equipment grants and study materials.",
+    "documentsRequired": [
+      "Class 10 & 12 passing marksheets",
+      "College enrollment proof and fee receipt",
+      "Family income certificate / Form 16",
+      "Government photo identity card"
+    ],
+    "applicationProcess": [
+      "Submit online application on the InCred CSR Portal.",
+      "Provide academic marks and family economic status.",
+      "Shortlisted candidates undergo interview and document audit."
+    ],
+    "applicationLinkVerified": false,
+    "httpStatusCode": 200,
+    "verificationNotes": "Official Application Link Not Verified — previous URL resolved to generic corporate homepage (incred.com/) without dedicated scholarship portal.",
+    "educationLevels": [
+      "Undergraduate",
+      "Postgraduate"
+    ],
+    "states": [
+      "All India"
+    ],
+    "lastVerifiedAt": "2026-12-26T00:00:00.000Z",
+    "last_verified_at": "2026-12-26T00:00:00.000Z",
+    "faqs": [
+      {
+        "q": "Is there any application fee for this scholarship?",
+        "a": "No. Applying through the official portal is completely free. Beware of third-party agents asking for money."
+      },
+      {
+        "q": "Is Aadhaar-seeded bank account mandatory?",
+        "a": "Yes, for most DBT and bank-transfer scholarship disbursements, your bank account must be active and Aadhaar-linked (NPCI seeded)."
+      }
+    ],
+    "scholarship_name": "InCred Foundation Scholarship for Higher Education",
+    "provider": "InCred Foundation",
+    "official_website": "https://www.incred.com/",
+    "application_url": "",
+    "rawApplicationUrl": "",
+    "source_url": "https://www.incred.com/",
+    "education_level": [
+      "Undergraduate",
+      "Postgraduate"
+    ],
+    "courses": [
+      "B.Tech",
+      "MCA",
+      "MBA",
+      "Other Courses"
+    ],
+    "branches": [
+      "All Branches"
+    ],
+    "eligibleBranches": [
+      "All Branches"
+    ],
+    "categories": [
+      "General",
+      "OBC",
+      "SC",
+      "ST",
+      "EWS"
+    ],
+    "incomeLimitNumeric": 600000,
+    "income_limit": 600000,
+    "percentageRequirement": 65,
+    "percentage_requirement": 65,
+    "meritBased": true,
+    "needBased": true,
+    "amountNumeric": 100000,
+    "applicationStatus": "closed",
+    "daysLeft": -40,
+    "isClosingSoon": false,
+    "required_documents": [
+      "Class 10 & 12 passing marksheets",
+      "College enrollment proof and fee receipt",
+      "Family income certificate / Form 16",
+      "Government photo identity card"
+    ],
+    "importantDates": {
+      "applicationStart": "Annual Cycle",
+      "deadline": "Nov 15, 2026",
+      "verificationNote": "Official application link not verified"
+    }
+  },
+  {
+    "id": "sch-aicte-pragati-girls",
+    "title": "AICTE Pragati Scholarship Scheme for Girls",
+    "providerName": "All India Council for Technical Education (AICTE)",
+    "providerLogo": "/assets/scholarships/aicte_logo.png",
+    "providerType": "Government Statutory Body",
+    "scholarshipAmount": "₹50,000 / year (contingency & tuition support)",
+    "amount": "₹50,000 / year",
+    "eligibility": "Girl students admitted to 1st year of AICTE approved technical degree program; family income < ₹8,00,000 p.a. (Max 2 girls per family).",
+    "academicCriteria": "Admitted to 1st year of Degree/Diploma program in an AICTE approved institution via centralized admission process.",
+    "incomeCriteria": "Family income from all sources must not exceed ₹8,00,000 per annum.",
+    "eligibleCourses": [
+      "B.Tech",
+      "B.Pharm"
+    ],
+    "eligibleYears": [
+      "1st Year"
+    ],
+    "category": "Women's Scholarships",
+    "categorySlug": "womens-scholarships",
+    "type": "Government",
+    "location": "All India",
+    "country": "India",
+    "currency": "INR",
+    "deadline": "Dec 31, 2026",
+    "deadlineDate": "2026-12-31T23:59:59.000Z",
+    "officialWebsite": "https://www.aicte-india.org/",
+    "applicationUrl": "https://scholarships.gov.in/",
+    "sourceUrl": "https://www.aicte-india.org/schemes/students-development-schemes/Pragati",
+    "sourceType": "AICTE & National Scholarship Portal (NSP)",
+    "status": "published",
+    "verified": true,
+    "verificationStatus": "verified",
+    "featured": true,
+    "viewsCount": 2150,
+    "bookmarksCount": 420,
+    "slug": "aicte-pragati-scholarship-girls",
+    "description": "AICTE Pragati Scheme is a dedicated Government of India initiative aimed at providing advancement opportunities for young women to pursue technical education. Sanctions up to 10,000 scholarships annually.",
+    "documentsRequired": [
+      "Class 10 & 12 Marksheets and Certificates",
+      "Admission letter issued by Directorate of Technical Education / University",
+      "Tuition fee paid receipt for current academic year",
+      "Valid Income Certificate issued by Tehsildar / competent revenue authority",
+      "Aadhaar-seeded bank account details with IFSC code"
+    ],
+    "applicationProcess": [
+      "Register on the National Scholarship Portal (scholarships.gov.in).",
+      "Select AICTE Schemes → Pragati Scholarship Scheme for Girl Students.",
+      "Enter admission details and upload verified income certificate.",
+      "Submit for Level 1 (Institute Nodal Officer) verification."
+    ],
+    "lastVerifiedAt": "2026-12-26T00:00:00.000Z",
+    "last_verified_at": "2026-12-26T00:00:00.000Z",
+    "applicationLinkVerified": true,
+    "httpStatusCode": 200,
+    "faqs": [
+      {
+        "q": "Is there any application fee for this scholarship?",
+        "a": "No. Applying through the official portal is completely free. Beware of third-party agents asking for money."
+      },
+      {
+        "q": "Is Aadhaar-seeded bank account mandatory?",
+        "a": "Yes, for most DBT and bank-transfer scholarship disbursements, your bank account must be active and Aadhaar-linked (NPCI seeded)."
+      }
+    ],
+    "scholarship_name": "AICTE Pragati Scholarship Scheme for Girls",
+    "provider": "All India Council for Technical Education (AICTE)",
+    "official_website": "https://www.aicte-india.org/",
+    "application_url": "https://scholarships.gov.in/",
+    "rawApplicationUrl": "https://scholarships.gov.in/",
+    "source_url": "https://www.aicte-india.org/schemes/students-development-schemes/Pragati",
+    "educationLevels": [
+      "Diploma",
+      "Undergraduate"
+    ],
+    "education_level": [
+      "Diploma",
+      "Undergraduate"
+    ],
+    "courses": [
+      "B.Tech",
+      "B.Pharm"
+    ],
+    "branches": [
+      "All Branches"
+    ],
+    "eligibleBranches": [
+      "All Branches"
+    ],
+    "states": [
+      "All India"
+    ],
+    "categories": [
+      "General",
+      "OBC",
+      "SC",
+      "ST",
+      "EWS"
+    ],
+    "incomeLimitNumeric": 800000,
+    "income_limit": 800000,
+    "percentageRequirement": null,
+    "percentage_requirement": null,
+    "meritBased": false,
+    "needBased": true,
+    "amountNumeric": 50000,
+    "applicationStatus": "open",
+    "daysLeft": 6,
+    "isClosingSoon": true,
+    "required_documents": [
+      "Class 10 & 12 Marksheets and Certificates",
+      "Admission letter issued by Directorate of Technical Education / University",
+      "Tuition fee paid receipt for current academic year",
+      "Valid Income Certificate issued by Tehsildar / competent revenue authority",
+      "Aadhaar-seeded bank account details with IFSC code"
+    ],
+    "importantDates": {
+      "applicationStart": "Annual Cycle",
+      "deadline": "Dec 31, 2026",
+      "verificationNote": "Official link verified"
+    }
+  },
+  {
+    "id": "sch-aicte-saksham-pwd",
+    "title": "AICTE Saksham Scholarship Scheme for Specially-Abled Students",
+    "providerName": "All India Council for Technical Education (AICTE)",
+    "providerLogo": "/assets/scholarships/aicte_logo.png",
+    "providerType": "Government Statutory Body",
+    "scholarshipAmount": "₹50,000 / year throughout degree",
+    "amount": "₹50,000 / year",
+    "eligibility": "Differently-abled students with not less than 40% disability admitted to AICTE approved technical degree program; income < ₹8,00,000 p.a.",
+    "academicCriteria": "Admitted to 1st year of technical degree course through recognized admission procedure.",
+    "incomeCriteria": "Family income from all sources must not exceed ₹8,00,000 per annum.",
+    "eligibleCourses": [
+      "B.Tech",
+      "B.Pharm"
+    ],
+    "eligibleYears": [
+      "1st Year"
+    ],
+    "category": "Government Scholarships",
+    "categorySlug": "government-scholarships",
+    "type": "Government",
+    "location": "All India",
+    "country": "India",
+    "currency": "INR",
+    "deadline": "Dec 31, 2026",
+    "deadlineDate": "2026-12-31T23:59:59.000Z",
+    "officialWebsite": "https://www.aicte-india.org/",
+    "applicationUrl": "https://scholarships.gov.in/",
+    "sourceUrl": "https://www.aicte-india.org/schemes/students-development-schemes/Saksham",
+    "sourceType": "AICTE Official Portal",
+    "status": "published",
+    "verified": true,
+    "verificationStatus": "verified",
+    "featured": false,
+    "viewsCount": 920,
+    "bookmarksCount": 160,
+    "slug": "aicte-saksham-scholarship-specially-abled",
+    "description": "Saksham is an AICTE initiative providing encouragement and financial backing to differently-abled students to achieve professional technical education without financial hindrances.",
+    "documentsRequired": [
+      "Disability Certificate issued by competent government medical board (min 40%)",
+      "Admission letter issued by technical university / central counseling",
+      "Annual fee receipt and institute bonafide certificate",
+      "Tehsildar income certificate and Aadhaar card"
+    ],
+    "applicationProcess": [
+      "Apply through the National Scholarship Portal under AICTE Saksham tab.",
+      "Submit medical disability certification and academic enrollment papers.",
+      "Obtain institutional confirmation from your college nodal officer."
+    ],
+    "lastVerifiedAt": "2026-12-26T00:00:00.000Z",
+    "last_verified_at": "2026-12-26T00:00:00.000Z",
+    "applicationLinkVerified": true,
+    "httpStatusCode": 200,
+    "faqs": [
+      {
+        "q": "Is there any application fee for this scholarship?",
+        "a": "No. Applying through the official portal is completely free. Beware of third-party agents asking for money."
+      },
+      {
+        "q": "Is Aadhaar-seeded bank account mandatory?",
+        "a": "Yes, for most DBT and bank-transfer scholarship disbursements, your bank account must be active and Aadhaar-linked (NPCI seeded)."
+      }
+    ],
+    "scholarship_name": "AICTE Saksham Scholarship Scheme for Specially-Abled Students",
+    "provider": "All India Council for Technical Education (AICTE)",
+    "official_website": "https://www.aicte-india.org/",
+    "application_url": "https://scholarships.gov.in/",
+    "rawApplicationUrl": "https://scholarships.gov.in/",
+    "source_url": "https://www.aicte-india.org/schemes/students-development-schemes/Saksham",
+    "educationLevels": [
+      "Diploma",
+      "Undergraduate"
+    ],
+    "education_level": [
+      "Diploma",
+      "Undergraduate"
+    ],
+    "courses": [
+      "B.Tech",
+      "B.Pharm"
+    ],
+    "branches": [
+      "All Branches"
+    ],
+    "eligibleBranches": [
+      "All Branches"
+    ],
+    "states": [
+      "All India"
+    ],
+    "categories": [
+      "General",
+      "OBC",
+      "SC",
+      "ST",
+      "EWS"
+    ],
+    "incomeLimitNumeric": 800000,
+    "income_limit": 800000,
+    "percentageRequirement": null,
+    "percentage_requirement": null,
+    "meritBased": false,
+    "needBased": true,
+    "amountNumeric": 50000,
+    "applicationStatus": "open",
+    "daysLeft": 6,
+    "isClosingSoon": true,
+    "required_documents": [
+      "Disability Certificate issued by competent government medical board (min 40%)",
+      "Admission letter issued by technical university / central counseling",
+      "Annual fee receipt and institute bonafide certificate",
+      "Tehsildar income certificate and Aadhaar card"
+    ],
+    "importantDates": {
+      "applicationStart": "Annual Cycle",
+      "deadline": "Dec 31, 2026",
+      "verificationNote": "Official link verified"
+    }
+  },
+  {
+    "id": "sch-aicte-swanath",
+    "title": "AICTE Swanath Scholarship Scheme",
+    "providerName": "All India Council for Technical Education (AICTE)",
+    "providerLogo": "/assets/scholarships/aicte_logo.png",
+    "providerType": "Government Statutory Body",
+    "scholarshipAmount": "₹50,000 / year",
+    "amount": "₹50,000 / year",
+    "eligibility": "Orphaned students, wards of parents who died due to Covid-19, or wards of Armed Forces/CAPFs martyred in action.",
+    "academicCriteria": "Enrolled in AICTE approved technical institution for degree or diploma course.",
+    "incomeCriteria": "Family income must not exceed ₹8,00,000 per annum (not applicable for orphans).",
+    "eligibleCourses": [
+      "B.Tech",
+      "MCA",
+      "MBA",
+      "B.Pharm"
+    ],
+    "eligibleYears": [
+      "1st Year",
+      "2nd Year",
+      "3rd Year",
+      "4th Year"
+    ],
+    "category": "Government Scholarships",
+    "categorySlug": "government-scholarships",
+    "type": "Government",
+    "location": "All India",
+    "country": "India",
+    "currency": "INR",
+    "deadline": "Dec 31, 2026",
+    "deadlineDate": "2026-12-31T23:59:59.000Z",
+    "officialWebsite": "https://www.aicte-india.org/",
+    "applicationUrl": "https://scholarships.gov.in/",
+    "sourceUrl": "https://www.aicte-india.org/schemes/students-development-schemes/Swanath",
+    "sourceType": "AICTE Portal",
+    "status": "published",
+    "verified": true,
+    "verificationStatus": "verified",
+    "featured": false,
+    "viewsCount": 780,
+    "bookmarksCount": 130,
+    "slug": "aicte-swanath-scholarship-scheme",
+    "description": "AICTE Swanath Scholarship Scheme provides financial aid to students who are orphans or whose parents died due to Covid-19 or martyred armed forces personnel, enabling uninterrupted higher technical education.",
+    "documentsRequired": [
+      "Death certificate of parents or Armed Forces martyrdom document",
+      "Bonafide certificate from AICTE approved college",
+      "Previous academic marksheets",
+      "Bank account details linked with Aadhaar"
+    ],
+    "applicationProcess": [
+      "Register on NSP portal under AICTE Swanath Scheme.",
+      "Upload verified institutional documentation and death certificate.",
+      "College nodal verification followed by State approval."
+    ],
+    "lastVerifiedAt": "2026-12-26T00:00:00.000Z",
+    "last_verified_at": "2026-12-26T00:00:00.000Z",
+    "applicationLinkVerified": true,
+    "httpStatusCode": 200,
+    "faqs": [
+      {
+        "q": "Is there any application fee for this scholarship?",
+        "a": "No. Applying through the official portal is completely free. Beware of third-party agents asking for money."
+      },
+      {
+        "q": "Is Aadhaar-seeded bank account mandatory?",
+        "a": "Yes, for most DBT and bank-transfer scholarship disbursements, your bank account must be active and Aadhaar-linked (NPCI seeded)."
+      }
+    ],
+    "scholarship_name": "AICTE Swanath Scholarship Scheme",
+    "provider": "All India Council for Technical Education (AICTE)",
+    "official_website": "https://www.aicte-india.org/",
+    "application_url": "https://scholarships.gov.in/",
+    "rawApplicationUrl": "https://scholarships.gov.in/",
+    "source_url": "https://www.aicte-india.org/schemes/students-development-schemes/Swanath",
+    "educationLevels": [
+      "12th",
+      "Undergraduate",
+      "Postgraduate"
+    ],
+    "education_level": [
+      "12th",
+      "Undergraduate",
+      "Postgraduate"
+    ],
+    "courses": [
+      "B.Tech",
+      "MCA",
+      "MBA",
+      "B.Pharm"
+    ],
+    "branches": [
+      "All Branches"
+    ],
+    "eligibleBranches": [
+      "All Branches"
+    ],
+    "states": [
+      "All India"
+    ],
+    "categories": [
+      "General",
+      "OBC",
+      "SC",
+      "ST",
+      "EWS"
+    ],
+    "incomeLimitNumeric": 800000,
+    "income_limit": 800000,
+    "percentageRequirement": null,
+    "percentage_requirement": null,
+    "meritBased": false,
+    "needBased": true,
+    "amountNumeric": 50000,
+    "applicationStatus": "open",
+    "daysLeft": 6,
+    "isClosingSoon": true,
+    "required_documents": [
+      "Death certificate of parents or Armed Forces martyrdom document",
+      "Bonafide certificate from AICTE approved college",
+      "Previous academic marksheets",
+      "Bank account details linked with Aadhaar"
+    ],
+    "importantDates": {
+      "applicationStart": "Annual Cycle",
+      "deadline": "Dec 31, 2026",
+      "verificationNote": "Official link verified"
+    }
+  },
+  {
+    "id": "sch-up-post-matric",
+    "title": "UP Post-Matric Scholarship & Fee Reimbursement",
+    "providerName": "Social Welfare Department, Government of Uttar Pradesh",
+    "providerLogo": "/assets/scholarships/up_govt_logo.svg",
+    "providerType": "State Government Authority",
+    "scholarshipAmount": "Full Tuition Fee Reimbursement + ₹12,000 Maintenance",
+    "amount": "Full Tuition Fee Reimbursement + ₹12,000 Maintenance",
+    "eligibility": "Domicile students of Uttar Pradesh pursuing B.Tech, MCA, MBA, B.Pharm in AKTU/UP recognized colleges; family income < ₹2.5L (SC/ST) or < ₹2L (General/OBC).",
+    "academicCriteria": "Enrolled in post-matric degree courses in UP institutions; minimum 60% attendance mandatory.",
+    "incomeCriteria": "SC/ST family income < ₹2,50,000; General/OBC/Minority < ₹2,00,000 per annum.",
+    "eligibleCourses": [
+      "B.Tech",
+      "MCA",
+      "MBA",
+      "B.Pharm",
+      "Other Courses"
+    ],
+    "eligibleYears": [
+      "1st Year",
+      "2nd Year",
+      "3rd Year",
+      "4th Year"
+    ],
+    "category": "Government Scholarships",
+    "categorySlug": "government-scholarships",
+    "type": "Government",
+    "location": "Uttar Pradesh",
+    "country": "India",
+    "currency": "INR",
+    "deadline": "Jan 15, 2027",
+    "deadlineDate": "2027-01-15T23:59:59.000Z",
+    "officialWebsite": "https://scholarship.up.gov.in/",
+    "applicationUrl": "https://scholarship.up.gov.in/",
+    "sourceUrl": "https://scholarship.up.gov.in/",
+    "sourceType": "UP Government Scholarship Portal",
+    "status": "published",
+    "verified": true,
+    "verificationStatus": "verified",
+    "featured": true,
+    "viewsCount": 2840,
+    "bookmarksCount": 650,
+    "slug": "up-post-matric-scholarship-fee-reimbursement",
+    "description": "The Uttar Pradesh Post-Matric Scholarship Scheme reimburses college tuition fees and provides monthly maintenance allowances to lakhs of students enrolled in state technical universities like AKTU.",
+    "documentsRequired": [
+      "UP Domicile / Residence Certificate",
+      "Tehsildar Income Certificate (verifiable on edistrict.up.gov.in)",
+      "Caste Certificate (for SC/ST/OBC)",
+      "AKTU Registration & Enrollment Number",
+      "College Fee Receipt & Non-refundable Fee Breakdown",
+      "Aadhaar card linked to NPCI bank account"
+    ],
+    "applicationProcess": [
+      "Register on scholarship.up.gov.in using High School roll number and Aadhaar.",
+      "Fill online scholarship application with exact fee head amounts.",
+      "Verify Aadhaar via biometric / OTP authentication.",
+      "Submit printed application along with all certificates to college nodal desk."
+    ],
+    "applicationLinkVerified": true,
+    "verificationNotes": "Dedicated UP Government Scholarship Portal (scholarship.up.gov.in/)",
+    "educationLevels": [
+      "12th",
+      "Diploma",
+      "Undergraduate",
+      "Postgraduate"
+    ],
+    "states": [
+      "Uttar Pradesh"
+    ],
+    "categories": [
+      "General",
+      "OBC",
+      "SC",
+      "ST",
+      "Minority"
+    ],
+    "incomeLimitNumeric": 200000,
+    "lastVerifiedAt": "2026-12-26T00:00:00.000Z",
+    "last_verified_at": "2026-12-26T00:00:00.000Z",
+    "faqs": [
+      {
+        "q": "Is there any application fee for this scholarship?",
+        "a": "No. Applying through the official portal is completely free. Beware of third-party agents asking for money."
+      },
+      {
+        "q": "Is Aadhaar-seeded bank account mandatory?",
+        "a": "Yes, for most DBT and bank-transfer scholarship disbursements, your bank account must be active and Aadhaar-linked (NPCI seeded)."
+      }
+    ],
+    "scholarship_name": "UP Post-Matric Scholarship & Fee Reimbursement",
+    "provider": "Social Welfare Department, Government of Uttar Pradesh",
+    "official_website": "https://scholarship.up.gov.in/",
+    "application_url": "https://scholarship.up.gov.in/",
+    "rawApplicationUrl": "https://scholarship.up.gov.in/",
+    "source_url": "https://scholarship.up.gov.in/",
+    "education_level": [
+      "12th",
+      "Diploma",
+      "Undergraduate",
+      "Postgraduate"
+    ],
+    "courses": [
+      "B.Tech",
+      "MCA",
+      "MBA",
+      "B.Pharm",
+      "Other Courses"
+    ],
+    "branches": [
+      "All Branches"
+    ],
+    "eligibleBranches": [
+      "All Branches"
+    ],
+    "income_limit": 200000,
+    "percentageRequirement": 60,
+    "percentage_requirement": 60,
+    "meritBased": false,
+    "needBased": true,
+    "amountNumeric": 1000000,
+    "applicationStatus": "open",
+    "daysLeft": 21,
+    "isClosingSoon": true,
+    "required_documents": [
+      "UP Domicile / Residence Certificate",
+      "Tehsildar Income Certificate (verifiable on edistrict.up.gov.in)",
+      "Caste Certificate (for SC/ST/OBC)",
+      "AKTU Registration & Enrollment Number",
+      "College Fee Receipt & Non-refundable Fee Breakdown",
+      "Aadhaar card linked to NPCI bank account"
+    ],
+    "importantDates": {
+      "applicationStart": "Annual Cycle",
+      "deadline": "Jan 15, 2027",
+      "verificationNote": "Official link verified"
+    }
+  },
+  {
+    "id": "sch-daad-scholarships-germany",
+    "title": "DAAD Study & Research Scholarships for Higher Studies",
+    "providerName": "DAAD (German Academic Exchange Service)",
+    "providerLogo": "/assets/scholarships/daad_logo.svg",
+    "providerType": "International Exchange Organisation",
+    "scholarshipAmount": "€934 to €1,200 / month + Travel & Health Insurance",
+    "amount": "€934 to €1,200 / month + Travel & Health Insurance",
+    "eligibility": "Graduating engineers, MCA, M.Sc students and scholars with excellent academic records seeking Master's or PhD in Germany.",
+    "academicCriteria": "Bachelor's degree with high distinction / CGPA >= 8.0 / 80% equivalent.",
+    "incomeCriteria": "Merit-based international fellowship; no family income restriction.",
+    "eligibleCourses": [
+      "B.Tech",
+      "MCA",
+      "MBA",
+      "Other Courses"
+    ],
+    "eligibleYears": [
+      "3rd Year",
+      "4th Year"
+    ],
+    "category": "International Scholarships",
+    "categorySlug": "international-scholarships",
+    "type": "International",
+    "location": "Germany / Europe",
+    "country": "Germany",
+    "currency": "EUR",
+    "deadline": "Oct 31, 2026",
+    "deadlineDate": "2026-10-31T23:59:59.000Z",
+    "officialWebsite": "https://www.daad.in/",
+    "applicationUrl": "https://www.daad.in/en/find-funding/scholarships/",
+    "sourceUrl": "https://www.daad.in/en/find-funding/scholarships/",
+    "sourceType": "DAAD Official India Desk",
+    "status": "published",
+    "verified": true,
+    "verificationStatus": "verified",
+    "featured": true,
+    "viewsCount": 1390,
+    "bookmarksCount": 260,
+    "slug": "daad-study-research-scholarships-germany",
+    "description": "DAAD (Deutscher Akademischer Austauschdienst) offers competitive international funding for master's programs and research stays at leading technical universities in Germany.",
+    "documentsRequired": [
+      "Curriculum Vitae (Europass format)",
+      "Statement of Purpose / Motivation Letter",
+      "University Transcripts & Degree Certificate",
+      "Letter of Recommendation from University Professors",
+      "English proficiency proof (IELTS/TOEFL) or German language certification"
+    ],
+    "applicationProcess": [
+      "Find suitable Master's or Research program on DAAD database.",
+      "Prepare motivation letter and research proposal.",
+      "Register on DAAD Portal and upload digital dossier before country deadline.",
+      "Undergo academic committee evaluation and selection interview."
+    ],
+    "lastVerifiedAt": "2026-12-26T00:00:00.000Z",
+    "last_verified_at": "2026-12-26T00:00:00.000Z",
+    "applicationLinkVerified": true,
+    "httpStatusCode": 200,
+    "faqs": [
+      {
+        "q": "Is there any application fee for this scholarship?",
+        "a": "No. Applying through the official portal is completely free. Beware of third-party agents asking for money."
+      },
+      {
+        "q": "Is Aadhaar-seeded bank account mandatory?",
+        "a": "Yes, for most DBT and bank-transfer scholarship disbursements, your bank account must be active and Aadhaar-linked (NPCI seeded)."
+      }
+    ],
+    "scholarship_name": "DAAD Study & Research Scholarships for Higher Studies",
+    "provider": "DAAD (German Academic Exchange Service)",
+    "official_website": "https://www.daad.in/",
+    "application_url": "https://www.daad.in/en/find-funding/scholarships/",
+    "rawApplicationUrl": "https://www.daad.in/en/find-funding/scholarships/",
+    "source_url": "https://www.daad.in/en/find-funding/scholarships/",
+    "educationLevels": [
+      "12th",
+      "Diploma",
+      "Undergraduate",
+      "Postgraduate"
+    ],
+    "education_level": [
+      "12th",
+      "Diploma",
+      "Undergraduate",
+      "Postgraduate"
+    ],
+    "courses": [
+      "B.Tech",
+      "MCA",
+      "MBA",
+      "Other Courses"
+    ],
+    "branches": [
+      "All Branches"
+    ],
+    "eligibleBranches": [
+      "All Branches"
+    ],
+    "states": [
+      "Germany / Europe"
+    ],
+    "categories": [
+      "General",
+      "OBC",
+      "SC",
+      "ST",
+      "EWS"
+    ],
+    "incomeLimitNumeric": null,
+    "income_limit": null,
+    "percentageRequirement": 80,
+    "percentage_requirement": 80,
+    "meritBased": true,
+    "needBased": true,
+    "amountNumeric": 1296000,
+    "applicationStatus": "closed",
+    "daysLeft": -55,
+    "isClosingSoon": false,
+    "required_documents": [
+      "Curriculum Vitae (Europass format)",
+      "Statement of Purpose / Motivation Letter",
+      "University Transcripts & Degree Certificate",
+      "Letter of Recommendation from University Professors",
+      "English proficiency proof (IELTS/TOEFL) or German language certification"
+    ],
+    "importantDates": {
+      "applicationStart": "Annual Cycle",
+      "deadline": "Oct 31, 2026",
+      "verificationNote": "Official link verified"
+    }
+  },
+  {
+    "id": "sch-ffe-engineering-scholarship",
+    "title": "Foundation for Excellence (FFE) Engineering Scholarship",
+    "providerName": "Foundation for Excellence (FFE India Trust)",
+    "providerLogo": "/assets/scholarships/ffe_logo.svg",
+    "providerType": "Philanthropic NGO Trust",
+    "scholarshipAmount": "₹50,000 / year + Soft Skills Mentorship",
+    "amount": "₹50,000 / year",
+    "eligibility": "1st year B.Tech students who secured admission via JEE Main or State CET rank; family income < ₹3,00,000 p.a.",
+    "academicCriteria": "Minimum 70% in Class 12 and admitted to B.Tech program via centralized counseling.",
+    "incomeCriteria": "Combined family income must be less than ₹3,00,000 per annum.",
+    "eligibleCourses": [
+      "B.Tech"
+    ],
+    "eligibleYears": [
+      "1st Year"
+    ],
+    "category": "Private Scholarships",
+    "categorySlug": "private-scholarships",
+    "type": "Private",
+    "location": "All India",
+    "country": "India",
+    "currency": "INR",
+    "deadline": "Dec 31, 2026",
+    "deadlineDate": "2026-12-31T23:59:59.000Z",
+    "officialWebsite": "https://ffe.org/",
+    "applicationUrl": "https://ffe.org/scholarships/",
+    "sourceUrl": "https://ffe.org/scholarships/",
+    "sourceType": "FFE Official Portal",
+    "status": "published",
+    "verified": true,
+    "verificationStatus": "verified",
+    "featured": false,
+    "viewsCount": 1120,
+    "bookmarksCount": 195,
+    "slug": "ffe-engineering-scholarship",
+    "description": "The Foundation for Excellence awards prestigious merit-cum-means scholarships to gifted engineering students facing severe economic constraints, accompanied by corporate mentorship and soft-skill development.",
+    "documentsRequired": [
+      "Entrance exam rank card (JEE / State CET)",
+      "Class 10 and 12 marksheets",
+      "College allotment letter and fee structure",
+      "Tehsildar income certificate and electricity bill of residence"
+    ],
+    "applicationProcess": [
+      "Register on ffe.org portal and check preliminary eligibility.",
+      "Fill comprehensive application and upload family documents.",
+      "Facilitator physical home visit or verification interview."
+    ],
+    "lastVerifiedAt": "2026-12-26T00:00:00.000Z",
+    "last_verified_at": "2026-12-26T00:00:00.000Z",
+    "applicationLinkVerified": true,
+    "httpStatusCode": 200,
+    "faqs": [
+      {
+        "q": "Is there any application fee for this scholarship?",
+        "a": "No. Applying through the official portal is completely free. Beware of third-party agents asking for money."
+      },
+      {
+        "q": "Is Aadhaar-seeded bank account mandatory?",
+        "a": "Yes, for most DBT and bank-transfer scholarship disbursements, your bank account must be active and Aadhaar-linked (NPCI seeded)."
+      }
+    ],
+    "scholarship_name": "Foundation for Excellence (FFE) Engineering Scholarship",
+    "provider": "Foundation for Excellence (FFE India Trust)",
+    "official_website": "https://ffe.org/",
+    "application_url": "https://ffe.org/scholarships/",
+    "rawApplicationUrl": "https://ffe.org/scholarships/",
+    "source_url": "https://ffe.org/scholarships/",
+    "educationLevels": [
+      "Undergraduate"
+    ],
+    "education_level": [
+      "Undergraduate"
+    ],
+    "courses": [
+      "B.Tech"
+    ],
+    "branches": [
+      "All Branches"
+    ],
+    "eligibleBranches": [
+      "All Branches"
+    ],
+    "states": [
+      "All India"
+    ],
+    "categories": [
+      "General",
+      "OBC",
+      "SC",
+      "ST",
+      "EWS"
+    ],
+    "incomeLimitNumeric": 300000,
+    "income_limit": 300000,
+    "percentageRequirement": 70,
+    "percentage_requirement": 70,
+    "meritBased": true,
+    "needBased": true,
+    "amountNumeric": 50000,
+    "applicationStatus": "open",
+    "daysLeft": 6,
+    "isClosingSoon": true,
+    "required_documents": [
+      "Entrance exam rank card (JEE / State CET)",
+      "Class 10 and 12 marksheets",
+      "College allotment letter and fee structure",
+      "Tehsildar income certificate and electricity bill of residence"
+    ],
+    "importantDates": {
+      "applicationStart": "Annual Cycle",
+      "deadline": "Dec 31, 2026",
+      "verificationNote": "Official link verified"
+    }
+  },
+  {
+    "id": "sch-post-matric-minorities",
+    "title": "Post Matric Scholarships Scheme for Minorities",
+    "providerName": "Ministry of Minority Affairs, Government of India",
+    "providerLogo": "/assets/scholarships/emblem_of_india.svg",
+    "providerType": "Government Ministry",
+    "scholarshipAmount": "Up to ₹20,000 / year + Maintenance Allowance",
+    "amount": "Up to ₹20,000 / year",
+    "eligibility": "Minority community students (Muslim, Christian, Sikh, Buddhist, Jain, Parsi) with >= 50% in previous exam & family income <= ₹2 Lakh p.a.",
+    "academicCriteria": "Minimum 50% marks or equivalent grade in the previous final examination.",
+    "incomeCriteria": "Annual family income must not exceed ₹2,00,000.",
+    "eligibleCourses": [
+      "B.Tech",
+      "MCA",
+      "MBA",
+      "B.Pharm",
+      "Other Courses"
+    ],
+    "eligibleYears": [
+      "1st Year",
+      "2nd Year",
+      "3rd Year",
+      "4th Year"
+    ],
+    "category": "Government Scholarships",
+    "categorySlug": "government-scholarships",
+    "type": "Government",
+    "location": "All India",
+    "country": "India",
+    "currency": "INR",
+    "deadline": "Nov 30, 2026",
+    "deadlineDate": "2026-11-30T23:59:59.000Z",
+    "officialWebsite": "https://scholarships.gov.in/",
+    "applicationUrl": "https://scholarships.gov.in/",
+    "sourceUrl": "https://scholarships.gov.in/",
+    "sourceType": "NSP Central Schemes",
+    "status": "published",
+    "verified": true,
+    "verificationStatus": "verified",
+    "featured": false,
+    "viewsCount": 1320,
+    "bookmarksCount": 210,
+    "slug": "post-matric-scholarships-scheme-minorities",
+    "description": "Centrally sponsored scholarship scheme implemented to empower meritorious minority students from economically weaker sections to pursue undergraduate, postgraduate and professional degree courses.",
+    "documentsRequired": [
+      "Self-declaration of minority community",
+      "Previous qualifying examination marksheet",
+      "Income certificate issued by designated state authority",
+      "College bonafide certificate and bank details"
+    ],
+    "applicationProcess": [
+      "Apply through the National Scholarship Portal under Ministry of Minority Affairs.",
+      "Upload verified credentials and self-declaration form.",
+      "College and state nodal verification."
+    ],
+    "lastVerifiedAt": "2026-12-26T00:00:00.000Z",
+    "last_verified_at": "2026-12-26T00:00:00.000Z",
+    "applicationLinkVerified": true,
+    "httpStatusCode": 200,
+    "faqs": [
+      {
+        "q": "Is there any application fee for this scholarship?",
+        "a": "No. Applying through the official portal is completely free. Beware of third-party agents asking for money."
+      },
+      {
+        "q": "Is Aadhaar-seeded bank account mandatory?",
+        "a": "Yes, for most DBT and bank-transfer scholarship disbursements, your bank account must be active and Aadhaar-linked (NPCI seeded)."
+      }
+    ],
+    "scholarship_name": "Post Matric Scholarships Scheme for Minorities",
+    "provider": "Ministry of Minority Affairs, Government of India",
+    "official_website": "https://scholarships.gov.in/",
+    "application_url": "https://scholarships.gov.in/",
+    "rawApplicationUrl": "https://scholarships.gov.in/",
+    "source_url": "https://scholarships.gov.in/",
+    "educationLevels": [
+      "Diploma",
+      "Undergraduate",
+      "Postgraduate"
+    ],
+    "education_level": [
+      "Diploma",
+      "Undergraduate",
+      "Postgraduate"
+    ],
+    "courses": [
+      "B.Tech",
+      "MCA",
+      "MBA",
+      "B.Pharm",
+      "Other Courses"
+    ],
+    "branches": [
+      "All Branches"
+    ],
+    "eligibleBranches": [
+      "All Branches"
+    ],
+    "states": [
+      "All India"
+    ],
+    "categories": [
+      "General",
+      "OBC",
+      "SC",
+      "ST",
+      "EWS"
+    ],
+    "incomeLimitNumeric": 200000,
+    "income_limit": 200000,
+    "percentageRequirement": 50,
+    "percentage_requirement": 50,
+    "meritBased": false,
+    "needBased": true,
+    "amountNumeric": 20000,
+    "applicationStatus": "closed",
+    "daysLeft": -25,
+    "isClosingSoon": false,
+    "required_documents": [
+      "Self-declaration of minority community",
+      "Previous qualifying examination marksheet",
+      "Income certificate issued by designated state authority",
+      "College bonafide certificate and bank details"
+    ],
+    "importantDates": {
+      "applicationStart": "Annual Cycle",
+      "deadline": "Nov 30, 2026",
+      "verificationNote": "Official link verified"
+    }
+  },
+  {
+    "id": "sch-post-matric-sc",
+    "title": "Post Matric Scholarship for SC Students",
+    "providerName": "Ministry of Social Justice and Empowerment, Government of India",
+    "providerLogo": "/assets/scholarships/emblem_of_india.svg",
+    "providerType": "Government Ministry",
+    "scholarshipAmount": "Full Compulsory Fees + Up to ₹13,500 Maintenance Allowance",
+    "amount": "Full Compulsory Fees + Up to ₹13,500 / year",
+    "eligibility": "Scheduled Caste (SC) students pursuing post-matric courses with family income from all sources not exceeding ₹2,50,000 p.a.",
+    "academicCriteria": "Enrolled in recognized undergraduate/postgraduate degree program.",
+    "incomeCriteria": "Annual family income must not exceed ₹2,50,000.",
+    "eligibleCourses": [
+      "B.Tech",
+      "MCA",
+      "MBA",
+      "B.Pharm",
+      "Other Courses"
+    ],
+    "eligibleYears": [
+      "1st Year",
+      "2nd Year",
+      "3rd Year",
+      "4th Year"
+    ],
+    "category": "Government Scholarships",
+    "categorySlug": "government-scholarships",
+    "type": "Government",
+    "location": "All India",
+    "country": "India",
+    "currency": "INR",
+    "deadline": "Dec 31, 2026",
+    "deadlineDate": "2026-12-31T23:59:59.000Z",
+    "officialWebsite": "https://scholarships.gov.in/",
+    "applicationUrl": "https://scholarships.gov.in/",
+    "sourceUrl": "https://scholarships.gov.in/",
+    "sourceType": "NSP Central Scheme",
+    "status": "published",
+    "verified": true,
+    "verificationStatus": "verified",
+    "featured": false,
+    "viewsCount": 1460,
+    "bookmarksCount": 235,
+    "slug": "post-matric-scholarship-sc-students",
+    "description": "Centrally sponsored scheme providing complete academic fee coverage and monthly sustenance allowances to SC students across India through DBT direct benefit transfer.",
+    "documentsRequired": [
+      "Caste certificate issued by competent authority",
+      "Income certificate from revenue officer",
+      "Institution admission slip and fee receipt",
+      "Bank passbook copy with Aadhaar DBT linkage"
+    ],
+    "applicationProcess": [
+      "Fill online application on NSP or respective state portal.",
+      "Submit hard copy with attested certificates to college office.",
+      "College submits approved roster to district welfare officer."
+    ],
+    "lastVerifiedAt": "2026-12-26T00:00:00.000Z",
+    "last_verified_at": "2026-12-26T00:00:00.000Z",
+    "applicationLinkVerified": true,
+    "httpStatusCode": 200,
+    "faqs": [
+      {
+        "q": "Is there any application fee for this scholarship?",
+        "a": "No. Applying through the official portal is completely free. Beware of third-party agents asking for money."
+      },
+      {
+        "q": "Is Aadhaar-seeded bank account mandatory?",
+        "a": "Yes, for most DBT and bank-transfer scholarship disbursements, your bank account must be active and Aadhaar-linked (NPCI seeded)."
+      }
+    ],
+    "scholarship_name": "Post Matric Scholarship for SC Students",
+    "provider": "Ministry of Social Justice and Empowerment, Government of India",
+    "official_website": "https://scholarships.gov.in/",
+    "application_url": "https://scholarships.gov.in/",
+    "rawApplicationUrl": "https://scholarships.gov.in/",
+    "source_url": "https://scholarships.gov.in/",
+    "educationLevels": [
+      "Undergraduate",
+      "Postgraduate"
+    ],
+    "education_level": [
+      "Undergraduate",
+      "Postgraduate"
+    ],
+    "courses": [
+      "B.Tech",
+      "MCA",
+      "MBA",
+      "B.Pharm",
+      "Other Courses"
+    ],
+    "branches": [
+      "All Branches"
+    ],
+    "eligibleBranches": [
+      "All Branches"
+    ],
+    "states": [
+      "All India"
+    ],
+    "categories": [
+      "General",
+      "OBC",
+      "SC",
+      "ST",
+      "EWS"
+    ],
+    "incomeLimitNumeric": 250000,
+    "income_limit": 250000,
+    "percentageRequirement": null,
+    "percentage_requirement": null,
+    "meritBased": false,
+    "needBased": true,
+    "amountNumeric": 13500,
+    "applicationStatus": "open",
+    "daysLeft": 6,
+    "isClosingSoon": true,
+    "required_documents": [
+      "Caste certificate issued by competent authority",
+      "Income certificate from revenue officer",
+      "Institution admission slip and fee receipt",
+      "Bank passbook copy with Aadhaar DBT linkage"
+    ],
+    "importantDates": {
+      "applicationStart": "Annual Cycle",
+      "deadline": "Dec 31, 2026",
+      "verificationNote": "Official link verified"
+    }
+  },
+  {
+    "id": "sch-post-matric-st",
+    "title": "Post Matric Scholarship for ST Students",
+    "providerName": "Ministry of Tribal Affairs, Government of India",
+    "providerLogo": "/assets/scholarships/emblem_of_india.svg",
+    "providerType": "Government Ministry",
+    "scholarshipAmount": "Full Non-refundable Fees + ₹12,000 Annual Allowance",
+    "amount": "Full Fees + ₹12,000 / year",
+    "eligibility": "Scheduled Tribe (ST) students pursuing recognized post-secondary education with family income <= ₹2,50,000 p.a.",
+    "academicCriteria": "Admitted into recognized UG/PG/Professional degree course.",
+    "incomeCriteria": "Annual family income must not exceed ₹2,50,000.",
+    "eligibleCourses": [
+      "B.Tech",
+      "MCA",
+      "MBA",
+      "B.Pharm",
+      "Other Courses"
+    ],
+    "eligibleYears": [
+      "1st Year",
+      "2nd Year",
+      "3rd Year",
+      "4th Year"
+    ],
+    "category": "Government Scholarships",
+    "categorySlug": "government-scholarships",
+    "type": "Government",
+    "location": "All India",
+    "country": "India",
+    "currency": "INR",
+    "deadline": "Dec 31, 2026",
+    "deadlineDate": "2026-12-31T23:59:59.000Z",
+    "officialWebsite": "https://scholarships.gov.in/",
+    "applicationUrl": "https://scholarships.gov.in/",
+    "sourceUrl": "https://scholarships.gov.in/",
+    "sourceType": "NSP Central Scheme",
+    "status": "published",
+    "verified": true,
+    "verificationStatus": "verified",
+    "featured": false,
+    "viewsCount": 1110,
+    "bookmarksCount": 175,
+    "slug": "post-matric-scholarship-st-students",
+    "description": "Comprehensive scholarship ensuring zero financial friction for tribal students undertaking professional university curricula throughout India.",
+    "documentsRequired": [
+      "ST Caste Certificate issued by Sub-Divisional Officer",
+      "Income certificate issued by designated tehsildar",
+      "College bonafide certificate & fee breakdown",
+      "Aadhaar card copy"
+    ],
+    "applicationProcess": [
+      "Register on NSP portal ST scholarship section.",
+      "Upload all identity and income proofs.",
+      "College nodal verification & district disbursement."
+    ],
+    "lastVerifiedAt": "2026-12-26T00:00:00.000Z",
+    "last_verified_at": "2026-12-26T00:00:00.000Z",
+    "applicationLinkVerified": true,
+    "httpStatusCode": 200,
+    "faqs": [
+      {
+        "q": "Is there any application fee for this scholarship?",
+        "a": "No. Applying through the official portal is completely free. Beware of third-party agents asking for money."
+      },
+      {
+        "q": "Is Aadhaar-seeded bank account mandatory?",
+        "a": "Yes, for most DBT and bank-transfer scholarship disbursements, your bank account must be active and Aadhaar-linked (NPCI seeded)."
+      }
+    ],
+    "scholarship_name": "Post Matric Scholarship for ST Students",
+    "provider": "Ministry of Tribal Affairs, Government of India",
+    "official_website": "https://scholarships.gov.in/",
+    "application_url": "https://scholarships.gov.in/",
+    "rawApplicationUrl": "https://scholarships.gov.in/",
+    "source_url": "https://scholarships.gov.in/",
+    "educationLevels": [
+      "Undergraduate",
+      "Postgraduate"
+    ],
+    "education_level": [
+      "Undergraduate",
+      "Postgraduate"
+    ],
+    "courses": [
+      "B.Tech",
+      "MCA",
+      "MBA",
+      "B.Pharm",
+      "Other Courses"
+    ],
+    "branches": [
+      "All Branches"
+    ],
+    "eligibleBranches": [
+      "All Branches"
+    ],
+    "states": [
+      "All India"
+    ],
+    "categories": [
+      "General",
+      "OBC",
+      "SC",
+      "ST",
+      "EWS"
+    ],
+    "incomeLimitNumeric": 250000,
+    "income_limit": 250000,
+    "percentageRequirement": null,
+    "percentage_requirement": null,
+    "meritBased": false,
+    "needBased": true,
+    "amountNumeric": 12000,
+    "applicationStatus": "open",
+    "daysLeft": 6,
+    "isClosingSoon": true,
+    "required_documents": [
+      "ST Caste Certificate issued by Sub-Divisional Officer",
+      "Income certificate issued by designated tehsildar",
+      "College bonafide certificate & fee breakdown",
+      "Aadhaar card copy"
+    ],
+    "importantDates": {
+      "applicationStart": "Annual Cycle",
+      "deadline": "Dec 31, 2026",
+      "verificationNote": "Official link verified"
+    }
+  },
+  {
+    "id": "sch-ongc-merit-scholarship",
+    "title": "ONGC Scholarship for Meritorious Students",
+    "providerName": "ONGC Foundation (Oil and Natural Gas Corporation)",
+    "providerLogo": "/assets/scholarships/ongc_logo.svg",
+    "providerType": "Public Sector Undertaking (PSU)",
+    "scholarshipAmount": "₹48,000 / year (₹4,000 / month)",
+    "amount": "₹48,000 / year",
+    "eligibility": "1st year students of Engineering, MBBS, MBA or Geology/Geophysics with min 60% in Class 12 / graduation; family income < ₹4.5L p.a.",
+    "academicCriteria": "Minimum 60% marks in 12th board for engineering/medical or 60% in graduation for MBA.",
+    "incomeCriteria": "Family income from all sources must not exceed ₹4,50,000 per annum.",
+    "eligibleCourses": [
+      "B.Tech",
+      "MBA"
+    ],
+    "eligibleYears": [
+      "1st Year"
+    ],
+    "category": "Corporate Grants",
+    "categorySlug": "corporate-grants",
+    "type": "Corporate",
+    "location": "All India",
+    "country": "India",
+    "currency": "INR",
+    "deadline": "Nov 30, 2026",
+    "deadlineDate": "2026-11-30T23:59:59.000Z",
+    "officialWebsite": "https://ongcscholar.org/",
+    "applicationUrl": "https://ongcscholar.org/",
+    "sourceUrl": "https://ongcscholar.org/",
+    "sourceType": "ONGC Foundation Scholar Portal",
+    "status": "published",
+    "verified": true,
+    "verificationStatus": "verified",
+    "featured": true,
+    "viewsCount": 1780,
+    "bookmarksCount": 310,
+    "slug": "ongc-scholarship-meritorious-students",
+    "description": "Flagship CSR initiative of ONGC offering 2,000 scholarships annually to underprivileged meritorious students across India pursuing engineering and professional disciplines.",
+    "documentsRequired": [
+      "Certified copy of Class 12 / Graduation marksheets",
+      "College admission receipt and bonafide certificate",
+      "Income certificate in Hindi/English from competent state authority",
+      "Caste certificate (for SC/ST/OBC categories)",
+      "Bank account details & PAN card copy"
+    ],
+    "applicationProcess": [
+      "Apply online on ongcscholar.org.",
+      "Upload verified documents and marks breakdown.",
+      "Send certified physical copies to ONGC designated nodal office if required."
+    ],
+    "lastVerifiedAt": "2026-12-26T00:00:00.000Z",
+    "last_verified_at": "2026-12-26T00:00:00.000Z",
+    "applicationLinkVerified": true,
+    "httpStatusCode": 200,
+    "faqs": [
+      {
+        "q": "Is there any application fee for this scholarship?",
+        "a": "No. Applying through the official portal is completely free. Beware of third-party agents asking for money."
+      },
+      {
+        "q": "Is Aadhaar-seeded bank account mandatory?",
+        "a": "Yes, for most DBT and bank-transfer scholarship disbursements, your bank account must be active and Aadhaar-linked (NPCI seeded)."
+      }
+    ],
+    "scholarship_name": "ONGC Scholarship for Meritorious Students",
+    "provider": "ONGC Foundation (Oil and Natural Gas Corporation)",
+    "official_website": "https://ongcscholar.org/",
+    "application_url": "https://ongcscholar.org/",
+    "rawApplicationUrl": "https://ongcscholar.org/",
+    "source_url": "https://ongcscholar.org/",
+    "educationLevels": [
+      "Diploma",
+      "Undergraduate",
+      "Postgraduate"
+    ],
+    "education_level": [
+      "Diploma",
+      "Undergraduate",
+      "Postgraduate"
+    ],
+    "courses": [
+      "B.Tech",
+      "MBA"
+    ],
+    "branches": [
+      "All Branches"
+    ],
+    "eligibleBranches": [
+      "All Branches"
+    ],
+    "states": [
+      "All India"
+    ],
+    "categories": [
+      "General",
+      "OBC",
+      "SC",
+      "ST",
+      "EWS"
+    ],
+    "incomeLimitNumeric": 450000,
+    "income_limit": 450000,
+    "percentageRequirement": 60,
+    "percentage_requirement": 60,
+    "meritBased": false,
+    "needBased": true,
+    "amountNumeric": 48000,
+    "applicationStatus": "closed",
+    "daysLeft": -25,
+    "isClosingSoon": false,
+    "required_documents": [
+      "Certified copy of Class 12 / Graduation marksheets",
+      "College admission receipt and bonafide certificate",
+      "Income certificate in Hindi/English from competent state authority",
+      "Caste certificate (for SC/ST/OBC categories)",
+      "Bank account details & PAN card copy"
+    ],
+    "importantDates": {
+      "applicationStart": "Annual Cycle",
+      "deadline": "Nov 30, 2026",
+      "verificationNote": "Official link verified"
+    }
+  },
+  {
+    "id": "sch-santoor-womens-scholarship",
+    "title": "Santoor Women's Scholarship Scheme",
+    "providerName": "Wipro Consumer Care & Wipro Cares",
+    "providerLogo": "/assets/scholarships/santoor_logo.png",
+    "providerType": "Corporate CSR Foundation",
+    "scholarshipAmount": "₹24,000 / year until graduation",
+    "amount": "₹24,000 / year",
+    "eligibility": "Young women from underprivileged backgrounds who passed Class 10 & 12 from government schools and enrolled in full-time graduate degree.",
+    "academicCriteria": "Passed Class 10 and Class 12 from government school or junior college.",
+    "incomeCriteria": "Preference given to low-income and rural female applicants.",
+    "eligibleCourses": [
+      "B.Tech",
+      "MCA",
+      "MBA",
+      "B.Pharm",
+      "Other Courses"
+    ],
+    "eligibleYears": [
+      "1st Year"
+    ],
+    "category": "Women's Scholarships",
+    "categorySlug": "womens-scholarships",
+    "type": "Private",
+    "location": "AP, Telangana, Karnataka, Chhattisgarh",
+    "country": "India",
+    "currency": "INR",
+    "deadline": "Oct 15, 2026",
+    "deadlineDate": "2026-10-15T23:59:59.000Z",
+    "officialWebsite": "https://www.santoorscholarships.com/",
+    "applicationUrl": "",
+    "sourceUrl": "https://www.santoorscholarships.com/",
+    "sourceType": "Santoor Scholarship Desk",
+    "status": "published",
+    "verified": true,
+    "verificationStatus": "needs_review",
+    "featured": false,
+    "viewsCount": 960,
+    "bookmarksCount": 185,
+    "slug": "santoor-womens-scholarship-scheme",
+    "description": "Wipro and Santoor award annual scholarships to empower young women from humble backgrounds to complete higher education in colleges of their choice.",
+    "documentsRequired": [
+      "Class 10 and 12 government school marksheets",
+      "College admission letter & bonafide certificate",
+      "Aadhaar card and bank account in student's name"
+    ],
+    "applicationProcess": [
+      "Fill online application on santoorscholarships.com.",
+      "Upload identity and education certificates.",
+      "Selection based on merit and financial background verification."
+    ],
+    "applicationLinkVerified": false,
+    "httpStatusCode": 503,
+    "verificationNotes": "Official Application Link Not Verified — santoor portal returned HTTP 503 during automated check.",
+    "educationLevels": [
+      "Undergraduate"
+    ],
+    "states": [
+      "Andhra Pradesh",
+      "Telangana",
+      "Karnataka",
+      "Chhattisgarh",
+      "All India"
+    ],
+    "lastVerifiedAt": "2026-12-26T00:00:00.000Z",
+    "last_verified_at": "2026-12-26T00:00:00.000Z",
+    "faqs": [
+      {
+        "q": "Is there any application fee for this scholarship?",
+        "a": "No. Applying through the official portal is completely free. Beware of third-party agents asking for money."
+      },
+      {
+        "q": "Is Aadhaar-seeded bank account mandatory?",
+        "a": "Yes, for most DBT and bank-transfer scholarship disbursements, your bank account must be active and Aadhaar-linked (NPCI seeded)."
+      }
+    ],
+    "scholarship_name": "Santoor Women's Scholarship Scheme",
+    "provider": "Wipro Consumer Care & Wipro Cares",
+    "official_website": "https://www.santoorscholarships.com/",
+    "application_url": "",
+    "rawApplicationUrl": "",
+    "source_url": "https://www.santoorscholarships.com/",
+    "education_level": [
+      "Undergraduate"
+    ],
+    "courses": [
+      "B.Tech",
+      "MCA",
+      "MBA",
+      "B.Pharm",
+      "Other Courses"
+    ],
+    "branches": [
+      "All Branches"
+    ],
+    "eligibleBranches": [
+      "All Branches"
+    ],
+    "categories": [
+      "General",
+      "OBC",
+      "SC",
+      "ST",
+      "EWS"
+    ],
+    "incomeLimitNumeric": null,
+    "income_limit": null,
+    "percentageRequirement": null,
+    "percentage_requirement": null,
+    "meritBased": false,
+    "needBased": true,
+    "amountNumeric": 24000,
+    "applicationStatus": "closed",
+    "daysLeft": -71,
+    "isClosingSoon": false,
+    "required_documents": [
+      "Class 10 and 12 government school marksheets",
+      "College admission letter & bonafide certificate",
+      "Aadhaar card and bank account in student's name"
+    ],
+    "importantDates": {
+      "applicationStart": "Annual Cycle",
+      "deadline": "Oct 15, 2026",
+      "verificationNote": "Official application link not verified"
+    }
+  },
+  {
+    "id": "sch-loreal-women-science",
+    "title": "L'Oréal India For Young Women in Science Scholarship",
+    "providerName": "L'Oréal India",
+    "providerLogo": "/assets/scholarships/loreal_logo.svg",
+    "providerType": "Corporate CSR Programme",
+    "scholarshipAmount": "Up to ₹2,50,000 over graduation period",
+    "amount": "Up to ₹2,50,000 total",
+    "eligibility": "Female students who passed Class 12 (Science stream) with min 85% in PCM/PCB and admitted to UG science/engineering/medical program.",
+    "academicCriteria": "Passed Class 12 (Science) with minimum 85% aggregate in PCM/PCB during current academic year.",
+    "incomeCriteria": "Annual family income not exceeding ₹6,00,000.",
+    "eligibleCourses": [
+      "B.Tech",
+      "B.Pharm",
+      "Other Courses"
+    ],
+    "eligibleYears": [
+      "1st Year"
+    ],
+    "category": "Women's Scholarships",
+    "categorySlug": "womens-scholarships",
+    "type": "Corporate",
+    "location": "All India",
+    "country": "India",
+    "currency": "INR",
+    "deadline": "Nov 15, 2026",
+    "deadlineDate": "2026-11-15T23:59:59.000Z",
+    "officialWebsite": "https://www.loreal.com/en/india/",
+    "applicationUrl": "",
+    "sourceUrl": "https://www.loreal.com/en/india/",
+    "sourceType": "L'Oréal India Official",
+    "status": "published",
+    "verified": true,
+    "verificationStatus": "broken_link",
+    "featured": true,
+    "viewsCount": 1670,
+    "bookmarksCount": 295,
+    "slug": "loreal-india-young-women-science-scholarship",
+    "description": "Nationally acclaimed initiative recognizing and aiding young women pursuing scientific, technological and biomedical graduation in premier institutes.",
+    "documentsRequired": [
+      "Self-attested Class 10 & 12 marksheets",
+      "College admission proof with fee breakdown",
+      "Income proof from government authority / ITR",
+      "Essay answering designated science statement"
+    ],
+    "applicationProcess": [
+      "Register and submit online dossier on L'Oréal scholarship portal.",
+      "Shortlisted candidates are invited for telephone interview.",
+      "Final jury interview with eminent scientists and scholars."
+    ],
+    "applicationLinkVerified": false,
+    "httpStatusCode": 404,
+    "verificationNotes": "Official Application Link Not Verified — previous campaign URL returned HTTP 404.",
+    "educationLevels": [
+      "Undergraduate",
+      "Postgraduate",
+      "PhD"
+    ],
+    "states": [
+      "All India"
+    ],
+    "incomeLimitNumeric": 600000,
+    "percentageRequirement": 85,
+    "lastVerifiedAt": "2026-12-26T00:00:00.000Z",
+    "last_verified_at": "2026-12-26T00:00:00.000Z",
+    "faqs": [
+      {
+        "q": "Is there any application fee for this scholarship?",
+        "a": "No. Applying through the official portal is completely free. Beware of third-party agents asking for money."
+      },
+      {
+        "q": "Is Aadhaar-seeded bank account mandatory?",
+        "a": "Yes, for most DBT and bank-transfer scholarship disbursements, your bank account must be active and Aadhaar-linked (NPCI seeded)."
+      }
+    ],
+    "scholarship_name": "L'Oréal India For Young Women in Science Scholarship",
+    "provider": "L'Oréal India",
+    "official_website": "https://www.loreal.com/en/india/",
+    "application_url": "",
+    "rawApplicationUrl": "",
+    "source_url": "https://www.loreal.com/en/india/",
+    "education_level": [
+      "Undergraduate",
+      "Postgraduate",
+      "PhD"
+    ],
+    "courses": [
+      "B.Tech",
+      "B.Pharm",
+      "Other Courses"
+    ],
+    "branches": [
+      "All Branches"
+    ],
+    "eligibleBranches": [
+      "All Branches"
+    ],
+    "categories": [
+      "General",
+      "OBC",
+      "SC",
+      "ST",
+      "EWS"
+    ],
+    "income_limit": 600000,
+    "percentage_requirement": 85,
+    "meritBased": false,
+    "needBased": true,
+    "amountNumeric": 250000,
+    "applicationStatus": "closed",
+    "daysLeft": -40,
+    "isClosingSoon": false,
+    "required_documents": [
+      "Self-attested Class 10 & 12 marksheets",
+      "College admission proof with fee breakdown",
+      "Income proof from government authority / ITR",
+      "Essay answering designated science statement"
+    ],
+    "importantDates": {
+      "applicationStart": "Annual Cycle",
+      "deadline": "Nov 15, 2026",
+      "verificationNote": "Official application link not verified"
+    }
+  },
+  {
+    "id": "sch-generation-google-apac",
+    "title": "Generation Google Scholarship (APAC)",
+    "providerName": "Google",
+    "providerLogo": "/assets/scholarships/google_logo.svg",
+    "providerType": "Global Technology Leader",
+    "scholarshipAmount": "$2,500 USD (~₹2,05,000 INR)",
+    "amount": "$2,500 USD (~₹2,05,000)",
+    "eligibility": "Women students enrolled in full-time Computer Science, Computer Engineering or related technical degree program demonstrating academic merit & diversity leadership.",
+    "academicCriteria": "Strong academic record in Computer Science, IT, or closely related computing discipline.",
+    "incomeCriteria": "Merit and diversity scholarship; no strict family income ceiling.",
+    "eligibleCourses": [
+      "B.Tech",
+      "MCA"
+    ],
+    "eligibleYears": [
+      "1st Year",
+      "2nd Year"
+    ],
+    "category": "International Scholarships",
+    "categorySlug": "international-scholarships",
+    "type": "International",
+    "location": "Asia Pacific (including India)",
+    "country": "International",
+    "currency": "USD",
+    "deadline": "Dec 10, 2026",
+    "deadlineDate": "2026-12-10T23:59:59.000Z",
+    "officialWebsite": "https://buildyourfuture.withgoogle.com/scholarships",
+    "applicationUrl": "https://buildyourfuture.withgoogle.com/scholarships/generation-google-scholarship-apac",
+    "sourceUrl": "https://buildyourfuture.withgoogle.com/scholarships",
+    "sourceType": "Google Student Programs",
+    "status": "published",
+    "verified": true,
+    "verificationStatus": "verified",
+    "featured": true,
+    "viewsCount": 2450,
+    "bookmarksCount": 580,
+    "slug": "generation-google-scholarship-apac",
+    "description": "Designed to help aspiring women computer scientists excel in technology and become active role models. Includes monetary award and virtual retreat with Google engineers.",
+    "documentsRequired": [
+      "Resume/CV highlighting technical projects and community involvement",
+      "Academic transcripts from high school and current university",
+      "Two essay responses demonstrating leadership and passion for computing"
+    ],
+    "applicationProcess": [
+      "Complete application on Build Your Future with Google portal.",
+      "Submit essay responses showcasing problem-solving and community impact.",
+      "Shortlisted applicants participate in a Google Meet behavioral conversation."
+    ],
+    "lastVerifiedAt": "2026-12-26T00:00:00.000Z",
+    "last_verified_at": "2026-12-26T00:00:00.000Z",
+    "applicationLinkVerified": true,
+    "httpStatusCode": 200,
+    "faqs": [
+      {
+        "q": "Is there any application fee for this scholarship?",
+        "a": "No. Applying through the official portal is completely free. Beware of third-party agents asking for money."
+      },
+      {
+        "q": "Is Aadhaar-seeded bank account mandatory?",
+        "a": "Yes, for most DBT and bank-transfer scholarship disbursements, your bank account must be active and Aadhaar-linked (NPCI seeded)."
+      }
+    ],
+    "scholarship_name": "Generation Google Scholarship (APAC)",
+    "provider": "Google",
+    "official_website": "https://buildyourfuture.withgoogle.com/scholarships",
+    "application_url": "https://buildyourfuture.withgoogle.com/scholarships/generation-google-scholarship-apac",
+    "rawApplicationUrl": "https://buildyourfuture.withgoogle.com/scholarships/generation-google-scholarship-apac",
+    "source_url": "https://buildyourfuture.withgoogle.com/scholarships",
+    "educationLevels": [
+      "Undergraduate",
+      "Postgraduate"
+    ],
+    "education_level": [
+      "Undergraduate",
+      "Postgraduate"
+    ],
+    "courses": [
+      "B.Tech",
+      "MCA"
+    ],
+    "branches": [
+      "All Branches"
+    ],
+    "eligibleBranches": [
+      "All Branches"
+    ],
+    "states": [
+      "Asia Pacific (including India)"
+    ],
+    "categories": [
+      "General",
+      "OBC",
+      "SC",
+      "ST",
+      "EWS"
+    ],
+    "incomeLimitNumeric": null,
+    "income_limit": null,
+    "percentageRequirement": null,
+    "percentage_requirement": null,
+    "meritBased": true,
+    "needBased": true,
+    "amountNumeric": 17425000,
+    "applicationStatus": "closed",
+    "daysLeft": -15,
+    "isClosingSoon": false,
+    "required_documents": [
+      "Resume/CV highlighting technical projects and community involvement",
+      "Academic transcripts from high school and current university",
+      "Two essay responses demonstrating leadership and passion for computing"
+    ],
+    "importantDates": {
+      "applicationStart": "Annual Cycle",
+      "deadline": "Dec 10, 2026",
+      "verificationNote": "Official link verified"
+    }
+  },
+  {
+    "id": "sch-kotak-kanya",
+    "title": "Kotak Kanya Scholarship",
+    "providerName": "Kotak Education Foundation",
+    "providerLogo": "/assets/scholarships/kotak_logo.svg",
+    "providerType": "Philanthropic Foundation",
+    "scholarshipAmount": "₹1,50,000 / year until graduation",
+    "amount": "₹1,50,000 / year",
+    "eligibility": "Meritorious girl students who scored >= 85% in Class 12 board and enrolled in 1st year professional degree (Engineering, MBBS, Architecture, Law); family income < ₹6.0L.",
+    "academicCriteria": "Passed Class 12 with 85% or above aggregate; admitted to 1st year professional graduation.",
+    "incomeCriteria": "Annual family income must not exceed ₹6,00,000.",
+    "eligibleCourses": [
+      "B.Tech",
+      "B.Pharm",
+      "Other Courses"
+    ],
+    "eligibleYears": [
+      "1st Year"
+    ],
+    "category": "Women's Scholarships",
+    "categorySlug": "womens-scholarships",
+    "type": "Private",
+    "location": "All India",
+    "country": "India",
+    "currency": "INR",
+    "deadline": "Nov 30, 2026",
+    "deadlineDate": "2026-11-30T23:59:59.000Z",
+    "officialWebsite": "https://kotakeducation.org/",
+    "applicationUrl": "https://kotakeducation.org/kotak-kanya-scholarship/",
+    "sourceUrl": "https://kotakeducation.org/",
+    "sourceType": "Kotak Education Foundation",
+    "status": "published",
+    "verified": true,
+    "verificationStatus": "verified",
+    "featured": true,
+    "viewsCount": 1820,
+    "bookmarksCount": 340,
+    "slug": "kotak-kanya-scholarship",
+    "description": "Provides financial backing to girl scholars from underprivileged families, enabling them to complete prestigious graduation programs in premier institutes without monetary barriers.",
+    "documentsRequired": [
+      "Class 12 marksheet (min 85%)",
+      "College admission letter & fee receipt",
+      "Income certificate from tehsildar or ITR",
+      "Student bank passbook & Aadhaar card"
+    ],
+    "applicationProcess": [
+      "Apply through the Kotak Education Foundation portal.",
+      "Upload verified grade sheets and parents' income proofs.",
+      "Personal interview and institutional confirmation."
+    ],
+    "lastVerifiedAt": "2026-12-26T00:00:00.000Z",
+    "last_verified_at": "2026-12-26T00:00:00.000Z",
+    "applicationLinkVerified": true,
+    "httpStatusCode": 200,
+    "faqs": [
+      {
+        "q": "Is there any application fee for this scholarship?",
+        "a": "No. Applying through the official portal is completely free. Beware of third-party agents asking for money."
+      },
+      {
+        "q": "Is Aadhaar-seeded bank account mandatory?",
+        "a": "Yes, for most DBT and bank-transfer scholarship disbursements, your bank account must be active and Aadhaar-linked (NPCI seeded)."
+      }
+    ],
+    "scholarship_name": "Kotak Kanya Scholarship",
+    "provider": "Kotak Education Foundation",
+    "official_website": "https://kotakeducation.org/",
+    "application_url": "https://kotakeducation.org/kotak-kanya-scholarship/",
+    "rawApplicationUrl": "https://kotakeducation.org/kotak-kanya-scholarship/",
+    "source_url": "https://kotakeducation.org/",
+    "educationLevels": [
+      "Undergraduate"
+    ],
+    "education_level": [
+      "Undergraduate"
+    ],
+    "courses": [
+      "B.Tech",
+      "B.Pharm",
+      "Other Courses"
+    ],
+    "branches": [
+      "All Branches"
+    ],
+    "eligibleBranches": [
+      "All Branches"
+    ],
+    "states": [
+      "All India"
+    ],
+    "categories": [
+      "General",
+      "OBC",
+      "SC",
+      "ST",
+      "EWS"
+    ],
+    "incomeLimitNumeric": 600000,
+    "income_limit": 600000,
+    "percentageRequirement": 85,
+    "percentage_requirement": 85,
+    "meritBased": true,
+    "needBased": true,
+    "amountNumeric": 150000,
+    "applicationStatus": "closed",
+    "daysLeft": -25,
+    "isClosingSoon": false,
+    "required_documents": [
+      "Class 12 marksheet (min 85%)",
+      "College admission letter & fee receipt",
+      "Income certificate from tehsildar or ITR",
+      "Student bank passbook & Aadhaar card"
+    ],
+    "importantDates": {
+      "applicationStart": "Annual Cycle",
+      "deadline": "Nov 30, 2026",
+      "verificationNote": "Official link verified"
+    }
+  },
+  {
+    "id": "sch-rolls-royce-unnati",
+    "title": "Rolls-Royce Unnati Scholarship for Women Engineering Students",
+    "providerName": "Rolls-Royce India",
+    "providerLogo": "/assets/scholarships/rolls_royce_logo.svg",
+    "providerType": "Corporate CSR Programme",
+    "scholarshipAmount": "₹35,000 / year + Mentorship Support",
+    "amount": "₹35,000 / year",
+    "eligibility": "Girl students currently in 1st, 2nd, or 3rd year of B.Tech (Aerospace, Marine, Mechanical, Electronics, Electrical, Computer Science) with min 60% in Class 10 & 12.",
+    "academicCriteria": "Minimum 60% aggregate in Class 10 and 12 board examinations.",
+    "incomeCriteria": "Family income must be less than ₹4,00,000 per annum.",
+    "eligibleCourses": [
+      "B.Tech"
+    ],
+    "eligibleYears": [
+      "1st Year",
+      "2nd Year",
+      "3rd Year"
+    ],
+    "category": "Women's Scholarships",
+    "categorySlug": "womens-scholarships",
+    "type": "Corporate",
+    "location": "All India",
+    "country": "India",
+    "currency": "INR",
+    "deadline": "Dec 15, 2026",
+    "deadlineDate": "2026-12-15T23:59:59.000Z",
+    "officialWebsite": "https://www.rolls-royce.com/",
+    "applicationUrl": "",
+    "sourceUrl": "https://www.rolls-royce.com/",
+    "sourceType": "Rolls-Royce CSR Desk",
+    "status": "published",
+    "verified": true,
+    "verificationStatus": "broken_link",
+    "featured": false,
+    "viewsCount": 1250,
+    "bookmarksCount": 220,
+    "slug": "rolls-royce-unnati-scholarship-women-engineering",
+    "description": "Rolls-Royce initiative supporting future female engineers with financial aid, technical mentorship from industry practitioners, and skill acceleration.",
+    "documentsRequired": [
+      "Class 10 & 12 marksheets and semester grade sheets",
+      "College identity card and fee receipt",
+      "Salary slips / Tehsildar income certificate",
+      "Government photo ID"
+    ],
+    "applicationProcess": [
+      "Submit application on Rolls-Royce partner scholarship platform.",
+      "Shortlisted candidates attend online assessment and verification.",
+      "Award announcement and annual disbursement."
+    ],
+    "applicationLinkVerified": false,
+    "httpStatusCode": 404,
+    "verificationNotes": "Official Application Link Not Verified — previous Rolls-Royce Unnati URL returned HTTP 404.",
+    "educationLevels": [
+      "Undergraduate"
+    ],
+    "branches": [
+      "CSE",
+      "IT",
+      "ECE",
+      "Mechanical",
+      "Electrical"
+    ],
+    "states": [
+      "All India"
+    ],
+    "percentageRequirement": 60,
+    "lastVerifiedAt": "2026-12-26T00:00:00.000Z",
+    "last_verified_at": "2026-12-26T00:00:00.000Z",
+    "faqs": [
+      {
+        "q": "Is there any application fee for this scholarship?",
+        "a": "No. Applying through the official portal is completely free. Beware of third-party agents asking for money."
+      },
+      {
+        "q": "Is Aadhaar-seeded bank account mandatory?",
+        "a": "Yes, for most DBT and bank-transfer scholarship disbursements, your bank account must be active and Aadhaar-linked (NPCI seeded)."
+      }
+    ],
+    "scholarship_name": "Rolls-Royce Unnati Scholarship for Women Engineering Students",
+    "provider": "Rolls-Royce India",
+    "official_website": "https://www.rolls-royce.com/",
+    "application_url": "",
+    "rawApplicationUrl": "",
+    "source_url": "https://www.rolls-royce.com/",
+    "education_level": [
+      "Undergraduate"
+    ],
+    "courses": [
+      "B.Tech"
+    ],
+    "eligibleBranches": [
+      "CSE",
+      "IT",
+      "ECE",
+      "Mechanical",
+      "Electrical"
+    ],
+    "categories": [
+      "General",
+      "OBC",
+      "SC",
+      "ST",
+      "EWS"
+    ],
+    "incomeLimitNumeric": 400000,
+    "income_limit": 400000,
+    "percentage_requirement": 60,
+    "meritBased": false,
+    "needBased": true,
+    "amountNumeric": 35000,
+    "applicationStatus": "closed",
+    "daysLeft": -10,
+    "isClosingSoon": false,
+    "required_documents": [
+      "Class 10 & 12 marksheets and semester grade sheets",
+      "College identity card and fee receipt",
+      "Salary slips / Tehsildar income certificate",
+      "Government photo ID"
+    ],
+    "importantDates": {
+      "applicationStart": "Annual Cycle",
+      "deadline": "Dec 15, 2026",
+      "verificationNote": "Official application link not verified"
+    }
+  },
+  {
+    "id": "sch-aditya-birla-capital",
+    "title": "Aditya Birla Capital Scholarship Program",
+    "providerName": "Aditya Birla Capital Foundation",
+    "providerLogo": "/assets/scholarships/aditya_birla_logo.svg",
+    "providerType": "Corporate CSR Foundation",
+    "scholarshipAmount": "Up to ₹60,000 / year",
+    "amount": "Up to ₹60,000 / year",
+    "eligibility": "Students enrolled in undergraduate professional degree programs with min 60% in preceding exam & family income <= ₹6,00,000.",
+    "academicCriteria": "Passed previous academic exam with at least 60% marks.",
+    "incomeCriteria": "Annual family income not exceeding ₹6,00,000.",
+    "eligibleCourses": [
+      "B.Tech",
+      "MCA",
+      "MBA",
+      "B.Pharm",
+      "Other Courses"
+    ],
+    "eligibleYears": [
+      "1st Year",
+      "2nd Year",
+      "3rd Year",
+      "4th Year"
+    ],
+    "category": "Corporate Grants",
+    "categorySlug": "corporate-grants",
+    "type": "Corporate",
+    "location": "All India",
+    "country": "India",
+    "currency": "INR",
+    "deadline": "Nov 30, 2026",
+    "deadlineDate": "2026-11-30T23:59:59.000Z",
+    "officialWebsite": "https://www.adityabirlacapital.com/",
+    "applicationUrl": "",
+    "sourceUrl": "https://www.adityabirlacapital.com/",
+    "sourceType": "Aditya Birla Capital CSR",
+    "status": "published",
+    "verified": true,
+    "verificationStatus": "needs_review",
+    "featured": false,
+    "viewsCount": 1410,
+    "bookmarksCount": 240,
+    "slug": "aditya-birla-capital-scholarship-program",
+    "description": "Designed to provide financial aid to students who have suffered a setback or lack adequate financial support to complete undergraduate education.",
+    "documentsRequired": [
+      "Previous academic marksheets",
+      "Current college fee structure and admission slip",
+      "Income proof and crisis declaration",
+      "Bank details with cancel cheque"
+    ],
+    "applicationProcess": [
+      "Apply through the official CSR scholarship window.",
+      "Document evaluation followed by verification call.",
+      "Direct disbursement into student's bank account."
+    ],
+    "applicationLinkVerified": false,
+    "httpStatusCode": 200,
+    "verificationNotes": "Official Application Link Not Verified — previous URL resolved to generic corporate homepage (adityabirlacapital.com/).",
+    "educationLevels": [
+      "10th",
+      "12th",
+      "Undergraduate"
+    ],
+    "states": [
+      "All India"
+    ],
+    "incomeLimitNumeric": 600000,
+    "percentageRequirement": 60,
+    "lastVerifiedAt": "2026-12-26T00:00:00.000Z",
+    "last_verified_at": "2026-12-26T00:00:00.000Z",
+    "faqs": [
+      {
+        "q": "Is there any application fee for this scholarship?",
+        "a": "No. Applying through the official portal is completely free. Beware of third-party agents asking for money."
+      },
+      {
+        "q": "Is Aadhaar-seeded bank account mandatory?",
+        "a": "Yes, for most DBT and bank-transfer scholarship disbursements, your bank account must be active and Aadhaar-linked (NPCI seeded)."
+      }
+    ],
+    "scholarship_name": "Aditya Birla Capital Scholarship Program",
+    "provider": "Aditya Birla Capital Foundation",
+    "official_website": "https://www.adityabirlacapital.com/",
+    "application_url": "",
+    "rawApplicationUrl": "",
+    "source_url": "https://www.adityabirlacapital.com/",
+    "education_level": [
+      "10th",
+      "12th",
+      "Undergraduate"
+    ],
+    "courses": [
+      "B.Tech",
+      "MCA",
+      "MBA",
+      "B.Pharm",
+      "Other Courses"
+    ],
+    "branches": [
+      "All Branches"
+    ],
+    "eligibleBranches": [
+      "All Branches"
+    ],
+    "categories": [
+      "General",
+      "OBC",
+      "SC",
+      "ST",
+      "EWS"
+    ],
+    "income_limit": 600000,
+    "percentage_requirement": 60,
+    "meritBased": false,
+    "needBased": true,
+    "amountNumeric": 60000,
+    "applicationStatus": "closed",
+    "daysLeft": -25,
+    "isClosingSoon": false,
+    "required_documents": [
+      "Previous academic marksheets",
+      "Current college fee structure and admission slip",
+      "Income proof and crisis declaration",
+      "Bank details with cancel cheque"
+    ],
+    "importantDates": {
+      "applicationStart": "Annual Cycle",
+      "deadline": "Nov 30, 2026",
+      "verificationNote": "Official application link not verified"
+    }
+  },
+  {
+    "id": "sch-inspire-she-dst",
+    "title": "INSPIRE Scholarship for Higher Education (SHE)",
+    "providerName": "Department of Science and Technology (DST), Government of India",
+    "providerLogo": "/assets/scholarships/dst_logo.svg",
+    "providerType": "Government Department",
+    "scholarshipAmount": "₹80,000 / year (₹60,000 cash + ₹20,000 summer mentorship)",
+    "amount": "₹80,000 / year",
+    "eligibility": "Students in top 1% of Class 12 board examination or top 10,000 rank in JEE/NEET enrolled in natural & basic science courses.",
+    "academicCriteria": "Within top 1% cutoff of Class 12 board exams or top 10,000 in JEE/NEET.",
+    "incomeCriteria": "Purely merit-based national science award.",
+    "eligibleCourses": [
+      "Other Courses"
+    ],
+    "eligibleYears": [
+      "1st Year",
+      "2nd Year",
+      "3rd Year"
+    ],
+    "category": "Government Scholarships",
+    "categorySlug": "government-scholarships",
+    "type": "Government",
+    "location": "All India",
+    "country": "India",
+    "currency": "INR",
+    "deadline": "Dec 31, 2026",
+    "deadlineDate": "2026-12-31T23:59:59.000Z",
+    "officialWebsite": "https://online-inspire.gov.in/",
+    "applicationUrl": "https://online-inspire.gov.in/",
+    "sourceUrl": "https://online-inspire.gov.in/",
+    "sourceType": "DST INSPIRE Portal",
+    "status": "published",
+    "verified": true,
+    "verificationStatus": "verified",
+    "featured": true,
+    "viewsCount": 1910,
+    "bookmarksCount": 360,
+    "slug": "inspire-scholarship-higher-education-she",
+    "description": "Premier Government of India initiative inspiring top talent to take up scientific research, providing ₹80,000 per year plus summer research internships in national laboratories.",
+    "documentsRequired": [
+      "Class 12 board marksheet and advisory note from board",
+      "College enrollment endorsement from Head of Institution",
+      "Class 10 certificate for age proof",
+      "SBI bank account in applicant's name"
+    ],
+    "applicationProcess": [
+      "Log on to online-inspire.gov.in during the annual submission window.",
+      "Upload verified endorsement form signed by college Principal.",
+      "Sanction list published on DST portal."
+    ],
+    "applicationLinkVerified": true,
+    "verificationNotes": "Dedicated DST INSPIRE Portal (online-inspire.gov.in/)",
+    "educationLevels": [
+      "Undergraduate",
+      "Postgraduate"
+    ],
+    "branches": [
+      "Pure Sciences"
+    ],
+    "states": [
+      "All India"
+    ],
+    "meritBased": true,
+    "lastVerifiedAt": "2026-12-26T00:00:00.000Z",
+    "last_verified_at": "2026-12-26T00:00:00.000Z",
+    "faqs": [
+      {
+        "q": "Is there any application fee for this scholarship?",
+        "a": "No. Applying through the official portal is completely free. Beware of third-party agents asking for money."
+      },
+      {
+        "q": "Is Aadhaar-seeded bank account mandatory?",
+        "a": "Yes, for most DBT and bank-transfer scholarship disbursements, your bank account must be active and Aadhaar-linked (NPCI seeded)."
+      }
+    ],
+    "scholarship_name": "INSPIRE Scholarship for Higher Education (SHE)",
+    "provider": "Department of Science and Technology (DST), Government of India",
+    "official_website": "https://online-inspire.gov.in/",
+    "application_url": "https://online-inspire.gov.in/",
+    "rawApplicationUrl": "https://online-inspire.gov.in/",
+    "source_url": "https://online-inspire.gov.in/",
+    "education_level": [
+      "Undergraduate",
+      "Postgraduate"
+    ],
+    "courses": [
+      "Other Courses"
+    ],
+    "eligibleBranches": [
+      "Pure Sciences"
+    ],
+    "categories": [
+      "General",
+      "OBC",
+      "SC",
+      "ST",
+      "EWS"
+    ],
+    "incomeLimitNumeric": null,
+    "income_limit": null,
+    "percentageRequirement": null,
+    "percentage_requirement": null,
+    "needBased": false,
+    "amountNumeric": 80000,
+    "applicationStatus": "open",
+    "daysLeft": 6,
+    "isClosingSoon": true,
+    "required_documents": [
+      "Class 12 board marksheet and advisory note from board",
+      "College enrollment endorsement from Head of Institution",
+      "Class 10 certificate for age proof",
+      "SBI bank account in applicant's name"
+    ],
+    "importantDates": {
+      "applicationStart": "Annual Cycle",
+      "deadline": "Dec 31, 2026",
+      "verificationNote": "Official link verified"
+    }
+  },
+  {
+    "id": "sch-drdo-research-fellowship",
+    "title": "DRDO Junior Research Fellowship (JRF)",
+    "providerName": "Defence Research and Development Organisation (DRDO)",
+    "providerLogo": "/assets/scholarships/drdo_logo.svg",
+    "providerType": "Government Research Agency",
+    "scholarshipAmount": "₹37,000 / month + HRA & Medical Facility",
+    "amount": "₹37,000 / month + HRA",
+    "eligibility": "BE/B.Tech in 1st division with valid GATE score, or ME/M.Tech with 1st division at both Graduate and Post Graduate level.",
+    "academicCriteria": "First class degree in relevant engineering branch with valid GATE qualification.",
+    "incomeCriteria": "National research fellowship; merit-based only.",
+    "eligibleCourses": [
+      "B.Tech",
+      "MCA",
+      "Other Courses"
+    ],
+    "eligibleYears": [
+      "4th Year"
+    ],
+    "category": "Government Scholarships",
+    "categorySlug": "government-scholarships",
+    "type": "Government",
+    "location": "All India (DRDO Laboratories)",
+    "country": "India",
+    "currency": "INR",
+    "deadline": "Rolling / Lab Notification",
+    "deadlineDate": "2026-12-31T23:59:59.000Z",
+    "officialWebsite": "https://www.drdo.gov.in/",
+    "applicationUrl": "https://www.drdo.gov.in/drdo/en/offerings/vacancies",
+    "sourceUrl": "https://www.drdo.gov.in/",
+    "sourceType": "DRDO Official Careers",
+    "status": "published",
+    "verified": true,
+    "verificationStatus": "verified",
+    "featured": false,
+    "viewsCount": 1530,
+    "bookmarksCount": 270,
+    "slug": "drdo-junior-research-fellowship-jrf",
+    "description": "Prestigious opportunity for top engineering graduates to conduct cutting-edge defense aerospace, electronics, and computing research alongside premier DRDO scientists.",
+    "documentsRequired": [
+      "B.Tech / M.Tech degree certificates and official transcripts",
+      "Valid GATE scorecard",
+      "Government photo identity proof",
+      "Published research papers or project reports if any"
+    ],
+    "applicationProcess": [
+      "Check specific DRDO laboratory notification on drdo.gov.in/careers.",
+      "Submit application by email/speed post as per individual lab requirement.",
+      "Shortlisted candidates undergo technical interview at the respective DRDO establishment."
+    ],
+    "applicationLinkVerified": true,
+    "httpStatusCode": 200,
+    "verificationNotes": "Verified official DRDO Vacancies Portal (HTTP 200 OK)",
+    "applicationStatus": "always_open",
+    "educationLevels": [
+      "Postgraduate",
+      "PhD"
+    ],
+    "branches": [
+      "CSE",
+      "ECE",
+      "Mechanical",
+      "Electrical",
+      "Civil",
+      "Pure Sciences"
+    ],
+    "states": [
+      "All India"
+    ],
+    "categories": [
+      "General",
+      "OBC",
+      "SC",
+      "ST",
+      "EWS"
+    ],
+    "lastVerifiedAt": "2026-12-26T00:00:00.000Z",
+    "last_verified_at": "2026-12-26T00:00:00.000Z",
+    "faqs": [
+      {
+        "q": "Is there any application fee for this scholarship?",
+        "a": "No. Applying through the official portal is completely free. Beware of third-party agents asking for money."
+      },
+      {
+        "q": "Is Aadhaar-seeded bank account mandatory?",
+        "a": "Yes, for most DBT and bank-transfer scholarship disbursements, your bank account must be active and Aadhaar-linked (NPCI seeded)."
+      }
+    ],
+    "scholarship_name": "DRDO Junior Research Fellowship (JRF)",
+    "provider": "Defence Research and Development Organisation (DRDO)",
+    "official_website": "https://www.drdo.gov.in/",
+    "application_url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies",
+    "rawApplicationUrl": "https://www.drdo.gov.in/drdo/en/offerings/vacancies",
+    "source_url": "https://www.drdo.gov.in/",
+    "education_level": [
+      "Postgraduate",
+      "PhD"
+    ],
+    "courses": [
+      "B.Tech",
+      "MCA",
+      "Other Courses"
+    ],
+    "eligibleBranches": [
+      "CSE",
+      "ECE",
+      "Mechanical",
+      "Electrical",
+      "Civil",
+      "Pure Sciences"
+    ],
+    "incomeLimitNumeric": null,
+    "income_limit": null,
+    "percentageRequirement": null,
+    "percentage_requirement": null,
+    "meritBased": false,
+    "needBased": false,
+    "amountNumeric": 444000,
+    "daysLeft": null,
+    "isClosingSoon": false,
+    "required_documents": [
+      "B.Tech / M.Tech degree certificates and official transcripts",
+      "Valid GATE scorecard",
+      "Government photo identity proof",
+      "Published research papers or project reports if any"
+    ],
+    "importantDates": {
+      "applicationStart": "Annual Cycle",
+      "deadline": "Rolling / Lab Notification",
+      "verificationNote": "Official link verified"
+    }
+  },
+  {
+    "id": "sch-ugc-ishan-uday-ner",
+    "title": "UGC Ishan Uday Special Scholarship Scheme for NER",
+    "providerName": "University Grants Commission (UGC)",
+    "providerLogo": "/assets/scholarships/ugc_logo.png",
+    "providerType": "Statutory Higher Education Commission",
+    "scholarshipAmount": "₹7,800 / month for Technical Degree courses",
+    "amount": "₹7,800 / month",
+    "eligibility": "Domicile students of North Eastern Region (NER) who passed Class 12 and admitted to general or professional degree; family income < ₹4.5L.",
+    "academicCriteria": "Passed Class 12 from recognized school in North Eastern State; enrolled in 1st year UG.",
+    "incomeCriteria": "Annual family income not exceeding ₹4,50,000.",
+    "eligibleCourses": [
+      "B.Tech",
+      "MCA",
+      "MBA",
+      "B.Pharm",
+      "Other Courses"
+    ],
+    "eligibleYears": [
+      "1st Year"
+    ],
+    "category": "Government Scholarships",
+    "categorySlug": "government-scholarships",
+    "type": "Government",
+    "location": "North Eastern States",
+    "country": "India",
+    "currency": "INR",
+    "deadline": "Dec 31, 2026",
+    "deadlineDate": "2026-12-31T23:59:59.000Z",
+    "officialWebsite": "https://www.ugc.gov.in/",
+    "applicationUrl": "https://scholarships.gov.in/",
+    "sourceUrl": "https://www.ugc.gov.in/",
+    "sourceType": "UGC & NSP Scheme",
+    "status": "published",
+    "verified": true,
+    "verificationStatus": "verified",
+    "featured": false,
+    "viewsCount": 980,
+    "bookmarksCount": 165,
+    "slug": "ugc-ishan-uday-special-scholarship-ner",
+    "description": "Dedicated UGC scholarship for students from North Eastern states promoting higher technical education, awarding 10,000 scholarships annually.",
+    "documentsRequired": [
+      "Domicile certificate of North Eastern state",
+      "Income certificate from competent state authority",
+      "Class 12 marksheet and college admission receipt",
+      "Aadhaar card copy"
+    ],
+    "applicationProcess": [
+      "Apply through the National Scholarship Portal under UGC Schemes.",
+      "Upload verified domicile and academic credentials.",
+      "Institutional and state approval."
+    ],
+    "applicationLinkVerified": true,
+    "httpStatusCode": 200,
+    "states": [
+      "Assam & North East"
+    ],
+    "educationLevels": [
+      "Undergraduate"
+    ],
+    "incomeLimitNumeric": 450000,
+    "lastVerifiedAt": "2026-12-26T00:00:00.000Z",
+    "last_verified_at": "2026-12-26T00:00:00.000Z",
+    "faqs": [
+      {
+        "q": "Is there any application fee for this scholarship?",
+        "a": "No. Applying through the official portal is completely free. Beware of third-party agents asking for money."
+      },
+      {
+        "q": "Is Aadhaar-seeded bank account mandatory?",
+        "a": "Yes, for most DBT and bank-transfer scholarship disbursements, your bank account must be active and Aadhaar-linked (NPCI seeded)."
+      }
+    ],
+    "scholarship_name": "UGC Ishan Uday Special Scholarship Scheme for NER",
+    "provider": "University Grants Commission (UGC)",
+    "official_website": "https://www.ugc.gov.in/",
+    "application_url": "https://scholarships.gov.in/",
+    "rawApplicationUrl": "https://scholarships.gov.in/",
+    "source_url": "https://www.ugc.gov.in/",
+    "education_level": [
+      "Undergraduate"
+    ],
+    "courses": [
+      "B.Tech",
+      "MCA",
+      "MBA",
+      "B.Pharm",
+      "Other Courses"
+    ],
+    "branches": [
+      "All Branches"
+    ],
+    "eligibleBranches": [
+      "All Branches"
+    ],
+    "categories": [
+      "General",
+      "OBC",
+      "SC",
+      "ST",
+      "EWS"
+    ],
+    "income_limit": 450000,
+    "percentageRequirement": null,
+    "percentage_requirement": null,
+    "meritBased": false,
+    "needBased": true,
+    "amountNumeric": 93600,
+    "applicationStatus": "open",
+    "daysLeft": 6,
+    "isClosingSoon": true,
+    "required_documents": [
+      "Domicile certificate of North Eastern state",
+      "Income certificate from competent state authority",
+      "Class 12 marksheet and college admission receipt",
+      "Aadhaar card copy"
+    ],
+    "importantDates": {
+      "applicationStart": "Annual Cycle",
+      "deadline": "Dec 31, 2026",
+      "verificationNote": "Official link verified"
+    }
+  },
+  {
+    "id": "sch-adobe-wit-review",
+    "title": "Adobe India Women-in-Technology Scholarship",
+    "providerName": "Adobe Inc.",
+    "providerLogo": "/assets/scholarships/adobe_logo.svg",
+    "providerType": "Global Software Leader",
+    "scholarshipAmount": "Full Tuition Fees + Internship at Adobe India",
+    "amount": "Full Tuition Fees + Internship",
+    "eligibility": "Female students currently enrolled in 1st, 2nd, or 3rd year of undergraduate or master's program in Computer Science / Engineering.",
+    "academicCriteria": "Outstanding academic performance and demonstrated passion for technology & computing.",
+    "incomeCriteria": "Merit and diversity scholarship; no financial threshold.",
+    "eligibleCourses": [
+      "B.Tech",
+      "MCA"
+    ],
+    "eligibleYears": [
+      "1st Year",
+      "2nd Year",
+      "3rd Year"
+    ],
+    "category": "Women's Scholarships",
+    "categorySlug": "womens-scholarships",
+    "type": "Corporate",
+    "location": "All India",
+    "country": "India",
+    "currency": "INR",
+    "deadline": "Nov 30, 2026",
+    "deadlineDate": "2026-11-30T23:59:59.000Z",
+    "officialWebsite": "https://research.adobe.com/",
+    "applicationUrl": "",
+    "sourceUrl": "https://www.adobe.com/careers/university/india-wit-scholarship.html",
+    "sourceType": "Adobe University Programs",
+    "status": "published",
+    "verified": true,
+    "verificationStatus": "broken_link",
+    "featured": true,
+    "viewsCount": 2280,
+    "bookmarksCount": 510,
+    "slug": "adobe-india-women-in-technology-scholarship",
+    "description": "Aims to recognize outstanding female students in computing, covering remaining college tuition fees and offering guaranteed summer internships at Adobe's Indian engineering centers.",
+    "documentsRequired": [
+      "Resume detailing software development and open-source contributions",
+      "Academic transcripts from high school and university",
+      "Four essay questions covering technical interests and leadership",
+      "One letter of recommendation from professor or mentor"
+    ],
+    "applicationProcess": [
+      "Submit comprehensive online application on Adobe India Careers.",
+      "Technical portfolio and essay review by Adobe senior engineering panel.",
+      "Shortlisted candidates attend technical and leadership interviews."
+    ],
+    "applicationLinkVerified": false,
+    "httpStatusCode": 404,
+    "verificationNotes": "Official Application Link Not Verified — previous careers link returned HTTP 404; visit Adobe Research portal for current cycle.",
+    "educationLevels": [
+      "Undergraduate",
+      "Postgraduate"
+    ],
+    "branches": [
+      "CSE",
+      "IT",
+      "ECE"
+    ],
+    "states": [
+      "All India"
+    ],
+    "lastVerifiedAt": "2026-12-26T00:00:00.000Z",
+    "last_verified_at": "2026-12-26T00:00:00.000Z",
+    "faqs": [
+      {
+        "q": "Is there any application fee for this scholarship?",
+        "a": "No. Applying through the official portal is completely free. Beware of third-party agents asking for money."
+      },
+      {
+        "q": "Is Aadhaar-seeded bank account mandatory?",
+        "a": "Yes, for most DBT and bank-transfer scholarship disbursements, your bank account must be active and Aadhaar-linked (NPCI seeded)."
+      }
+    ],
+    "scholarship_name": "Adobe India Women-in-Technology Scholarship",
+    "provider": "Adobe Inc.",
+    "official_website": "https://research.adobe.com/",
+    "application_url": "",
+    "rawApplicationUrl": "",
+    "source_url": "https://www.adobe.com/careers/university/india-wit-scholarship.html",
+    "education_level": [
+      "Undergraduate",
+      "Postgraduate"
+    ],
+    "courses": [
+      "B.Tech",
+      "MCA"
+    ],
+    "eligibleBranches": [
+      "CSE",
+      "IT",
+      "ECE"
+    ],
+    "categories": [
+      "General",
+      "OBC",
+      "SC",
+      "ST",
+      "EWS"
+    ],
+    "incomeLimitNumeric": null,
+    "income_limit": null,
+    "percentageRequirement": null,
+    "percentage_requirement": null,
+    "meritBased": false,
+    "needBased": false,
+    "amountNumeric": 1000000,
+    "applicationStatus": "closed",
+    "daysLeft": -25,
+    "isClosingSoon": false,
+    "required_documents": [
+      "Resume detailing software development and open-source contributions",
+      "Academic transcripts from high school and university",
+      "Four essay questions covering technical interests and leadership",
+      "One letter of recommendation from professor or mentor"
+    ],
+    "importantDates": {
+      "applicationStart": "Annual Cycle",
+      "deadline": "Nov 30, 2026",
+      "verificationNote": "Official application link not verified"
+    }
+  }
+]

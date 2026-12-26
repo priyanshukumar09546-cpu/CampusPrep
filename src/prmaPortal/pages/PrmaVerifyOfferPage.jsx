@@ -8,7 +8,6 @@ import {
   User,
   GraduationCap,
   Building2,
-  Download,
   ExternalLink,
   Award,
   Search,
@@ -79,11 +78,6 @@ export default function PrmaVerifyOfferPage({ navigateToTab, onNavigate }) {
       window.history.pushState(null, '', `/prma-tech/verify-offer/${encodeURIComponent(cleanId)}`);
     }
     fetchVerification(cleanId);
-  };
-
-  const handleDownloadPdf = () => {
-    if (!record?.offerId) return;
-    window.open(`/api/prma/admin/applications/${encodeURIComponent(record.applicationId || record.offerId)}/offer-letter`, '_blank');
   };
 
   return (
@@ -373,28 +367,6 @@ export default function PrmaVerifyOfferPage({ navigateToTab, onNavigate }) {
                   PRMA Tech &bull; Knowledge Park, Greater Noida, UP – 201310 &bull; ISO 9001:2015 & MSME Registered
                 </div>
               </div>
-
-              <button
-                type="button"
-                onClick={handleDownloadPdf}
-                style={{
-                  padding: '0.75rem 1.45rem',
-                  borderRadius: '12px',
-                  backgroundColor: '#0866F5',
-                  color: '#FFFFFF',
-                  border: 'none',
-                  fontSize: '0.88rem',
-                  fontWeight: 800,
-                  cursor: 'pointer',
-                  display: 'inline-flex',
-                  alignItems: 'center',
-                  gap: '0.45rem',
-                  boxShadow: '0 4px 14px rgba(8, 102, 245, 0.25)'
-                }}
-              >
-                <Download size={16} />
-                <span>Download Offer Letter</span>
-              </button>
             </div>
 
             <div style={{ textAlign: 'center', fontSize: '0.82rem', color: '#64748B' }}>

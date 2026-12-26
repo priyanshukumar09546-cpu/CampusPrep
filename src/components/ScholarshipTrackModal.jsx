@@ -1,228 +1,287 @@
 // src/components/ScholarshipTrackModal.jsx
 import React, { useState } from 'react';
-import { X, CheckCircle, Clock, Calendar, Bookmark, Award, AlertCircle, Ban, GraduationCap } from 'lucide-react';
+import {
+  X, CheckCircle2, Bookmark, Send, Eye, Award, XCircle,
+  FileCheck2, ShieldAlert, Info
+} from 'lucide-react';
+import { scholarshipFetch } from '../utils/scholarshipApi';
+import { useTheme } from '../context/ThemeContext';
+
+const STATUS_OPTIONS = [
+  { id: 'Interested', label: 'Interested', desc: 'Shortlisted and evaluating scheme guidelines', icon: Bookmark, color: '#2563EB' },
+  { id: 'Preparing Documents', label: 'Preparing Documents', desc: 'Gathering Income / Caste / Bonafide / Bank docs', icon: FileCheck2, color: '#D97706' },
+  { id: 'Applied', label: 'Applied', desc: 'Submitted application on the official portal', icon: Send, color: '#059669' },
+  { id: 'Under Review', label: 'Under Review', desc: 'Pending institute/department verification', icon: Eye, color: '#7C3AED' },
+  { id: 'Selected', label: 'Selected', desc: 'Sanctioned / merit list selected for disbursement', icon: Award, color: '#15803D' },
+  { id: 'Rejected', label: 'Rejected', desc: 'Application closed or not selected this cycle', icon: XCircle, color: '#DC2626' }
+];
 
 export default function ScholarshipTrackModal({ scholarship, currentTracking, onClose, onTrackUpdated }) {
-  const [status, setStatus] = useState(currentTracking?.status || 'Applied');
+  const { isDark } = useTheme();
+  const [selectedStatus, setSelectedStatus] = useState(
+    currentTracking?.status && currentTracking.status !== 'Saved' ? currentTracking.status : 'Interested'
+  );
   const [notes, setNotes] = useState(currentTracking?.notes || '');
+  const [applicationReference, setApplicationReference] = useState(currentTracking?.applicationReference || '');
   const [saving, setSaving] = useState(false);
   const [errorMsg, setErrorMsg] = useState('');
 
   if (!scholarship) return null;
 
-  const statusOptions = [
-    { id: 'Saved', label: 'Saved / Reviewing Eligibility', icon: Bookmark, color: '#C88D2D', bg: '#FAFAFA' },
-    { id: 'Applied', label: 'Application Submitted Online', icon: Clock, color: '#2563EB', bg: '#EFF6FF' },
-    { id: 'Under Review', label: 'Institute / Nodal Desk Review', icon: Calendar, color: '#7C3AED', bg: '#F5F3FF' },
-    { id: 'Selected', label: 'Scholarship Awarded / Approved', icon: Award, color: '#16A34A', bg: '#F0FDF4' },
-    { id: 'Rejected', label: 'Not Selected / Ineligible', icon: AlertCircle, color: '#DC2626', bg: '#FEF2F2' },
-    { id: 'Withdrawn', label: 'Application Withdrawn', icon: Ban, color: '#6B7280', bg: '#F3F4F6' }
-  ];
-
-  const handleSave = async () => {
+  const handleSave = async (e) => {
+    e.preventDefault();
     setSaving(true);
     setErrorMsg('');
+
     try {
-      const res = await fetch(`/api/scholarships/${scholarship.id}/track`, {
+      const data = await scholarshipFetch(`/api/scholarships/${scholarship.id}/track`, {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ status, notes })
+        body: JSON.stringify({ status: selectedStatus, notes, applicationReference })
       });
-      const data = await res.json();
       if (data.success) {
         if (onTrackUpdated) onTrackUpdated(data.application);
         onClose();
       } else {
-        setErrorMsg('Failed to update tracking');
+        setErrorMsg(data.message || 'Failed to save application status.');
       }
-    } catch (e) {
-      setErrorMsg('Network error. Could not save.');
+    } catch {
+      setErrorMsg('Network error. Please try again.');
     } finally {
       setSaving(false);
     }
   };
 
+  const bg = isDark ? '#111114' : '#FFFFFF';
+  const surface = isDark ? '#18181B' : '#F8FAFC';
+  const border = isDark ? '#27272A' : '#E2E8F0';
+  const textPrimary = isDark ? '#F4F4F5' : '#0F172A';
+  const textSecondary = isDark ? '#A1A1AA' : '#475569';
+
   return (
-    <div style={{
-      position: 'fixed',
-      inset: 0,
-      backgroundColor: 'rgba(28, 30, 33, 0.65)',
-      backdropFilter: 'blur(5px)',
-      display: 'flex',
-      alignItems: 'center',
-      justifyContent: 'center',
-      zIndex: 1000,
-      padding: '1rem',
-      fontFamily: "'Plus Jakarta Sans', sans-serif"
-    }}>
-      <div style={{
-        backgroundColor: '#FFFFFF',
-        borderRadius: '24px',
-        width: '100%',
-        maxWidth: '520px',
-        boxShadow: '0 24px 60px rgba(35, 30, 25, 0.2)',
-        border: '1.5px solid #E4E4E7',
-        overflow: 'hidden'
-      }}>
-        {/* Header */}
-        <div style={{
-          padding: '1.25rem 1.5rem',
-          borderBottom: '1.5px solid #E4E4E7',
-          backgroundColor: '#FFFFFF',
-          display: 'flex',
-          alignItems: 'center',
-          justifyContent: 'space-between'
-        }}>
+    <div
+      style={{
+        position: 'fixed',
+        inset: 0,
+        backgroundColor: 'rgba(0, 0, 0, 0.72)',
+        backdropFilter: 'blur(6px)',
+        zIndex: 9999,
+        display: 'flex',
+        alignItems: 'center',
+        justifyContent: 'center',
+        padding: '1rem'
+      }}
+      onClick={onClose}
+    >
+      <div
+        style={{
+          backgroundColor: bg,
+          border: `1.5px solid ${border}`,
+          borderRadius: '22px',
+          maxWidth: '520px',
+          width: '100%',
+          maxHeight: '90vh',
+          overflowY: 'auto',
+          boxShadow: '0 24px 54px rgba(0,0,0,0.3)',
+          padding: '1.5rem'
+        }}
+        onClick={(e) => e.stopPropagation()}
+      >
+        <div style={{ display: 'flex', alignItems: 'flex-start', justifyContent: 'space-between', marginBottom: '1rem' }}>
           <div>
-            <h3 style={{ margin: 0, fontSize: '1.15rem', fontWeight: 800, color: '#1C1E21' }}>
-              Track Scholarship Application
+            <div style={{ fontSize: '0.72rem', fontWeight: 800, color: '#D97706', textTransform: 'uppercase', letterSpacing: '0.05em' }}>
+              APPLICATION STATUS TRACKER
+            </div>
+            <h3 style={{ margin: '0.2rem 0 0', fontSize: '1.1rem', fontWeight: 800, color: textPrimary, lineHeight: 1.3 }}>
+              {scholarship.title}
             </h3>
-            <p style={{ margin: '0.2rem 0 0', fontSize: '0.8rem', color: '#65676B' }}>
-              {scholarship.title} — {scholarship.providerName}
+            <p style={{ margin: '0.15rem 0 0', fontSize: '0.8rem', color: textSecondary }}>
+              {scholarship.providerName} • {scholarship.amount}
             </p>
           </div>
+
           <button
             onClick={onClose}
-            aria-label="Close"
+            aria-label="Close modal"
             style={{
-              background: '#F0EFEA',
-              border: 'none',
+              background: surface,
+              border: `1px solid ${border}`,
               borderRadius: '50%',
               width: '32px',
               height: '32px',
+              cursor: 'pointer',
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'center',
-              cursor: 'pointer',
-              color: '#4B5563'
+              color: textSecondary,
+              flexShrink: 0
             }}
           >
             <X size={16} />
           </button>
         </div>
 
-        {/* Content */}
-        <div style={{ padding: '1.5rem' }}>
-          {errorMsg && (
-            <div style={{
-              backgroundColor: '#FEF2F2',
-              color: '#991B1B',
-              padding: '0.6rem 0.85rem',
-              borderRadius: '8px',
-              fontSize: '0.82rem',
-              marginBottom: '1rem'
-            }}>
-              {errorMsg}
-            </div>
-          )}
+        {/* Self-reported disclosure */}
+        <div
+          style={{
+            display: 'flex',
+            alignItems: 'flex-start',
+            gap: '0.5rem',
+            padding: '0.65rem 0.85rem',
+            borderRadius: '10px',
+            backgroundColor: isDark ? 'rgba(59, 130, 246, 0.12)' : '#EFF6FF',
+            border: `1px solid ${isDark ? 'rgba(59, 130, 246, 0.3)' : '#BFDBFE'}`,
+            color: isDark ? '#93C5FD' : '#1E40AF',
+            fontSize: '0.76rem',
+            marginBottom: '1rem',
+            lineHeight: 1.45
+          }}
+        >
+          <Info size={15} style={{ flexShrink: 0, marginTop: '2px' }} />
+          <span>
+            <strong>Self-Reported Status:</strong> Tracker milestones below help you organize your workflow. Official selection is only confirmed on the external provider portal.
+          </span>
+        </div>
 
-          <label style={{ display: 'block', fontSize: '0.82rem', fontWeight: 700, color: '#374151', marginBottom: '0.6rem' }}>
-            Current Application Status
-          </label>
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(2, 1fr)', gap: '0.6rem', marginBottom: '1.25rem' }}>
-            {statusOptions.map(opt => {
-              const isSelected = status === opt.id;
+        {errorMsg && (
+          <div style={{ padding: '0.65rem', borderRadius: '10px', backgroundColor: '#FEF2F2', color: '#B91C1C', fontSize: '0.82rem', marginBottom: '0.85rem', fontWeight: 600 }}>
+            {errorMsg}
+          </div>
+        )}
+
+        <form onSubmit={handleSave} style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(210px, 1fr))', gap: '0.55rem' }}>
+            {STATUS_OPTIONS.map((opt) => {
               const Icon = opt.icon;
+              const isSelected = selectedStatus === opt.id;
               return (
                 <button
                   type="button"
                   key={opt.id}
-                  onClick={() => setStatus(opt.id)}
+                  onClick={() => setSelectedStatus(opt.id)}
                   style={{
                     display: 'flex',
-                    alignItems: 'center',
-                    gap: '0.5rem',
-                    padding: '0.65rem 0.75rem',
+                    alignItems: 'flex-start',
+                    gap: '0.6rem',
+                    padding: '0.7rem 0.8rem',
                     borderRadius: '12px',
-                    border: isSelected ? `2px solid ${opt.color}` : '1.5px solid #E5E7EB',
-                    backgroundColor: isSelected ? opt.bg : '#FFFFFF',
+                    border: isSelected ? `2px solid ${opt.color}` : `1.5px solid ${border}`,
+                    backgroundColor: isSelected ? (isDark ? 'rgba(255,255,255,0.06)' : '#F8FAFC') : bg,
                     cursor: 'pointer',
                     textAlign: 'left',
-                    transition: 'all 0.15s'
+                    transition: 'all 0.15s ease'
                   }}
                 >
-                  <Icon size={16} color={opt.color} />
-                  <span style={{
-                    fontSize: '0.78rem',
-                    fontWeight: isSelected ? 800 : 600,
-                    color: isSelected ? opt.color : '#374151',
-                    lineHeight: 1.2
-                  }}>
-                    {opt.label}
-                  </span>
+                  <div
+                    style={{
+                      width: '28px',
+                      height: '28px',
+                      borderRadius: '8px',
+                      backgroundColor: `${opt.color}18`,
+                      color: opt.color,
+                      display: 'flex',
+                      alignItems: 'center',
+                      justifyContent: 'center',
+                      flexShrink: 0
+                    }}
+                  >
+                    <Icon size={15} />
+                  </div>
+                  <div style={{ flex: 1 }}>
+                    <div style={{ fontSize: '0.82rem', fontWeight: 800, color: textPrimary }}>{opt.label}</div>
+                    <div style={{ fontSize: '0.7rem', color: textSecondary, lineHeight: 1.3 }}>{opt.desc}</div>
+                  </div>
                 </button>
               );
             })}
           </div>
 
-          <label style={{ display: 'block', fontSize: '0.82rem', fontWeight: 700, color: '#374151', marginBottom: '0.4rem' }}>
-            Personal Notes & Verification Application ID
-          </label>
-          <textarea
-            rows={3}
-            placeholder="e.g. Applied on NSP on Oct 12; Application ID: UP202627009812; College nodal officer verified on Nov 4."
-            value={notes}
-            onChange={(e) => setNotes(e.target.value)}
-            style={{
-              width: '100%',
-              padding: '0.65rem 0.85rem',
-              borderRadius: '10px',
-              border: '1.5px solid #D1D5DB',
-              fontSize: '0.85rem',
-              outline: 'none',
-              boxSizing: 'border-box',
-              fontFamily: 'inherit',
-              resize: 'vertical'
-            }}
-          />
-
-          <div style={{ fontSize: '0.74rem', color: '#6B7280', marginTop: '0.4rem' }}>
-            🔒 Private tracker: only visible to you in your browser and account.
+          <div>
+            <label style={{ display: 'block', fontSize: '0.78rem', fontWeight: 700, color: textPrimary, marginBottom: '0.35rem' }}>
+              Portal Application / Registration ID (Optional)
+            </label>
+            <input
+              type="text"
+              value={applicationReference}
+              onChange={(e) => setApplicationReference(e.target.value)}
+              placeholder="e.g. NSP2026-UP-982341"
+              style={{
+                width: '100%',
+                padding: '0.6rem 0.8rem',
+                borderRadius: '10px',
+                border: `1.5px solid ${border}`,
+                backgroundColor: surface,
+                color: textPrimary,
+                fontSize: '0.84rem',
+                outline: 'none',
+                boxSizing: 'border-box'
+              }}
+            />
           </div>
-        </div>
 
-        {/* Footer */}
-        <div style={{
-          padding: '1rem 1.5rem',
-          borderTop: '1.5px solid #E4E4E7',
-          backgroundColor: '#FFFFFF',
-          display: 'flex',
-          justifyContent: 'flex-end',
-          gap: '0.75rem'
-        }}>
-          <button
-            onClick={onClose}
-            style={{
-              padding: '0.55rem 1.25rem',
-              borderRadius: '9999px',
-              border: '1px solid #D1D5DB',
-              backgroundColor: '#FFFFFF',
-              color: '#374151',
-              fontWeight: 700,
-              fontSize: '0.85rem',
-              cursor: 'pointer'
-            }}
-          >
-            Cancel
-          </button>
-          <button
-            onClick={handleSave}
-            disabled={saving}
-            style={{
-              padding: '0.55rem 1.5rem',
-              borderRadius: '9999px',
-              border: 'none',
-              backgroundColor: '#111111',
-              color: '#FFFFFF',
-              fontWeight: 800,
-              fontSize: '0.85rem',
-              cursor: saving ? 'not-allowed' : 'pointer',
-              opacity: saving ? 0.7 : 1
-            }}
-          >
-            {saving ? 'Saving...' : 'Save Tracking'}
-          </button>
-        </div>
+          <div>
+            <label style={{ display: 'block', fontSize: '0.78rem', fontWeight: 700, color: textPrimary, marginBottom: '0.35rem' }}>
+              Personal Notes & Document Checklist Reminders
+            </label>
+            <textarea
+              rows={2}
+              value={notes}
+              onChange={(e) => setNotes(e.target.value)}
+              placeholder="e.g. Bonafide certificate signed by Dean; Aadhaar bank seeding verified."
+              style={{
+                width: '100%',
+                padding: '0.6rem 0.8rem',
+                borderRadius: '10px',
+                border: `1.5px solid ${border}`,
+                backgroundColor: surface,
+                color: textPrimary,
+                fontSize: '0.84rem',
+                outline: 'none',
+                resize: 'vertical',
+                boxSizing: 'border-box'
+              }}
+            />
+          </div>
+
+          <div style={{ display: 'flex', justifyContent: 'flex-end', gap: '0.65rem', paddingTop: '0.25rem' }}>
+            <button
+              type="button"
+              onClick={onClose}
+              style={{
+                padding: '0.6rem 1.15rem',
+                borderRadius: '10px',
+                border: `1.5px solid ${border}`,
+                backgroundColor: surface,
+                color: textSecondary,
+                fontWeight: 700,
+                fontSize: '0.82rem',
+                cursor: 'pointer'
+              }}
+            >
+              Cancel
+            </button>
+
+            <button
+              type="submit"
+              disabled={saving}
+              style={{
+                padding: '0.6rem 1.4rem',
+                borderRadius: '10px',
+                border: 'none',
+                backgroundColor: isDark ? '#F59E0B' : '#111111',
+                color: isDark ? '#111111' : '#FFFFFF',
+                fontWeight: 800,
+                fontSize: '0.84rem',
+                cursor: saving ? 'not-allowed' : 'pointer',
+                display: 'flex',
+                alignItems: 'center',
+                gap: '0.4rem'
+              }}
+            >
+              <CheckCircle2 size={15} />
+              <span>{saving ? 'Saving...' : 'Save Status'}</span>
+            </button>
+          </div>
+        </form>
       </div>
     </div>
   );
